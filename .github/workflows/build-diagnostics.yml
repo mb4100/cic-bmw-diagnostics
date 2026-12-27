@@ -1,0 +1,77 @@
+name: Build BMW Diagnostics SH4 package
+on:
+  push:
+    branches: [build-ci, polish]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.repository == 'mb4100/cic-bmw-diagnostics'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout Polish source code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name == 'build-ci' && 'polish' || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download and verify official CFW SDK 0.12.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 5 --retry-delay 5 -o "$RUNNER_TEMP/CFW-sdk.zip" https://github.com/josemalm32/cic-plugin-framework/releases/download/v0.12.0/CFW-sdk.zip
+          echo "eb3dc0c25f38d21693ad9905e62dee4e35e32ba93a1fa0def0519c7474960a04  $RUNNER_TEMP/CFW-sdk.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/CFW-sdk.zip" -d "$RUNNER_TEMP/cfw-sdk"
+          sdk_file=$(find "$RUNNER_TEMP/cfw-sdk" -type f -name cfw.py -print -quit)
+          test -n "$sdk_file"
+          sdk_dir=$(dirname "$sdk_file")
+          test -f "$sdk_dir/toolchain/Dockerfile"
+          echo "CFW_SDK=$sdk_dir" >> "$GITHUB_ENV"
+      - name: Run existing and Polish regression tests
+        run: python tools/run_host_tests.py
+      - name: Build SH4 compiler image
+        run: docker build -t cfw-sh4-free "$CFW_SDK/toolchain"
+      - name: Compile and package application
+        run: python tools/build.py
+      - name: Verify package and translation coverage
+        id: verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD > out/source-commit.txt
+          python - <<'PY'
+          import json, zipfile
+          from pathlib import Path
+          archives = list(Path("out").glob("bmw-diagnostics-*.zip"))
+          assert len(archives) == 1, archives
+          with zipfile.ZipFile(archives[0]) as z:
+              assert z.testzip() is None
+              names = set(z.namelist())
+              for f in ("app.so", "plugin.ini", "LICENSE.md", "NOTICE.md"):
+                  assert "plugins/bmw-diagnostics/" + f in names
+          print(archives[0])
+          PY
+          if python tools/translate_catalog_pl.py --check --report out/translation-coverage.json; then
+            echo "kind=complete-pl-catalog" >> "$GITHUB_OUTPUT"
+          else
+            echo "kind=preview-partial-pl-catalog" >> "$GITHUB_OUTPUT"
+            echo "::warning::Polish DTC catalog is incomplete; artifact is a build preview, not a fully translated release."
+          fi
+          sha256sum out/bmw-diagnostics-*.zip > out/SHA256SUMS.txt
+          cat out/receipt.json
+      - name: Store compiled ZIP and verification receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: bmw-diagnostics-${{ steps.verify.outputs.kind }}
+          path: |
+            out/bmw-diagnostics-*.zip
+            out/receipt.json
+            out/translation-coverage.json
+            out/source-commit.txt
+            out/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
