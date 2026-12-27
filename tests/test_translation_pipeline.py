@@ -48,6 +48,51 @@ class PipelineTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 pl.verify(root, output)
 
+    def test_bad_output_retries_without_losing_valid_batch(self):
+        class Flaky(FakeTranslator):
+            def translate(self, lang, texts):
+                if len(texts) > 1:
+                    return ["" if t == "Fehler" else "Napięcie" for t in texts]
+                return ["Błąd"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dtc = root / "catalog/dtc"
+            dtc.mkdir(parents=True)
+            (dtc / "a.txt").write_text("000001\tFehler\n000002\tSpannung\n000003\tCDKKROF - Klopfregelung Offset\n")
+            (root / "catalog/catalog.json").write_text(json.dumps({"dtc_files": 1, "dtc_total": 3}))
+            output = root / "catalog/pl/dtc"
+            pl.generate(root, output, root / "out/cache.sqlite", Flaky())
+            table = pl.read_table(output / "a.txt")
+            self.assertEqual(table["000001"], "Błąd")
+            self.assertEqual(table["000002"], "Napięcie")
+            self.assertEqual(table["000003"], pl.MANUAL["CDKKROF - Klopfregelung Offset"])
+            self.assertEqual(pl.verify(root, output)["missing_entries"], 0)
+
+    def test_unresolved_keeps_cache_and_reports_exact_source(self):
+        class Broken(FakeTranslator):
+            def translate(self, lang, texts):
+                return ["" if t == "Fehler" else "Napięcie" for t in texts]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dtc = root / "catalog/dtc"
+            dtc.mkdir(parents=True)
+            (dtc / "a.txt").write_text("000001\tFehler\n000002\tSpannung\n")
+            (root / "catalog/catalog.json").write_text(json.dumps({"dtc_files": 1, "dtc_total": 2}))
+            output = root / "catalog/pl/dtc"
+            cache = root / "out/cache.sqlite"
+            with self.assertRaisesRegex(RuntimeError, "1 unresolved"):
+                pl.generate(root, output, cache, Broken())
+            self.assertIn("Fehler", cache.with_suffix(".unresolved.tsv").read_text())
+            self.assertFalse((output / "a.txt").exists())
+            translator = FakeTranslator()
+            pl.generate(root, output, cache, translator)
+            self.assertEqual(translator.seen, ["Fehler"])
+            self.assertEqual(pl.verify(root, output)["missing_entries"], 0)
+
+    def test_repeated_output_rejected(self):
+        with self.assertRaises(ValueError):
+            pl.validate_model_output("błąd " * 20, "Fehler")
+
     def test_shards_complete_union(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -41,6 +41,11 @@ EN_WORDS = re.compile(r"\b(fault|failure|circuit|voltage|short|open|missing|"
                       r"pressure|temperature|communication|not|implausible)\b", re.I)
 IDENTIFIERS = re.compile(r"0x[0-9a-fA-F]+|\b[A-Z][A-Z0-9_]{2,}\b|\b\d+(?:[.,]\d+)?\b")
 KEY = re.compile(r"[0-9A-F]{6}\Z")
+# Exact corrections for technical labels where the model is known to fail.
+MANUAL = {
+    "CDKKROF - Klopfregelung Offset": "CDKKROF - Przesunięcie regulacji spalania stukowego",
+}
+TECH_PREFIX = re.compile(r"^((?:[A-Z][A-Z0-9_]{2,}|0x[0-9A-Fa-f]+)\s*[-:]\s+)(.+)$")
 
 
 def read_table(path: Path) -> dict[str, str]:
@@ -72,6 +77,39 @@ def validate_translation(text, source):
     if not text or len(text.encode("utf-8")) > 1000:
         raise ValueError(f"Empty or oversized translation: {source!r}")
     return text
+
+
+def validate_model_output(target, source):
+    """Reject clearly broken model output, not merely an uncommon Polish term."""
+    target = validate_translation(target, source)
+    if len(target.encode("utf-8")) > max(160, len(source.encode("utf-8")) * 6):
+        raise ValueError(f"Oversized model output: {source!r}")
+    # Repeated generation loops can fit within the absolute byte limit.
+    words = target.casefold().split()
+    if any(words[i:i+2] == words[i+2:i+4] == words[i+4:i+6] == words[i+6:i+8]
+           for i in range(len(words) - 7)):
+        raise ValueError(f"Repetitive model output: {source!r}")
+    return target
+
+
+def recover_translation(translator, lang, source, target):
+    """Retry individually and use an optional alternative decoder, never copy a failed source."""
+    if source in MANUAL:
+        return MANUAL[source]
+    try:
+        return validate_model_output(target, source)
+    except ValueError:
+        pass
+    for attempt in range(2):
+        try:
+            if hasattr(translator, "retry"):
+                candidate = translator.retry(lang, source, attempt)
+            else:
+                candidate = translator.translate(lang, [source])[0]
+            return validate_model_output(candidate, source)
+        except (ValueError, RuntimeError, IndexError):
+            continue
+    return None
 
 
 def atomic_text(path, text):
@@ -154,7 +192,7 @@ class Translator:
             return self.languages[confidence[0].language]
         return "deu_Latn"
 
-    def translate(self, lang, texts):
+    def _decode(self, lang, texts, beam_size=2, retry=False):
         if lang == TARGET:
             return texts
         self.tokenizer.src_lang = lang
@@ -162,9 +200,12 @@ class Translator:
                   for x in texts]
         if any(len(row) > 512 for row in tokens):
             raise ValueError("Source description exceeds translation input limit")
+        max_length = min(256, max(24, 3 * max(map(len, tokens)) + 12))
         results = self.model.translate_batch(
-            tokens, target_prefix=[[TARGET]] * len(tokens), beam_size=2,
-            max_input_length=512, max_decoding_length=256)
+            tokens, target_prefix=[[TARGET]] * len(tokens), beam_size=beam_size,
+            max_input_length=512, max_decoding_length=max_length,
+            no_repeat_ngram_size=3 if retry else 4,
+            repetition_penalty=1.1 if retry else 1.05)
         translated = []
         for result in results:
             hypothesis = result.hypotheses[0]
@@ -176,6 +217,36 @@ class Translator:
             raise RuntimeError("Translation batch count mismatch")
         return translated
 
+    def translate(self, lang, texts):
+        # Keep leading technical code names intact and translate only the description.
+        parts = [TECH_PREFIX.match(text) for text in texts]
+        values = [part.group(2) if part else text for part, text in zip(parts, texts)]
+        result = self._decode(lang, values)
+        # A prefix alone is not a successful translation.
+        return [(part.group(1) if part else "") + value if value.strip() else ""
+                for part, value in zip(parts, result)]
+
+    def retry(self, lang, source, attempt):
+        part = TECH_PREFIX.match(source)
+        prefix, body = (part.group(1), part.group(2)) if part else ("", source)
+        if attempt == 0:
+            value = self._decode(lang, [body], beam_size=4, retry=True)[0]
+        else:
+            # Try greedy decoding of shorter segments while keeping punctuation.
+            pieces = re.split(r"([:;]| - )", body)
+            if len(pieces) > 1:
+                output = []
+                for i, piece in enumerate(pieces):
+                    if i % 2 or not piece.strip():
+                        output.append(piece)
+                    else:
+                        value = self._decode(lang, [piece.strip()], beam_size=1, retry=True)[0]
+                        output.append(validate_model_output(value, piece))
+                value = " ".join(output)
+            else:
+                value = self._decode(lang, [body], beam_size=1, retry=True)[0]
+        return prefix + validate_model_output(value, body)
+
 
 def generate(root, output, cache, translator, shard_count=1, shard_index=0, batch=64):
     paths = sources(root)
@@ -186,6 +257,7 @@ def generate(root, output, cache, translator, shard_count=1, shard_index=0, batc
     db.execute("CREATE TABLE IF NOT EXISTS translations (source TEXT PRIMARY KEY, target TEXT NOT NULL)")
     records = {}
     needed = defaultdict(set)
+    unresolved = []
     for path in selected:
         original = read_table(path)
         existing = read_table(original_dir / path.name) if (original_dir / path.name).exists() else {}
@@ -195,9 +267,13 @@ def generate(root, output, cache, translator, shard_count=1, shard_index=0, batc
         for code, source in original.items():
             if code in existing:
                 continue
+            if source in MANUAL:
+                db.execute("INSERT OR REPLACE INTO translations VALUES (?,?)", (source, MANUAL[source]))
+                continue
             if db.execute("SELECT target FROM translations WHERE source=?", (source,)).fetchone():
                 continue
             needed[translator.language(source)].add(source)
+    db.commit()
     total = sum(map(len, needed.values()))
     done = 0
     print(f"Shard {shard_index+1}/{shard_count}: {len(selected)} tables, {total} unique descriptions to translate", flush=True)
@@ -205,16 +281,32 @@ def generate(root, output, cache, translator, shard_count=1, shard_index=0, batc
         items = sorted(needed[lang], key=lambda x: (len(x), x))
         for start in range(0, len(items), batch):
             texts = items[start:start+batch]
-            targets = translator.translate(lang, texts)
-            if len(targets) != len(texts):
-                raise RuntimeError("Incomplete batch")
-            pairs = [(source, validate_translation(target, source))
-                     for source, target in zip(texts, targets)]
+            try:
+                targets = translator.translate(lang, texts)
+                if len(targets) != len(texts):
+                    raise RuntimeError("Incomplete batch")
+            except (ValueError, RuntimeError):
+                targets = [""] * len(texts)
+            pairs = []
+            for source, target in zip(texts, targets):
+                result = recover_translation(translator, lang, source, target)
+                if result is None:
+                    unresolved.append((lang, source))
+                    print(f"UNRESOLVED: {source!r}", flush=True)
+                else:
+                    pairs.append((source, result))
             db.executemany("INSERT OR REPLACE INTO translations VALUES (?,?)", pairs)
             db.commit()
             done += len(texts)
             if done == total or done % (batch*10) < batch:
-                print(f"{done}/{total} unique translations", flush=True)
+                print(f"{done}/{total} processed; {len(unresolved)} unresolved", flush=True)
+    # Preserve all completed work and expose exact unresolved strings. Never publish
+    # a partial or original-language substitute for a failed translation.
+    atomic_text(cache.with_suffix(".unresolved.tsv"),
+                "".join("\t".join(row) + "\n" for row in unresolved))
+    if unresolved:
+        db.close()
+        raise RuntimeError(f"{len(unresolved)} unresolved descriptions; completed translations cached")
     review = []
     for name, (original, existing) in records.items():
         lines = []
