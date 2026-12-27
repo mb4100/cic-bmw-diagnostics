@@ -1,0 +1,44 @@
+00A208	Funk 1: zasilanie napięcia
+00A209	Funkcja 2: zasilanie napięcia
+00A20A	WSA, sekwencja dźwięku: zasilanie napięcia
+00A20B	Światłowy dach
+00A20C	Światło przednie
+00A20D	Światło z tyłu
+00A20E	Strona oświetlona
+00A20F	Głośniki kamery ciśnieniowej po lewej stronie
+00A210	Głośnik kamery prasowej w prawo
+00A211	Centrum zabezpieczenia/przyjacielki: Klawisze nie do odczytu
+00A212	Przycisk Alarm Reset: Przerwanie
+00A213	Które antykidnapy: przerwanie
+00A214	Klawisze wyjścia awaryjnego: przerwanie
+00A215	Klawisze Selektywne ZV: Przerwanie
+00A220	Aktywny sposób oszczędności energii
+00A221	Ubezpieczenia finansowe
+00A222	Sprzęt sterowania SEC Audio: Wypadek
+00A223	Urząd podatkowy SEC LVDS: Wypadek
+00A224	Ubezpieczenie podatkowe SEC MWS
+00A225	Urządzenie sterowania SEC Central: Wypadek
+00A226	Wykryto nadmierne napięcie
+00A227	Wykryte pod napięciem
+00A228	Światło lampy tylne: zasilanie napięcia
+00A229	Część złącza zewnętrznego R: zasilanie napięcia
+00A22B	S.A. włącza: napędowy
+00A22C	Skrzynka broni, radio: zasilanie napięcia
+00A22D	Gotowanie płytki przedniej w lewo
+00A22E	Gotowanie płytka przodkowa w prawo
+00A22F	Ogrzewanie płytki bocznej
+00A230	Gotowanie płytki bocznej w lewo
+00A231	Gotowanie płytki bocznej w prawo
+00A232	Bateria na pokładzie: zasilanie napięcia
+00A233	Bateria dodatkowa: zasilanie napędowe
+00A234	Bateria dodatkowa: nie jest w porządku
+00A235	Przewodnik Wyrzucenie odcinka: przerwanie
+00A236	Przewód odcinkowy: przerwanie
+00A237	Główny Kontakcie z osobami: Przerwa
+00A238	Kontakcie separarelais: Nieprzyzwoity stan
+00DB44	K-CAN błędy w przewodzie
+00DB47	K-CAN błędy w komunikacji
+00DB48	Sec-CAN błędy w przewodzie
+00DB4B	Sec-CAN błędy komunikacyjne
+00DB4C	LIN_1 błąd autobusu IBS
+00FFFF	nieznane miejsce błędu

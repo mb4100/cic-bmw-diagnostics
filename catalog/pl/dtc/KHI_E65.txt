@@ -1,0 +1,8 @@
+00A1C8	DSP uszkodzony (error_DSP_function)
+00A1C9	Określenie końcowe (Error_Audio_Amplifier_IC)
+00D78D	Urządzenie budzące się próbowało 3 razy bezskutecznie budzić sieć.
+00D78E	Choć wysyłano wyłączanie, światło nie wygasło.
+00D790	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00D791	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00D792	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

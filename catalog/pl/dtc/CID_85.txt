@@ -1,0 +1,8 @@
+00A468	Rozłamanie kabli do MASK lub NAVI
+00A469	Wewnętrzna awaria elektroniczna
+00A46A	Wyłączenie nadtemperatury
+00A46B	EEPROM Checksum błędy
+00A46C	FeTraWe lub Power down aktywowane
+00E5C4	Komunikacja: IBUS Low
+00E5C7	Komunikacja: błędy w transmisji IBUS
+00FFFF	Nieznana lokalizacja błędu

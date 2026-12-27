@@ -1,0 +1,106 @@
+020600	Aktywny sposób oszczędności energii
+02FF06	Test DTC Appl dla urządzeń diagnostycznych
+800B80	Top View kamera po prawej stronie: Dejustage wykryty
+800B81	Top View Camera po lewej stronie: wykryto Dejustage
+800B82	Przekazanie LVDS z kamery Top View po prawej stronie jest błędne
+800B83	LVDS transmisja z kamery Top View po lewej stronie błędna
+800B84	LVDS transmisja zdjęć Side View Camera po prawej stronie jest błędna
+800B85	Przekazanie LVDS z Side View Camera po lewej stronie nieprawidłowe
+800B86	Nieprawidłowe przesyłanie LVDS z kamery rear view
+800B8C	Najwyższy widok kamery po prawej stronie: maksymalny przekroczenie dopuszczalnego prądu
+800B8D	Top View Camera po lewej stronie: maksymalne przekroczenie dopuszczalnego prądu
+800B8E	Side View Camera na prawej stronie: maksymalny przekroczenie dopuszczalnego prądu
+800B8F	Side View Camera po lewej stronie: maksymalny przekroczenie dopuszczalnego zasięgu
+800B90	Rear View Camera: maksymalnie przekraczające dopuszczalny prąd
+800B91	Top View Camera po lewej stronie: wykryto nadtemperaturę
+800B92	Top View Camera po prawej stronie: wykryto nadtemperaturę
+800B93	Kamera po lewej stronie: wykryto nadtemperaturę
+800B94	Po prawej stronie kamery: wykryto nadtemperaturę
+800B95	Rear View Camera: wykrycie nadtemperatury
+800B96	Rear View Camera: wykryte dni
+800B97	Kamera Top View po prawej stronie nie kalibrowana
+800B98	Lewa kamera Top View nie kalibrowana
+800B99	Nie kalibrowana kamera widoku tylnego
+800B9A	Wewnętrzne błędy w urządzeniu podatkowym: DSP SDRAM Defekt
+800B9B	Wewnętrzne błędy w urządzeniu podatkowym: błędy programowe DSP
+800B9C	Wewnętrzne błędy urządzenia sterowania: moduły flash i DSP nie są zgodne
+800B9D	Nadtemperatura wykryta w urządzeniu sterującym
+800B9E	Wykryte nadpłynność
+800B9F	Wykryte pod napięciem
+800BA1	Kamera z prawej strony: błędy wewnętrzne
+800BA2	Lewo: wewnętrzne błędy.
+800BA3	Po prawej stronie: błędy wewnętrzne
+800BA4	Po lewej stronie: błędy wewnętrzne
+800BA5	Rear View Camera: błędy wewnętrzne
+800BA7	Władze wewnętrzne urządzeń sterujących: błędy wewnętrznego napięcia
+800BA8	Wewnętrzne błędy sterowania: uszkodzenie pamięci RAM kontrolera hosta
+800BA9	Wyjście z FBAS: krótkie zakończenie
+800BAA	Wyjście FBAS: przerwane lub niepołączone
+800BAF	Rear View Camera: wykrycie zanieczyszczenia
+800BD1	Kodowanie: Urządzenie podatkowe nie kodowane
+800BD2	Kodowanie: wystąpiły błędy w kodowaniu
+800BD3	Kodyzacja: nielegalne podpisywanie danych
+800BD4	Kodowanie: Kodowanie nie pasuje do pojazdu
+800BD5	Kodowanie: nieprawdopodobne dane podczas transakcji
+800BD6	Ogrzewanie Rear View Camera: krótki wstrzyknięcie
+800BD7	Rozwiązanie Rear View Camera: Przerwanie
+800BD8	Telewizor nie podłączony
+800BD9	Telewizor nie podłączony
+800BDA	SV_L Kamera nie podłączona
+800BDB	SV_R Kamera nie podłączona
+800BDC	RV kamera nie podłączona
+800BDD	Telewizor nie nauczył się kamery
+800BDE	Telewizor nie nauczył się kamery
+800BDF	SV_L Kamera nie nauczyła się
+800BE0	SV_R Kamera nie nauczyła się
+800BE1	RV kamera nie nauczyła się
+CA840B	Błąd CAN
+CA8414	CAN: Autobus modułu sterowania wyłączony
+CA8BFF	DM_TEST_COM
+CA8C00	Lin-bus: Kamera Top View po prawej stronie nie odpowiada
+CA8C01	Lin-bus: Kamera z lewej strony nie odpowiada
+CA8C02	Lin-bus: Side View Camera po prawej stronie nie odpowiada
+CA8C03	Lin-bus: Side View Camera po lewej stronie nie odpowiada
+CA8C04	Lin-bus: Kamera z widoku tylnego nie reaguje
+CA9400	K-CAN ID 328h (czas względny) Timeout Error, to nie jest TRSVC ECU Error
+CA9401	K-CAN ID 330h (kilometrowa długość / zasięg) Timeout Error, to nie jest TRSVC ECU Error
+CA9402	K-CAN ID 1A1h (prędkość pojazdu) Timeout Error, to nie jest TRSVC ECU Error
+CA9403	K-CAN ID 3A0h (stan pojazdu) Timeout, to nie jest TRSVC ECU
+CA9404	K-CAN ID 21Ah (stan lampy) Timeout, to nie jest TRSVC ECU
+CA9405	K-CAN ID 387h (operujący klawiszek SideView) Timeout Error, to nie jest TRSVC ECU Error
+CA9406	K-CAN ID 302h (IST)
+CA9407	K-CAN ID 12Fh (płucz) Timeout Error, to nie jest TRSVC ECU Error
+CA9408	K-CAN ID 2E4h (Status załącznika) błędy z wyłączeniem czasu, to nie jest błąd TRSVC ECU
+CA9409	K-CAN ID 314h (status światła) Timeout Error, to nie jest TRSVC ECU Error
+CA940A	K-CAN ID 3F9h (dane napędu 2) Timeout Error, to nie jest TRSVC ECU Error
+CA940C	K-CAN ID 2BBh (distancja pojazdu) Timeout Error, to nie jest TRSVC ECU Error
+CA940D	K-CAN ID 2FCh (ZV i złożenie) Timeout Error, to nie jest TRSVC ECU Error
+CA9422	K-CAN ID 36Dh odległość komunikacja PDC Timeout błędy, to nie jest TRSVC ECU błąd
+CA9423	K-CAN ID 2CAh temperatura zewnętrzna Timeout Error, to nie jest TRSVC ECU
+CA9424	K-CAN ID 281h sieć węglowa Wpływ wartości Timeout, to nie jest błęd TRSVC ECU
+CA9425	K-CAN ID 306h (pochylenie pojazdu)
+CA9427	K-CAN ID 3AFh Status System Parking Timeout Error, to nie jest błąd TRSVC ECU
+CA9428	K-CAN ID 377h Status Funkcja PDC Timeout Error, to nie jest błąd TRSVC ECU
+CA9429	K-CAN ID 3B0h Status Gang Rueckwaerts Timeout Error, to nie jest błąd TRSVC ECU
+CA942B	K-CAN ID 41Ah (status emblemu)
+CAAC00	K-CAN ID 328h (SysFkt) Dfault error, this is not a TRSVC ECU error
+CAAC01	K-CAN ID 330h (kilometrówka / zasięg) Default error, this is not TRSVC ECU error
+CAAC02	K-CAN ID 1A1h (prędkość pojazdu)
+CAAC03	K-CAN ID 3A0h (stan pojazdu) Dfault error, this is not TRSVC ECU error
+CAAC05	K-CAN ID 387h (operujący klawiszek SideView)
+CAAC06	K-CAN ID 302h (IST Steering angle K-CAT) Dfault error, to nie jest TRSVC ECU error
+CAAC07	K-CAN ID 12Fh (przypływy) Dfault error, this is not TRSVC ECU error
+CAAC08	K-CAN ID 2E4h (Status załącznika)
+CAAC09	K-CAN ID 314h (Status światła) Dfault error, this is not TRSVC ECU error
+CAAC0A	K-CAN ID 3F9h (danych napędu) Dfault error, this is not a TRSVC ECU error
+CAAC0C	K-CAN ID 2BBh (distancja) Default error, this is not a TRSVC ECU error
+CAAC0D	K-CAN ID 2FCh (ZV i wstrzykiwacz) Dfault error, this is not TRSVC ECU error
+CAAC0E	K-CAN ID 36Dh Distancjowanie PDC Default error, this is not TRSVC ECU error
+CAAC0F	K-CAN ID 2CAh Outtempperatu Default error, this is not a TRSVC ECU error
+CAAC10	K-CAN ID 281h Sieć węglowa Wpływ Dfałtowy błąd, to nie jest błąd TRSVC ECU
+CAAC11	K-CAN ID 306h (pochylenie pojazdu)
+CAAC12	K-Can ID 3B0h Status przepływ Rueckwaerts Default error, this is not a TRSVC ECU error
+CAAC13	K-CAN ID 3AFh Status System Parkowania Default error, this is not TRSVC ECU error
+CAAC14	K-CAN ID 377h (status funkcji PDC)
+CAAC16	K-CAN ID 41Ah (status emblemu)
+FFFFFF	nieznane miejsce błędu

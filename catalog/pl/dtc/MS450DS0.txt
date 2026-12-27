@@ -1,0 +1,330 @@
+000000	0000 lokalizacja awarii nie datowana
+002712	DMTL magnetyczny zawór: controlled
+002715	Lamdasensor heater before cat bank 2: controller
+002716	Wykorzystany jest w oparciu o urządzenie do przechowywania wody.
+002717	Grzejnik czujnika lamda after cat bank 2: controller
+002718	Generator płyt: pozycja
+002719	czujnik wiązki: czas trwania cyklu
+00271A	Czujnik tlenu przed KAT Bank 1: sygnał
+00271C	Sensor tlenu za KAT Bank 1: sygnał
+00271D	Wykorzystany w postaci urządzenia do ogrzewania:
+00271F	Lambdasensor aging bank 1: okres trwania
+002720	Lambdasensor aging bank 1: switching time
+002721	Lambdasensor aging after cat bank 1
+002722	Sensor tlenu przed KAT Bank 2: sygnał
+002724	Sensor tlenu za KAT Bank 1: sygnał
+002725	Lambdasensor aging bank 2: okres trwania
+002726	Lambdasensor aging bank 2: switching time
+002727	Lambdasensor aging after cat bank 2
+002734	Szybkość zębów:
+002735	Pojemnik z płytką napędową 2: sygnał nie jest wiarygodny w stosunku do czujnika masy powietrza podgrzewanego filmu
+002737	EWS 3.3 Manipulacja ochrona
+002738	Banku konwerterów Cat 1
+00273B	bank konwersji katalizatora-1 za pośrednictwem czujnika NOx
+00273C	bank konwersji katalizatora - 2 za pośrednictwem czujnika NOx
+00273D	Cat-konwerter bank 2
+002740	Pedal 1: napęd napięcia
+002741	Pedał 2: zasilanie napięcia
+002742	silinda mis-fire 1
+002743	silnider mis-fire 5
+002744	silinder mis-fire 3
+002745	silinda mis-fire 6
+002746	mis-fire cylinder 2
+002747	silinda mis-fire 4
+00274E	Mis-fire on several cylinders
+002750	Kontrolator pozycji klapów z napędu: krótkotrwałe przyczepy
+002751	Sprzęg flap-pozycja kontroler: sztyki all the time
+002752	Kontrolator pozycji klapów z napędu: ruch ciężki
+002753	Wykorzystanie węgla do żarcia 1
+002754	Wykorzystanie węglowodorowego
+002755	Wykorzystanie węgla do żarcia 3
+002756	Wykorzystanie węglowodorowego
+002757	Wykorzystanie węglowodorowego
+002758	Wykorzystanie węglowodorowego
+002760	System powietrza wtórnego
+002761	System powietrza wtórnego
+002762	węgiel powietrzny
+002764	Wyrzucanie z powietrza
+002765	powietrze wtórne zaworu solenoidowego: aktywacja
+002766	Wpływ czujników węża: czas sygnału
+002767	Wypływ czujnika podłogi: czas sygnału
+002768	Wpływ czujnika osłony: pozycja fazowa
+00276C	Wyłącznik czujnika węża: pozycja fazowa
+00276D	oddychanie zbiornika kontroli funkcji
+002770	sensor masy powietrza filmowego podgrzewanego powietrzem
+002772	TEV: kontroler
+002774	motor cut off time
+002777	DME samodzielny: konwerter AD
+002778	Przełącznik złącza
+002779	DME samodzielny: RAM
+002783	film ogrzewany przy czujniku pomiaru masy powietrza
+002786	Wykluczanie
+002787	Wykluczanie
+002788	Prędkość pojazdu
+00278B	Chłodzenie silnika czujnika temp.
+00278C	Wypływ powietrza czujnika temperatury
+00278D	Radiator czujnika temperatury
+00278F	Generator: under uproar
+002790	temperatury wyjścia płynu chłodzącego: nieprawdopodobne
+002794	Sprzęt do sterowania płaszczami
+002796	Wypłata z napędu: niewłaściwa adaptacja
+00279B	thermostat look-up table cooling: mechanic
+00279C	Chłodzenie termometryczne: kontrola
+00279D	fan silnika: aktywacja
+00279E	Wypłata wydechowa: kontrola
+0027A0	Fanta elektroniczna: sterowanie
+0027A1	Flap napędowy: start check
+0027A4	Interface EWS 3.3 - DME
+0027A5	Węże gazowe: nowa adaptacja
+0027A6	Cyl. 1 węża do wstrzyknięcia
+0027A7	Właszcza węzło do wstrzyknięcia 5
+0027A8	Cyl. 3
+0027A9	Cyl. 6
+0027AA	Właszcza węzeł 2
+0027AB	Cyl. 4
+0027B2	przełącznik światła: sygnał
+0027B4	Czujnik ciśnienia otoczenia
+0027B5	Kontrola wjazdu pod szybą: kontroler
+0027B7	Relaj pompy gazowej: sterowanie
+0027B9	Sensor O2 przed KAT Bank 1: wzrost napięcia
+0027BA	Czujnik O2 przed KAT Bank 2: wzrost napięcia
+0027BD	Bank wyjściowy sterowania szybą komórkową1: kontroler
+0027C2	Wykorzystujące urządzenia elektryczne
+0027C3	Sensor poziomu oleju
+0027C4	główne relaje
+0027C5	przełącznik rozbioru światła-prób: sygnał
+0027C7	Główny przekaźnik: opóźnienie przełączania
+0027CA	DMTL pump: controlled
+0027CC	DMTL: wyciek
+0027CD	DMTL: uszkodzenie modułu
+0027CF	Wykorzystanie energii elektrycznej
+0027D0	Cykl zapalny 5
+0027D1	Wykorzystanie energii elektrycznej
+0027D2	Wykorzystanie energii elektrycznej
+0027D3	Cylurę zapalną 2
+0027D4	Cykl zapalny 4
+0027D6	Idealny sterownik: pozycja zamknięta
+0027D7	Idealny sterownik: pozycja otwarta
+0027D9	Heater DMTL: controlled
+0027DA	Generator BSD
+0027DB	pedał przyspieszający i pedał hamulcowy: sygnał niewiarygodny
+0027DC	EWS 3.3 exchange code storing
+0027DD	ciepła silnika czujnika temperatury: gradient
+0027DE	chłodniak czujnika temperatury silnika: sygnał
+0027DF	chłodniak czujnika temperatury silnika: stały sygnał
+0027E0	czujnik oświata skrętu: pomiar czasu segmentu
+0027E2	czujnik uderzenia 1
+0027E3	czujnik uderzenia 2
+0027EB	Telegram (EGS 2) brakuje w EGS-ECU
+0027EC	Telegram (EGS 1) brakuje w EGS-ECU
+0027F2	poziom zbiornika benzynowego niewiarygodny
+0027F7	Wpływ pedału
+0027F8	Wpływ pedału poti2
+0027F9	Uruchomić automatycznie: kontrola
+0027FB	controlled air managment: aktywacja
+002800	Telegram (I-combi 2) brakuje w kombi-ECU
+002801	nieprawdopodobne prędkość bezczynna (wyciek powietrza)
+002804	regulacja prędkości jazdy: wymóg
+002805	regulacja prędkości jazdy przełącznika: sygnał
+002806	regulacja prędkości jazdy: osiągnięty limit czasu przesyłania danych
+002807	Powtórnik potencjometrów PWM: sygnał
+002808	PWM: sygnał
+002809	Telegram (I-combi 3) brakuje w kombi-ECU
+00280B	Telegram (ASC 1) brakuje w ASC-ECU
+00280C	Telegram (ASC 3) brakuje w ASC-ECU
+00280D	Telegram (LWS) zaginiony w LWS-ECU
+00280E	Telegram (SMG 1) brakuje w SMG-ECU
+00280F	wiadomość (ASC 4) brakująca z ASC-ECU
+002811	lokalny błąd komunikacji CAN
+002812	Temperatura oleju
+00281A	brakuje telegramu (TxU)
+00281B	Telegram (EKP) zaginiony w EKP-ECU
+00281C	Bit seryjny interfejs danych (BSD): sygnał
+00281D	Generator BSD: sygnał
+00281E	zmienny system wchłaniania powietrza: aktywacja
+00282F	Błąd komunikacji PT-CAN
+002830	DME-test: sumę czekową
+002831	DME self diagnostics: monitoring CPU
+00283A	Szencer o stanie oleju
+00283F	Przełącznik ciśnienia oleju: sygnał niewykonalny
+002869	Autodiagnostyka DME: nie udało się sprawdzić pamięci RAM
+00286A	Autodiagnostyka DME: moduł czujnika uderzenia
+00286B	Autodiagnostyka DME: moduł wielowymiarowy
+002882	bank preparatu mieszaniny1
+002883	bank preparatu mieszaniny2
+002892	mis-fire with low tank volume
+002893	temperatura wewnętrzna ECU
+002894	Irreversible ecu error
+002895	czujnik wiązki: sygnał
+002896	czujnik oświata: sygnał wejściowy
+002897	czujnik oświata: sygnał wyjściowy
+002898	Sensor tlenu za KAT Bank 1: sygnał
+002899	Sensor tlenu za KAT Bank 2: sygnał
+00289A	O2 czujnik ogrzewacz przed KAT Bank 1: funkcja
+00289B	O2 czujnik grzejnik przed KAT Bank 2: funkcja
+00289C	O2 czujnik grzejnik za KAT Bank 1: funkcja
+00289D	O2 czujnik grzejnik za KAT Bank 2: funkcja
+00289E	Czujnik tlenu przed KAT Bank 1
+00289F	Czujnik tlenu przed KAT Bank 2
+0028A1	regulacja prędkości jazdy
+0028A2	Air path
+0028A4	prędkość silnika
+0028A5	Wartość pedalu
+0028A7	monitorowanie telegramem: czujnik NOx 1
+0028A8	monitorowanie telegramem: czujnik NOx 2
+0028AA	idle speed regulator
+0028AB	wymóg momentu obrotowego zewnętrznego: monitorowanie
+0028AC	nominalne torce
+0028AD	aktualny tork
+0028AE	limit prędkości
+0028B1	rpm limit
+0028B2	rpm limiting: reset
+0028B3	Wykorzystanie zestawu węgla
+0028B4	sterowanie dynamicznym napędu przyciskowego
+0028B5	Szybkość: sygnał
+0028B6	Wypływowy węglowodłowy: mechanicznie
+0028B8	bank wiązki wydechowej1: mechaniczny
+0028BA	Wypływowy węglowodnik:
+0028BC	wyczerpujące camshaft bank1: sztywny
+0028BD	czujnik wiązki przyjmowej: zamykanie
+0028BE	czujnik węgla wydechowego: zamykanie
+0028BF	Czujnik NOx 1
+0028C0	Czujnik NOx 2
+0028C1	Czujnik tlenu przed KAT Bank 1
+0028C2	Czujnik tlenu przed KAT Bank 2
+0028C3	O2 czujnik ogrzewacz przed KAT Bank 1: funkcja
+0028C4	O2 czujnik grzejnik przed KAT Bank 2: funkcja
+0028C5	Lambdasensor after cat bank1: systemcheck
+0028C6	Lambdasensor after cat bank2: systemcheck
+0028CA	wymiana ozonu: zbyt niska
+0028CB	Sensor ozonowy 2
+0028CC	Sensor ozonowy 1
+0028CF	pełna pompa: awaryjny wyłącz
+0028D0	Pompy paliwowe
+0028DD	system masy powietrza
+0028E6	Jednostka analizy banku1 czujnika tlenu: samotest
+0028E7	Jednostka analizy banku2 czujnika tlenu: samotest
+0028E8	Bank Lambdasensor1: kontrola trimm
+0028E9	Banku Lambdasensor2: kontrola trimm
+0028EA	Sensor tlenu za KAT Bank 1: sygnał
+0028EB	Sensor tlenu za KAT Bank 2: sygnał
+0028EC	Lambdasensor after cat bank1: after full load
+0028ED	Lambdasensor after cat bank2: after full load
+0028F0	Lambdasensor after cat bank1: systemcheck
+0028F1	Lambdasensor after cat bank2: systemcheck
+0028F2	Bank Lambdasensor1: kontrola trimm
+0028F3	Banku Lambdasensor2: kontrola trimm
+0028F4	Lambdasensor before cat bank1: cold test
+0028F5	Lambdasensor before cat bank2: cold test
+0028F6	Lambdasensor after cat bank1: cold test
+0028F7	Lambdasensor after cat bank2: cold test
+0028F9	grubość: pomiar czasu segmentu
+0028FA	Torque w fazie shift
+0028FB	Aktywna kontrola okrętów (ACC)
+0028FF	DME test samodzielny
+002900	DME test samodzielny
+00293C	monitorowanie telegramem: wymóg momentu obrotowego AFS
+00293D	monitorowanie telegramów: EKP
+002947	Telegram monitoring: torque request ACC
+002948	Monitoring Telegram: ARS
+002949	Monitoring Telegram: CAS
+00294A	Telegram monitoring: torque request SMG
+00294B	Telegramowe monitorowanie: speed DSC
+00294C	Monitoring Telegram: status DSC
+00294D	Telegram monitoring: torque request EGS
+00294E	Monitoring Telegram: transmisja danych EGS/SMG
+00294F	Telegram monitoring: torque request SMG
+002950	Monitoring Telegram: AC
+002951	Telegramowe monitorowanie: temp. combi
+002952	Telegramowe monitorowanie: km-count combi
+002953	Telegram monitoring: status combi
+002954	Monitorowanie telegramu: batt.voltage power module
+002955	Monitorowanie telegramów: moduł napędowy ładowania
+002956	Telegramowe monitorowanie: kontrola rejsów
+002957	Telegram monitoring: steering angle
+002958	Telegram monitoring: sport switch
+002960	Czujnik tlenu przed KAT Bank 1
+002961	Czujnik tlenu przed KAT Bank 2
+002962	Lambdasensor before cat bank1: dynamics
+002963	Lambdasensor before cat bank2: dynamics
+002964	Lambdasensor before cat bank1: ceramic temp.
+002965	Sensor Lambdas before cat bank2: ceramic temp.
+002966	Czujnik tlenu przed KAT Bank 1: sygnał
+002967	Sensor tlenu przed KAT Bank 2: sygnał
+00296A	Czujniki Lambda przed przełączeniem kotów
+00296B	Lambda sensors after cat switched
+002973	Czujnik tlenu przed KAT Bank 1: linii
+002974	Czujnik tlenu przed KAT Bank 2: linii
+002986	Lambdasensor before cat bank1: systemcheck
+002987	Lambdasensor before cat bank2: systemcheck
+002988	Lambdasensor before cat bank1: systemcheck
+002989	Lambdasensor before cat bank2: systemcheck
+002990	Czujnik NOx 1: kontrola systemu
+002991	Czujnik NOx 2: kontrola systemu
+002992	Czujnik NOx 1: dynamika kontroli systemu
+002993	Czujnik NOx 2: dynamika kontroli systemu
+002994	Czujnik NOx 1: moc grzejnika
+002995	Czujnik NOx 2: moc grzejnika
+002996	Sensor NOx 1: systemcheck plausibility
+002997	Senzor NOx 2: wiarygodność diagnostyki OBD-II
+002998	Czujnik NOx 1: kontrola systemu
+002999	Czujnik NOx 2: kontrola systemu
+00299A	error managment EGS
+00299B	czujnik akumulatora: sygnał
+00299C	Sensor baterii: Funkcja
+00299D	czujnik akumulatora: transmisja danych
+00299E	Sensor tlenu za KAT Bank 1: sygnał
+00299F	Sensor tlenu za KAT Bank 1: sygnał
+0029A0	Sensor tlenu za KAT Bank 1: sygnał
+0029A1	Sensor tlenu za KAT Bank 1: sygnał
+0029A2	Sensor tlenu przed KAT Bank 2: sygnał
+0029A3	Sensor tlenu przed KAT Bank 2: sygnał
+0029A4	Wykorzystany w postaci urządzenia do ogrzewania:
+0029A5	Lamdasensor heater before cat bank 2: controller
+0029A6	Czujnik tlenu przed KAT Bank 1: sygnał
+0029A7	Czujnik tlenu przed KAT Bank 1: sygnał
+0029A8	awaria monitorowania telegramów: zarządzanie zasilą awarii sieci
+0029A9	Nieprawidłowe monitorowanie telegramów: bateria Powermanagement
+0029AB	torque request with CAN
+0029AE	Wypłynęcie tankowe
+0029AF	monitorowanie telegramów i sygnałów KL.15
+0029B5	System powietrza wtórnego
+0029B6	Wyłącz cylinder
+002AD8	Sensor EAC, kontrola
+002AD9	Sensor EAC, kodowanie
+002ADA	Czujnik EAC, błąd elektryczny
+002ADC	Senzor EAC, komunikacja
+002DC6	wartość poziomu wypełniania zbiornika, wiarygodność
+002EFF	elektryczna wentylacja, samodiagnostyka
+002F09	czujnik temperatury wprowadzania powietrza, wiarygodność
+002F4F	Prędkość pojazdu, plausibility
+002F99	czujnik temperatury środowiska, wiarygodność
+002F9A	czujnik temperatury środowiska, komunikacja
+003C1D	czujnik wiązki: sygnał
+003C1E	czujnik oświata: sygnał wejściowy
+003C1F	czujnik oświata: sygnał wyjściowy
+003D33	torque request with CAN
+00CD87	Błąd komunikacji PT-CAN
+00CD8B	lokalny błąd komunikacji CAN
+00CD94	monitorowanie telegramów (temperatura na zewnątrz, 310)
+00CD95	Monitoring telegramów (handling FGR/ACC, 194)
+00CD96	monitorowanie telegramem (pożyczalność momentu obrotowego ACC, B7)
+00CD97	W przypadku gdy systemy włączające się do systemu elektrycznego nie są zgodne z wymogami określonymi w art. 6 ust. 1 lit. b) niniejszego rozporządzenia, w przypadku gdy system ten jest zgodny z wymogów określonych w art. 5 ust. 2 lit. c) niniejszego rozporządzenia:
+00CD98	Monitoring telegramów (torque requirement DSC, B6)
+00CD99	monitorowanie telegramem (pożyczalność momentu EGS, B5)
+00CD9A	W przypadku pojazdów elektrycznych, w przypadku pojazdu lub pojazdów silnikowych, w przypadku których pojazd jest nieprzewidziany w załączniku I do niniejszego rozporządzenia, należy uwzględnić:
+00CD9B	Telegraficzne monitorowanie (modusze pojazdu, 315)
+00CD9C	Monitoring telegram (prędkość, 1A0)
+00CD9D	Monitoring telegramów (data gearbox, BA)
+00CD9F	Monitoring telegramów (mileage, 330)
+00CDA0	Monitoring telegramów (clamp status, 130)
+00CDA1	Monitoring telegramów (stearing angle, C4)
+00CDA2	monitorowanie telegramów (spęg baterii zarządzania zasilą, 3B4)
+00CDA3	monitorowanie telegramów (management mocy napięcie ładowania, 334)
+00CDA4	Monitoring telegram (status modułu ARS, 1AC)
+00CDA5	Monitoring telegramów (status DSC, 19E)
+00CDA6	Monitoring telegram (status EKP, 335)
+00CDA7	Telegrama monitorująca (reverse gear, 3B0)
+00CDA8	Telegrama monitoring (status instrument combination, 1B4)
+00CDA9	monitorowanie telegramem (status klimatyzacji, 1B5)
+00FFFF	Nieznana lokalizacja błędu

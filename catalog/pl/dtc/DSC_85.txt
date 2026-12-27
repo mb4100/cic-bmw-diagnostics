@@ -1,0 +1,112 @@
+005D8F	- Szensowe błędy.
+005D90	- czujnik prędkości koła przedniej lewej elektrycznej uszkodzone.
+005D91	- czujnik prędkości koła przednia i lewa ekstrapolacja.
+005D92	- uszkodzenie okresowe przedniego lewego pierścienia wyciągacza czujnika prędkości koła.
+005D93	- czujnik prędkości koła przedniego lewego rozpoznawania startu v_comparison.
+005D94	- czujnik prędkości koła przedniej i lewej monitorowania długoterminowego.
+005D95	- czujnik prędkości koła przedniej lewej kontroli podwójnej częstotliwości.
+005D96	- W kierunku koła.
+005D97	- Napęć zasilania poza zasięgiem.
+005D99	- Błąd czujników
+005D9A	- czujnik ciśnienia przedni lewy elektryczny uszkodzony.
+005D9B	- wiarygodność czujnika ciśnienia przedniego lewego.
+005D9C	- wiarygodność czujnika ciśnienia przedniej lewej przedniej osi.
+005D9E	- czujnik ciśnienia przedniej lewej strony p1
+005D9F	- czujnik ciśnienia przedniej lewej wiarygodności
+005DA0	- czujnik prędkości koła przednia prawa uszkodzona elektrycznie.
+005DA1	- czujnik prędkości koła przednia i prawa ekstrapolacja.
+005DA2	- błędy okresowe przedniego prawego pierścienia wyciągacza czujnika prędkości koła.
+005DA3	- czujnik prędkości koła przednia prawica rozpoznawanie startu v_comparison.
+005DA4	- czujnik prędkości koła przednie prawe monitorowanie długoterminowe.
+005DA5	- czujnik prędkości koła z przodu na prawo sprawdź podwójną częstotliwość.
+005DA6	- W kierunku koła.
+005DAA	- czujnik ciśnienia przedni prawy elektryczny uszkodzony.
+005DAB	- czujnik ciśnienia przednia prawica wiarygodność.
+005DAC	- wiarygodność czujnika ciśnienia przedniej prawej osi przedniej.
+005DAE	- czujnik ciśnienia z przodu w prawo p1 błąd stopniowy.
+005DAF	- czujnik ciśnienia przednia prawica wiarygodność
+005DB0	- Sensor prędkości koła tylny lewy elektryczny uszkodzony.
+005DB1	- czujnik prędkości koła tylnej lewej ekstrapolacji.
+005DB2	- błędy okresowe w tylnym obrębie odbiornika prędkości koła.
+005DB3	- czujnik prędkości koła tylnego lewego rozpoznawania startu v_comparison.
+005DB4	- czujnik prędkości koła w tylnej lewoj linii monitorowania długoterminowego.
+005DB5	- czujnik prędkości koła w tylnej lewej części, kontrola podwójnej częstotliwości.
+005DB6	- W kierunku koła.
+005DBA	- lewy czujnik ciśnienia jest uszkodzony.
+005DBB	- prawomocność czujnika ciśnienia tylnej lewej.
+005DBC	- wiarygodność czujnika ciśnienia tylnej lewej osi.
+005DBE	- czujnik ciśnienia w tylnej lewej stronie p1 błędy gradientu.
+005DBF	- odczuwarek ciśnienia tylnej lewej wiarygodności
+005DC0	- Sensor prędkości koła z tyłu, prawe uszkodzenie elektryczne.
+005DC1	- czujnik prędkości koła tylnej prawej ekstrapolacji.
+005DC2	- uszkodzenie okresowe z tyłu obręczy odbiornika prędkości koła.
+005DC3	- czujnik prędkości koła z tyłu w prawo rozpoznawanie startu
+005DC4	- czujnik prędkości koła tylnego, prawego, długoterminowego nadzoru.
+005DC5	- czujnik prędkości koła tylnej prawej sprawdź podwójną częstotliwość.
+005DC6	- W kierunku koła.
+005DCA	- czujnik ciśnienia tylnej prawej uszkodzenia elektryczne.
+005DCB	- czujnik ciśnienia tylnej prawnej wiarygodności.
+005DCC	- czujnik ciśnienia tylnej prawej osi tylnej.
+005DCE	- czujnik ciśnienia z tyłu w prawo p1 błąd gradient.
+005DCF	- czujnik ciśnienia tylnej prawej wiarygodności
+005DD0	- Data kalibracji zaworu nie działa.
+005DD1	- RPA EEPROM, pomyłka w czekaniu.
+005DD2	- Inlet valve calibration data fail.
+005DE0	- BLW FA nie / błędnie inicjowana.
+005DE1	- BLW RA nie / błędnie inicjowana.
+005DE2	- Krytyczna grubość BLW FA.
+005DE3	- Krytyczna grubość BLW RA.
+005DF0	- Pompa jest uszkodzona.
+005DF2	- błędy w przewodzie valve/ECU_hardware,ROM/RAM_check.
+005DF4	- napięcie zasilające przewodów < 9 Volt.
+005DF5	- Jednostka sterowania błęd wewnętrzny.
+005DF7	- napięcie napędowe przewodów > 18 Volt.
+005E00	- end_of_line_test aktywny.
+005E01	- End_of_line_test timeout.
+005E02	- dopasowanie czujnika prędkości wyciągania końca linii testowej.
+005E03	- końcowy czujnik prędkości żagania test_of_line
+005E04	- końcowy czujnik akceleracji bocznej testy.
+005E05	- końcowe przyspieszanie linii i wskaźnik Yaw Error: swap.
+005E06	- Sensor prędkości żacia końca linii niewłaściwie zamontowany.
+005E07	- końcowy czujnik akceleracji bocznej niewłaściwie zamontowany.
+005E08	- końcowy czujnik kąta kierownictwa test_of_line Error.
+005E11	- CAN-Bus Off, wewnętrzny błąd
+005E14	- CAN Timeout DME/DDE
+005E15	- CAN Timeout EGS
+005E16	- CAN Timeout instrument cluster
+005E18	- Dane DME/DDE nie są wiarygodne.
+005E19	- DME/DDE, momentu obrotowego silnika nie można ustawić.
+005E1A	- Błąd sygnału CAN DME/DDE.
+005E1B	- błędy sygnałowe z momentu obrotowego silnika DME/DDE.
+005E1C	- PT_CAN HSA błędy sygnału.
+005E1D	- Numer podwozia PT-CAN nieważny.
+005E1F	- Nieprawidłowy numer podwozia PT-CAN / ECU nie inicjowany.
+005E20	- czujnik ciśnienia 1 uszkodzony.
+005E24	- czujnik ciśnienia 1 nie jest wiarygodny.
+005E25	- czujnik ciśnienia 1 nie jest wiarygodny w błędzie tolerancji minimalnej.
+005E26	- czujniki zasilania.
+005E2D	- monitorowanie różnicy ciśnienia ACC/RA.
+005E2E	- Przełącz reverse gear plausibility.
+005E2F	- Sensor temperatury.
+005E30	- uszkodzony czujnik przyspieszania bocznego.
+005E32	- czujnik przyspieszenia bocznego nie jest wiarygodny.
+005E34	- czujnik przyspieszania podłużnego Sygnał wychodzący z zasięgu lub uszkodzony elektrycznie.
+005E35	- czujnik przyspieszenia podłużnego nie jest wiarygodny.
+005E38	- Sensor prędkości żałania elektryczny wadliwy.
+005E3C	- Sensor prędkości żacia nie jest wiarygodny.
+005E3F	- F-CAN, błędy w kodowaniu.
+005E40	- Sensor kąta kierownictwa, sygnał nie jest wiarygodny.
+005E43	- sensor kąta kierownictwa wewnętrzny.
+005E4E	- Sprawdź sensory DSC.
+005E4F	- DSC ciągła operacja zaworu.
+005E50	- F-CAN SZL złą serialem.
+005E51	- Numer seryjny F-CAN SZL nieważny.
+005E58	- ASC ECU w niewłaściwym pojeździe.
+005E59	- błędy w kodowaniu.
+005E5B	- Ciśnienie przycisku DSC dłużej niż 10 sekund lub błąd.
+005E5C	- RPA, błęd przycisku.
+005E5D	- brake_fluid_level low / switch faulty.
+005E5E	- Brak światła, błędy wiarygodności.
+00D347	- Autobus PT-CAN wyłączony.
+00D34B	- Autobus F-CAN wyłączony.
+00FFFF	- nieznana pozycja błędu

@@ -1,0 +1,14 @@
+010A8D	Moduły napędowe pomocnicze (APM): sieć wbordowa 14 V, pod napięciem
+010A8E	Moduły napędowe pomocnicze (APM): sieć o zasięgu 14 V, nadpłynność
+010A8F	Moduł napędowy pomocniczy (APM): Abschaltung
+010AF7	Płynność węglowa: nadtemperatura
+010AFE	Moduły mocy pomocniczej (APM): Konwersja napięcia 14 V do wysokiego napięcia, pod napięciem sieci wysokiej napięcia
+010AFF	Moduły mocy pomocniczej (APM): przekształcenie napięcia wysokiego napięcia po 14 V, sieci pokładowej 14 V pod napięciem
+011ABC	Moduły zasilania pomocnicze (APM): pod napięciem sieci wysokiego napięcia
+011ABD	Moduły mocy pomocniczej (APM): nadpłynność sieci wysokiego napięcia
+011B90	Moduł napędowy pomocniczy: Bordnetz 14 V, Uberstrom
+011B91	Moduł napędowy pomocniczy (APM): Hochvoltbordnetz, Uberstrom
+01C073	Moduły mocy pomocniczej (APM): błędy komunikacyjne autobusu HL-CAN
+01C594	Moduł napędowy pomocniczy (APM): nieprawdopodobny procesor sterowania hybrydowym Werte vom (HCP)
+01D89A	Moduły mocy pomocniczej (APM): brakuje wiadomości z procesora kontrolera hybrydowego (HCP)
+FFFFFF	nieznane miejsce błędu

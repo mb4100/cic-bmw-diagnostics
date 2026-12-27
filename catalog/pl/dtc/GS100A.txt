@@ -1,0 +1,361 @@
+021800	SC błędy Opuszczanie tryb operacji Normalny tryb oszczędności energii aktywny
+02FF18	SC-Error Wyłączony aktywny zgłoszenie błędu Test wykonywany Kody błędów aplikacji
+400001	Elektroniczne przełączniki do sterowania ciśnieniem 1 Krótko zamknięte według masy
+400002	Elektroniczne przełączniki do sterowania ciśnieniem
+400003	Elektroniczna przewódka do sterowania ciśnieniem 1 Przerwanie przewodów
+400004	Elektroniczna przewódź ciśnieniowa 1 prąd zbyt duży
+400005	Elektroniczna klawiatura do sterowania ciśnieniem 1 prąd zbyt mały
+400006	Elektroniczna przewódź ciśnieniowa 1 Przeskoczenie masy lub przerwy
+400009	Elektroniczna przewódź ciśnieniowa 1 Dysponujący bezprzewodowy diod
+40000A	Kontrola końcowa prąd do wielkości od Atic80 do procesora
+400011	Elektroniczne przełączniki do sterowania ciśnieniem 2
+400012	Elektroniczna przewódź ciśnieniowa 2 Krótkoterminowy po Plus
+400013	Elektroniczna klawiatura do sterowania ciśnieniem 2 Przerwanie przewodu
+400014	Elektroniczna przewódź ciśnieniowa 2 prąd zbyt duży
+400015	Elektroniczna przełącznika do sterowania ciśnieniem 2 prąd zbyt mały
+400016	Elektroniczna przewódź ciśnieniowa 2 Ma masa lub przerwa krótkotrwałej
+400019	Elektroniczna klawiatura do sterowania ciśnieniem 2 Dysponujący bezpłynny diod
+400021	Elektroniczne przełączniki do sterowania ciśnieniem 3 Krótko zamknięte według masy
+400022	Elektroniczna przełącznika do sterowania ciśnieniem 3
+400023	Elektroniczna klawiatura do sterowania ciśnieniem 3 Przerwanie przewodu
+400024	Elektroniczna przewódź ciśnienia 3 prąd zbyt duży
+400025	Elektroniczna przewódź ciśnieniowa 3 Prąd zbyt mały
+400026	Elektroniczna przewódź ciśnieniowa 3 Krótkoterminowy masę lub przerwę
+400029	Elektroniczna klawiatura do sterowania ciśnieniem 3 Dysponujący bezpłynny diod
+400031	Elektroniczne przełączniki do sterowania ciśnieniem 4 Krótki zakład według masy
+400032	Elektroniczna przewódź ciśnieniowa 4 krótkoterminowy po Plus
+400033	Elektroniczna klawiatura do sterowania ciśnieniem 4 Przerwanie przewodu
+400034	Elektroniczna skrzyniarka 4 prąd zbyt duży
+400035	Elektroniczna skrzyniarka 4 prąd zbyt mały
+400036	Elektroniczna przewódź ciśnieniowa 4 Ma masa lub przerwa krótkotrwałej
+400039	Elektroniczne przełączniki 4 Dysponujące bezprzewodowe diody
+400041	Elektroniczne przełączniki do sterowania ciśnieniem 5 Krótko zamknięte według masy
+400042	Elektroniczne przełączniki do sterowania ciśnieniem 5 Przełączniki krótkie po Plus
+400043	Elektroniczna klawiatura do sterowania ciśnieniem 5 Przerwanie przewodu
+400044	Elektroniczna klawiatura do sterowania ciśnieniem 5 prąd zbyt duży
+400045	Elektroniczna klawiatura do sterowania ciśnieniem 5 Prędkość prądu
+400046	Elektroniczna przewódź ciśnieniowa 5 Przesłonięcie masy lub przerwy
+400049	Elektroniczna klawiatura do sterowania ciśnieniem 5 Dysponujący bezprzewodowy diod
+400051	Elektroniczne przełączniki do sterowania ciśnieniem 6 Krótko zamknięte według masy
+400052	Elektroniczne przełączniki do sterowania ciśnieniem 6
+400053	Elektroniczna klawiatura sterowania ciśnieniem 6 Przerwanie przewodu
+400054	Elektroniczna skrzyniarka ciśnienia 6 prąd zbyt duży
+400055	Elektroniczna skrzyniarka ciśnienia 6 Prąd zbyt mały
+400056	Elektroniczna przewódź ciśnieniowa 6 Krótkoterminowe masy lub przerwy
+400059	Elektroniczna klawiatura do sterowania ciśnieniem 6 Dysponujący bezprzewodowy diod
+400061	Elektroniczne przełączniki do sterowania ciśnieniem 7 Krótko zamknięte według masy
+400062	Elektroniczna przewódź ciśnieniowa 7 Krótkoterminowy po Plus
+400063	Elektroniczna klawiatura do sterowania ciśnieniem 7 Przerwanie przewodu
+400064	Elektroniczna przewódź ciśnieniowa 7 prąd zbyt duży
+400065	Elektroniczna przewódź ciśnieniowa 7 Prąd zbyt mały
+400066	Elektroniczna przewódź ciśnieniowa 7 Krótkoterminowy masę lub przerwę
+400069	Elektroniczna klawiatura do sterowania ciśnieniem 7 Dysponujący bezprzewodowy diod
+400112	Węzeł magnetyczny 2 jest uszkodzony
+400116	Wypłynęte węzeło magnetowe 2
+400122	Wypłynął magnet zaparkowy
+400126	Niewłaściwy magnes zaparkowania w czasie krótkoterminowym po masie lub przerwie
+400201	Wykręcenie przełomowe: zbyt duże
+400301	Opieki nad przeniesieniem Objawy opieki nad przejściem niewiarygodne
+400311	Przeglądanie przeładunku w układzie 1-2 nieprawdopodobne
+400321	Przeglądanie przeładunku 2-3 nieprawdopodobne
+400331	Przeglądanie przeładunku w trybie 3-4 nieprawdopodobne
+400341	Przeglądanie przeładunku w układzie 4-5 nieprawdopodobne
+400351	Przeglądanie przeładunku w układzie 5-6 nieprawdopodobne
+400361	Przeglądanie przeładunków w kierunku 6-5 nie do wiedzy
+400371	Przeglądanie przeładunku 5-4 nie do wiedzy
+400381	Przegląd przeładunku w trybie 4-3 nie do wiary
+400391	Przeglądanie przeładunku w trybie 3-2 niewiarygodne
+4003A1	Przeglądanie przeładunku w układzie 2-1 nieprawdopodobne
+4003B1	Przegląd przeładunku w kierunku 6-4 nie do wiedzy
+4003C1	Przeglądanie przeładunku 5-3 nie do wiedzy
+4003D1	Przeglądanie przeładunku w trybie 4-2 nie do wiary
+4003E1	Przegląd przeładunku w trybie 3-1 nie do wiary
+4003F1	Opieki nad przełączeniem Objawy nadzoru nad przełączaniem nieprawdopodobne
+400401	Przegląd przeładunku złączenie A niewykonalny
+400411	Przegląd przeładunku złączenie B niewypowiedni
+400421	Przegląd przeładunku złączenie C nie do wiedzy
+400431	Przeglądanie przeładunku łącze D niewiarygodne
+400441	Przeglądanie przeładunku złączenie E nieprawdopodobne
+400451	Przeglądanie przeładunku łącze A-B niewiarygodne
+400461	Przegląd przeładunku złączenia A-C nieprawdopodobne
+400471	Przeglądanie przeładunku łącze A-D niewiarygodne
+400481	Przeglądanie przeładunku złączenia A-E niewiarygodne
+400491	Przeglądanie przeładunku łącze B-D nie do wiedzy
+4004A1	Przeglądanie przeładunku łącze B-E niewiarygodne
+4004B1	Przeglądanie przeładunku łącze C-E nieprawdopodobne
+400501	Minimalny napięcie EGS poniżej (< 7V) niewyraźne
+400511	Wpływ zasilania EGS zbyt mały (7...9V) nie do wiedzy
+400521	Elektryczny napięcie prądu EGS (przekraczające 16 V) nie do wiedzy
+400531	Wpływ napędu aktywatora błędny krótki wstrzymanie po masie
+400532	Aktuator napędu zasilania błędny krótki przełączenie po Plus
+400533	Aktuator napędu zasilania błędne przerwanie przewodu
+400544	Wpływ zasilania czujnika: zbyt duży
+400545	Szacuje się, że nie ma żadnych źródeł energii.
+400602	Sensor prędkości napędu: krótki wstrzyknięcie do plus
+400604	Sensor prędkości ruchu: wartość zbyt duża
+400606	Sensor prędkości ruchu: Przesłonięcie po masie lub przerwie
+400607	Sensor prędkości ruchu: nie jest w stanie
+400611	Sensor prędkości ruchu: nadmiar negatywnego gradientu sygnału
+400622	Sensor prędkości turbiny: krótki wstrzyknięcie do plus
+400624	Sensor prędkości turbin: wartość zbyt duża
+400625	Sensor prędkości turbin: zbyt mała wartość
+400626	Sensor prędkości turbiny: krótki wstrzyknięcie po masie lub przerwie
+400627	Sensor prędkości turbin: nie jest w stanie
+400633	Sensor pozycji: nie do wiedzy
+400634	Sensor pozycji: położenie pośrednie
+400635	Sensor pozycyjny: L3 jest uszkodzony
+400636	Sensor pozycyjny: L4 przewód jest uszkodzony
+400641	Parking lock: błędnie wprowadzony
+400651	Parking: błędnie zdefiniowany
+400652	Parking lock: po upływie czasu niewłaściwie zdefiniowany
+400671	Węzeł pozycyjny: otwarty
+400701	Niewłaściwy czujnik prędkości przewodnika, krótki zakres masy
+400704	Nieprawidłowy czujnik temperatury biegówki
+400705	Nieprawidłowy czujnik temperatury przepływu - wiarygodność pomiędzy czujnikami tempora
+400706	Nieprawidłowy czujnik temperatury biegówki odchylenie od urządzenia sterowania czujnikiem temperatury
+400707	Nieprawidłowy czujnik temperatury biegów przełącznikowych
+400717	Sensor temperatury substratu: nie dopuszczalne przesunięcie temperatury
+400718	Czujnik temperatury podłoża: przekroczona wartość graniczna
+400719	Sensor temperatury podłoża: nie do wiedzy
+400721	Czujnik temperatury podłoża: nadtemperatura
+400801	SBW Informacyjny płaciciel: Auto-P w przypadku opuszczenia pojazdu
+400811	SBW Informowcy: Pomoc DSC lub EMF w pozycji przewodzącej N
+400812	SBW Informowcy: pomoc DSC lub EMF w pozycji przewodzącej R/D
+400906	Kontrola napędowa: wewnętrzny błąd (watchdog)
+400907	Kontrola napędu: błędy wewnętrzne (watchdog) nieprawidłowe czas
+400908	Kontrola napędu: błędy wewnętrzne (watchdog) błędy w ścieżce wyłączenia
+400909	Kontrola napędu: zagrożenie wewnętrzne (watchdog)
+40090A	Kontrola napędu: wewnętrzny błąd (watchdog) błęd RAM w mikrokontrolerze
+40090B	Kontrola napędu: wewnętrzny błąd (Watchdog) ROM błąd w mikrocontrollerze
+400911	Kontrola napędu: błędy wewnętrzne (EPROM/FLASH)
+400921	Kontrola napędu: błędy wewnętrzne (EEPROM) nie są wiarygodne
+400941	Zresztą w modułie dostawcy SW z powodu pod napięcia
+400951	Zreszty w modułie SW-suppliera z powodu wewnętrznego warunku wyjątkowego
+400953	Odreset w modułie dostawcy SW przez kontrolę przebiegu programu
+400954	Odresetowanie w module SW przez dodatkowe monitorowanie
+400955	Odresetowanie w modułie dostawcy SW przez pod napięcie w inicjalizacji
+400956	Odresetowanie w modułie SW przez napięcie w pracy lub awaryjne.
+400957	Odreset w modułie dostawcy SW przez pod napięcie w stanie standby
+400958	Reset w modułie dostawcy SW przez Watchdog Zahler
+400959	Odreset w module dostawcy SW z powodu braku źródła HALT_SYSTEM
+40095A	Zreszty w module dostawcy SW wywołane przez jednostkę monitorującą
+40095B	Odresetowanie w module dostawcy SW, ponieważ nie można wykorzystać timeout
+40095C	Zresetowanie w module SW-spożywcy, spowodowane błędem podczas inicjalizacji sterownika I/O
+40095D	Odreset w module dostawcy SW, poprzez rutynę przerwania LIN
+40095E	Odresetowanie modułu dostawcy SW, błędy w błędnym trybie CBSW
+400961	Odreset w części SW ZF odchylenie sygnału i uzupełnienie
+400962	Zreset w ZF SW część SAB
+400963	Zreset w ZF SW część Watchdog numer
+400964	Reset w ZF SW części pod napięciem do init
+400965	Zastosowanie w ZF SW części pod napięciem do pracy lub awaryjnym bieganiem
+400966	Wykorzystanie energii elektrycznej
+400971	Kontrola napędu: błędy wewnętrzne (rzęd elektroniczny, poziom monitorowania 2) wiarygodność
+400973	Kontrola napędu: błędy wewnętrzne (elektryczny układ, poziom monitorowania 2) wprowadzone bez woli kierowcy
+400974	Kontrola napędu: błędy wewnętrzne (elektryczny układ, poziom monitorowania 2) Żądanie kierowcy nie zostało zrealizowane
+400975	Kontrola napędu: błędy wewnętrzne (rzędzie elektroniczne, poziom obserwacji 2) wskazanie pozycji w kombozie nie odpowiada rzeczywistemu położeniu
+400976	Kontrola napędu: błędy wewnętrzne (rzęd elektryczny, poziom monitorowania 2) różne parametry poziomów1 i 2
+400981	Kontrola napędu: błędy wewnętrzne (pozytywny zabieg silnika, poziom monitorowania 2) nie udało się wykonać dodatkowego monitorowania oprogramowania jazdy
+400982	Kontrola napędowa: błędy wewnętrzne (pozytywny zabieg silnika, poziom obserwacji 2) nie udało się wykonać dodatkowego nadzoru nad sygnałem
+400991	Kontrola aktywatora nie odpowiada życzeniu kierowcy, prędkość dużych płyńów
+400992	Kontrola aktywatora nie odpowiada życzeniu kierowcy, prędkość dużych płyńów
+400993	Kontrola aktuatora nie odpowiada życzeniu kierowcy, prędkość dużych płyńów
+400994	Kontrola aktuatora nie odpowiada życzeniu kierowcy, prędkość duża pływa pływa płacący odwołanie 2/3 dużej pływa
+400995	Kontrola aktuatora nie odpowiada życzeniu kierowcy, prędkość dużych płyńów
+400996	Kontrola aktuatora nie odpowiada żądania kierowcy, prędkość dużych płyńów
+4009A1	Funkcjonalność hotmodu poziom 1 wywołany wyzwanie hotmode
+4009A2	Wyświetlanie Hotmode Level 1 wywołane wyzwanie Hotmode wyświetlania
+4009A3	Funkcjonalność hotmodu stopnia 2 wywołana wyciąganie hotmode
+4009A4	Funkcjonalność hotmodu stopnia 3 wywołana wyciąganie hotmode
+4009A5	Wyświetlanie Hotmode Stopień 2 wywołany wyzwanie Hotmode wyświetlania
+4009C2	Błąd w obliczaniu ogłoszenia w module SW2
+4009C3	Sygnał odwrotnie odczytywany na PT-CAN: niewłaściwe oznaczenie pozycji
+4009C4	Sygnał odwrotnie odczytywany na PT-CAN2: niewłaściwe oznaczenie pozycji
+4009D1	Wykrywający się z tyłu sygnał CAN błędny A-CAN
+4009D2	Nieprawidłowe odczytywanie sygnału CAN z tyłu
+4009E1	Schnittstelle DDE/DME (Momentenanforderung, FA-CAN): Signal ungultig
+4009E2	Schnittstelle DDE/DME (Momentenanforderung, A-CAN): Signal ungultig
+4009F1	Błąd w obliczaniu momentu napędowego
+4009F2	Błąd w obliczaniu momentu pompowego Flaga błędu obserwacji poziomu 2
+401001	Kontrola napędu: błędy wewnętrzne (watchdog)
+401011	Kolizja środki zastępcze o podobnym priorytetu klasy 3
+401012	Kolizje w ramach środków zastępczych z priorytetem równym klasie priorytetu 2
+401014	Nieuprawnione zasilanie prądu w nagłych wypadkach
+401021	Wewnętrzne błędy w układzie napędu powodowane przez pamięć RAM
+401031	Nie spełnione warunki dla flashów, ponieważ biegówki nie są w P lub N
+401032	Warunek dla błyskawicy nie spełniony, ponieważ KL15
+401033	Wymaganie na błyskawice nie spełnione, ponieważ prędkość pojazdu lub przepływ > progu
+401034	Warunek dla flashów nie spełniony ze względu na blokadę flash przez EWS
+401035	Warunek dla błyskawicy nie spełniony, ponieważ silnik spalania
+401061	EWS: Próba przekształcenia
+401071	Wymaganie pozycji kierowcy z powodu aktywnego EWS odwrócony kierunek wsteczny Ogólne
+401072	Wymaganie pozycji kierowcy w związku z aktywnym odwróceniem EWS przez Fkt. 1
+401073	Wymaganie pozycji kierowcy z powodu aktywnego odwrócenia kierunku EWS przez Fkt. 2
+401074	Wymaganie pozycji kierowcy z powodu aktywnego odwrócenia kierunku EWS przez Fkt. 3
+401075	Wymaganie pozycji kierowcy w związku z aktywnym odwróceniem EWS przez Fkt. 4
+401081	PS nadużycie nadużycie
+401091	SC błędy Timeout wiadomość dla czasu systemu
+401121	SC błędy NVRAM błędy w pamięci nieprzechodzącej
+401122	SC błędy NVRAM błędy w pamięci nieprzechodzącej
+401126	SC-Error NVRAM Fałszywy identyfikator konfiguracji nieprzechodzącej pamięci
+401127	SC-Error NVRAM błędy w odczytaniu wszystkich danych w nieprzechodzącej pamięci
+401161	Standardowe podstawowe błędy wewnętrzne kodowanie Kodowanie błędne
+401162	Standardowe podstawowe błędy wewnętrzne kodujące przeprowadzenie błędne kodujące
+401163	Standardowe podstawowe błędy wewnętrzne kodowanie podpis kodowanie błędne
+401164	Standardowe podstawowe błędy wewnętrzne kodowanie kodowanie niewłaściwego pojazdu
+401261	Kontrola aktywatora i pozycja obrotów nie do wiedzy, prędkość mała pływa
+401262	Kontrola aktywatora i pozycja obrotów nie do wiedzy, prędkość mała płyń
+401263	Kontrola aktywatora i pozycja obrotów nie do wiedzy, prędkość mała płyń
+401264	Kontrola aktywatora i pozycja obrotów nie do wiedzy, prędkość mała płyń
+401265	Kontrola aktywatora i pozycja obrotów nie do wiedzy, prędkość mała płyń
+401266	Kontrola aktywatora i pozycja obrotów niewiarygodna, prędkość mała pływa Płynność odwoławcza 4/5 wielkości pływa
+401278	Sensor prędkości ruchu: wartość niepoważna w porównaniu z wielkością turbiny i koła
+401293	Reset w modułie dostawcy SW
+CF0400	Całkowita wyłączenie komunikacji CAN z powodu przerwy w przewodzie
+CF0403	EGS_EL, FA-CAN: błędy w przewodzie
+CF040A	EGS_EL, FA-CAN: błędy w komunikacji
+CF047F	EGS_EL, A-CAN: błędy w przewodzie
+CF0486	EGS_EL, A-CAN: błędy w komunikacji
+CF0BFF	SC błędy Przeprowadzone blokady pamięci błędnej dla testów debugowania kodów błędnych sieci
+CF1401	Brakuje wiadomości (tłumienie torówki 1, A5) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1402	Wiadomość (prędkość biegów 1, A5) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA- CAN) nie aktualna
+CF1403	Wiadomość (tłumienie biegów 1, A5) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1411	Brakuje wiadomości (tłumienie torbetowe 2, A6) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1412	Wiadomość (tłumienie biegów torbetowych 2, A6) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN) nie aktualna
+CF1413	Wiadomość (tłumienie biegów torbetowych 2, A6) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1421	Brakuje wiadomości (tłumienie biegów 3, A7) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1422	Powiadomienie (tłoczątkowe biegówko 3, A7) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN) nie aktualne
+CF1423	Wiadomość (tłumienie biegów 3, A7) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1431	Brakuje wiadomości (danych linii napędowej 1, 3FB) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1441	Brakuje wiadomości (danych linii napędowej 2, 3F9) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAT/FA-KAN)
+CF1442	Wiadomość (data linii napędowej 2, 3F9) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN) nie aktualna
+CF1443	Wiadomość (danych linii napędowej 2, 3F9) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAT/FA-KAN)
+CF1451	Brakuje wiadomości (pod kątem pedalu jazdy, D9) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1452	Powiadomienie (pod kątem pedalu jazdy, D9) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN) nie aktualne
+CF1453	Powiadomienie (anglowy pedal jazdy, D9) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF1461	Brak wiadomości (diagnoza OBD silnika, 397) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA- CAN)
+CF1471	Brakuje wiadomości (EWS usługa DME1, 592) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA-KAN)
+CF14B1	Brakuje wiadomości (Radmoment Drive 1, 8F) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA- CAN)
+CF14B2	Wiadomość (Radmoment Drive 1, 8F) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAM/FA- CAN) nie aktualna
+CF14B3	Wiadomość (Radmoment Drive 1, 8F) dla (EGS_EL, A-CAN/FA-CAN) z (DME1, A-CAT/FA-KAN) Sumy dowodu fałszywe
+CF1501	Błąd wiadomości A-CAN dla (EGS_EL, A-CANN) od (DMEx, A- CAN) nie ma
+CF1502	Błąd wiadomości A-CAN dla (EGS_EL, A-CANN) z (DMEx, A- CAN) nie aktualny
+CF1503	Wiadomość błędna A-CAN dla (EGS_EL, A-CANN) z (DMEx, A- CAN)
+CF1511	Błąd w wiadomości FA-CAN dla (EGS_EL, FA-CANN) z (DMEx, FA- CAN) brakuje
+CF1512	Wiadomość błędu FA-CAN dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/FA
+CF1513	Błąd w wiadomości FA-CAN dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/FA
+CF1521	Brak błędu grupy wiadomości 1 (wielkie skutkowe znaczenie) dla (EGS_EL, A-CAN/FA-CAN) od (DMEx, A- CAN/FA
+CF1522	Błąd grupy wiadomości 1 (duży ciężar skutków) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/FA -CAN) nie aktualny
+CF1523	Błąd grupy wiadomości 1 (wielki ciężar skutków) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/ FA-CAN).
+CF1531	Brak błędu grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/FA
+CF1532	Błąd grupy wiadomości 2 (średnia ciężkość skutków) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/FA -CAN) nie aktualny
+CF1533	Błąd grupy wiadomości 2 (średnia ciężar konsekwencji) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/ FA-CAN).
+CF1541	Brak błędu grupy wiadomości 3 (mniejsza ciężar konsekwencji) dla (EGS_EL, A-CAN/FA-CAN) od (DMEx, A- CAN/ FA-CAN).
+CF1542	Błąd grupy wiadomości 3 (mała ciężkość skutków) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/FA
+CF1543	Błąd grupy wiadomości 3 (mała ciężar konsekwencji) dla (EGS_EL, A-CAN/FA-CAN) z (DMEx, A- CAN/ FA-CAN).
+CF1601	Brakuje wiadomości (jest niepewna prędkość koła, 254) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF1611	Brakuje wiadomości (status stabilizacji DSC, 173) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF1612	Powiadomienie (status stabilizacji DSC, 173) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN) nie jest aktualne
+CF1613	Powiadomienie (status stabilizacji DSC, 173) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF1621	Brak wiadomości (jest sumą momentu hamulcowego, EF) dla (EGS_EL, FA-CAN) z (DSC_module, FA- CAN)
+CF1622	Wiadomość (jest sumą momentu hamulcowego, EF) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN) nie jest aktualna
+CF1623	Wiadomość (jest sumą momentu hamulcowego, EF) dla (EGS_EL, FA-CAN) z (DSC_module, FA- CAN) Sumę próby fałszywa
+CF1641	Brakuje wiadomości (status zatrzymania pojazdu, 2ED) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF1642	Powiadomienie (status zatrzymania pojazdu, 2ED) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN) nie jest aktualne
+CF1643	Powiadomienie (status zatrzymania pojazdu, 2ED) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF16B1	Brak błędu grupy wiadomości 1 (wielkie znaczenie) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF16B2	Błąd grupy wiadomości 1 (wielki ciężar skutków) dla (EGS_EL, FA-CAN) z (DSC_Modul, FA- CAN) nie aktualny
+CF16B3	Błąd grupy wiadomości 1 (wielki ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (DSC_Modul, FA-KAN)
+CF16C1	Brak błędu grupy wiadomości 2 (średnia ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF16C2	Błąd grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) z (DSC_Modul, FA- CAN) nie aktualny
+CF16C3	Błąd grupy wiadomości 2 (średnia ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (DSC_Modul, FA-KAN)
+CF16D1	Brak błędu grupy wiadomości 3 (mała ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF16D2	Błąd grupy wiadomości 3 (mała ciężar skutków) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN) nie aktualny
+CF16D3	Błąd grupy wiadomości 3 (mniejsza ciężar skutków) dla (EGS_EL, FA-CAN) z (DSC_modul, FA- CAN)
+CF1701	Brakuje wiadomości (wszystkich) dla (EGS_EL, A-CAN/FA-CAN) z (GWS, A- CAN/FA
+CF17A1	Brakuje wiadomości (status numerów pamięci, 197) dla (EGS_EL, A-CAN) z (GWS, A- CAN)
+CF17A2	Powiadomienie (statuz przełącznika pamięci, 197) dla (EGS_EL, A-CAN) z (GWS, A- CAN) nie aktualne
+CF17A3	Powiadomienie (statuz biegów, 197) dla (EGS_EL, A-CAN) z (GWS, A- CAN)
+CF17B1	Brakuje wiadomości (status numerów pamięci, 197) dla (EGS_EL, FA-CAN) z (GWS, FA- CAN)
+CF17B2	Powiadomienie (statysowy przełącznik pamięci, 197) dla (EGS_EL, FA-CAN) z (GWS, FA- CAN) nie aktualne
+CF17B3	Powiadomienie (statuz biegów, 197) dla (EGS_EL, FA-CAN) z (GWS, FA- CAN) Kładka dowodu fałszywa
+CF1801	Brakuje wiadomości (kolą tolerancji, 375) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1811	Brakuje wiadomości (kręgu trasy, 163) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1812	Powiadomienie (kręgu trasy, 163) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualne
+CF1813	Wiadomość (zdolność trasy, 163) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1821	Brakuje wiadomości (poświetlenie długoterminowe, 199) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1822	Wiadomość (przyjazd długości, 199) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualna
+CF1823	Wiadomość (poświetlenie długoterminowe, 199) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1831	Brakuje wiadomości (światła, 19A) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1832	Wiadomość (światła pośrednia, 19A) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualna
+CF1833	Wiadomość (światła akceleracji, 19A) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1841	Brakuje wiadomości (konfiguracja dynamiki przejazdu, 3A7) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1842	Wiadomość (konfiguracja przełącznika dynamiki jazdy, 3A7) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie jest aktualna
+CF1843	Wiadomość (konfiguracja przełącznika dynamiki jazdy, 3A7) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1851	Brak wiadomości (prędkość pojazdu, 1A1) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1852	Wiadomość (prędkość pojazdu, 1A1) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie jest aktualna
+CF1853	Wiadomość (prędkość pojazdu, 1A1) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1861	Brak wiadomości (pojazd o najwyższej prędkości, 19F) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1862	Powiadomienie (pojazd o najwyższej prędkości, 19F) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie jest aktualne
+CF1863	Wiadomość (przejście pojazdu, 19F) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) Kładka próby fałszywa
+CF1871	Brakuje wiadomości (masę/wagę pojazdu, 2E0) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1872	Wiadomość (masa/waga pojazdu, 2E0) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualna
+CF1873	Informacja (masę/wagę pojazdu, 2E0) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) Sumy próby fałszywe
+CF18C1	Brak błędu grupy wiadomości 1 (wielkiej wagi konsekwencji) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF18C2	Błąd grupy wiadomości 1 (wielki ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualny
+CF18C3	Błąd grupy wiadomości 1 (wielki ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF18D1	Brak błędu grupy wiadomości 2 (średnia ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF18D2	Błąd grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualny
+CF18D3	Błąd grupy wiadomości 2 (średnia ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF18E1	Brak błędu grupy wiadomości 3 (mała ciężar skutków) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF18E2	Błąd grupy wiadomości 3 (mała ciężar skutków) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN) nie aktualny
+CF18E3	Błąd grupy wiadomości 3 (mała ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (ICM_QL, FA- CAN)
+CF1901	Brakuje wiadomości (czas względny, 328) dla (EGS_EL, A-CAN/FA-CAN) z (Kombi, FA-CAN).
+CF1911	Brak wiadomości (temperatura zewnętrzna, 2CA) dla (EGS_EL, FA-CAN) z (kombi, FA- CAN)
+CF1921	Brakuje wiadomości (status dynamiki jazdy, 2C5) dla (EGS_EL, FA-CAN) z (kombi, FA- CAN)
+CF1931	Brakuje wiadomości (km/distanc, 330) dla (EGS_EL, FA-CAN) z (kombi, FA- CAN)
+CF19A1	Brak błędu grupy wiadomości 1 (poważne skutki) dla (EGS_EL, FA-CAN) z (Kombi, FA-KAN)
+CF19A2	Błąd grupy wiadomości 1 (poważny skutek) dla (EGS_EL, FA-CAN) z (Kombi, FA- CAN) nie aktualny
+CF19A3	Błąd grupy wiadomości 1 (duży ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA-KAN)
+CF19B1	Brak błędu grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA-KAN)
+CF19B2	Błąd grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA- CAN) nie aktualny
+CF19B3	Błąd grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA-KAN)
+CF19C1	Brak błędu grupy wiadomości 3 (mała ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA-KAN)
+CF19C2	Błąd grupy wiadomości 3 (mniejsza ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA- CAN) nie aktualny
+CF19C3	Błąd grupy wiadomości 3 (mała ciężar skutków) dla (EGS_EL, FA-CAN) z (Kombi, FA-KAN)
+CF2001	Brakuje wiadomości (płyty, 12F) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF2002	Powiadomienie (płytki, 12F) o (EGS_EL, FA-CAN) z (CAS, FA- CAN) nie aktualne
+CF2003	Wskazówka (przekładki, 12F) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF2011	Brakuje wiadomości (ZV i stan złożenia, 2FC) dla (EGS_EL, FA-CAN) od (CAS, FA- CAN)
+CF2021	Brakuje wiadomości (status pojazdu, 3A0) dla (EGS_EL, FA-CAN) z (JBBF, FA- CAN)
+CF2031	Brakuje wiadomości (EWS serwis CAS, 5C0) dla (EGS_EL, A-CAN/FA-CAN) z (CAS, A- CAN/ FA-CAN).
+CF20A1	Brak błędu grupy wiadomości 1 (wielkie znaczenie) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF20A2	Błąd grupy wiadomości 1 (duży ciężar skutków) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN) nie aktualny
+CF20A3	Błąd grupy wiadomości 1 (duży ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF20B1	Brak błędu grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) od (CAS, FA- CAN)
+CF20B2	Błąd grupy wiadomości 2 (średnia ciężar skutków) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN) nie aktualny
+CF20B3	Błąd grupy wiadomości 2 (średnia ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF20C1	Brak błędu grupy wiadomości 3 (mniejsza ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF20C2	Błąd grupy wiadomości 3 (mała ciężar skutków) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN) nie aktualny
+CF20C3	Błąd grupy wiadomości 3 (mała ciężar konsekwencji) dla (EGS_EL, FA-CAN) z (CAS, FA- CAN)
+CF2101	Brakuje wiadomości (przetwarzanie podmuchów, 207) dla (EGS_EL, FA-CAN) z (SZL_LWS, FA- CAN)
+CF2102	Wiadomość (przetwarzanie pędzla, 207) dla (EGS_EL, FA-CAN) z (SZL_LWS, FA- CAN) nie aktualna
+CF2103	Informacja (przetwarzanie pętli, 207) o (EGS_EL, FA-CAN) z (SZL_LWS, FA- CAN)
+CF2301	Brakuje wiadomości (status pasa kontaktowego, 297) dla (EGS_EL, FA-CAN) z (ACSM, FA- CAN)
+CF2302	Powiadomienie (status pasa kontaktowego rezerwacji, 297) dla (EGS_EL, FA-CAN) z (ACSM, FA- CAN) nie aktualne
+CF2303	Powiadomienie (status pasa kontaktowego rezerwacji, 297) o (EGS_EL, FA-CAN) z (ACSM, FA- CAN)
+CF2501	Brakuje wiadomości (status załącznika, 2E4) dla (EGS_EL, FA-CAN) z (AHM, FA- CAN)
+CF2C11	Schnittstelle DME (AVL_TORQ_CRSH, 0xA5): Signal ungultig
+CF2C21	Schnittstelle DME (AVL_RPM_ENG_CRSH, 0xA5): Signal ungultig
+CF2CE1	Schnittstelle DME (AVL_ANG_ACPD, 0xD9): Signal ungultig
+CF2E01	Schnittstelle DSC (AVL_BRTORQ_SUM/ST_BRG_DV, 0xEF/0x173)
+CF2F01	Interfejs DSC (AVL_RPM_WHL_FRH/avl_RPM _WHL_FLH/AVL_ RPM_Whl_RRH/AVl_Rpm_WHL _RLH, 0x254): odchylenie od odruchu
+CF2F02	Schnittstelle DSC (AVL_RPM_WHL_FRH/avl_RPM _WHL_FLH/AVL_ RPM_Whl_RRH/AVl_R PM_WHL _RLH, 0x254): Sygnał nieprzyjemny
+CF2FA1	Schnittstelle CAS (Turkontakt) (ST_DSW_DRD, 0x2FC): Signal ungultig
+CF3101	Schnittstelle GWS (A-CAN) (OP_GWS_REL / OP_GWS, 0x197): Signal ungultig
+CF3102	Schnittstelle GWS (FA-CAN) (OP_GWS_REL / OP_GWS, 0x197): Signal ungultig
+CF3141	Schnittstelle GWS (OP_GRSS_PK_1_2/OP_GR SS_PK2_2, 0x197): Signal ungultig
+CF3191	Schnittstelle ACSM (ST_SEAT_OCCU_DR, 0x297): Signal ungultig
+CF31A1	Schnittstelle ACSM (ST_BLTB_SW_DR, 0x297): Signal ungultig
+CF31C1	Wykryto zbyt dużą prędkość silnika
+CF3501	Schnittstelle DSC (AVL_BRTORQ_SUM/ST_BRG_DV, 0xEF/0x173)
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,6 @@
+00A5A8	Motor błędu
+00A5AB	Error Has Switch
+00A5AC	energetyczny modus aktywny
+00E304	Error CAN physical error
+00E307	Error CAN logical error
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,10 @@
+009D28	Mechanics CD changer download błędy
+009D29	Włączenie przełącznika rozładowania CD
+009D2A	Error changer mechanics windy
+009D2B	Bug magazyn eject
+00D80E	Chociaż wyłączenie było wysłane światło nie było.
+00D810	Wykonano diagnozę złamania pierścienia (Error_Ring_Diagnose).
+00D811	Długie lub częste odblokowania (Error_Unlock_Long).
+00D812	Urządzenie wyłączyło się z powodu nadmiaru temperatury (Error_Temp_Shutdown).
+00D813	MOST błędy kanału audio
+00FFFF	nieznana lokalizacja błędu

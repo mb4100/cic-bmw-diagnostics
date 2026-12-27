@@ -1,0 +1,56 @@
+020F00	Aktywny sposób oszczędności energii
+02FF0F	Wpis do pamięci błędów w zakresie komponentów tylko do celów testowych
+440401	Urządzenie sterowania: błędy wewnętrzne modułów stacjonarnych uC1/2
+440402	Wpływ zasilania jest zbyt niski
+440403	Nadwyżka napięcia zasilania
+440404	Wykluczanie cyfrowe 15 i Flexray 15 nie jest prawdopodobne
+440405	Czujnik temperatury z lewej strony: Przesłonięcie po masie
+440406	Sensor o temperaturze wolnej: krótki przełącznik plus / przerwanie przewodu
+440408	Sensor o temperaturze słonecznej po prawej stronie: krótki zakres według masy
+440409	Sensor temperatury z prawej strony: krótki przełącznik plus / przerwanie przewodu
+44040B	Przekazywanie czujnika lewego silnika stacjonarnego: masa krótkotrwałej / podpłynność
+44040C	Przekazywanie czujnika stacjonarnego na lewo: skrót plus
+44040D	Przekazywanie czujnika leżącego na prawo: masa krótkotrwałej / podpłynność
+44040E	Przekazywanie czujnika stacjonarnego na prawo: krótki przełącznik Plus
+440410	Szencer lewy, silnik zastępczy: utrata sygnału
+440411	Szencer lewo: błędy w sygnale
+440414	Senzor leżalny, silnik zastępczy po prawej stronie: utrata sygnału
+440415	Senzor położenia, silnik zastępczy w prawej stronie: błędy sygnałowe
+440417	Czujnik temperatury Motor zastępczy po lewej stronie: masa skrótów
+440418	Czujnik temperatury Połączenie z lewej strony: krótki przełącznik plus / przerwanie przewodu
+44041A	Czujnik temperatury Sprzęt zamienny po prawej stronie: masa krótkotrwałej
+44041B	Czujnik ciepła Po prawej stronie silnika zastępczego: krótki przełącznik plus / przerwanie przewodów
+44041D	Po prawej stronie, faza U/V/W: krótki przełącznik plus
+44041E	Połączenie silnika na lewo, faza U/V/W: masa krótkotrwałego zakończenia
+44041F	Połączenie silnika na lewo, faza U / V / W: przerwanie przewodów
+440420	Po prawej stronie: błędy elektryczne
+440426	Po prawej stronie silnika zastępczego, faza U/V/W: skrót plus
+440427	Po prawej stronie silnika zastępczego, faza U/V/W: masa skrótów
+440428	Po prawej stronie silnika zastępczego, faza U/V/W: przerwanie przewodów
+440429	Po prawej stronie silnika zastępczego: błędy elektryczne
+440433	Starość
+440452	Sensor lewo: dane nieważne
+440454	Sensor leżący po prawej stronie silnika zastępczego: dane nieważne
+440456	Nie spełnione warunki programowe
+440457	Przesunięcia: łącze do lewej strony
+440458	Przesunięcie: łącze do prawej
+440459	Przesunięcia: błędy mechaniczne na lewo
+44045A	Przesunięcie: błędy mechaniczne po prawej stronie
+440495	Urządzenie sterowania: błędy wewnętrzne; moduł wyjściowy uC3
+CCC41F	Flexray: Autobus wyłączony; błędy fizyczne
+CCC420	Flexray: Wyłączony autobus; błąd sterownika
+CCC487	Flexray: autobus wyłączony, startup nie udało się
+CCCBFF	Wykrywanie błędów w sieci tylko do celów testowych
+CCD404	Brak wiadomości (musimy rozmieszczenie kweremomentów w tylnej osi, 67.0.2), nadajnik ICM_QL
+CCD405	Wiadomość (musimy rozmieszczenie quermomentów w odwrotnej linii, 67.0.2) nie jest aktualna, nadawca ICM_QL
+CCD406	Wiadomość (muszą być rozmieszczone w odwrotnej linii, 67.0.2)
+CCD409	Przesłanie (jest koła prędkości, 46.0.1) brakuje, nadajnik DSC_Modul
+CCD40B	Brakuje wiadomości (Klemmen, 116.0.2), nadawca BDC
+CCD40E	Przesłanie (Klemmen, 116.0.2) nie aktualne, nadawca BDC
+CCD40F	Przesłanie (Klemmen, 116.0.2)
+CCD412	Wiadomość (jest prędkość koła, 46.0.1) nie jest aktualna, nadawca DSC_Modul
+CCD413	Przesłanie (jest koło prędkości, 46.0.1) Kłamne wyniki próby, nadajnik DSC_Modul
+CCEC00	Sygnał (jest kółka prędkości, 46.0.1) nieprawidłowy AVL_RPM_WHL_RRH, AVL_ RPM_ WHL_RLH,QU_AVL_ R PM_ WHL _ RRH,QU _AVL_R PM_ WH_RLH ,Sender DSC_Modul
+CCEC01	Sygnał (Soll Quermomentenverteilung Hinterachse, 67.0.2)ungultig TAR_LTRQD_BAX, QU_TAR_LTRqD_BAx, nadawca ICM_QL
+CCEC02	Sygnał (Klemmen, 46.0.1) ungultig ST_VEH_CON, nadawca BDC
+FFFFFF	nieznane miejsce błędu

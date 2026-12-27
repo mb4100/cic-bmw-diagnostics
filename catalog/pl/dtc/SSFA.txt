@@ -1,0 +1,74 @@
+009728	Wojskowy reset UP
+009729	Połączenie z systemem monitorowania czasu
+00972A	Nielegalny opcode UP
+00972B	nieprawidłowy numer ciała
+00972C	Wady w czasie systemu
+00972D	Identyfikator Timeout ID 01H (STVL)
+00972E	Identyfikator czasu wyjścia 02H
+00972F	Identyfikator czasu 03H (STVR)
+009730	Timeout ID 04H
+009731	Identyfikator Timeout ID 05H (SBSL)
+009732	Działalność w zakresie:
+009733	Identyfikator czasu 07H (SBSR)
+009734	Działalność z tytułu czasu wyjścia
+009735	Timeout ID 09H (SFZ)
+009736	Timeout ID 0AH (SIM)
+009737	Timeout ID 0BH (SASL)
+009738	Działalność w zakresie:
+009739	Timeout ID 0DH (SFZ)
+00973A	Identyfikator Timeout
+00973B	Timeout ID 0FH
+00973C	Działania w zakresie:
+00973D	Działanie w ramach programu "Działania na rzecz Użytkowników"
+00973E	Timeout ID 22H (SSH)
+00973F	Timeout ID 71H (SIM)
+009740	Kodowanie danych błąd
+009741	Stack overflow
+009742	Pre-Drive-Check_3 : to few telegrams
+009743	Pre-Drive-Check_3 : błęd danych w telegramach
+009744	Pre-Drive-Check_3: błąd przenoszenia
+009745	nieprawdopodobna ciężkość awarii
+009746	Wykres krótkotrwałości lub przerwy obwodu detonacyjnego H/L-Side-Switch1
+009747	Okres detonacji krótkotrwałej1 do ziemi
+009748	Okres detonacji krótkociągnięta1 do Plus
+009749	Resistor detonation pill detonation circuit1 to few
+00974A	Resistor detonation pill detonation circuit1 to big
+00974B	Okres detonacji pigułek do detonacji opornych1 nie mierzony
+00974C	Okres detonacji przerwania1
+00974D	Obwod tensowy do detonacji1 N.O.
+00974E	Okres detonacyjny z możliwością wybuchu1 niepowołany
+00974F	Kodowanie/konfiguracja detonacja circuit1 dysonant
+009750	Przerwanie obwód wyładowy obwód detonacyjny1
+009751	Obwod oddziaływania H/L-Side-Switch2
+009752	Krótkowy obwód detonacyjny2 do ziemi
+009753	Krótkociągnięcie obwodu detonacyjnego2 do Plus
+009754	Resistor detonation pill detonation circuit2 to few
+009755	Resistor detonation pill detonation circuit2 to big
+009756	Okres detonacji pigułek do detonacji opornych2 nie mierzony
+009757	Okres wybuchu przerwania2
+009758	Obwodów eksploatacji napięcia2 niezależne
+009759	Capacity detonacji obwód detonacyjny2 niepowołany
+00975A	Kodujące/konfiguracyjne detonacja circuit2 dysonant
+00975B	Przerwanie obwód wyładowy obwód detonacyjny2
+00975C	Przełącznik z zakładką pasów bezpieczeństwa 1 Krótki przecinek
+00975D	Przełącznik z zakrętami pasów bezpieczeństwa 1 Przerwanie
+00975E	Error w trasach alarmu
+009763	Przerwanie SBE1
+009764	SBE1 skrócony
+009765	usterka komunikacji SBE1
+009766	Algorytmowe parametry niezgodne
+009767	EAM parametry niespójne
+009768	Aktywowana detonacja
+009769	COP-Watchdog błędny
+00976A	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego1
+00976B	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+00976C	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+00976D	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+00976E	Komunikacja z detonacją - IC zaburzona
+00977A	Modu oszczędzania energii aktywny
+00977B	Przełącznik w hallu: Skrót
+00977C	Przełącznik Hall: nieprawdopodobna wartość
+00977D	Hall switch: Przerwanie
+00977E	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+00977F	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009780	Kodowanie niepełne

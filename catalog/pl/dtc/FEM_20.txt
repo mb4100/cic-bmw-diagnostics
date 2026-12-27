@@ -1,0 +1,648 @@
+024000	Aktywny sposób oszczędności energii
+02FF40	Wpis błędu w zakresie błędów składników tylko do celów testowych
+030000	FH FA, otwierające się relaje, brakujące napięcia wyjściowego: przyczepki lub zabezpieczenia relajowe uszkodzone lub krótkie po masie
+030001	FH FA, zamknięcia relażowe, bez napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie defektem lub krótkim zamknięciem według masy
+030002	FH FA, otwierające relaje: krótkie zakończenie do ubatt lub kleju relajowego
+030003	FH FA, zamknięcie relaju: zamknięcie krótkie do ubatt lub kleju relajowego
+030005	FH FA, halogen A: Halogen uszkodzony lub przerwany
+030006	FH FA, halogen B: Halogen uszkodzony lub przerwany
+030007	FH FA, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03000A	FH FA: Halle element A: krótki końc po masie
+03000B	FH FA, halogen B: krótkość według masy
+03000C	FH FA, Hallelement A: Krótki termin do Ubatt
+03000D	FH FA, Hallelement B: Krótki termin do Ubatt
+03000E	FH FA, element A: Przerwanie przewodów
+03000F	FH FA, element B: Przerwanie przewodów
+030010	FH FA, elementy węglowe pokazujące niewłaściwą kierunek obrotu: polerowanie włącza lub drzewa kablowego
+030012	FH FA: Timeout, bez identyfikacji bloków
+030014	FH FA: nieprawidłowe pozycje, utrata norm
+030015	FH FA: nieprawidłowa linia identyfikacyjna, brak normy
+030016	FH FA: Temperatura silnika przekroczyła 90 procent progu
+030017	FH FA: Przerwanie jazdy przez nadtemperaturę
+030018	FH FA: brak uruchomienia silnika ze względu na nadpędność/podpędność
+030019	FH FA: Kodowanie nie do dopuszczenia
+03001C	FH FA: brak inicjalizacji ze względu na niejasne warunki randkowe
+03001D	FH FA: Wyłączenie zasilania z powodu nad napięcia
+03001E	FH FA: brak napięcia wejściowego na relajach: uszkodzone zabezpieczenie lub krótki zakres w zależności od masy
+030020	FH FA: System nie jest standardowany
+030080	FH BF, otwieranie relaju, brak napięcia wyjściowego: przyczepka relajowa lub zabezpieczenie defektem lub krótkim zamknięciem według masy
+030081	FH BF, zamknięcia relajowe, brak napięcia wyjściowego: klej lub zabezpieczenie relajowe uszkodzone lub krótkie po masie
+030082	FH BF, otwierające relaje: krótkie zakończenie do ubatt lub przyczepki relajowej
+030083	FH BF, zamknięcia relasowe: krótkie zamknięcie do ubatt lub kleju relasowego
+030085	FH BF, halogen A: Halogen uszkodzony lub przerwany
+030086	FH BF, halogen B: Halogen uszkodzony lub przerwany
+030087	FH BF, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03008A	FH BF: Hallelement A: krótki koniec po masie
+03008B	FH BF: Hallelement B: krótki koniec według masy
+03008C	FH BF, Hallelement A: Krótki termin do Ubatt
+03008D	FH BF, Hallelement B: Krótki kurs do Ubatt
+03008E	FH BF, halogen A: Przerwa przewodów
+03008F	FH BF, halogen B: przerwanie przewodów
+030090	FH BF, elementy węglowe pokazujące niewłaściwą kierunek obrotu: podłącze lub drutka kablowa
+030092	FH BF: Kontrola czasowa, brak wykrywania bloków
+030094	FH BF: nieprawidłowe pozycje, utrata norm
+030095	FH BF: nieprawidłowa linia identyfikacyjna, brak norm
+030096	FH BF: Temperatura silnika przekroczyła 90 procent progu
+030097	FH BF: Przerwanie jazdy przez nadtemperaturę
+030098	FH BF: brak uruchomienia silnika ze względu na nadpłynność/podpłynności
+030099	FH BF: Kodowanie nie do przyjęcia
+03009C	FH BF: brak inicjalizacji ze względu na niejasne warunki randkowe
+03009D	FH BF: Wyłączenie zasilania z powodu nadpłynności
+03009E	FH BF: brak napięcia wejściowego na relajach
+0300A0	FH BF: System nie jest standardowany
+030340	Centrum sterowania (SZL) (LIN): błęd wewnętrzny sprzętu
+030341	Centrum sterowania (SZL) Blinker sterówki: Niewłaściwy kod
+030342	Schaltzentrum Lenksaeule (SZL) Lenkstock Blinker: Nieprawdopodobne sygnały BC/FLA-Taster
+030343	Centrum sterowania (SZL) Blinker sterówki: przyczepienie klawiatury (FAS/ BC/FLA)
+030344	Centrum sterowania (SZL) Stroj sterowania Wischer: Nieuprawniony kod
+030345	Centrum sterowania (SZL) Kierownictwo Wischer: uszkodzony system rowerowy
+030346	Schaltzentrum Lenksaeule (SZL) Lenkstock Wischer
+030347	Centrum sterowania (SZL) Styłek kierowcy Wischer: LED klawiszek czujnik regensów ma krótki zakres na masę
+030348	Centrum kierownicze (SZL), kija kierownicza (Wischer: Taster hangs (SWS, AIC)
+030349	Centrum sterowania (SZL) Głodzenie kierownicze: przyczepienie klawiatury
+03034A	Centrum sterowania (SZL), ogrzewanie sterów: niewłączone klawisze lub LED
+03034B	Centrum sterowania (SZL): ogrzewanie kierownicze: LED krótki przełącznik według masy
+03034C	Centrum sterowania (SZL), hupe: przyczepienie klawiatury
+03034D	Centrum sterowania (SZL) (LIN): błędy w komunikacji
+030350	Centrum sterowania (SZL) (LIN): brakująca klawa LIN
+030351	Centrum sterowania (SZL) (LIN): niewłaściwa wersja
+030352	Centrum sterowania (SZL) (LIN): błędy w załodze żywej
+030401	Wielkofunkcyjna torka (MFL): błędy wewnętrzne
+030402	Wielofunkcyjny wózek (MFL): błędny blok przełącznika po lewej stronie
+030403	Wielofunkcyjny wózek (MFL): uszkodzony blok przełącznika po prawej stronie
+030404	Wielofunkcyjny wioszek (MFL): Kładka typowa
+030405	Wielofunkcyjny kierownicę (MFL): Raendel sprzeczność
+030406	Wielkofunkcyjny kierownicę (MFL): Wippe sprzeczność
+030409	Wiadomość (ST_STW_LIN): błędy żywego zapłaty
+03040A	Wiadomość (ST_STW_LIN): błędy w sumie próbnej
+030410	Wielofunkcyjny kierownicę (MFL): brakująca lin-slave
+030411	Wielkofunkcyjny kierownicę (MFL): nieprawidłowa wersja
+030412	Wielofunkcyjny wózek (MFL): nieoczekiwany lin-slave
+030480	Elektronika sterów (LRE), ogrzewanie sterów
+030481	Elektronika sterów (LRE), ogrzewanie sterów NTC kontakt: błędy wewnętrzne
+030482	Elektronika sterów (LRE), ogrzewanie sterów: krótki
+030483	Elektronika sterów (LRE), ogrzewanie sterów: błędy wewnętrzne
+030484	Elektronika sterów (LRE), wibracja sterów: napięcie poza wolnym obszarem
+030485	Elektronika sterów (LRE), wibracja sterów: Wykorzystanie prądu przewyższone
+030486	Elektronika kierowcy (LRE), wibracja kierowcy: nadtemperatura
+030487	Elektrownia sterująca (LRE) Aktywator: przerwanie przewodu
+030488	Aktywator elektroniki kierowniczej (LRE): krótki przełącznik według masy
+030490	Elektronika kierownicza (LRE) (LIN): brakująca lin-slave
+030491	Elektronika sterów (LRE) (LIN): nieprawidłowa wersja
+030492	Elektronika kierownicza (LRE) (LIN): nieoczekiwana klawiatura LIN
+804011	Pod napięciem 8V5
+804012	Przekaz napięcia 16V5
+804013	Nie ma napięcia napędu napędowego
+804014	Węzeł napędowy zasilania brakuje 30L2
+80401A	Nadtemperatura wykryta w ECU
+804020	Kodowanie: wystąpiły błędy w kodowaniu
+804021	Kodyzacja: nielegalne podpisywanie danych
+804022	Kodowanie: Kodowanie nie pasuje do pojazdu
+804023	Kodowanie: nieprawdopodobne dane podczas transakcji
+804024	Kodowanie: urządzenie sterowania nie jest kodowane
+80402D	Autosar błędy w oprogramowaniu: błędna konfiguracja pamięci
+80402F	Bateria niskiej ładowania
+804030	Powszechne błędy
+804033	ZSG Ochrona gier: zamknięte wejścia do budowy
+804042	Niewłaściwa wersja HW
+804080	Włączenie: zdolność do startu
+804083	Sygnał łączenia PN_KUPPL: krótkotrwałe napięcie baterii
+804084	Sygnał łączenia PN_KUPPL: błędy plawilizacyjne w stosunku do sygnału CAN
+804086	Kierowca KL15WUP: prędkość baterii
+804087	Sensor SSTB: Przerwanie przewodów lub przełączenie po napięciu baterii
+804088	Sensor SSTA do klawiszu start-stop: przerwanie przewodu lub przełączenie po napięciu baterii
+804089	Sensor klawiatury start-stop SSTA: masa krótkiego zamknięcia
+80408A	Sensor SSTB: masa krótkoterminowa
+80408B	Kierowca KL15WUP: masa krótkoterminowa
+80408C	KL30F - przednia prędkość: wewnętrzna zabezpieczenie 1 defekt
+80408D	Kierowca KL30B1: masa krótkoterminowa
+80408E	Kierowca KL30B2: masa krótkoterminowa
+80408F	Sprzęt KL30B-ACSM: masa krótkoterminowa
+804090	Kierowca KL15: masa krótkoterminowa
+804091	Kierowca KL15: krótkoterminowy napięcie baterii
+804092	Kierowca KL15N1: masa krótkotrwałej
+804093	Kierowca KL15N2: masa krótkoterminowa
+804094	KL30F - przednia szyba: wewnętrzna zabezpieczenie 2 uszkodzone
+804095	Kierowca KL50L: obciążenie elektryczne
+804096	Kierowca KL30B1: Przerwanie przewodów lub przełączenie po napięciu baterii
+804097	Kierowca KL30B2: Przerwanie przewodów lub przełączenie po napięciu baterii
+804098	Sensor Start-Stop-Taster SSTA: Dauerbetatigung
+804099	Sensor start-stop-taster SSTB: Dauerbetatigung
+80409A	Kierowca KL15N1: Przerwanie przewodów lub przełączenie po napięciu baterii
+80409B	Kierowca KL15N2: Przerwanie przewodów lub przełączenie krótkie po napięciu baterii
+80409C	BLS: Przerwanie przewodów lub krótki przełącznik po napięciu baterii
+80409D	Przełącznik hamulcowy BLS: krótki zakres według masy
+80409E	Zmiana hamulcowa BLS: trwałe wzmacnianie
+80409F	Zmiana hamulcowa BLS: nieprawdopodobny stan
+8040A0	Prędkość KL30F: nie można uruchomić KL30F (masę krótkoterminową)
+8040A2	Prędkość KL30F: nieodłączająca KL30F (krótkotrwałe napięcie akumulatora, klejnot relaja)
+8040A4	Sensor SSTA: Nieprawdopodobniejszy stan
+8040A5	Sensor start-stop-taster SSTB: Nieprawdopodobniejszy stan
+8040A6	Kontrola włącza KL30F z tyłu: masa krótkoterminowa
+8040A7	Kontrola włącza KL30F z tyłu: krótki przewód baterii
+8040A8	Kontrola wyłącza KL30F tylne: masa krótkoterminowa
+8040A9	Klawisze start-stop SST: błędne zatwierdzenie (ciśnienie przeciągania)
+8040AA	KL30F - przednia szyba: wewnętrzna zabezpieczenie 3 uszkodzone
+8040AB	KL30F - przednia szyba: wewnętrzna zabezpieczenie 4 uszkodzone
+8040AC	Kontrola Wyłączenie KL30F tylne: krótkotrwałe napięcie baterii
+8040AD	Światło oświetlenie LED klawisze start-stop: masa krótkoterminowa
+8040AE	LED oświetlenie wyszukiwarkowe klawisze start-stop: napięcie baterii krótkotrwałej
+8040AF	BLS: Wypływ HW do REM
+8040B0	IBS Wakeup: krótki zabieg po masie
+8040B1	IBS Wakeup: Przerwanie przewodów lub przełączenie po napięciu baterii
+8040B2	Światło LED funkcjonalne MSA: masa krótkotrwałej
+8040B3	Światło LED funkcjonalne MSA: krótkotrwałe napięcie baterii
+8040B4	Nieprawidłowe uruchomienie silnika w trakcie pracy przyczepy: uszkodzenie przyczepy
+8040B5	Błąd w uruchomieniu silnika podczas pracy przyczepy: brak prędkości podczas sterowania
+8040B6	Załamać silnik w trakcie uruchomienia napędu: przyczepki relekcyjne i/lub przełączenie krótkie na napięcie baterii
+8040B7	Deaktywacja przyczepy 15: OSFG osiągnięte
+8040B8	Kierowca KL30BKL15N: Trwałe wyłączenie z powodu maksymalnej liczby zamknięć krótkich w stosunku do masy
+8040B9	Deaktywacja przyczepy 30B: OSFG osiągnięta
+8040BB	Aktywny w godzinie 30B: osiągnięcie granicy zdolności do startu lub długo aktywny w godzinach 30B
+8040BD	Przyczep 30F Odresetowanie lub wyłączenie
+8040E0	EWS: DME lub DDE Secret Key niepisaną lub niezablokowaną
+8040E1	EWS: ELV nie nauczył się
+8040F0	Transpondery: błąd stacji bazowej
+8040F1	Kryptowody w sztachni
+8040F2	Transpondery: błędy uczące się zamówień
+8040F3	Transpondery: znaleziono zamknięte szczelenie
+8040F4	Szybkość: nieprzekraczająca się do pojazdu.
+8040F5	Transpondery: błędy anteny
+804100	Antenna strącająca (SF): uszkodzenie wewnętrzne
+804101	Antenna z tyłu (SFH) lub antenna z przedniej części (FK): krótko zamknięta według masy
+804102	Antenna z tyłu (SFH) lub antenna z przedniej części (FK): krótki kontakt do Ubatt
+804103	Antenna z tyłu (SFH): przerwanie przewodów
+804104	Wnętrza anteny przedniej (IRV): defekt wewnętrzny
+804105	Przednie anteny wewnętrzne (IRV): krótki zakład według masy
+804106	Antenna wewnętrzna przodu (IRV): krótkość do Ubatt
+804107	Przednie anteny wewnętrzne (IRV): przerwanie przewodów
+804108	Płaszczyzna lub strona (FT): uszkodzenie wewnętrzne
+804109	Antenna przejażdżka lub strona (FT): krótki zakres masy
+80410A	Antenna przejażdżka lub strona (FT): krótkotrwałe połączenie do Ubatt
+80410B	Antenna przewodu lub strony (FT): przerwanie przewodów
+80410C	Antenna przejściowa lub strona (BFT): defekt wewnętrzny
+80410D	Antenna przejście lub strona (BFT): krótki zakres masy
+80410E	Antenna przejażdżka lub strona (BFT): krótkość do Ubatt
+80410F	Antenna przejazd lub strona (BFT): przerwanie przewodów
+804110	Wnętrza anteny tylnej (IRH): uszkodzenie wewnętrzne
+804111	Antenna wewnętrzna tylna (IRH): krótki zakres masy
+804112	Antenna wewnętrzna tylna (IRH): krótkość do Ubatt
+804113	Wnętrza anteny tylnej (IRH): przerwanie przewodów
+804114	Wyrzuty z anteny (HA): defekt wewnętrzny
+804117	Przewód anteny (FK): przerwanie przewodów
+804118	Antenna w bagażniku na lewo (KRLI): defekt wewnętrzny
+804119	Antenna w bagażniku z lewej strony (KRLI) lub antenna w bagażu z prawej strony (KRRE): krótki zakład według masy
+80411A	Antenna bagażnika po lewej stronie (KRLI) lub antenna bagażnik po prawej stronie (KRRE): krótki dojazd do Ubatt
+80411B	Antenna bagażnik na lewo (KRLI): przerwanie przewodów
+80411C	Antenna prawicowa (KRRE): defekt wewnętrzny
+80411F	Antenna prawy bagażnik (KRRE): przerwanie przewodów
+804120	TAGE Strona drogowa (FT): DATA przewodu krótkotrwałego po masie
+804121	TAGE Strona drogowa (FT): Nie dozwolona wartość prądu na przewodzie węzłowym
+804122	TAGE Strona drogowa (FT): plawilizacja łącza węglowe w porównaniu z łączącą DATA
+804123	TAGE Strona drogowa (FT): Długotrwałe potwierdzenie
+804124	TAGE Strona drogowa (BFT): DATA przewodu krótkoterminowego według masy
+804125	TAGE BFT: Nie dopuszczalna wartość prądu na przewodzie węzłowym
+804126	TAGE Strona drogowa (BFT): Utrzymanie możliwości przechowywania DATA w porównaniu z DATA w linii
+804127	TAGE Strona pasażerska (BFT): Długotrwałe potwierdzenie
+804128	TAGE tylna strona (FTH): DATA przewód węglowy w stosunku do masy
+804129	TAGE tylna strona (FTH): Nie dopuszczalna wartość prądu na przewodzie węzłowym
+80412A	TAGE tylne drzwi kierowcy (FTH): plawilizacja łączność węglowa/ DATA
+80412B	TAGE tylna strona (FTH): Długotrwałe wzmocnienie
+80412C	TAGE tylna strona pasażera (BFTH): DATA przewód krótkotrwały w masie
+80412D	TAGE tylna strona pasażera (BFTH): Nie dopuszczalna wartość prądu na przewodzie węzłowym
+80412E	TAGE tylne drzwi pasażera (BFTH): plawilizacja łączność DATA
+80412F	TAGE tylna strona pasażera (BFTH): trwałe wzmocnienie
+804130	TAGE: Jeden lub więcej zablokowanych, ponieważ ochrona gry jest aktywna
+804131	Klawiszek centralny, tylna klapa (TZSHK): trwałe wzmacnianie
+804140	Tłumaczenie:
+804143	Działanie radiowe (FBD): długotrwałe podkreślenie
+804146	Przyciski do wnętrza węża tylnego (TOEHKI): trwałe wzmocnienie
+804157	Turkontakt przejażdżka: krótkie zakończenie według masy
+804158	Turkontakt Przejazd: krótkie zakończenie według masy
+804159	Turkontakt Jeździec z tyłu: krótki kurs po masie
+80415A	Turkontakt Przejażdżka z tyłu: krótkie zakończenie według masy
+80415B	Kontakt z przyczepą silnika (MHK): krótki wstrzyknięcie po napięciu baterii
+80415C	ZV_MER: Szybkie zamknięcie w zależności od napięcia baterii lub klejówki w zależnych warunkach
+80415D	ZV_MER: Nieprawidłowy relaj lub zabezpieczenie (F5)
+80415E	ZV-Relais Selektywne zamykanie kierowcy (ZV_MVR_FA): krótki przełączenie w zależności od napięcia baterii lub kleju relea
+80415F	ZV-Relais Selektywne zamykanie kierowcy (ZV_MVR_FA): Relay lub zabezpieczenie (F7) uszkodzone
+804160	ZV_MVS (ZV-Relais Secure): Szybkie połączenie w zależności od napięcia baterii lub kleju relay
+804161	ZV_MVS: Defekt relaju lub zabezpieczenia (F7)
+804162	ZV_MVR: Szybkie zamknięcie po napięciu baterii lub przyczepie do relaju
+804163	ZV-Relais Locking (ZV_MVR): Niewłaściwy relaj lub zabezpieczenie (F5)
+804164	Turkontakt Przejazd: przerwanie przewodu lub krótki przełączenie po napięciu baterii
+804165	Turkontakt Przejazd: niewyraźny stan
+804166	Przejazd z tyłu: przerwanie przewodów lub krótki przełączenie po napięciu baterii
+804167	Turkontakt Pasażera z tyłu: niewyraźny stan
+804168	Turkontakt przejażdżka: przerwanie przewodów lub przełączenie po napięciu baterii
+804169	Turkontakt Jeździec: Nieprawdopodobny stan
+80416A	Przejazd z tyłu: przerwanie przewodów lub krótki przejście po napięciu baterii
+80416B	Z tyłu: niewyraźny stan
+80416D	Kontakt z kołem silnika (MHK): otwarty podczas jazdy
+80416E	Kontakt z otworem silnika (MHK): krótki przewlek po masie
+80416F	Kontakt z kapusem silnika (MHK): Nieprawdopodobny stan
+804176	SMO błędy wewnętrzne
+804177	SMO błędy w klasyfikacji energii
+804178	SMO: Nieprawidłowe parametryzowanie
+804179	SMO ochrona gier do najbliższego uruchomienia silnika była aktywna
+80417A	SMO Ochrona gier tymczasowo aktywna
+80417B	SMO błędy czujnik elektrody górnej
+80417C	SMO błędy czujnik elektroda w dole
+804180	Wynik POL_L uszkodzony
+804181	Wynik POL_R uszkodzony
+804182	Wynik AL_L uszkodzony lub odbudowa bi-ksenowa nie udała się
+804183	Wynik AL_R uszkodzony lub odzyskanie bi-xenonu nie udało się
+804184	Wynik TFL_L uszkodzony
+804185	Wychod TFL_R uszkodzony
+804186	Wyjście FL_L uszkodzone
+804187	Wychod FL_R uszkodzony
+80418A	Wynik FRA_V_L uszkodzony
+80418B	Wynik FRA_V_R uszkodzony
+80418C	Wynik FRA_Z_L uszkodzony
+80418D	Wynik FRA_Z_R uszkodzony
+80418E	Wyjście SML_L uszkodzone
+80418F	Wynik SML_R uszkodzony
+804190	Wyjście NSW_L uszkodzone
+804191	Wyjście NSW_R uszkodzone
+804192	Wyjście POL_L ma krótki koniec
+804193	Wyjście POL_R ma krótki koniec
+804194	Wyjście AL_L ma krótki termin
+804195	Wyjście AL_R ma krótki termin
+804196	Wyjście TFL_L ma krótki termin
+804197	Wyjście TFL_R ma krótki termin
+804198	REM: Nieprawdopodobne zachowanie funkcja blink
+804199	Wyjście BiXenonklep L uszkodzony
+80419A	Wyjście FL_L ma skróty
+80419B	Wyjście FL_R ma skróty
+80419C	Wynik FRA_V_L ma krótki zakończenie
+80419D	Wynik FRA_V_R ma krótki zakończenie
+80419E	Wynik FRA_Z_L ma krótki zakończenie
+80419F	Wynik FRA_Z_R ma krótki zakończenie
+8041A0	Wyjście SML_L ma krótki zakres
+8041A1	Wyjście SML_R ma krótki zakres
+8041A2	Wyjście NSW_L ma krótki termin
+8041A3	Wyjście NSW_R ma krótki zakończenie
+8041A4	Wyjście BiXenonklep L ma zamknięcie krótkie
+8041A5	Jeden lub więcej wyjściów przekroczyło liczbę dopuszczalnych krótkotrwałych cykli (kodujących)
+8041A7	Follow Me Home włączone blokada powtarzania
+8041A8	/ Witaj Światło /
+8041A9	Światło dzienne Bloki aktywne
+8041AA	Środki ochrony baterii: wyłączanie światła parkingowego
+8041AB	Niskiej ochronie od ładowania baterii: wyłączenie światła stałego
+8041AD	Światło jest aktywne w przypadku nieprawidłowego sygnału prędkości przez ściskanie odpadów 15.
+8041AE	Wyjście BiXenonklep R uszkodzony
+8041AF	Wyjście BiXenonklep R ma zamknięcie krótkie
+8041B2	Światło aktywne: osiągnięcie granicy startowości
+8041B6	Wyrządzanie oświetleniem (LWR): System nie działa
+8041B7	Wykładnik światła (LWR): rozkład spluwy na jednym lub dwóch silnikach
+8041B8	Wyrządzanie szerokości światła (LWR): krótki zakres w jednym lub obu silnikach LWR
+8041B9	Równolegle z systemem sterowania:
+8041BA	Adaptive headlight (AHL): uszkodzony system
+8041BF	Signal vom Regenlichtsensor nieprawdopodobny
+8041C2	Kodyzacja: lampy nie są wiarygodne
+8041C3	Kodyzacja: nie udało się zrobić lampy
+8041C4	Kodyzacja: parametry wygaszenia lampy nie do zrozumienia
+8041C5	Kodyzacja: Parametry DualWspannie nie do zrozumienia
+8041C6	Kodyzacja: parametry zabezpieczenia przed nadpłynem nie do wiedzy
+8041C7	Jednostka operacyjna systemy asystencji kierowcy (BEFAS) (LIN): funkcjonalne oświetlenie silnikowe
+8041C8	Jednostka operacyjna systemy asystencji kierowcy (BEFAS) (LIN): funkcjonalne oświetlenie iBrake uszkodzone
+8041C9	Jednostka obsługiwania systemy asystencji kierowcy (BEFAS) (LIN): zawieszony przełącznik
+8041CA	Jednostka obsługiwania systemy asystencji kierowcy (BEFAS) (LIN): funkcjonalne oświetlenie Time To Line Crossing (TLC) uszkodzone
+8041CB	Jednostka obsługiwania systemy asystencji kierowcy (LIN): funkcjonalne oświetlenie SARAH uszkodzone
+8041D9	Informacja o odwróceniu nie jest wiarygodna, światło odwrotne jest wyłączone
+8041DF	Światło, klawiszek, mgłaśniki lub klawisze Światlo zamykane: Klawiszek jest zawieszony
+8041E0	Klawiszek ostrzega: klawiszek jest w powietrzu
+8041E2	LWR rower: wartości niewiarygodne lub nieprawidłowe
+8041E3	Światła ochrona przed napięciem aktywna
+8041F0	Moduł sterowania reflektorów (TMS) po prawej stronie: błędy w kodzie
+8041F1	Moduł kierowcy Światła (TMS) na lewo: światło do oznaczania konstrukcji lub stron na lewej stronie ma krótki zakres
+8041F2	Moduł kierowcy Światła (TMS) w prawo: Design lub side marking lamp w prawo uszkodzony
+8041F3	Moduł sterowania reflektory (TMS) na lewo: błędy w otoczeniu (przekład lub pod napięciem, nadtemperatura)
+8041F4	Moduł kierowcy Światła (TMS) na lewo: światło dzienne lub światło pozycyjne na lewej stronie jest zamknięte
+8041F5	Moduł sterowania reflektorów (TMS) w lewo: błędy w regulacji szerokości światła (LWR)
+8041F6	Moduł kierowcy reflektorów (TMS) na lewo: błędy wewnętrzne
+8041F7	Moduł kierowcy Światła (TMS) na lewo: Światło dzienne lub światło pozycyjne na lewo uszkodzone
+8041F8	Moduł sterowania reflektory (TMS) po prawej stronie: błęd AHL
+8041F9	Moduł sterowania reflektorów (TMS) w prawo: błędy w regulacji szerokości światła (LWR)
+8041FA	Moduł kierowcy Światła (TMS) w prawo: Światło dzienne lub światło pozycyjne w prawo uszkodzone
+8041FB	Moduł kierowcy reflektorów (TMS) w lewo: błędy AHL
+8041FC	Moduł kierowcy Światła (TMS) na lewo: lampka projektowa lub sygnalizacyjna jest uszkodzona na lewej stronie
+8041FD	Moduł sterowania reflektorów (TMS) w prawo: błędy wewnętrzne
+8041FE	Moduł sterowania reflektory (TMS) po prawej stronie: błędy środowiskowe (przekład lub pod napięciem, nadtemperatura)
+8041FF	Moduł kierowcy reflektorów (TMS) na lewo: błędy w kodzie
+804200	Moduł kierowcy Światła (TMS) w prawo: Światło projektowe lub boczne w prawo ma krótki zakres
+804201	Moduł kierowcy Światła (TMS) na prawo: Światło dzienne lub pozycyjne na prawo ma zamknięcie krótkie
+804243	Wracający w lewo (LIN): napęd: uszkodzony
+804244	Wykrycie w lewo (LIN): napędowe przyczepy: uszkodzone
+804245	Linię: Poti: uszkodzony
+804246	Linię: ogrzewanie lub elektrochrom: uszkodzony
+804247	Poświetlenie na lewo (LIN): napęd: nie osiągnięto końcowego uderzenia
+804248	lustro po lewej stronie (LIN): ostrzeżenie o zmianie torów informuje o uszkodzeniu lustra
+804253	Poświetlenie po prawej stronie (LIN): napęd: uszkodzony
+804254	Poświetlenie po prawej stronie (LIN): napędowe przyczepy: uszkodzone
+804255	Poświetlenie po prawej stronie (LIN): Poti: defekt
+804256	Poświetlenie po prawej stronie (LIN): ogrzewanie lub elektrochrom: uszkodzone
+804257	Poświetlenie po prawej stronie (LIN): napęd: nie osiągnięto końcowego uderzenia
+804258	Poświetlenie po prawej stronie (LIN): ostrzeżenie o zmianie torów informuje o uszkodzeniu w lustrze
+804260	Wyświetlenie nad napięciem
+804261	Wynik pod napięciem
+804262	LIN: Aktywne zatykacze blokady powtarzającej
+804265	Pozornik lewy, prawy nadtemperatury
+804280	Przewodnik przedni, przewodnik powoli: krótki koniec według masy
+804281	Przemywarka przednia, przewodnik wycierający powoli
+804282	Prędkość przewodu: węgiel szybki: krótki zakres po masie
+804283	Przemywarka, przewód szybki
+804285	Oczyszczalnia reflektorów (SRA): przewód od relisa do SRA został przerwany
+804286	System oczyszczania reflektorów (SRA): uszkodzenie releta lub przerwanie przewodów do releta lub krótkie zacięcie po dodatku
+804287	Pompa do prania wody z tyłu: krótki zakres po masie
+804288	Pompa do prania wody z tyłu: przerwanie przewodów lub krótki przewód po plus
+804289	Pompa do prania przedniej: krótki zakres po masie
+80428A	Pompa do prania przedniej: przerwanie przewodów lub przełączenie krótkie po plus
+80428B	Światło oczyszczające urządzenie (SRA): krótko zamknięte według masy
+80428D	Przewodnik: wewnętrzna uszkodzenie HW (przewodnik, kierowca lub sterownik)
+80428E	Przemywarka: błędy w obserwacji napędu silnikowego lub ciężkie przepływy wioski
+80428F	Przewodnik, przewodnik, kontakt z odwrotem: krótki wstrzyknięcie według masy
+804290	Przewodnik przedni, przewodnik kontaktowy: krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodnika
+804292	Przewód 1,2, KS po plusie
+804293	Przedziałka: zablokowana
+804294	Wykręty tylny wioszek lub węża kontakt z tyłu nie włącza się (blokowany tylny wiosk)
+8042C0	Wyjście oświetlenie wewnętrzne 1 ma zamknięcie krótkie
+8042C1	Wyjście oświetlenie wewnętrzne 2 ma zamknięcie
+8042C2	Wyjście oświetlenie wewnętrzne 3 ma krótki zakres
+8042C3	Wyjście oświetlenie wewnętrzne 4 ma krótki zakres
+8042C4	Wyjście oświetlenie wewnętrzne 5 ma krótki zakres
+8042C5	Wyjście oświetlenie wewnętrzne 0 ma krótki zakres
+8042C6	Wyjście oświetlenie wewnętrzne 6 ma krótki zakres
+8042C7	Wyjście oświetlenie wewnętrzne 7 ma krótki zakres
+8042C8	Wyjście oświetlenie wewnętrzne 1 uszkodzone
+8042C9	Wyjście światło wewnętrzne 2 uszkodzone
+8042CA	Wyjście oświetlenie wewnętrzne 3 uszkodzone
+8042CB	Wyjście oświetlenie wewnętrzne 4 uszkodzone
+8042CC	Wyjście oświetlenie wewnętrzne 5 uszkodzone
+8042CE	Główne światło od tyłu: Główny przyczep zawieszony lub krótki w zależności od masy
+8042CF	Przyciski światło wewnętrzne przed: przyciski zawieszone lub krótkie po masie
+8042D2	Wyjście oświetlenie wewnętrzne 8 ma krótki zakres
+8042D3	Światło do czytania przycisku w tylnej lewej części:
+8042D4	Światło do czytania przycisku w tylnej prawej części: krótki zakres
+8042D5	Światło do czytania przycisku w tylnej lewej części: przycisek jest zawieszony
+8042D6	Światło do czytania przycisku w tylnej prawej części: przycisek zawieszony
+8042D7	Światło odczytu przycisku w przodku lewej: przycisek zawieszony
+8042D8	Światło odczytu przednio w prawej stronie: klawiszek jest zawieszony
+8042DA	Światło do odczytu wstecz: złamane przewody lub uszkodzone światło
+8042DB	Światło odczytujące w tyłach prawych: uszkodzenie przewodu lub uszkodzony światło
+8042DC	Jednostka wewnętrzna (ILE): błędy wewnętrzne
+8042DD	Światła przednie: uszkodzony środek oświetleniowy lub przerwana przewody
+8042DE	Jednostka wewnętrzna (ILE): Światło wewnętrzne przednie światło odłączone lub złamane
+8042DF	Jednostka wewnętrzna (ILE): Światło wewnętrzne z tyłu światła jest uszkodzone lub złamane.
+8042E0	Jednostka światła wewnętrznego (ILE): nadtemperatura
+8042E1	Wyjście oświetlenie wewnętrzne 0 uszkodzone
+8042E2	Wyjście oświetlenie wewnętrzne 6 uszkodzone
+8042E3	Wyjście oświetlenie wewnętrzne 7 uszkodzone
+8042E4	Wyjście oświetlenie wewnętrzne 8 uszkodzone
+804340	Spogląd na lewo lub na prawo, ogrzewanie: krótko zamknięte według masy
+804341	Spogląd z lewej lub prawej strony, ogrzewanie: przerwanie przewodów lub krótkie załączenie po Plus
+804342	Ogrzewanie w ciągu kilku godzin: krótki przewlek po masie
+804343	Ogrzewanie w ciągu kilku godzin: przerwanie przewodów lub przełączenie krótkoterminowe po plusie
+804360	Sprzęt wodny: krótki zakres po masie
+804361	Sprzęt wodny: przełączenie po przełączeniu lub przerwaniu przewodów
+804363	Czujnik ciśnienia: krótki wstrzyknięcie według masy
+804364	Czujnik ciśnienia: przełom lub krótki przełącznik po plus
+804365	Potencjometr powłoki funduszowej: krótkość według masy
+804366	Potencjeometr powłok funduszy: przełom lub krótki przewlek po plus
+80436A	Pompa dodatkowa: krótki przełącznik po przekroczeniu lub przerwaniu przewodu
+80436B	Pompa dodatkowej wody: krótki zakres masy
+80436E	Kompresor: przerwanie przewodu lub krótki przełączenie po Plus
+80436F	Kompresor kopulacyjny: krótki przełącznik według masy
+804370	Kompresor: krótki przełącznik po przekroczeniu lub przerwaniu przewodu
+804371	Kompresor: krótki zakład w masie
+804372	Węzeł wodny pasażerów: krótki zakład według masy
+804373	Węzeł wodny pasażera: krótki przełącznik po przerwie lub przerwie przewodów
+804397	Czujnik AUC: krótki wstrzyknięcie według masy
+804398	AUC-Sensor: krótki przełącznik po przekroczeniu lub przerwaniu przewodu
+804399	Czujnik AUC: nieprzekładający się sygnału PWM
+8043A0	Elektryczne zamykanie wiązki kierowniczej (ELV): ELV-SG - ciężki HW-błąd mikrocontroller
+8043A1	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - KL31_ELV_VR w stosunku do masy
+8043A2	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - Status czujnika niezaufany
+8043A3	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - błąd H-bruka
+8043A4	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - Sensor błędu HW
+8043A5	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - ELV napędowy
+8043A6	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - błąd EEPROM
+8043A7	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - błędy w uwierzytelnianiu
+8043A8	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - brak uruchomienia silnika
+8043A9	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - ELV-master-request declined (timeout or double request)
+8043AA	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - Timeout w przypadku zamykania silnika
+8043AB	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - Timeout przy odblokowaniu silnika (płynne stery kierownicze)
+8043AC	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - błędne przesłanie wniosku od kierowcy ELV
+8043AD	Elektryczne zamknięcie sterówkowych (ELV): ELV-SG - nadciśnienie ładunku silnika
+8043B0	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-master - krótki przełącznik KL31_ELV_VR przeciw napięciu baterii
+8043B1	Elektryczne zamknięcie wiązki kierowcy (ELV): ELV-master - KL31_ELV_VR w stosunku do masy
+8043B2	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-master - krótki przełącznik KL30_ELV do napięcia baterii
+8043B3	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-master - KL30_ELV w stosunku do masy
+8043B4	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-master - Timeout w oczekiwaniu na wiadomość o stanie ELV po PowerOn z ELV-SG
+8043B5	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-master - nieważny CRC w wiadomości o statusie z ELV-SG
+8043B6	Elektryczne zatwieranie sterów kierowczych (ELV): ELV-master - Timeout w przypadku oczekiwania na wiadomość o stanie ELV po wniosku od ELV-mistrza
+8043B7	Elektryczne zamykanie sterówki kierowców (ELV): ELV-Master - Timeout w przypadku oczekiwania na wiadomość o statusie ELV po wniosku (zamykanie) od ELV-Mastera
+8043B8	Elektryczne zatwieranie sterów (ELV): ELV-master - Timeout w oczekiwaniu na wiadomość o stanie ELV po wyłączeniu żądania od ELV-maestra
+8043B9	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-master - błędny współczynnik cyklu w wiadomości o statusie z ELV-SG
+8043BA	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-master - niewyraźny lub nieoczekiwany status ELV z ELV-SG
+8043BB	Elektryczne zamykanie wiązki sterującej (ELV): maszt ELV - przerwanie przewodów KL30_ELV
+8043BC	Elektryczne zamykanie wiodłowego (ELV): ELV-master - przerwanie przewodu KL31_ELV_VR
+804413	Telestartowy nadajnik (THS): bateria pod napięciem
+804414	Podległe sterowanie zdalnie (FFB):Nadługo napędowe bateria
+804415	Id-Generator (IDG): Bateria pod napięciem
+80442A	Jednostka operacyjna światło (BEL), (LIN): uszkodzony przełącznik
+804443	Lustra wewnętrzna: błędy w czujniku blends
+804444	Lustra wewnętrzna: błędy w czujniku światła
+804445	Wnętrza, kompas, błędy w wyświetleniu kompasu
+804446	Wnętrze lustra: błędy w czujniku pola magnetycznego
+804447	Wnętrze: błędy wewnętrzne
+804448	Wnętrza, elektrochrom: krótki odcinek po plusie
+804449	Wnętrze, elektrochrom: krótkość według masy
+80444A	Wnętrza, elektrochrom: błędy wewnętrzne
+80444B	Wnętrza, ETC: krótki okres po plusie
+80444C	Wnętrza, ETC: krótki zakres według masy
+80444D	Wnętrze: wykryto pod napięciem
+80444E	Wnętrza: wykryto nadpłynność
+80444F	Wnętrza: błędy w kodowaniu
+804464	UGDO: Nieprawidłowe kodujące dane, UGDO sprawdzenie
+804465	UGDO: Nieprawidłowe kodujące dane FEM
+804466	UGDO: Kodyzacja, rozmiar czasu
+804467	UGDO: Kodyzacja niewykonalna
+804468	UGDO: Kodyzacja, nieważny adres
+804470	Jednostka operacyjna Centrum Kontroli (SZT), (LIN): Wewnętrzne błędy w elektronikach
+804471	Jednostka operacyjna Centrum przełącznika (SZT), (LIN): klawiatury lustrające zawieszone
+804472	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Signal Fenster-Taster ungultig
+804473	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Signal Spiegel-Taster ungultig
+804474	Jednostka operacyjna Centrum przełącznika (SZT), (LIN): klawiaturka okna zawieszona
+804477	Podnoszący okno, przejazdnik na przodu, przyciski: przyciski zawieszone
+804478	Podnoszący okna Przewoźnik z przodu, przyciski: krótkie zamknięcie po masie
+804483	RLS (LIN-slave): błędy czujnika przyczepy
+804484	RLS (LIN-slave): Sensor błędów deszczowych w sprzęcie
+804485	RLS (LIN-slave): błędy w sensorach słonecznych
+804486	RLS (LIN-slave): błędy w czujniku światła
+804487	RLS (LIN-slave): czujnik deszczu nie pasujący do dysku
+804488	RLS (LIN-slave): nieokreślony typ dysku dla czujnika światła
+804489	RLS (LIN-slave): nadpłynność
+80448A	RLS (LIN-slave): nadtemperatura
+8044A0	Przełącznik DC-DC: przerwanie przewodu lub przełączenie w zależności od napięcia baterii lub awarii wewnętrznej
+8044A1	Przewód DC-DC: nadtemperatura
+8044A3	Przewód Hupe (C_HORN): krótki po masie lub otwarty w zabezpieczeniu
+8044A4	Przewód Hupe (C_HORN): krótki przewód po plusie lub przyczepieniu na relaj lub przerwaniu przewodu
+8044A5	Przewód Hupe (C_HORN): Wykluczone włączenie Hupe Relais do kontaktów NC (normalnie zamkniętych)
+8044B0	Paddle do przełączania: krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodu
+8044B1	Paddle: przeciążenie lub skrócenie po masie
+8044B3	Paddle do przechowywania: stałe zatwierdzenie
+8044B5	Paddle: wielokrotne zatwierdzenie
+8044B8	Moduł kierowcy reflektorów (TMS3) na lewo: nieprawdopodobne zachowanie funkcja blink
+8044B9	Moduł sterowania reflektorów (TMS3) po prawej stronie: Nieprawdopodobne zachowanie funkcja blink
+8044BA	Moduł głównej oświetlenia LED (LHM2) po lewej stronie: niewyraźne w stanie funkcji osłaniającego światło
+8044BB	Moduł głównej oświetlenia LED (LHM2) po prawej stronie: Niewyraźne stan funkcji osłaniającego światło
+D9040A	Autobus wyłączony z modułu kontroli FA-CAN
+D9050A	Moduł sterowania ZSG-CAN Autobus wyłączony
+D90BFF	Wykrywanie błędów w sieci tylko do celów testowych
+D90C00	LIN Master A: Szkoły
+D90C01	LIN Master A: brak komunikacji
+D90C02	LIN Master A: Brak komunikacji
+D90C03	LIN Master B: Kursowy kurs
+D90C04	LIN Master B: brak komunikacji
+D90C05	LIN Master B: Brak komunikacji
+D90C06	LIN Master C: Szkoły
+D90C07	LIN Master C: brak komunikacji
+D90C08	LIN Master C: Brak komunikacji
+D90C09	LIN Master D: Kursowy kurs
+D90C0A	LIN Master D: Brak komunikacji
+D90C0B	LIN Master D: Brak komunikacji
+D90C0C	LIN Master E: Kursowy kurs
+D90C0D	LIN Master E: brak komunikacji
+D90C0E	LIN Master E: Brak komunikacji
+D90C0F	LIN Master F: Szkoły
+D90C10	LIN Master F: Brak komunikacji
+D90C11	LIN Master F: Brak komunikacji
+D90C12	LIN Master G: Szczegółowy kurs
+D90C13	LIN Master G: Brak komunikacji
+D90C14	LIN Master G: Brak komunikacji
+D90C15	LIN Master H: Szczegółowe stopnie
+D90C16	LIN Master H: Brak komunikacji
+D90C17	LIN Master H: błęd ramy
+D90C18	LIN Master I: Szczegółowy kurs
+D90C19	LIN Master I: brak komunikacji
+D90C1A	LIN Master I: Brak komunikacji
+D90C1B	LIN Master J: Kolejny kurs
+D90C1C	LIN Master J: Brak komunikacji
+D90C1D	LIN Master J: Brak komunikacji
+D90C1E	LIN Master K: Kursowy kurs
+D90C1F	LIN Master K: Brak komunikacji
+D90C20	LIN Master K: Brak komunikacji
+D90C21	LIN Master L: Szczegółowy kurs
+D90C22	LIN Master L: Brak komunikacji
+D90C23	LIN Master L: Brak komunikacji
+D90D00	Przesyłkowy odbiornik radiowy (1 FBD II) (LIN): niewłaściwa wersja wprowadzona
+D90D01	Przesyłkowy odbiornik radiowy (1 FBD II) (LIN): Brak lin-slave
+D90D03	Przesyłkowy odbiornik radiowy (2 FBD II) (LIN): Wykorzystany jest fałszywy wariant
+D90D04	Przesyłkowy odbiornik radiowy (2 FBD II) (LIN): Brak lin-slaw
+D90D05	Funk nadawcy-odbiorcy (2 FBD II) (LIN): Nieoczekiwana lin-slave
+D90D06	Jednostka operacyjna Centrum Kontroli (SZT), (LIN): niewłaściwa wersja została zastosowana
+D90D07	Jednostka operacyjna Centrum przełączania (SZT), (LIN): Brak klucza LIN
+D90D0A	Pozorność w lewo (LIN): Brak lin-slaw
+D90D0B	Poziom odbicia na lewo (LIN): nieoczekiwany lin-slave
+D90D0D	Poświetlenie po prawej stronie (LIN): Brak lin-slaw
+D90D0F	Poświetlenie po prawej stronie (LIN): nieoczekiwany lin-slave
+D90D11	SMO: Brak lin-slav
+D90D12	SMO: nieoczekiwany lin-slave
+D90D16	Jednostka operacyjna światło (BEL), (LIN): niewłaściwa wersja została zastosowana
+D90D17	Jednostka operacyjna światło (BEL), (LIN): brakująca klawiatura LIN
+D90D19	Jednostka obsługiwania systemy asystencji kierowcy (BEFAS) (LIN): Zastosowana jest fałszywa wersja
+D90D1A	Jednostka operacyjna systemy asystencji kierowcy (BEFAS) (LIN): Brak systemu LIN
+D90D1B	Jednostka operacyjna systemy asystencji kierowcy (BEFAS) (LIN): Nieoczekiwana lin-slave
+D90D25	Wnętrza: niewłaściwa wersja
+D90D26	Wnętrze: Brak lin-slave
+D90D27	Wnętrze: Nieoczekiwany lin-slave
+D90D28	RLS (LIN-slave): niewłaściwa wersja zastosowana
+D90D29	RLS (LIN-slave): Brak lin-slave
+D90D2A	RLS (LIN-slave): Nieoczekiwany LIN-slave
+D90D2B	UGDO: Niewłaściwa wersja zastosowana
+D90D2C	UGDO: Brak lin-slav
+D90D2D	UGDO: Nieoczekiwany lin-slave
+D90D2E	Moduł kierowcy reflektorów (TMS) na lewo: niewłaściwa wersja wprowadzona
+D90D2F	Moduł sterowania reflektorów (TMS) na lewo: Brak lin-slave
+D90D30	Moduł kierowcy Światła (TMS) na lewo: nieoczekiwany LIN-Slave
+D90D31	Moduł kierowcy Światła (TMS) w prawej stronie: Wyposażona jest nieprawidłowa wersja
+D90D32	Moduł sterownika Światła (TMS) w prawo: Brak systemu LIN
+D90D33	Moduł kierowcy Światła (TMS) w prawo: nieoczekiwany lin-slave
+D90D37	Jednostka wewnętrzna (ILE): Wprowadzona niewłaściwa wersja
+D90D38	Jednostka wewnętrzna (ILE): Brak klucza LIN
+D90D39	Jednostka wewnętrzna (ILE): Nieoczekiwana lin-slave
+D91495	CAN-message, Objekty bezstopniowego asystenta światła dalekiego (OBJDT_GMAB_ASST): Timeout
+D91497	CAN-message, Status Precrash Master (ST_PCSH_MST): Timeout
+D914A5	CAN-message, torque torch wave 1 (TORQ_CRSH_1): Timeout
+D91573	CAN-Message, Status Stabilization DSC (ST_STAB_DSC): Timeout
+D9158B	Flexray message, EWS information DME1-DDE1 (EWS_INFO_DME1_DDE1): Timeout lub nieprawidłowe treści
+D91599	CAN-Message, Powoli przyspieszenie Główny (ACLNX_MASSCNTR): Timeout
+D9159B	CAN-Message, Control Crash (CTR_CR): Timeout
+D9159F	CAN-message, greedy speed vehicle (VYAW_VEH): Timeout
+D915A1	CAN-Message, Speed Vehicle (V_VEH): Timeout
+D915B9	CAN-message, heat management (HT_MGT_ENG_CTR): Timeout
+D91654	CAN-Message, Is speed wheel unsecured (AVL_RPM_WHL_UPRT): Timeout
+D91681	CAN-message, on-board network (BN_UVL): Timeout
+D91692	/CTR_MAB_ASST: Timeout
+D91697	CAN-Message, Status Belt Kontaktowe rezerwacje (ST_BLT_CT_SOCCU): Timeout
+D916C3	CAN-message, Status Emergency Call (ST_ECAL): Timeout
+D916CA	/CAN-message, temperatura zewnętrzna (A_TEMP): Timeout
+D916E4	CAN-message, status załącznika (STAT_ANHAENGER): Timeout
+D916ED	CAN-Message, Status State of Vehicle Still (ST_VHSS): Timeout
+D916F8	CAN-message, time date (WORCE_DATUM): Timeout
+D91701	CAN wiadomość, jest kierowcą (AVL_STEA_DV): Timeout
+D91702	CAN-Message, Steering Angle Effect (STEA_FTAX_EFFV): Timeout
+D9170B	CAN-Message, Status Motor Start Auto (STAT_ENG_STA_AUTO): Timeout
+D91727	CAN-message, status system ostrzeżenia o opuszczeniu śladu (ST_TLC): Timeout
+D91728	CAN-message, Relative time (RELATIVE TIME): Timeout
+D91730	CAN-Message, Kilometrowy zasięg (KILOMETREST): Timeout
+D9173B	/CAN-message, LDM 2 (DISP_LDM_2): Timeout
+D91742	CAN-Message, Status Cabrio Dach (ST_CABRF): Timeout lub błędy CRC
+D9174A	CAN-message, Navigation GPS 1 (NAV_GPS1): Timeout
+D9174C	CAN-Message, Navigation GPS 2 (NAV_GPS2): Timeout
+D9174E	CAN-Message, Navigation System Information (NAV_SYS_INF): Timeout
+D91793	CAN-Message, LCD (LCD_BRIG_CLCTR): Timeout
+D917A0	CAN-Message, State of Vehicle (FZZSTD): Timeout
+D917A7	CAN-message, konfiguracja przełącznika dynamiki jazdy (SU_SW_DRDY): Timeout
+D917B3	CAN-Message, Power Management (POWERMGMT_CTR_COS): Timeout
+D917F9	CAN-Message, data napędowa strona 2 (DT_PT_2): Timeout
+D91837	CAN-Message, Status Kamera Kalibracja (ST_CAM_CAL): Timeout
+D91C86	CAN-message, Status funkcjonalności (ST_FSFY): Timeout
+D91C89	CAN-message, status monitorowania funkcjonalności (ST_MONI_FSFY ): Timeout
+D91C93	/CAN/, IPC Gateway (IPC_GW): Timeout
+D91CE4	CAN-message, wysokość pojazdu filtrowany (HGLV_VEH_FILT): Timeout
+D91CEC	CAN-Message, Status Centralne zamykanie Tor Lock (ST_CLSY_DO_LA): Timeout
+D91D8A	CAN-Message, Control Vibration Steering wheel (CTR_VIB_STW): Timeout
+D91D8B	CAN-Message, EWS Information DME1-DDE1 (EWS_INFO_DME1_DDE1): Timeout lub nieprawidłowe treści
+D91DE0	CAN wiadomość, status światła zewnętrzne elektronika frontowa_1 Links (ST_LP_EX_FE_1_LH): Timeout
+D91DE6	CAN wiadomość, status światła zewnętrzna elektronika_1 Prawa (ST_LP_EX_FE_1_RH): Timeout
+D91DFB	CAN wiadomość, status światła zewnętrzne elektronika frontowa_2 Links (ST_LP_EX_FE_2_LH): Timeout
+D91DFD	CAN wiadomość, status światła zewnętrzne elektronika frontowa_2 Prawa (ST_LP_EX_FE_2_RH): Timeout
+D91E2A	CAN-message, status BFS (STAT_BFS): Timeout
+D91E32	CAN-message, status FAS (STAT_FAS): Timeout
+D91E42	CAN-Message, Status Climate Front (STAT_KLIMA_FRONT): Timeout
+D91E46	CAN-MESSAGE, Status Klimat Front (STAT_KLIMA_KLIMAT)
+D91EA3	CAN-Message, Control CAS Safety Vehicle (CTR_CAS_SFYC): Timeout
+D91EBF	CAN-Message, Control Water Valve (CTR_HVEH): Timeout
+D91EDA	CAN-message, status statystyczny (STAT_HKL): Timeout
+D91EDF	CAN-message, Status Wischer Heck (ST_WI_REAR): Timeout
+D91EE5	CAN-SMS, status światła zewnętrznego zadka (ST_LP_EX_REAR): Timeout
+D91EF0	CAN-Message, Status Klimat Funkcje stacjonarne (STAT_KLIMA_STAND): Timeout
+D91F0B	Flexray, status silnika Start Auto (STAT_ENG_STA_AUTO): Timeout
+D91F44	CAN-Message, Cabrio Control Roof (CTR_CABRF): Timeout
+D91F69	CAN-message, status kolei (ST_TYR): Timeout
+D91F85	CAN-Message, Control Display Warning (CTR_DISP_WARN_LNCH): Timeout
+D91FF9	Flexray, data napędowa 2 (DT_PT_2): Timeout
+D9201E	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+D94001	CAN-message, data napędowa strona 2 (DT_PT_2): błęd CRC lub żywy
+D94002	CAN-message, torque curve wave 1 (TORQ_CRSH_1): błędy CRC lub żywe
+D94005	CAN-Message, Status Functional Safety (ST_FSFY): błędy CRC lub żywe
+D94006	CAN-message, Status Motor Start Auto (STAT_ENG_STA_AUTO): błędy CRC lub żywe
+D94007	CAN-Message, Status Stabilization DSC (ST_STAB_DSC): błędy CRC lub żywe
+D94013	CAN-Message, Control CAS Safety Vehicle (CTR_CAS_SFYC): błęd CRC lub żywy
+D94014	CAN-Message, Control Vibration Steering Wheel (CTR_VIB_STW): błędy CRC lub żywe
+D94015	CAN-Message, Speed Vehicle (V_VEH): błęd CRC lub żywy
+D94016	CAN message, wytrzymałość pojazdu filtrowana (HGLV_VEH_FILT): błęd CRC lub żywy
+D94025	CAN-Message, Status Precrash Master (ST_PCSH_MST): błędy CRC
+FFFFFF	nieznane miejsce błędu

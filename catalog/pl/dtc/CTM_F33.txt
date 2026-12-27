@@ -1,0 +1,127 @@
+022400	Aktywny sposób oszczędności energii
+022408	Kodowanie: urządzenie sterowania nie jest kodowane
+022409	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02240A	Kodowanie: podpis danych kodujących nieważne
+02240B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02240C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF24	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805000	Pokrycia, pozycja Zakład dachówkowy/pokrycia ustawiona, VSW 1.1 : przerwanie lub zamknięcie krótkotrwałe
+805001	Verdeck, Pozycja Dachpaket/Verdeck aufgestellt, VSW 1.1 : Signal ungultig
+805002	Pokrywka, pozycja opakowanie / pokrywka złożona, VSW 1.2 : przerwanie lub zamknięcie krótko
+805003	Verdeck, Pozycja Dachpaket/Verdeck abgelegt, VSW 1.2 : Signal ungultig
+805004	Zakrycie, zaparzenie zamknięcia części dachu, VSW 2.3 : przerwanie lub krótkie zamknięcie
+805005	Verdeck, Dampfung Dachteil schliessen, VSW 2.3 : Signal ungultig
+805006	Pokrycie, odparowanie otwarcia części dachu, VSW 2.4 : przerwanie lub zamknięcie krótko
+805007	Verdeck, Dampfung Dachteil offnen, VSW 2.4 : Signal ungultig
+805008	Okrycie, zamykanie węgiel zamknięty, VSW 4.1 : przerwanie lub krótkie zamknięcie
+805009	Verdeck, Verriegelung Windlauf verriegelt, VSW 4.1 : Signal ungultig
+80500A	Okrycie, zamek otwiera przepływ wiatru, VSW 4.2 : przerwanie lub krótkie zamknięcie
+80500B	Verdeck, Verriegelung Windlauf entriegelt, VSW 4.2 : Signal ungultig
+80500C	Właszczyzna, zamknięte właszczyznę, VSW 5.1 : przerwanie lub krótkie zamknięcie
+80500D	Verdeck, Verdeckklappe geschlossen, VSW 5.1 : Signal ungultig
+80500E	Okrycie, okrycie/pomoc do ładowania otwarty, VSW 5.2 : przerwanie lub krótkie zamknięcie
+80500F	Verdeck, Verdeckklappe/Beladehilfe offen, VSW 5.2 : Signal ungultig
+805010	Pokrywka, odkurzający moduł tylny, VSW 5.3 : przerwanie lub krótkie zamknięcie
+805011	Verdeck, gedampftes Heckmodul, VSW 5.3 : Signal ungultig
+805012	Zakręty, zamknięte w prawo, VSW 6.1 : przerwanie lub krótkie zamknięcie
+805013	Verdeck, Koppelverschluss rechts geschlossen, VSW 6.1 : Signal ungultig
+805014	Zakrycie, zamknięcie połączenia otwarte na prawo, VSW 6.2 : przerwanie lub krótkie zamknięcie
+805015	Verdeck, Koppelverschluss rechts geoffnet, VSW 6.2 : Signal ungultig
+805016	Zakrycie, zamknięte na lewo, VSW 6.3 : przerwanie lub krótkie zamknięcie
+805017	Verdeck, Koppelverschluss linki geschlossen, VSW 6.3
+805018	Pokrycie, osiągnięty bieg wiatrowy / płytka wiatrowa do lewej strony, VSW 8 : przerwanie lub krótkie zakończenie
+805019	Verdeck, Windlauf erreicht / Windlaufgrundplatte linki, VSW 8 : Signal ungultig
+80501A	Pokrycia, oddzielenie się pomieszczeń pakowanych / podłoga pokrycia w dole, VSW 9 : przerwanie lub krótkie zamknięcie
+80501B	Verdeck, Gepackraumabtrennung / Verdeckkastenboden unten, VSW 9 : Signal ungultig
+80501C	Zakrycie, zamknięcie Pomoc do ładowania po lewej stronie otwarta, BSW 10.1: przerwanie lub krótkie zamknięcie
+80501D	Verdeck, Verschluss Beladehilfe link off, BSW 10.1 : Signal ungultig
+80501E	Zakrycie, zamknięcie Pomoc w ładowaniu zamknięta na lewo, BSW 10.2 : przerwanie lub zamknięcie krótko
+80501F	Verdeck, Verschluss Beladehilfe linki geschlossen, BSW 10.2 : Signal ungultig
+805020	Zakrycie, zamknięcie Pomoc do ładowania po prawej stronie otwartej, BSW 10.3 : Przerwanie lub krótkie zamknięcie
+805021	Verdeck, Verschluss Beladehilfe rechts offen, BSW 10.3 : Signal ungultig
+805022	Zakrycie, zamknięcie Pomoc do ładowania zamknięta z prawej strony, BSW 10.4 : przerwanie lub krótkie zamknięcie
+805023	Verdeck, Verschluss Beladehilfe rechts geschlossen, BSW 10.4 : Signal ungultig
+805024	Pokrywka, dach w pozycji ładowania, BSW 11 : przerwanie lub zamknięcie krótko
+805025	Verdeck, Dach w Beladestellung, BSW 11 : Signal ungultig
+805026	Pokrywka, pozycja opakowany na lewo, VSW 1.4 : przerwanie lub zamknięcie krótko
+805027	Verdeck, Pozycja Dachpaket abgelegt links, VSW 1.4 : Signal ungultig
+80503C	Sensor temperatury pomp hydraulicznych: przerwanie lub krótkie zamknięcie
+80503F	Nieprzełączone węzły
+805040	Wpływ napędu czujników pozycji podłącza: krótki wstrzymanie
+805041	Wpływ napędu do czujników pozycji podłączonych do skrzyni: krótki
+805042	Wypłaty napięcia do końcowych czujników podłącza: krótki zakres
+805043	Wpływ napędu do czujników końcowych podłącza karoserii: krótki zakres
+805045	Przyczep 30 Wpływ błędny
+805046	Sensory końcowe stopnia wyłączone z powodu KS +Ub czujnika w celu ochrony odwrotności pomiarowych
+805047	Pozycjonalne czujniki punktów stopniowych wyłączone ze względu na KS +Ub czujnika w celu ochrony odwrotności pomiarowych
+805048	Włączone zakrywalnie: przerwanie lub krótkie zamknięcie po minusie
+805049	Dołączone włączenie: krótki po Plus
+80504A	Przełącznik włączony: przerwanie lub przełączenie do minus
+80504B	Przełącznik włączony: krótki przełączenie po Plus
+80504F	Maszy (kietę obsługująca, kontakty SCA, podłoże skrzyni): krótkie po Plus
+805050	Kontakty softclose automatyczne lewo nie do odbierania
+805051	Kontakty softclose automatyczne po prawej nie do wiedzy
+805052	Mikrowyłącznik przełączenie pomoc w ładowaniu po lewej nie do odbierania
+805053	Mikrowyłącznik przełączenie pomoc w ładowaniu prawą nie do odbioru
+805054	Wyróżnienie: przerwanie lub skrócenie w pozycji minus
+805055	Wyrzuty pomocnicze do przeładunku: krótki po plus
+805056	Beladehilfstaster Zu: Signal ungultig
+805057	Podstawowe przyczepy do ładowania Na: przerwanie lub krótkie zakończenie po minusie
+805058	Wystarczająco wysokie: wkrótce po plus
+805059	Beladehilfstaster Auf: Signal ungultig
+805060	Węzeł V1: Przerwa lub zamknięcie krótkoterminowe
+805061	Węzeł V2: Przerwa lub zamknięcie krótkoterminowe
+805062	Węzeł V3: Przerwa lub zamknięcie krótkoterminowe
+805063	Węzeł V4: Przerwa lub zamknięcie krótkoterminowe
+805064	Wentila V5: Przerwa lub zamknięcie krótkoterminowe
+805065	Wentila V6: Przerwa lub zamknięcie krótkoterminowe
+805067	Relaj PM1: przerwanie lub krótkie zakończenie
+805068	Relaje PM2: przerwanie lub krótkie zakończenie
+80506F	Silnik zamykający, przepływ wiatrowy: przerwanie lub krótkie załączenie
+805073	Automatyczny tylny zapał: krótki.
+805075	Automatyczny zapał do tyłu: przerwanie
+805076	Automatyczny zapał od tyłu w prawo: przerwanie
+805077	Przełączanie Pomoc w ładowaniu po lewej stronie: przerwanie
+805078	Przesunięcie Pomoc w ładowaniu na prawo: przerwanie
+805080	Większość błędów pamięci RAM
+805081	Pomyślenie ROM
+805082	Obstrukcja funkcjonowania: automatyka uruchomienia silnika aktywna
+805083	Zatrudnienie funkcjonalności: aktywne odłączenie standardowego konsumenta
+805084	Prędkość w pozycji pośredniej zbyt wysoka
+805085	Obstęp funkcjonalny: zbyt niska temperatura zewnętrzna
+805086	Obstęp funkcjonalny: nieznana pozycja dźwigni okna
+805087	Zaburzenie funkcjonowania: nadwyżka prędkości
+805088	Zabrania funkcjonowania: otwarty ogon tylny
+805089	Obstęp funkcjonalny: nieznana pozycja dachu
+80508A	Obciążenie funkcjonowania: Udzielający identyfikacji opuścił obszar
+80508B	Obciążenie funkcjonowania: nie obniża się podłoga okładki
+80508C	Obstęp funkcjonalny: powtarzający się blok hydrauliczny
+80508D	Obciążenie funkcjonowania: powtarzający się blokadę silnika zamykającego
+80508E	Obstęp funkcjonalny: przeciążenie zabezpieczające
+80508F	Obciążenie funkcjonalności: przepływ czasu uwolnienie SHD/CVM/CTM
+805090	Obstęp funkcjonalny: przejście czasu w odłożeniu i wycofaniu pokrywy
+805091	Obciążenie funkcjonalności: przejście czasu odblokowania
+805092	Przekroczenie czasu otwarcia i zamknięcia przyczepy
+805093	Czas przepływu w opakowaniu i rozpakowaniu schodów
+805094	Przekroczenie czasu otwarcia i zamknięcia łącznika
+805095	Zaobstrukcja funkcjonowania ze względu na niską napięcie
+805096	Obniżenie funkcjonowania ze względu na nadpłyn
+805097	Przekroczenie czasu w przypadku parowania modułu tylnego
+805098	Wykryte nadpłynność
+805099	Wykryte pod napięciem
+80509A	Nieprawidłowe ograniczenie funkcjonowania: niewłaściwa ładowanie bagażnika
+80509B	Obstrukcja funkcjonowania: nadmiernie wysokie przyspieszenie w pozycji pośredniej
+80509D	Przekroczenie czasu przełączania łącza
+80509E	Moduł tylny wyczerpany
+D20468	Moduł sterowania BODY-CAN
+D20BFF	Wykrywanie błędów w sieci tylko do celów testowych
+D21400	Wypadek wiadomość SPECY
+D21401	Wypadek wiadomość klimatyzacja
+D21402	Wyrzuty POWERMGMT_CTR_COS
+D21403	Przesłanie brakuje (kontrolacja wyciągacza okna FAT, 0xFA), odbiorca CTM, nadawca FEM
+D21404	Wyrzut komunikat CTR_FH_SHD_ZENTRALE
+D21405	Wyłączenie wiadomości STAT_ZV_KLAPPEN
+D21406	A_TEMP
+D21407	Przesłanie awarii DT_PT_2
+D21408	Wyłączenie wiadomości o stanie pojazdu
+FFFFFF	nieznane miejsce błędu

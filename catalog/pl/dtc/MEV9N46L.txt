@@ -1,0 +1,213 @@
+0029CC	CDKMD - misfire detection sum error
+0029CD	CDKMD00 - silinda detekcji niepożądanych 1 w pierwszej kolejności
+0029CE	CDKMD03 - silinda wykrycia niepożądanych 2 w 4. kolejności
+0029CF	CDKMD01 - Silinder do wykrywania zagrożenia 3 w 2. kolejności
+0029D0	CDKMD02 - silinda wykrycia niepożądanych 4 w 3. kolejności
+0029D9	CDKCPFLL - Misfire at low tank level
+0029DD	CDKSWE - wykrywanie drogowe
+0029E5	CDKFRAO - LR adaptacja wielokrotna range2 (bank 1)
+0029E6	CDKFRAO2 - LR adaptacja wielokrotna range2 (bank 2)
+0029E7	CDKRKAT - Dodatek adaptacyjny LR na raz (Bank 1)
+0029E8	CDKRKAT2 - Dodatek adaptacyjny LR na raz (Bank 2)
+0029E9	CDKRKAZ - Adaptacja LR additywna na dodanie
+0029EA	CDKRKAZ2 - Przykładowe przystosowanie LR na dodatek Bank2
+0029EB	CDKFRST - Odchylenie LR
+0029EC	CDKFRST2 - LR deviation Bank 2
+0029ED	CDKFRAU - LR adaptacja wielokrotna area1 (bank 1)
+0029EE	CDKFRAU2 - LR adaptacja wielokrotna area1 (bank 2)
+0029F4	CDKKAT - przekształcenie katalityczne
+0029F5	CDKKAT2 - Transformacja katalizatorów (bank2)
+0029F8	CDKKATSP - catalytic conversion LSU
+0029F9	CDKKATSP2 - catalytic conversion LSU Bank 2
+0029FE	CDKSLS - wstrzyknięcie powietrza
+0029FF	CDKSLS2 - wstrzyknięcie powietrza sekundarnego (bank 2)
+002A01	CDKSLV - Sekundaerluftventil
+002A02	CDKSLVE - Kontrola Sekundaerluftventil
+002A03	CDKSLPE - Sekundaerluftpumperelais
+002A05	CDKSLV2 - Sekundowy zawór powietrzny bank 2
+002A0E	CDKAGRF - Władza EGR
+002A14	CDKDMTK - DM-TL delikatność
+002A17	CDKDMTL - Moduł DM-TL
+002A19	CDKTEVE - Węgiel węglowy
+002A1A	CDKTES - Wykluczanie paliwa funkcjonalny kontrolny
+002A1D	CDKTESK - Przegląd leków paliwa
+002A1E	CDKLDP - Pumpę diagnostycznego wycieku
+002A58	CDKVVTE - VVT-Enable sterowanie
+002A59	CDKDVFFS - Szacuje się, że urządzenie to może być wykorzystywane do wykonywania celów technicznych.
+002A5B	CDKDVFRS - Szencer referencyjny VVT
+002A5D	CDKDVPLA - Wyróżnienie czujnika VVT
+002A5F	CDKDVUSE - Szacuje się, że urządzenie to może być wykorzystywane w systemie elektrycznym.
+002A61	CDKDVLRN - Wpływ funkcji nauczania VVT
+002A63	CDKDVSTE - Śledztwo w zakresie VVT
+002A67	CDKDVEST - Kontrola VVT
+002A69	CDKDVULV - Przekazywanie usług VVT
+002A6B	CDKDVPMN - Ograniczenie wydajności
+002A6C	CDKDVALRN - Akty terrorystyczne w VVT okazały się konieczne
+002A6D	CDKDVOVL - Obciążenie systemów VVT
+002A6F	CDKMINHUB - Minhub adaptacja stop several times
+002A70	CDKDIVVT - Błąd wyzwolenia prądu
+002A71	CDKVVTRE - final stage diagnosis relief relay VVT
+002A72	CDKVVTLRU - Wykorzystanie urządzeń do przechowywania węzłów
+002A80	CDKENWSE - wprowadzać VANOS
+002A83	CDKENWS - Wpływ sterowania falą węgla
+002A85	CDKANWSE - exhaust VANOS
+002A88	CDKANWS - węzeł sterowania wiązką
+002B5C	CDKN - czujnik oświata skrętu
+002B5D	CDKBM - czujnik znaku odniesienia
+002B61	CDKNWKW - Szybkość węża w stosunku do sztylu obrotowego
+002B62	CDKPH - włączenie czujnika wiązki
+002B63	CDKPH2 - Wypływ czujnika wiązki
+002B66	CDKPHM - Czujnik wioski głównej
+002B70	CDKSUE - SOME
+002B80	CDKLLR - sterowanie prędkością bezczynnością
+002B8A	CDKKRNT - próba zerowa kontroli uderzenia
+002B8B	CDKKROF - Przesunięcie regulacji spalania stukowego
+002B8C	CDKKRTP - Wykonanie pulsu próbnego
+002B98	CDKNVRMON - Monitoring plausibility RAM backup
+002B99	CDKNVRBUP - Zapewnienie pamięci RAM
+002B9A	CDKURRAM - SG Self Test RAM
+002B9B	CDKURROM - SG self test ROM
+002B9C	CDKURRST - SG self test RESET
+002B9D	CDKWDA - Wykrywanie nadmierności do VCC
+002B9E	CDKFETRWE - Modu oszczędzania energii aktywny
+002BA7	CDKMDB - poziom ograniczenia torku 1
+002BB6	CDKUBR - Monitoring main relay
+002C24	CDKLSVV - Zmień lambda probes
+002C45	CDKLSV - Sonda Lambda przed Katem
+002C46	CDKLSV2 - Lambda sondy przed kotem
+002C55	CDKLATP - Lambda próbki okres starzenia
+002C56	CDKLATV - Lambda próba aging TV
+002C6A	CDKLSHV - Szafowane czujniki tlenu za Kat
+002C6D	CDKLASH - czujnik lambda starzenia się za Katem (BANK1)
+002C6E	CDKLASH2 - czujnik lambda starzenia się za Kat (Bank2)
+002C6F	CDKLAVH - Lambda probe aging behind Kat (test VL)
+002C70	CDKLAVH2 - Lambda próba aging behind Kat Bank 2
+002C71	CDKLSH - lambda probe behind Kat
+002C72	CDKLSH2 - lambda prob downstream Kat (bank2)
+002C9C	CDKHSVE - sonda wzmacniacza mocy grzewczej w górę od katalizatora
+002C9D	CDKHSVE2 - sonda wzmacniacza mocy ogrzewania przed katalizatorem Bank2
+002C9E	CDKHSHE - /kontrolna sonda ogrzewania /za Katem
+002C9F	CDKHSHE2 - sondę sterowania ogrzewaniem za Katem (Bank 2)
+002CA0	CDKHSV - Lambda probe heating before Kat
+002CA1	CDKHSV2 - Lambda probe heating before Kat (bank 2)
+002CA2	CDKHSVSA - Zostanie w stanie rozgrzewać sondę lambda przed Katem (przetłuczeniem podcięcia)
+002CA3	CDKHSVSA2 - Zespół oświetleniowy lambda przed Katem (przetłuszeniem cięcia) Bank 2
+002CA8	CDKHSH - Lambda próba Heater behind Kat
+002CA9	CDKHSH2 - Lambda probe heater behind Kat (bank 2)
+002CEF	CDKDVEE - Wykorzystywane w postaci sztucznych
+002CF0	CDKDVER - Zakres sterowania o liczbie DK
+002CF1	CDKDVEL - DK monitorowanie pozycji
+002CF8	CDKDK - DK potencjometr
+002CF9	CDKDK1P - Głośne szczotki 1
+002CFA	CDKDK2P - Podłoże drzewkowe 2
+002CFF	CDKDVEV - DK-digit error
+002D00	CDKDVEF - Badanie wiersza DK-digit closing spring
+002D01	CDKDVEFO - Badanie wiersza DK-digit opening spring
+002D02	CDKDVEN - Testy punkt awaryjny
+002D03	CDKDVEUB - Zburzenie dostosowanie DV do warunków środowiskowych
+002D04	CDKDVEU - Adaptacja przewodu drogowego
+002D05	CDKDVEUW - Demolition at UMA relearning
+002D07	CDKDKPUP - Płyn 1
+002D08	CDKDVET - wykrywanie zamiennego bez dostosowania
+002D0F	CDKLM - hot film air mass meter
+002D10	CDKHFMPL - Płuszczalność HFM
+002D11	CDKMSLAM - wiarygodność, masa przepływu
+002D12	CDKMSLAM2 - plausibility, masową przepływ czujnika tlenu Bank 2
+002D19	CDKBWF - Ruch SHOULDERS
+002D1A	CDKFPP - Przekaźnik wartości pedału
+002D1B	CDKFP1P - czujnik pedałowy Poti1
+002D1C	CDKFP2P - czujnik pedałowy Poti2
+002D28	CDKDDSS - różnicowy czujnik ciśnienia, zbiornik przyjmowania
+002D29	CDKPDDSS - Płuszczalność czujnika ciśnienia różnicy
+002D32	CDKDPSRPL - czujnik ciśnienia różnorodności przyjmowania wiarygodności
+002D6E	CDKUFMV - Poziom obserwacji chwilówek poziom 2
+002D6F	CDKUFRLIP - Przegląd czujników obciążenia
+002D70	CDKUFSGA - Przeglądów podatkowych w grupie A
+002D71	CDKUFSGB - Podatkowe monitorowanie w grupie B
+002D72	CDKUFSGC - Podatkowe monitorowanie w grupie C
+002D73	CDKUFPR - czujnik ciśnienia paliwa
+002D74	CDKUFRKC - funkcjonalny monitoring: Lambda plausibility
+002D75	CDKUFNC - Przegląd rozliczeń motoryzacyjnych
+002D76	CDKUFSPSC - Opieki nad zachowaniem wartości pedałów (poziom 2)
+002D78	CDKUFMSAC - Obserwacja przepływu masy powietrza
+002DB4	CDKMFL - Interfejs MFL
+002DBF	CDKCACC - CAN ACC błędy w sygnale
+002DCA	CDKCEGS - CAN Timeout napędowy
+002DCB	CDKCSSG - CAN SSG błędy sygnalizacyjne
+002DCF	CDKCINS - CAN- Timeout kombinacja
+002DD7	CDKCDSC - CAN Timeout SG
+002DD8	CDKCAFS - Aktywny moment kierowania przodu
+002DD9	CDKCARS - CAN ARS błędy w sygnałach
+002DDA	CDKCCAS - CAN CAS błędy w sygnałach
+002DDB	CDKCIHKA - CAN a fire błędy sygnałowe
+002DDC	CDKCSZL - CAN SZL błędy w sygnale
+002DDD	CDKCVVT - CAN Timeout VVT-UNIT
+002DEB	CDKPMBN - Sieć zarządzających energią
+002DEC	CDKPMBAT - Bateria zarządzania energią
+002DED	CDKPMRUHV - Zarządzanie zasilaniem prądu w ciszy
+002E24	CDKDZKU0 - Cylinder 1 w pierwszej kolejności
+002E25	CDKDZKU3 - cylinder coil ignition 2 w 4. kolejności
+002E26	CDKDZKU1 - Cylindr 3 w 2. kolejności
+002E27	CDKDZKU2 - Cylindr 4 w kolejności 3.
+002E30	CDKEV1 - Cylindry wtryski 1 w pierwszej sekwencji cylindrów
+002E31	CDKEV4 - Cylindry wstrzykiwacze 2 w czwartej kolejności cylindrów
+002E32	CDKEV2 - Cylindry wtryskowe 3 w sekwencji drugiego cylindra
+002E33	CDKEV3 - Cylinder 4 w trzeciej kolejności
+002E68	CDKKS1 - Sensor uderzający1
+002E69	CDKKS2 - Sensor uderzający2 (bank1)
+002E6A	CDKKS3 - Sensor uderzenia3
+002E6B	CDKKS4 - Sensor uderzenia4
+002E7C	CDKBSD - Brak linii BSD
+002E86	CDKEWAPU - elektryczna pompa wodna
+002E8B	CDKIBSK - IBS Communications
+002E8C	CDKIBSP - IBS Own Diagnosis 1
+002E8D	CDKIBSA - IBS Own Diagnosis 2
+002E95	CDKDGENBS - Komunikacja generatora
+002E97	CDKDGEN/CDKGEN - Generator BSD
+002E9F	CDKOEZS - Błąd czujnika jakości
+002EA0	CDKQLT - Szybki czujnik stanu oleju
+002EB8	CDKBSDD0 - Brak wiadomości BSD z IBS
+002EBC	CDKBSDD4 - Brakuje wiadomości BSD z czujnika stanu oleju
+002EBD	CDKBSDD5 - Brakuje wiadomości z generatora BSD
+002EBE	Brakuje wiadomości CDKBSDD6 BSD z generatora
+002EE0	CDKTM - Temperaturowe urządzenia do ogrzewania silników
+002EEA	CDKTKA - Temperaturowe wyjście z kolei
+002EF4	CDKTHS - Chłodzenie mapy termostatu, mechanicznie
+002EF5	CDKETS - Kontrola chłodzenia na mapie termostatu
+002EF6	CDKKFT - map-controlled thermostat
+002EFE	CDKML to - is motorlueft
+002F08	CDKTA - Wpływ
+002F12	CDKKOSE - Sprzęt do sterowania kompresorem klimatycznym
+002F17	CDKMTOEL - przymusowa operacja EGS
+002F21	CDKWMKD - sterowanie silnikiem, redukcja mocy
+002F44	CDKWFS - EWS3.3 Manipulacyjna ochrona
+002F45	CDKDWA - EWS3.3 Interfejs DME-EWS
+002F46	CDKWCA - EWS3.3 change code storage
+002F4E	CDKVFZ - prędkość pojazdu
+002F50	CDKVAT - Speedometer w połączeniu Incorrectly
+002F58	CDKSTAE - Uruchomić automatyczne sterowanie
+002F59	CDKSTS - wejście do sterowania uruchomieniem
+002F5A	CDKSTA - Automatyzacja domowa
+002F62	CDKBREMS - przełącznik hamulcowy
+002F67	CDKKUPPL - łączenie przełącznika
+002F6C	CDKAKRE - kontrolling exhaust flap
+002F71	CDKELS - E-Box Luefter
+002F76	CDKDSU - środowisko czujnika ciśnienia
+002F7B	CDKPOELS - Prężnik prądu olejowego
+002F80	CDKCUHR - Error CAN / relative timer
+002F85	CDKTSG - Temperatura DME
+002F8A	CDKUB - Napędy akumulatora
+002F94	CDKKPE - Wyrzucanie paliwa
+002F99	CDKTUM - temperatura otoczenia
+002F9E	CDKTOENS - Sensor termiczny poziomu oleju
+002FA3	CDKCOD - Błędy w procesie HO, brak kodu
+00CD87	CDKCANA - PT - CAN Bus Off
+00CD8B	CDKCANB - Local CAN Bus Off
+00CD9B	CDKX315 - Status mode pojazdu
+00CDA1	CDKXC4 - steering wheel angle
+00CDA2	CDKX3B4 - Zarządzanie zasilą napięcie baterii
+00CDA3	CDKX334 - Wpływ ładowania zarządzania zasilą
+00CDA7	CDKX3B0 - Status gear reverse
+00CDAA	CDKX135 - Zarządzanie systemem awaryjnym EKP
+00CDAC	CDKX3B5 - State water valve
+00FFFF	nieznana wina

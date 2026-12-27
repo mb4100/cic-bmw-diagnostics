@@ -1,0 +1,761 @@
+002710	Funkcja gazu 0x2710: stale przypięta
+002711	Funkcja gazu 0x2711: krótko zablokowana
+002714	Funkcja gazu 0x2714: sztywna, zbyt powolna
+002774	0x2774 masa powietrza plausibility: air mass too high
+002775	0x2775 masa powietrza plausibility: air mass too low
+002778	0x2778 czujnik masy powietrza, zasięg pracy: okres zbyt niska, zbyt wysoka masa powietrza
+002779	0x2779 czujnik masy powietrza, zasięg pracy: zbyt duży okres, zbyt niska masa powietrza
+00277A	0x277A Miernik masy powietrza, sygnał: awaria elektryczna
+00277B	Sensor masy powietrza 0x277B, zakres pracy: zbyt duży okres, zbyt wysoka masa powietrza
+00277C	Sensor masy powietrza 0x277C, zasięg pracy: okres zbyt niska, zbyt niska masa powietrza
+0027D9	Moduł pedałowy przyspieszacza 0x27D9, czujnik pedału 1, elektrycznie krótki obwod do pozytywnego
+0027DA	Moduł pedałowy przyspiesznika 0x27DA, nadajnik wartości pedału 1, elektryczny: krótki obwod do ziemi
+0027DB	0x27DB moduł pedałowy przyspieszacza, czujnik pedału 2, elektrycznie Krótki obwod do pozytywnego
+0027DC	Moduł pedałowy przyspieszacza 0x27DC, czujnik pedału 2 są elektrycznie krótkie obwody do ziemi
+0027E4	0x27E4 moduł pedałowy przyspieszacza, czujnik pedału: błąd grupowy
+0027E8	0x27E8 moduł pedałowy przyspieszacza, czujnik pedału, wiarygodność: błąd śledzenia pomiędzy nadawcą wartości pedału 1 a nadawcą wartości pedału 2
+00280E	0x280E czujnik ciśnienia absolutnego, różnorodnik przyjmowania, wiarygodność, kaster: zbyt wysokie ciśnienie
+00280F	0x280F czujnik ciśnienia absolutnego, różnorodnik przyjmowania, wiarygodność, kaster: Ciśnienie zbyt niskie
+00281A	0x281A czujnik ciśnienia absolutnego, różnorodnik przyjmowania, elektryczny: krótki obwod do pozytywnego
+00281B	0x281B czujnik ciśnienia absolutnego, rurka wysysająca, elektryczny: krótki obwod do ziemi
+002820	0x2820 czujnik ciśnienia absolutnego, różnorodnik przyjmowania: błąd grupowy
+00283C	0x283C DME: błąd wewnętrzny [przesłania krótkotrwałe czujnika ciśnienia otoczenia do pozytywnego]
+00283D	0x283D DME: błąd wewnętrzny [przesłania krótkotrwałe czujnika ciśnienia otoczenia do ziemi]
+002841	0x2841 DME: błąd wewnętrzny [prawdopodobność czujnika ciśnienia atmosferycznego: zbyt wysokie ciśnienie w następstwie]
+002842	0x2842 DME: błąd wewnętrzny [prawdopodobność czujnika ciśnienia atmosferycznego: zbyt niskie ciśnienie w następstwie]
+002848	0x2848 DME: błędy wewnętrzne [sensor ciśnienia atmosferycznego: błąd grupy]
+00284C	0x284C DME: błędy wewnętrzne [rozmiar pracy czujnika ciśnienia atmosferycznego: zbyt wysokie ciśnienie]
+00284D	0x284D DME: błędy wewnętrzne [rozmiar pracy czujnika ciśnienia atmosferycznego: zbyt niskie ciśnienie]
+00284E	0x284E DME: błędy wewnętrzne [prawdopodobność czujnika ciśnienia atmosferycznego: nieprawdopodatkowa ciśnienie]
+00284F	0x284F DME: błąd wewnętrzny [prawdopodobność czujnika ciśnienia atmosferycznego: nieprawdopodatkowa ciśnienie]
+0028A0	kąt gazu 0x28A0 - aspiracja ciśnienia absolutnego, zbyt wysokie ciśnienie porównawcze
+0028A1	kąt gazu 0x28A1 - aspiracja absolutnego ciśnienia, zbyt niskie ciśnienie porównawcze
+0028A4	0x28A4 podgas, zawór podgas 1, elektrycznie
+0028A5	0x28A5 podgas, zawór podgas 1, elektryczny: krótki obwod do ziemi
+0028A6	0x28A6 podgas, zawór podgas 1: sygnał nieprawdopodobny dla masy powietrza
+0028A8	0x28A8 podgas, zawór podgas 2, elektrycznie Krótki obwod do pozytywnego
+0028A9	0x28A9 podgas, zawór podgas 2, elektryczny: krótki obwod do ziemi
+0028AA	0x28AA podgas, zawór podgas 2: sygnał nieprawdopodobny dla masy powietrza
+0028AC	0x28AC węzeł, węzełek 1 i 2: Double Error
+0028B0	0x28B0 gazu: aktywna operacja awaryjna
+0028B4	0x28B4 węzeł napędowy, węzełek napędowego, wiarygodność: tracking error between the potentiometer 1 and 2
+0028B8	0x28B8 sterowanie gazem: krótkie
+0028B9	0x28B9 kontrola gazu: nadmierna temperatura lub zbyt wysoki prąd
+0028BA	0x28BA DME, błąd wewnętrzny, napęd sterujący: błąd komunikacji wewnętrznej
+0028BB	0x28BB sterowanie gazem: przerwanie linii
+0028BC	Badanie sprężynowe zamknięcia gazu 0x28BC: Badanie demolicji, sprężyna nie zamyka
+0028BD	Badanie wiosennego zamknięcia gazu 0x28BD: awaria
+0028C0	Badanie otwierającego sprężyna z gazu 0x28C0: Badanie demolicji, sprężyny nie otwierają
+0028C1	Badanie wiosennego otwarcia gazu 0x28C1: awaria
+0028C4	0x28C4, adaptacja: nieaktualny powietrze awaryjne
+0028CC	0x28CC, adaptacja: nie spełnione warunki
+0028CD	0x28CD, adaptacja: nie spełnione warunki, napięcie akumulatora jest zbyt niskie
+0028D0	0x28D0 gazowanie, dostosowanie: niewykształcony Erstadaption, dolny przystanek
+0028D4	0x28D4 gazowanie, adaptacja: nie nauczyła się ponownie uczyć się, niższa przystanka
+0028D8	0x28D8 Węża, wzmacniacze Równowaga: awaria
+0028D9	0x28D9 Ochrona przed dostosowaniem: zbyt wysoka masa powietrza
+002904	Czujnik temperatury ładowania powietrza 0x2904: błąd grupowy
+002906	0x2906 System wchłaniania: Podejrzewany wyciek pomiędzy turboładownikiem a zawórami wchłaniającymi
+002908	Czujnik temperatury ładowania powietrza 0x2908: błąd grupowy
+00290A	0x290A Wzrost: błęd grupy
+002936	0x2936 czujnik temperatury płynu chłodzącego, elektryczny: krótki obwod do ziemi
+002937	0x2937 czujnik temperatury płynu chłodzącego, elektryczny: krótki obwod do pozytywnego
+00293A	0x293A czujnik temperatury płynu chłodzącego, wiarygodność, zimny start: temperatura zbyt wysoka
+00293B	0x293B czujnik temperatury płynu chłodniczego, wiarygodność, zimny start: temperatura zbyt niska
+00293E	Czujnik temperatury płynu chłodzącego 0x293E: błąd w grupie
+002942	0x2942 czujnik temperatury płynu chłodzącego, elektryczny: brak sygnału
+002943	0x2943 Zmiana sygnału czujnika temperatury płynu chłodzącego: zbyt szybko
+002946	0x2946 czujnik temperatury płynu chłodzącego, wiarygodność: temperatura silnika w porównaniu z modelem niewiarygodnie zbyt wysoka
+002947	0x2947 sygnał czujnika temperatury płynu chłodzącego: stały leżący na niskim poziomie
+002948	0x2948 sygnał czujnika temperatury płynu chłodzącego: stałe leczenie
+00299A	Przekroczony górny próg: czujnik temperatury zewnętrznej 0x299A, sygnał
+00299B	spada poniżej niższej wartości progu: 0x299B czujnik temperatury zewnętrznej, sygnał
+00299C	Sygnał czujnika temperatury zewnętrznej 0x299C: wiadomość CAN o błędzie
+00299E	0x299E czujnik temperatury zewnętrznej, błąd grupy: elektryczny i wiarygodność
+0029A2	0x29A2 wiarygodność czujnika temperatury zewnętrznej: temperatura otoczenia jest większa niż model temperatury
+0029A3	0x29A3 wiarygodność czujnika temperatury zewnętrznej: temperatura otoczenia mniejsza niż model temperatury
+0029CC	Czujnik temperatury wchodu powietrza 0x29CC, wiarygodność, zimny start: temperatura zbyt wysoka
+0029CD	Czujnik temperatury powietrza przyjmujący 0x29CD, wiarygodność, zimny start: temperatura zbyt niska
+0029D0	0x29D0 temperatura wchodu powietrza, elektryczna: krótki obwod do pozytywny
+0029D1	0x29D1 Temperatura wchłonięcia powietrza, elektryczna: skrót do ziemi
+0029D2	Zmiana sygnału czujnika temperatury powietrza przyjmującego 0x29D2: zbyt szybko
+0029D8	0x29D8 przyjmowanie - temperatura ładowania powietrza, porównanie, zbyt wysoka temperatura wprowadzania powietrza
+0029D9	0x29D9 przyjmowanie - temperatura ładowania powietrza, porównanie, zbyt niska temperatura wprowadzania powietrza
+0029DC	Czujnik temperatury ładowania powietrza 0x29DC, wiarygodność, zimny start: temperatura zbyt wysoka
+0029DD	0x29DD czujnik temperatury ładowania powietrza, wiarygodność, zimny start: temperatura zbyt niska
+0029E0	Czujnik temperatury powietrza naładowania 0x29E0, elektryczny: krótki obwod do pozytywnego
+0029E1	Czujnik temperatury powietrza naładowania 0x29E1, elektryczny: skrót do ziemi
+0029E2	Czujnik temperatury powietrza naładowania 0x29E2, zmiana napięcia: zbyt szybko
+0029E4	0x29E4 temperatura ładowania powietrza, wiarygodność: zbyt wysoka temperatura
+0029E5	0x29E5 sygnał temperatury ładowania powietrza: leżący w stałym stanie
+0029E6	Czujnik temperatury ładowania powietrza 0x29E6, uruchomienie zimne: błąd grupowy
+0029E7	Czujnik temperatury ładowania powietrza 0x29E7: błąd grupowy
+0029E8	Zmiana sygnału czujnika temperatury powietrza 0x29E8: zbyt szybko
+0029FE	Cylinder wstrzykiwacza 0x29FE 1 Kontrola: strona o wysokim napięciu; krótki obwod do ziemi
+0029FF	0x29FF cylinder wstrzykiwacz 1 Kontrolka: strona niskiego napięcia; obwód krótki do pozytywnego
+002A00	0x2A00 cylinder do wstrzykiwacza 1 Kontrola: strona o wysokim napięciu; krótki obwód do pozytywnego
+002A01	0x2A01 cylinder do wstrzykiwacza 1 Kontrola: strona niskiego napięcia; krótki obwod do ziemi
+002A02	0x2A02 cylinder wstrzykiwacz 2 Kontrola: strona o wysokim napięciu; krótki obwod do ziemi
+002A03	0x2A03 cylinder wstrzykiwacz 2 Kontrola: strona niskiego napięcia; obwód krótki do pozytywnego
+002A04	0x2A04 cylinder do wstrzykiwacza 2 Kontrola: strona wysokiego napięcia; krótki obwód do pozytywnego
+002A05	0x2A05 cylinder wstrzykiwacz 2 Kontrolka: strona niskiego napięcia; krótki obwod do ziemi
+002A06	0x2A06 cylinder wstrzykiwacz 3, kontrola: strona wysokiego napięcia; krótki obwod do ziemi
+002A07	0x2A07 cylinder wstrzykiwacza 3, kontrola: strona niskiego napięcia; krótki obwod do pozytywnego
+002A08	0x2A08 cylinder wstrzykiwacza 3, kontrola: strona wysokiego napięcia; krótki obwod do pozytywnego
+002A09	0x2A09 cylinder wstrzykiwacz 3, kontrola: strona niskiego napięcia; krótki obwod do ziemi
+002A0A	0x2A0A cylinder wstrzykiwacz 4 Kontrola: strona o wysokim napięciu; krótki obwod do ziemi
+002A0B	0x2A0B cylinder wstrzykiwacz 4 Kontrola: strona niskiego napięcia; obwód krótki do pozytywnego
+002A0C	0x2A0C cylinder wstrzykiwacz 4 Kontrola: strona wysokiego napięcia; krótki obwód do pozytywnego
+002A0D	0x2A0D cylinder wstrzykiwacza 4 Kontrolna: strona nisko napięcia; krótki obwod do ziemi
+002A0E	0x2A0E cylinder wstrzykiwacza 5 Kontrola: strona o wysokim napięciu; krótki obwod do ziemi
+002A0F	0x2A0F cylinder wstrzykiwacz 5 Kontrola: strona niskiego napięcia; obwód krótki do pozytywnego
+002A10	0x2A10 cylinder do wstrzykiwacza 5 Kontrola: strona wysokiego napięcia; krótki obwod do pozytywnego
+002A11	0x2A11 cylinder do wstrzykiwacza 5 Kontrola: strona niskiego napięcia; krótki obwod do ziemi
+002A12	0x2A12 cylinder wstrzykiwacz 6 Kontrola: strona o wysokim napięciu; krótki obwod do ziemi
+002A13	0x2A13 cylinder wstrzykiwacz 6 Kontrola: strona niskiego napięcia; krótki obwod do pozytywnego
+002A14	0x2A14 cylinder do wstrzykiwacza 6 Kontrola: strona wysokiego napięcia; krótki obwod do pozytywnego
+002A15	0x2A15 cylinder wstrzykiwacz 6 Kontrola: strona niskiego napięcia; krótki obwod do ziemi
+002A30	0x2A30 cylinder wstrzykiwacza 1, sterowanie: krótka strona wysokiego napięcia do strony nisko napięcia
+002A31	0x2A31 cylinder wstrzykiwacz 2, kontrola: strona z wysokiego napięcia krótkiego obwodów do strony z niskim napięciem
+002A32	0x2A32 cylinder wstrzykiwacz 3, sterowanie: krótka strona wysokiego napięcia do strony niskiego napięciu
+002A33	0x2A33 cylinder wstrzykiwacz 4, sterowanie: krótka strona wysokiego napięcia do strony niskiego napięciu
+002A34	0x2A34 cylinder wstrzykiwacz 5, kontrola: strona wysokiego napięcia krótkiego obwodu do strony nisko napięcia
+002A35	0x2A35 cylinder wstrzykiwacza 6, sterowanie: krótka strona wysokiego napięcia do strony nisko napięciowej
+002A40	0x2A40 cylinder do wstrzykiwacza 1, podwyżka prądu: zbyt wolna
+002A41	0x2A41 cylinder do wstrzykiwacza 2, wzrost prądu: zbyt wolny
+002A42	0x2A42 cylinder wstrzykiwacz 3, podwyżka prądu: zbyt wolna
+002A43	0x2A43 cylinder wstrzykiwacz 4, podnoszenie prądu: zbyt wolne
+002A44	0x2A44 cylinder do wstrzykiwacza 5, podwyżka prądu: zbyt wolna
+002A45	0x2A45 cylinder do wstrzykiwacza 6, wzrost prądu: zbyt wolny
+002A4C	0x2A4C cylinder do wstrzykiwacza 1, kontrola: przerwanie linii
+002A4D	0x2A4D cylinder do wstrzykiwacza 2, kontrola: przerwanie linii
+002A4E	0x2A4E cylinder wstrzykiwacz 3, sterowanie: przełom linii
+002A4F	Cylinder wstrzykiwacz 0x2A4F 4, sterowanie: przerwanie linii
+002A50	0x2A50 cylinder do wstrzykiwacza 5, kontrola: przerwanie linii
+002A51	0x2A51 cylinder do wstrzykiwacza 6, sterowanie: przełom linii
+002A5F	0x2A5F zapalenie i wstrzykiwacze relé, wstrzyknięcie napięcia napędowego: krótki obwod do pozytywnego
+002A60	0x2A60 zapalenie relé i wstrzykiwacze, wstrzyknięcie napięcia napędowego: krótki obwod do ziemi
+002A61	0x2A61 zapalenie relé i wstrzykiwacze, wstrzyknięcie napięcia napędowego: przerwanie linii
+002A70	0x2A70 DME, błąd wewnętrzny, moduł wzmacniacz mocy HDEV 1: błęd komunikacji SPI
+002A71	0x2A71 DME, błąd wewnętrzny, wzmacniacze HDEV Block 2: błęd komunikacji SPI
+002A72	0x2A72 DME, błąd wewnętrzny, moduł wzmacniacz mocy HDEV 1: komunikacja SPI nieprawdopodobna
+002A73	0x2A73 DME, błędy wewnętrzne, wzmacniacze HDEV Block 2: komunikacja SPI nieprawdopodobna
+002A74	0x2A74 DME, błąd wewnętrzny, moduł wzmacniacz mocy HDEV 1: zakłócenie komunikacji SPI
+002A75	0x2A75 DME, błędy wewnętrzne, wzmacniacze HDEV Block 2: zakłócanie komunikacji SPI
+002BC0	Kontrola mieszaniny 0x2BC0: mieszanka zbyt szczupła
+002BC1	Kontrola mieszaniny 0x2BC1: mieszanka zbyt bogata
+002BC2	Adaptacja mieszaniny 0x2BC2, bezczynność: mieszanka zbyt szczupła
+002BC3	0x2BC3 adaptacja mieszaniny, bezczynność: mieszanka zbyt bogata
+002BC5	Adaptacja mieszaniny 0x2BC5, starzenie się wstrzykiwacza: Cylinder Strona 1: długoterminowa adaptacja do wysokich
+002BCA	0x2BCA sonda lambda w górę od katalizatora, drobna mieszanka sterowania: gaz wydechowy w dół katalizatora do tłuszczu
+002BCB	0x2BCB sonda lambda w górę od katalizatora, drobna mieszanka sterowania: katalizator gazu wydechowego zgodnie z poziomem odchudzania
+002BD9	Czujnik ciśnienia kolejowego 0x2BD9, elektryczny: krótki obwod do pozytywnego
+002BDA	Czujnik ciśnienia kolejowego 0x2BDA, elektryczny: krótki obwod do ziemi
+002BDB	0x2BDB paliwo wysokiego ciśnienia, wiarygodność: zbyt wysokie ciśnienie, operacja awaryjna przy niskim ciśnieniu
+002BDC	System dostaw paliwa 0x2BDC: zbyt wysokie ciśnienie, operacja awaryjna z obcięciem wtryskiem
+002BDD	0x2BDD wysokie ciśnienie paliwa: ciśnienie tymczasowo zbyt wysokie, ograniczenie prędkości i obciążenia
+002BDE	Wstrzyknięcie paliwa wysokiego ciśnienia 0x2BDE po uwolnieniu: zbyt niskie ciśnienie
+002BDF	0x2BDF system paliwa o niskim ciśnieniu, wiarygodność: napędowa pompa paliwa elektryczna w przypadku zbyt wysokiego ciśnienia
+002BE0	System niskociśnieniowy paliwa 0x2BE0: napędowa pompa paliwa elektryczna w przypadku zbyt niskiego ciśnienia
+002BE1	0x2BE1 system paliwa o niskim ciśnieniu, wiarygodność: prędkość przepływu zbyt niska
+002BE2	0x2BE2 system paliwa o niskim ciśnieniu, wiarygodność: napięcie pompy elektrycznej paliwa niewiarygodne
+002BE3	0x2BE3 paliwo niskiego ciśnienia zakres eksploatacji: zbyt niski ciśnienie
+002BE4	0x2BE4 paliwo niskiego ciśnienia zakres eksploatacji: zbyt wysokie ciśnienie
+002BE5	System paliwa wysokiego ciśnienia 0x2BE5, wiarygodność: odchylenie kontroli zaworu kontroli ilości jest zbyt duże
+002BE6	System paliwa wysokiego ciśnienia 0x2BE6, wiarygodność: odchylka kontroli zaworu kontroli ilości jest zbyt mała
+002BE9	Wyłączenie wstrzyknięcia cylindra 0x2BE9: zbyt niskie ciśnienie w systemie wysokiego ciśnienia
+002BEA	Kontrola mieszaniny 0x2BEA: mieszanka zbyt szczupła, duże odchylenie
+002BEB	Kontrola mieszaniny 0x2BEB: mieszanka zbyt bogata, duże odstępstwo
+002BEC	0x2BEC wysokie ciśnienie paliwa po zatrzymaniu silnika: zbyt wysokie ciśnienia
+002BED	0x2BED paliwo pod wysokim ciśnieniem, wiarygodność, zimny start: zbyt wysokie ciśnienie
+002BEE	0x2BEE ?? paliwo wysokiego ciśnienia, wiarygodność, start zimny: zbyt niskie ciśnienie
+002BEF	0x2BEF paliwo wysokiego ciśnienia po uwolnieniu wstrzyknięcia: ciśnienie zbyt niskie
+002BF0	0x2BF0 paliwo wysokiego ciśnienia w momencie lub po uwolnieniu wstrzyknięcia (drugie warunki środowiskowe ustawione przez opóźnienie czasu) na niskim ciśnieniu
+002BF2	Czujnik ciśnienia kolejowego 0x2BF2, zakres pracy: zbyt wysokie ciśnienie
+002BF3	Sensor ciśnienia kolejowego 0x2BF3, zakres pracy: zbyt niskie ciśnienie
+002BF4	Czujnik ciśnienia kolejowego 0x2BF4, wiarygodność: ciśnienie zbyt wysokie przed uruchomieniem silnika
+002BF5	Sensor ciśnienia kolejowego 0x2BF5, wiarygodność: ciśnienie zbyt niskie przed uruchomieniem silnika
+002BF6	Czujnik o niskim ciśnieniu paliwa 0x2BF6, elektryczny: krótki obwod do pozytywnego
+002BF7	0x2BF7 czujnik niskociśnieniowy paliwa, elektryczny: skrót do ziemi
+002BF8	Sygnał czujnika ciśnienia kolejowego 0x2BF8: solidny leżący
+002C00	0x2C00 paliwo wysokiego ciśnienia, wiarygodność: zbyt wysokie ciśnienie
+002C01	0x2C01 paliwo wysokiego ciśnienia, wiarygodność: zbyt niskie ciśnienie
+002C3D	0x2C3D uruchomienie zaworu sterowania ilością: krótki obwod do pozytywny
+002C3E	0x2C3E uruchomienie zaworu sterowania ilością: krótki obwod do ziemi
+002C3F	Węzeł kontrolny ilości 0x2C3F, kontrola: przerwanie linii
+002C42	0x2C42 sterowanie mieszaniną: błąd grupy
+002C56	0x2C56 wzmocnienie kontroli ciśnienia, wiarygodność: zbyt wysokie ciśnienie
+002C57	0x2C57 wzmocnienie kontroli ciśnienia, wiarygodność: Ciśnienie zbyt niskie
+002C58	0x2C58 kontrola ciśnienia wzmacniająca: wyłączenie z powodu reakcji
+002C6F	0x2C6F czujnik ciśnienia wzmacniający, elektryczny: krótki obwod do pozytywnego
+002C70	0x2C70 czujnik ciśnienia wzmacniającego, elektryczny: krótki obwod do ziemi
+002C71	0x2C71 czujnik ciśnienia wzrostu, wiarygodność, kaster: zbyt wysokie ciśnienie
+002C72	0x2C72 czujnik ciśnienia wzrostu, wiarygodność, kaster: Ciśnienie zbyt niskie
+002C7F	Czujnik ciśnienia wzrostu 0x2C7F: błąd grupowy
+002C83	0x2C83 wzrost ciśnienia, wiarygodność: zbyt wysokie ciśnienie
+002C84	0x2C84 nacisk wzmacniający, zakres pracy: zbyt niskie ciśnienie
+002C85	0x2C85 wzrost ciśnienia - porównanie ciśnienia otoczenia
+002C86	0x2C86 nacisk wzmocniony - porównanie ciśnienia otoczenia nacisk wzmucniony zbyt niskie
+002C88	0x2C88 kontrola zaworu odwracającego: krótki obwod do pozytywnego
+002C89	0x2C89 sterowanie zawórami odwracającymi: krótki obwod do ziemi
+002C8A	0x2C8A kontrola zaworu odwracającego: przerwanie linii
+002C90	0x2C90 dywersyjne zawory: pinched closed
+002C91	0x2C91 zawór odwracający, mechanika: Podejrzewany otwarty zawór odruchający zakłócenia
+002CA1	0x2CA1 kontrolne zagrożenie: krótki okres do pozytywnego
+002CA2	0x2CA2 kontrolne: krótkociąg do ziemi
+002CA3	0x2CA3 kontrolne zagrożenie: przerwanie linii
+002CB3	0x2CB3 kontrola zmarnowanej: podejrzany błąd w kontroli zmarnowanych
+002CED	0x2CED sonda Lambda po katalizatorze, dynamika, od bogatej do szczupłej: powolna reakcja
+002CEE	0x2CEE lambda sonda ogrzewanie przed katalizatorem, Funkcja: element ogrzewania wadliwy
+002CF4	0x2CF4 sonda Lambda przed dynamiką katalizatora: powolna reakcja
+002CF8	Sonda lambda 0x2CF8 w górę od katalizatora: wykryto fałszywy powietrze
+002CFA	0x2CFA lambda probe upstream of the catalyst, electrical: interruption
+002CFE	0x2CFE sonda lambda w górę od katalizatora, uszkodzenie linii: przerwanie linii dopasowania
+002CFF	Z sonda lambda 0x2CFF przed katalizatorem, linie sygnałowe: krótki obwod do pozytywny
+002D00	Z sonda lambda 0x2D00 przed katalizatorem, linie sygnałowe: krótkociąg do ziemi
+002D03	0x2D03 DME, błąd wewnętrzny, sonda Lambda przed katalizatorem: wartości adaptacji obwodu sygnału modułu czujnika lambda
+002D04	0x2D04 DME, błąd wewnętrzny, sonda Lambda przed katalizatorem pod napięciem modułu sonda Lambda
+002D05	0x2D05 DME, błąd wewnętrzny, sonda Lambda przed katalizatorem: inicjacja
+002D06	0x2D06 DME, błąd wewnętrzny, sonda Lambda przed katalizatorem: błąd komunikacyjny
+002D0B	Ogrzewanie sondy lambda 0x2D0B przed aktywacją katalizatora: krótki okres do pozytywnego
+002D0C	Ogrzewanie sondą lambda 0x2D0C przed aktywacją katalizatora: krótkoobwodzenie do ziemi
+002D0D	0x2D0D sonda lambda ogrzewania w górę od katalizatora, napędzająca zakłócenie kabli
+002D0F	Ogrzewanie sondy lambda 0x2D0F po aktywacji katalizatora: krótki okres do pozytywnego
+002D10	Ogrzewanie sondą lambda 0x2D10 po aktywacji katalizatora: krótkoobwodzenie do ziemi
+002D11	0x2D11 sonda lambda ogrzewania na katalizatorze, prowadząca do zakłócenia kabli
+002D13	0x2D13 sonda lambda ogrzewania na katalizatorze, Funkcja: odporność wewnętrzna jest zbyt wysoka
+002D15	0x2D15 sonda lambda w dół katalizatora, napęd od bogatej do słabiej: opóźniona reakcja
+002D17	nie osiąga temperatury operacyjnej: 0x2D17 ogrzewanie sondą lambda przed przetworem katalitycznym, funkcja
+002D18	0x2D18 ogrzewanie sondą lambda przed przewodzicielem katalitycznym, Funkcja: brak gotowości sygnału
+002D19	0x2D19 sonda lambda ogrzewania w górę od katalizatora, Funkcja: wysoka odporność na odporność wewnętrzną obwodu sygnałowego
+002D1B	0x2D1B sonda lambda na kontrolce systemu katalizatora: sygnał mocno leżący na skumulowanym
+002D1C	Z sonda lambda 0x2D1C na kontrolę systemu katalizatora: sygnał mocno leżący na tłuszczu
+002D1E	0x2D1E sonda Lambda po starzeniu katalizatora: nie osiągnęła progu napięcia podcięcia
+002D1F	Z sonda lambda 0x2D1F na katalizatorze, elektryczna: krótkotrwałe do pozytywne
+002D20	Z sonda lambda 0x2D20 na katalizatorze, elektryczna: krótkotrwałe do ziemi
+002D22	0x2D22 sonda lambda w dół katalizatora, zakłócenie kablu elektrycznego
+002D23	0x2D23 sonda lambda w górę od katalizatora, elektryczna: linia prądu pompy przerwania
+002D24	Z sonda lambda 0x2D24 w górę od katalizatora, w siłę napędową: sygnał poza granicą
+002D25	0x2D25 sonda lambda w górę od katalizatora, elektryczna: linia prądu pompy przerwania
+002D27	0x2D27 sonda lambda w górę od katalizatora, elektryczna: wirtualny grunt przerwania
+002D2B	0x2D2B sonda lambda w górę od katalizatora, elektryczna: Nernstzellenwiderstand lub temperatura ceramiczna nieprawdopodobna, błąd zarządzania lub ogrzewania
+002D2F	0x2D2F lambda probe upstream of the catalyst: Group error
+002D33	Badanie systemu katalizatora z sondy lambda 0x2D33 w górę rzeki: sygnał mocno leży na skąpionej
+002D34	0x2D34 Sonda Lambda przed sprawdzeniem systemu katalizatora: sygnał mocno leżący na tłuszczu
+002D35	Badanie systemu katalizatora z sondy lambda 0x2D35 w górę rzeki: sygnał mocno leży na skąpionej
+002D36	0x2D36 sonda Lambda przed sprawdzeniem systemu katalizatora: sygnał mocno leżący na tłuszczu
+002D41	0x2D41 zawory, regulacja: tolerancje zewnętrzne Urlernen
+002D42	0x2D42 Valvetronic, zakres regulacji: nie nauczył się zatrzymania
+002D43	0x2D43 Valvetronic, regulacja: sprawdzanie granic błędów
+002D44	0x2D44 Valvetronic, regulowanie: odchylenie kontroli zasięgu do Urlernen
+002D45	0x2D45 Valvetronic, regulacja: Stop nie nauczył się z powodu warunków środowiskowych
+002D51	0x2D51 Wypływ zaworu solenoidowego VANOS, sterowanie: krótki obwod do pozytywnego
+002D52	0x2D52 Wypływ zaworu solenoidowego VANOS, sterowanie: krótki okrąg do ziemi
+002D53	0x2D53 Wypływ zaworu solenoidowego VANOS, sterowanie: przerwanie linii
+002D54	0x2D54 VANOS, wyjściowy start zimny: nie kontrolowany
+002D55	0x2D55 VANOS wejście, zimny start: nie można go ustawić
+002D5A	0x2D5A VANOS, wejście: błąd sterowania przyczepami, wioska węża
+002D5B	0x2D5B wejście VANOS: nie osiągnięto błędu sterowania, pozycja
+002D60	0x2D60 VANOS, wyjście: błąd w sterowaniu, szczupnięta szyba kamery
+002D61	nie osiąga błędu sterowania, Pozycja: 0x2D61 VANOS, wyjście
+002D9B	0x2D9B VANOS sterowanie wyjściem zaworu solenoidowego: krótki obwod do pozytywnego
+002D9C	0x2D9C VANOS wyjście z zaworu solenoidowego Kontrola: krótki obwod do ziemi
+002D9D	0x2D9D VANOS Wypływ zaworu solenoidowego Kontrola: przełamanie linii
+002D9F	Sensor wchłonięcia węgla z obwodem 0x2D9F, wiarygodność: sygnał niewiarygodny
+002DA0	0x2DA0 wiązek wciągania: przekroczenie kątowe wiązki z wiązką wyłączone tolerancji
+002DA1	0x2DA1 węża wydechowy, wiarygodność: sygnał niewiarygodny
+002DA2	Wypuszczalny 0x2DA2: węgłowy zwrot do sztylu skrzyżowego z powodu tolerancji
+002DAD	0x2DAD VANOS, outlet: błęd grupy
+002DAE	0x2DAE VANOS inlet: błęd grupy
+002DAF	0x2DAF VANOS: błąd grupy
+002DB0	0x2DB0 VANOS, wylot: podłogę na początku nie znajduje się w pozycji zamknięcia
+002DB1	0x2DB1 VANOS wjazd: oś linia na początku nie znajduje się w pozycji zamykania
+002DB4	0x2DB4 Kontrola wioskowa węglowa: krótki okrąg do pozytywnego
+002DB5	0x2DB5 Kontrolka relenowa valvetroniczna: krótki obwod do ziemi
+002DB6	0x2DB6 Kontroler relenowy walvetroniczny: przerwanie linii
+002DBA	0x2DBA Valvetronic: Ochrona składników, System wyłączenia
+002DBB	0x2DBB Valvetronic servomotor: ochrona komponentów, system wyłączenia
+002DBC	0x2DBC Valvetronic, adaptacja fal ekscentrycznych: reaches lower stop
+002DBD	0x2DBD Silnik aktywatora walwetronicznego, czujniki pozycji: niewłaściwy kąt ekscentryczny
+002DBF	0x2DBF Valvetronic servomotor kontrolny: krótki obwod do pozytywny
+002DC0	0x2DC0 Valvetronic servomotor kontrolny: krótki obwod do ziemi
+002DC3	0x2DC3 Valvetronic servomotor kontrolny: przerwanie linii
+002DC4	0x2DC4 Valvetronic servomotor kontrolny: wyłączenie podczas jazdy
+002DCA	0x2DCA Valvetronic: przesyłany wzmacniacz
+002DCB	0x2DCB Valvetronic servomotor: przeciążenie
+002DCC	0x2DCC Valvetronic: zabezpieczenie przed przeciążeniem przekraczające próg ostrzegawczy
+002DCD	0x2DCD Valvetronic servomotor: zabezpieczenie przed przeciążeniem przekraczające próg ostrzegawczy
+002DCE	0x2DCE System Valvetronic: brak możliwości dostosowania
+002DCF	0x2DCF System Valvetronic: nie wykryto żadnego ruchu
+002DD0	0x2DD0 System Valvetronic: przekroczona odchylka od progu ostrzegawczego
+002DD6	0x2DD6 Silnik napędowy walwetroniczny, czujniki pozycji: obwód krótki lub obwód otwarty
+002DD7	0x2DD7 Silnik napędowy walwetroniczny, czujniki pozycji: błąd napięcia zasilania
+002DD8	0x2DD8 Silnik napędowy, czujniki pozycji: sygnał nieprawdopodobny
+002DE1	0x2DE1 Silnik napędowy, czujniki pozycji, wiarygodność: sygnały Fine Hall do siebie niewiarygodne
+002DE2	0x2DE2 Faza sterowania servomotorycznym Valvetronic U: przerwanie linii
+002DE3	0x2DE3 Faza V sterowania servomotorycznym Valvetronic: przełamanie linii
+002DE4	0x2DE4 Faza sterowania servomotorycznymi Valvetronic W: przerwanie linii
+002DE5	0x2DE5 Valvetronic servomotor: przeciążenie
+002DE6	0x2DE6 Valvetronic: zabezpieczenie przed przeciążeniem przekraczające próg ostrzegawczy
+002DE7	0x2DE7 Valvetronic servomotor: zabezpieczenie przed przeciążeniem przekraczające próg ostrzegawczy
+002DE8	0x2DE8 Valvetronic: Ochrona składników, System wyłączenia
+002DE9	0x2DE9 Servomotor walwetroniczny: ochrona komponentów, system wyłączenia
+002DEA	0x2DEA Valvetronic: przesyłany wzmacniacz
+002E0A	0x2E0A Faza sterowania servomotorem węglowym U: przerwanie linii
+002E0B	0x2E0B Faza V kontroli servomotorycznej Valvetronic: przełom linii
+002E0C	0x2E0C Faza sterowania servomotorycznymi Valvetronic W: Przerwanie linii
+002E0D	0x2E0D Silnik aktywatora Valvetronic, czujniki pozycji: wykryto błąd
+002E0E	0x2E0E Valvetronic motor aktywatorów, czujniki pozycji: sygnały niewiarygodne
+002E0F	0x2E0F system Valvetronic: disabled to frequent config errors
+002E10	0x2E10 System Valvetronic: zbyt często przekracza się definiowane odchylenie progu ostrzegawczego
+002E11	0x2E11 Valvetronic system: learned lower stop
+002E12	0x2E12 System Valvetronic: brak możliwości dostosowania
+002E13	0x2E13 System Valvetronic: przekroczona odchylka od progu ostrzegawczego
+002E4A	0x2E4A sterowanie klapami wydechowymi: krótki obwod do pozytywnego
+002E4B	0x2E4B sterowanie klapami wydechowymi: krótki obwod do ziemi
+002E4C	0x2E4C kontrolna klapa wydechowa: przerwanie linii
+002E7C	Wykluczalnik radiatora 0x2E7C, powyżej, samodiagnoza: wadę sprzętu
+002E7D	Wyklucznik radiatora 0x2E7D, powyżej, samodiagnoza: awaria mechaniczna
+002E7E	Wykrywacz radiatora 0x2E7E, powyżej, samodiagnoza: błąd komunikacyjny
+002E80	Otwór radiatora 0x2E80, sterowanie: krótki obwod do pozytywnego
+002E81	Złotowanie radiatora 0x2E81, sterowanie: krótkociąg do ziemi
+002E82	0x2E82 otwór radiatora, sterowanie: przerwanie linii
+002E84	0x2E84 zakręt radiatora, w dół, samodiagnoza, elektryczny: awaria
+002EE0	0x2EE0 błędne wystrzelanie, kilka cylindrów: cięcie wtryskowe
+002EE1	0x2EE1 niepowtarzalne wybuchy, kilka cylindrów: wydechowy gaz szkodliwy dla
+002EE2	0x2EE2 błędy spalinowe, wiele cylindrów: gaz wydechowy szkodliwy do uruchomienia eksploatacji
+002EE4	0x2EE4 Nieodpalenie, cylinder 1: wycięcie wtryskiem
+002EE5	0x2EE5 Nieodpalenie, cylinder 1: szkodliwe węgiel wydechowy
+002EE6	0x2EE6 błędne wypalenie, cylinder 1: gaz wydechowy szkodliwy do uruchomienia eksploatacji
+002EE7	0x2EE7 błędne wystrzelanie, cylindry 2: podcięcie wtryskowe
+002EE8	0x2EE8 błędne ogień, cylindry 2: wydechowywanie szkodliwe
+002EE9	0x2EE9 niewykonania działania, cylinder 2: gaz wydechowy szkodliwy do rozpoczęcia eksploatacji
+002EEA	0x2EEA Nieodpowiedni wystrzał, wyłączenie wstrzykiwacza cylindra 3
+002EEB	0x2EEB Niewłaściwe wystrzelanie, cylinder 3 szkodliwe węgiel wydechowy
+002EEC	0x2EEC niepowodzone działanie, cylinder 3: gaz wydechowy szkodliwy do uruchomienia eksploatacji
+002EED	0x2EED Nieodpalenie, wyłączenie wstrzykiwacza cylindra 4
+002EEF	0x2EEF Nieodpalenie, silinder 4 szkodliwy wydechowy
+002EF0	0x2EF0 niewykonania działania, cylinder 4: gaz wydechowy szkodliwy do uruchomienia pracy
+002EF1	0x2EF1 Nieodpalenie, wyłączanie wstrzykiwacza cylindra 5
+002EF2	0x2EF2 Niewłaściwe działanie, silinder 5 szkodliwe węgiel wydechowy
+002EF3	0x2EF3 niewykonania działania, cylinder 5: gaz wydechowy szkodliwy do uruchomienia eksploatacji
+002EF4	0x2EF4 misfire, cylinder 6: injection cut
+002EF5	0x2EF5 błędne wypalenie, cylinder 6: szkodliwe dla gazu wydechowego
+002EF6	0x2EF6 błędne wystrzelanie, cylinder 6: gaz wydechowy szkodliwy do uruchomienia eksploatacji
+002EFE	0x2EFE błędne działanie, kilku cylindrów: szkodliwe dla katalizatora lub gazu wydechowego
+002EFF	0x2EFF niewykonania pożaru, cylinder 1: katalizator lub szkodliwy wydechowy...
+002F00	0x2F00 błędne wypalenie, cylindry 2: szkodliwe dla katalizatora lub gazu wydechowego
+002F01	0x2F01 Niewłaściwe działanie katalizatora lub gazu wydechowego, cylindr 3
+002F02	0x2F02 błędne wypalenie, cylinder 4: katalizator lub szkodliwy wydechar
+002F03	0x2F03 Niewłaściwe działanie, katalizator lub wydechowy cylinder 5 szkodliwy
+002F04	0x2F04 błędne ogień, cylinder 6: katalizator wydechowy lub uszkodzenie
+002F44	0x2F44 obwód zapalny, napięcie napędowe: awaria banku lub awaria silnika
+002F45	0x2F45 ruch, wypełnienie pojedynczego cylindra: za niskie wkład momentu obrotowego
+002F76	0x2F76 Cylindr super uderzający 1: wyłączenie wstrzyknięcia
+002F77	0x2F77 Cylindr super uderzający 2: Wyłączenie wstrzyknięcia
+002F78	0x2F78 Cylindr super uderzający 3: wyłączenie wstrzyknięcia
+002F79	0x2F79 Cylindr super uderzający 4: wyłączenie wstrzyknięcia
+002F7A	0x2F7A Cylindr super uderzający 5: Wyłączenie wstrzyknięcia
+002F7B	0x2F7B Cylindry super uderzające 6: Wyłączanie wtryskiwania
+002F7C	0x2F7C Super uderzenie: wyłączenie wstrzyknięcia
+002F83	0x2F83 kąt zapłonu w bezczynności, zimny start: kąt rozstrzelania zbyt wcześnie
+002F84	kąt zapłonu 0x2F84 przy obciążeniu częściowym, zimny start: kąt zażarzenia zbyt wcześnie
+002F8A	0x2F8A zapalenie i wstrzykiwacze relé, napięcie zasilania zapalenia: krótki obwod do pozytywnego
+002F8B	0x2F8B zapalenie i wstrzykiwacze relé, napięcie zasilania zapalenia: krótki obwod do ziemi
+002FA8	0x2FA8 cylinder zapalny 1: czas spalania jest zbyt krótki
+002FA9	0x2FA9 cylinder zapalny 2: czas palenia jest zbyt krótki
+002FAA	0x2FAA cylinder zapalny 3: czas spalania jest zbyt krótki
+002FAB	0x2FAB cylinder zapalny 4: czas palenia jest zbyt krótki
+002FAC	0x2FAC cylinder zapalny 5: czas spalania jest zbyt krótki
+002FAD	0x2FAD cylinder zapalny 6: czas spalania jest zbyt krótki
+002FDA	0x2FDA sygnał czujnika szyby skrętu: brakuje
+002FDB	Sygnał czujnika wiertli 0x2FDB: nieprawdopodobny
+002FDD	0x2FDD czujnik szyby skrętu wiarygodność kierunek obrotu niewiarygodny
+00300C	Czujnik węgla z wiązłem wylotowym 0x300C, elektryczny: krótki obwod do pozytywnego
+00300D	Czujnik węzłowy wchodu 0x300D, elektryczny: krótki obwód do ziemi
+00300E	0x300E węża wydechowy, elektryczny: krótki obwod do pozytywnego
+00300F	0x300F Sensor Ausassnockenwellensensensor, elektryczny: skrót do ziemi
+003011	0x3011 włączenie camshaft: błęd instalacji
+003012	0x3012 wyczerpania: błęd instalacji
+00303E	0x303E sterowanie uderzeniem: błąd systemu
+00303F	Czujnik uderzenia 0x303F, elektryczny: wejście sygnału A, skrót do pozytywnego
+003040	0x3040 czujnik uderzenia, elektryczny: wejście sygnału A, krótkoobwodnik do ziemi
+003041	0x3041 czujnik uderzenia, elektryczny: wejście sygnału B, skrót do pozytywnego
+003042	0x3042 czujnik uderzenia, elektryczny: wejście sygnału B, skrót do ziemi
+003043	0x3043 czujnik uderzenia 2, elektryczny: wejście sygnału A, skrót do pozytywnego
+003044	0x3044 czujnik uderzenia 2, elektryczny: wejście sygnału A, krótkotrwały do ziemi
+003045	0x3045 czujnik uderzeniowy 2, elektryczny: wejście sygnału B, krótki obwod do pozytywnego
+003046	0x3046 czujnik uderzeniowy 2, elektryczny: wejście sygnału B, skrót do ziemi
+003048	0x3048 czujnik uderzenia 1, sygnał: hałas silnika powyżej progu
+003049	0x3049 czujnik uderzenia 1, sygnał: hałas silnika poniżej granicy lub obwód otwarty
+00304C	Czujnik uderzenia 0x304C 2, sygnał: hałas silnika powyżej progu
+00304D	0x304D czujnik uderzenia 2, sygnał: hałas silnika poniżej granicy lub obwód otwarty
+003106	Katalizator 0x3106: Efektywność poniżej progu
+003139	0x3139 Kontrola zaworu solenoidowego DMTL: krótki obwod do pozytywnego
+00313A	0x313A Kontrola zaworu solenoidowego DMTL: Krótkoobjście do ziemi
+00313B	0x313B Kontrola zaworu solenoidowego DMTL: przerwanie linii
+003140	0x3140 Węglowy odtwarzacz i czysty powietrze: wyciek większy niż 1,0 mm
+003141	0x3141 Węgiel odtwarzający i czyszczący powietrze: wyciek jest większy niż 0,5 mm
+003142	0x3142 DMTL, błąd systemu: prąd pompy jest zbyt wysoki do pomiaru odniesienia
+003143	0x3143 DMTL, błąd systemu: prąd pompy jest zbyt mały do pomiaru odniesienia
+003144	0x3144 DMTL, błąd systemowy: odwołane z powodu wahań bieżących w pomiarach odniesienia
+003145	0x3145 DMTL, błąd systemu: dotarł przepływ pompy w granicy testowej zaworu
+003146	0x3146 DMTL, ogrzewanie, sterowanie
+003147	0x3147 DMTL, ogrzewanie, sterowanie: krótkociąg do ziemi
+003148	0x3148 DMTL, ogrzewanie, sterowanie: przełom linii
+00314A	0x314A DMTL diagnostyka wycieków sterowanie pompą: krótki obwod do pozytywny
+00314B	0x314B Diagnoza wycieków DMTL sterowanie pompą: krótkociąg do ziemi
+00314C	0x314C DMTL diagnostyka wycieków sterowanie pompą: przełom linii
+003155	0x3155 kontrola zaworu wentylacyjnego zbiornika: krótki obwod do pozytywny
+003156	0x3156 sterowanie zawórem wentylacyjnym zbiornika: krótki obwod do ziemi
+003157	0x3157 kontrola zaworu wentylacyjnego zbiornika: przerwanie linii
+003159	Węzeł wentylacyjny zbiornika 0x3159: zamknięty
+00315A	Węzeł wentylacyjny zbiornika 0x315A: utknął otwarty
+003160	0x3160 zawór wyłączający układ wentylacji zbiornika, sterowanie: krótki obwod do pozytywny
+003161	0x3161 System wentylacyjny zbiornika zamknięty - Kontrola: krótki obwod do ziemi
+003162	0x3162 Zamknięcie systemu wentylacji zbiornika Kontrola: przerwanie linii
+003163	0x3163 Węzeł wyłączający system wentylacji zbiornika: utknął otwarty
+003164	0x3164 system wentylacji zbiornika, drugi punkt rozpoczęcia: awaria
+003165	0x3165 System wentylacji zbiornika, kaster: awaria
+003166	0x3166 System wentylacji zbiornika: awaria
+00316A	0x316A pokrywka zbiornika: niewłaściwie zamknięta
+00316B	0x316B pokrywka zbiornika: otwarta w śladzie
+003183	0x3183 czujnik poziomu zbiornika, w prawo, sygnał Krótki obwod do pozytywnego
+003184	0x3184 czujnik poziomu zbiornika, prawo, sygnał: skrót do ziemi
+003185	Sensor poziomu zbiornika 0x3185, prawo, sygnał: Wartość CAN niewiarygodna
+003187	Czujnik poziomu zbiornika 0x3187, lewe, sygnał: krótki do Plus
+003188	0x3188 czujnik poziomu zbiornika, lewej, sygnał: krótki obwod do ziemi
+003189	0x3189 czujnik poziomu zbiornika, lewej, sygnał: sygnał poziomu zbiórki niewiarygodny zbyt wysoki
+00318A	0x318A czujnik poziomu zbiornika, lewej, sygnał: wartość CAN niewiarygodna
+00318B	Czujnik poziomu zbiornika 0x318B: nieprawdopodobny sygnał ze względu na ustalony czujnik poziom zbiornika zawieszonego
+00318C	czujnik poziomu zbiornika 0x318C: poziom zbiornika większy niż objętość zbiornika
+00318D	Czujnik poziomu zbiornika 0x318D: odchylenie pomiędzy zużyciem a zmianą poziomu
+00318F	Poziom zbiornika 0x318F, błąd zbiorowy: sygnał i elektryczny
+0031E7	Fanta elektryczny 0x31E7, linia napędowa: krótki okres do pozytywnego
+0031E8	0x31E8 wentylator elektryczny, linia napędowa: skrót do ziemi
+0031E9	0x31E9 fan elektryczny, linia napędowa: linia przerwana
+0031EA	0x31EA wentylator elektryczny, samodiagnoza: defekt mechaniczny lub sprzętowy
+003219	0x3219 Kontrola zaworu solenoidowego DMTL: krótki obwod do pozytywnego
+00321A	0x321A Kontrola zaworu solenoidowego DMTL: Krótki obwod do ziemi
+00321B	0x321B Kontrola zaworu solenoidowego DMTL: przerwanie linii
+00321C	0x321C Węgiel odtwarzający i czysty powietrze: wyciek większy niż 1,0 mm
+00321D	0x321D Węgiel odtwarzający i czyszczący powietrze: wyciek większy niż 0,5 mm
+00321E	0x321E DMTL, błąd systemu: prąd pompy jest zbyt wysoki do pomiaru odniesienia
+00321F	0x321F DMTL, błąd systemu: prąd pompy jest zbyt mały do pomiaru odniesienia
+003220	0x3220 DMTL, błąd systemowy: odwołane z powodu wahań bieżących w pomiarach odniesienia
+003221	0x3221 DMTL, błąd systemu: przepływ pompy w granicy badania zaworu osiągnięty
+003222	0x3222 DMTL, ogrzewanie, sterowanie
+003223	0x3223 DMTL, ogrzewanie, sterowanie
+003224	0x3224 DMTL, ogrzewanie, sterowanie: przełom linii
+003225	0x3225 Kontrola pompy do diagnostyki wycieku DMTL: krótki obwod do pozytywny
+003226	0x3226 Diagnoza wycieków DMTL sterowanie pompą: krótkociąg do ziemi
+003227	0x3227 Diagnoza wycieków DMTL sterowanie pompą: przełom linii
+003228	0x3228 system wentylacji zbiornika, drugi rozpoczynający śledzenie lokalizacji: awaria
+0032AB	0x32AB FA CAN message (EMS service DME1 / DDE1, 0x5C0): błęd ramy
+0032C8	0x32C8 wykrywanie drogowe: zbyt duża prędkość kół
+0032C9	0x32C9 wykrywanie drogowe: brak prędkości pojazdu
+0032CC	Prędkość pojazdu 0x32CC, wiarygodność: wysyłany łączny nieważny sygnał
+0032CD	Prędkość pojazdu 0x32CD, wiarygodność: sygnał DSC niewiarygodny wyświetlanie kombinacji przeciwnej
+0032D0	0x32D0 prędkość pojazdu, wiarygodność: speed too high
+0032D4	Prędkość pojazdu 0x32D4: błąd grupowy
+0032D8	Prędkość pojazdu 0x32D8, wiarygodność: prędkość minimalna pod obciążeniem jest niewiarygodna
+0032D9	Prędkość pojazdu 0x32D9, wiarygodność: prędkość minimalna podczas przejazdu niewiarygodna
+0032DA	0x32DA prędkość pojazdu, wiarygodność: sygnał prędkości niewiarygodny
+0032DC	Prędkość pojazdu 0x32DC, prędkość koła z tyłu / lewego sygnału: nieprawdopodobne
+0032DD	Prędkość pojazdu, prędkość koła, zmiana sygnału przedniego/lewego: nieprawdopodobne
+0032DE	Prędkość pojazdu 0x32DE, czujnik prędkości koła tylnego / zmiana sygnału prawego: nieprawdopodobne
+0032DF	Prędkość pojazdu, prędkość koła, zmiana sygnału przedniego/prawego: niewiarygodna
+0032E1	0x32E1 Ochrona przed manipulacją EWS: brak zaprojektowanej wartości początkowej
+0032E2	0x32E2 Ochrona przed manipulacją EWS: Odpowiedź nieprawdopodobna
+0032E3	Interfejs 0x32E3 EWS-DME: awaria sprzętu
+0032E4	0x32E4 interface EWS-DME: błęd ramy
+0032E5	0x32E5 interface EWS-DME: Timeout
+0032E6	0x32E6 interface EWS-DME: reception error CAS interface
+0032E7	0x32E7 DME, błędy wewnętrzne, dane EWS: nie ma możliwości przechowywania
+0032E8	0x32E8 DME, błędy wewnętrzne, dane EWS: Error registration code storage
+0032E9	0x32E9 DME, błędy wewnętrzne, dane EWS:
+0032EA	0x32EA DME, błęd wewnętrzny, dane EWS: Typo Secret Key
+0032EC	0x32EC FA CAN wiadomość (serwis EMS DME1 / DDE1, 0x5C0): brakuje
+003325	0x3325 przełącznik światła hamulcowego, wiarygodność: sygnał niewiarygodny
+00332C	0x332C terminal 15_3, linia według CAS, elektryczna: krótkociąg do ziemi
+00332D	0x332D terminal 15_3, linia według CAS, elektryczna: krótkociąg do pozytywny
+00332E	0x332E terminal 87_1: brak napięcia
+00332F	0x332F terminal 87_2: bez napięcia
+003330	0x3330 terminal 87_3: brak napięcia
+00335B	0x335B czujnik próżni hamulcowej, wiarygodność: ciśnienie różnicowe zbyt niskie
+00335C	Czujnik próżniowy hamulca 0x335C, elektryczny: krótki obwod do pozytywnego
+00335D	0x335D czujnik próżniowy hamulca, elektryczny: krótki obwód do ziemi
+003392	0x3392 Czas pracy motora, wiarygodność: czas zbyt krótki w stosunku do chłodzenia silnikiem chłodniczym
+003393	0x3393 Czas ustawienia silnika, plausibility: time too long in correlation to engine coolant cooling
+003394	0x3394 Motorabstellzeit, współczynnika czasu - współczynnik czasu DME, współczynnik czasu porównania - współczynnika życia zbyt wysoki w pracy silnika
+003395	0x3395 Motorabstellzeit, współczynnika czasu - współczynnik czasu DME, współczynnik życia porównania - zbyt niski w ruchu silnika
+003396	0x3396 Motorabstellzeit, sygnał: brakuje
+003398	0x3398 Motorabstellzeit, współczynnik czasu - współczynnik czasowy DME, porównanie życia i współczynnik życia zbyt wysokie w śladzie
+003399	0x3399 Motorabstellzeit, współczynnik czasu - współczynnik czasowy DME, porównanie życia i współczynnik życia zbyt niskie w śladzie
+0033DB	Czujnik 0x33DB zerowy, adaptacja: nie wykształcony (MSA wyłączony)
+0033DC	Sensor prędkości 0x33DC, wiarygodność: sygnał niewiarygodny
+0033DD	0x33DD czujnik prędkości zerowej, sygnał: cykl pracy zbyt wysoki
+0033DE	Czujnik 0x33DE, sygnał: cykl pracy zbyt niski
+0033DF	0x33DF czujnik prędkości zerowej, elektryczny: obwód krótki do obwodu pozytywnego lub otwartego
+0033E0	0x33E0 czujnik prędkości zerowej, elektryczny: krótki obwod do ziemi
+0033E1	0x33E1 zero gear sensor, plausibility: Period out of valid range
+0033FC	0x33FC kontrola ciśnienia oleju silnikowego, wiarygodność: wahań ciśnienia
+0033FD	0x33FD sterowanie ciśnieniem oleju silnika, wiarygodność, statyczność: ciśnienie zbyt wysokie
+0033FE	0x33FE sterowanie ciśnieniem oleju silnika, wiarygodność, statyczność: ciśnienie zbyt niskie
+0033FF	0x33FF uruchomienie zaworu sterowania ciśnieniem oleju silnikowego: krótki obwod do pozytywnego
+003400	0x3400 uruchomienie zaworu sterowania ciśnieniem oleju silnikowego: krótki obwod do ziemi
+003401	0x3401 uruchomienie zaworu sterowania ciśnieniem oleju silnikowego: przerwanie linii
+003404	0x3404 sterowanie ciśnieniem oleju silnikowego: niestabilne
+003405	Pompa oleju silnika 0x3405: zbyt wysokie ciśnienie
+003406	Pompa oleju silnikowego 0x3406: zbyt niskie ciśnienie
+003408	0x3408 zawór sterowania ciśnieniem oleju silnikowego: uwięziony w pozycji pełnej energii (minimalny ciśnienie oleju)
+003409	0x3409 zawór sterowania ciśnieniem oleju silnikowego: przyczepy w pozycji wyłączonej energii (maksymalne ciśnienie oleju)
+003426	0x3426 czujnik ciśnienia oleju silnikowego, elektryczny: krótki obwod do pozytywnego
+003427	0x3427 czujnik ciśnienia oleju silnikowego, elektryczny: skrót do ziemi
+003429	0x3429 czujnik ciśnienia oleju silnikowego, wiarygodność: ciśnienie przed zainicjowaniem silnika jest zbyt wysokie
+00342A	0x342A czujnik ciśnienia oleju silnikowego, wiarygodność: ciśnienie przed załączeniem silnika jest zbyt niskie
+00342B	Sygnał czujnika ciśnienia oleju silnikowego 0x342B: stałe leżenie
+00343F	0x343F stan oleju, poziom stanu: awaria
+003440	0x3440 temperatura stanu czujnika stanu oleju: awaria
+003441	0x3441 czujnik stanu oleju, elektryczny: awaria pozwalająca na działanie
+003442	0x3442 czujnik stanu oleju, wiarygodność: poziom niewiarygodny
+003443	0x3443 czujnik stanu oleju, wiarygodność: Temperatura niewiarygodna
+003444	0x3444 czujnik stanu oleju, wiarygodność: niewiarygodność
+003446	0x3446 BSD, komunikacja (sensor stanu oleju): brakuje
+003447	0x3447 poziom oleju silnikowego: zbyt niski
+003449	Sensor stanu oleju 0x3449: awaria
+00344A	0x344A czujnik stanu oleju, wiarygodność: poziom niewiarygodny
+00344B	0x344B czujnik stanu oleju, wiarygodność: Temperatura niewiarygodna
+00344C	Czujnik temperatury oleju silnikowego 0x344C, elektryczny: awaria
+00344D	0x344D czujnik temperatury oleju silnikowego, wiarygodność: Temperatura niewiarygodna
+00344E	Sensor stanu oleju 0x344E: brak sygnału
+00344F	Sensor stanu oleju 0x344F: nieprawdopodobny sygnał
+00348A	0x348A termostat sterowany mapą: otwarty
+00348E	0x348E termostat sterowany mapą, sterowanie: krótki obwod do pozytywny
+00348F	0x348F termostat sterowany mapą, sterowanie: krótki obwod do ziemi
+003490	0x3490 termostat sterowany mapą, sterowanie: przerwanie linii
+0034A3	0x34A3 przełącznik złącza, wiarygodność: sygnał niewiarygodny
+0034A5	Przełącznik złącza 0x34A5: pozycje wzajemnie nieprawdopodobne
+0034A8	Temperatura sprzęgu 0x34A8: próg ostrzegawczy przekroczył 1 bez uszkodzenia
+0034A9	0x34A9 temperatura sprzęgu: próg ostrzegawczy przekroczył 2 bez uszkodzenia
+0034AD	easily damaged transmittable torque too low, coupling: 0x34AD klacz plausibility
+0034AE	damaged transmittable torque too low, coupling: 0x34AE plausibility
+0034AF	severely damaged transmittable torque too low, coupling: 0x34AF klacz plausibility
+003520	0x3520 sterowanie prędkością bez pracy: Prędkość zbyt wysoka
+003521	0x3521 sterowanie prędkością bez pracy: Prędkość zbyt niska
+003524	0x3524 sterowanie bezczynnie, zimny start: prędkość zbyt wysoka
+003525	0x3525 sterowanie bezczynnie, zimny start: prędkość zbyt niska
+003528	0x3528 Funkcja bezpieczeństwa napędu: redukcja mocy przez koncepcję bezpieczeństwa
+003529	0x3529 ograniczenie prędkości, gdy pojazd jest: prędkość bezczynna przez zbyt długi czas
+00352A	0x352A Ochrona przed manipulacją: moc silnika jest zbyt wysoka
+003584	0x3584 DME, błędy wewnętrzne, czujnik temperatury wewnętrznej: wartość zbyt wysoka
+003585	0x3585 DME, błęd wewnętrzny, czujnik temperatury wewnętrznej: wartość zbyt niska
+003586	0x3586 Temperatura DME: nadtemperatura
+0036B0	0x36B0 DME, błąd wewnętrzny, sterowanie Valvetronic: awaria
+0036B1	wykryte nadpłynność: 0x36B1 DME, monitorowanie błędów wewnętrznych 5V zasilanie 2
+0036B2	Wykryte napięcie pod napięciem: 0x36B2 DME, monitorowanie błędów wewnętrznych 5V zasilanie 2
+0036B4	0x36B4 DME, błędy wewnętrzne: komunikacja SPI w zakresie nadzoru
+0036B5	0x36B5 DME, błędy wewnętrzne: Delete EEPROM defective
+0036B6	0x36B6 DME, błędy wewnętrzne: Read EEPROM defective
+0036B7	0x36B7 DME, błędy wewnętrzne: Write EEPROM defective
+0036B8	0x36B8 DME, błęd wewnętrzny: moduł monitorowania błędów
+0036B9	0x36B9 DME, monitorowanie błędów wewnętrznych 5V zasilanie: wykryto nadpłynność
+0036BA	0x36BA DME, monitorowanie błędów wewnętrznych 5V zasilanie: wykryto napięcie pod napięciem
+0036BB	0x36BB DME, błędy wewnętrzne, wyjście obserwatora: awaria
+0036BC	0x36BC DME, błąd wewnętrzny, wyjście obserwatora: nieprawidłowe komunikaty pytania / odpowiedzi
+0036BD	0x36BD DME, błęd wewnętrzny, wydajność obserwacyjna: wykrywanie nadmiaru napięcia
+0036BE	Kodowanie 0x36BE DME: brakuje lub nie jest to numer podwozia
+0036BF	0x36BF DME, błąd wewnętrzny, monitorowanie MSA: błędne obliczenia
+0036C0	Funkcja bezpieczeństwa napędu 0x36C0: AC konwerter próba bezczynności
+0036C1	Funkcja bezpieczeństwa napędu 0x36C1: Badanie napięcia przewodu AC
+0036C2	0x36C2 DME, awaria wewnętrzna, funkcja bezpieczeństwa: regulacja objętości powietrza
+0036C3	Napęd 0x36C3, funkcja bezpieczeństwa: moduł pedałowy przyspiesznika lub czujnik pedału niewiarygodny
+0036C4	Napęd 0x36C4, funkcja bezpieczeństwa: Sensor prędkości niewiarygodny
+0036C5	0x36C5 DME, usterka wewnętrzna, funkcja bezpieczeństwa: wiarygodność współczynników korekcyjnych mieszaniny
+0036C6	0x36C6 DME, awaria wewnętrzna, funkcja bezpieczeństwa: poziom ograniczenia ilości wstrzyknięcia 1
+0036C7	Napęd 0x36C7, funkcja bezpieczeństwa: wstrzyknięcie bezpiecznego wyłączenia
+0036C8	0x36C8 DME, usterka wewnętrzna, funkcja bezpieczeństwa: punkt ustawienia lambda
+0036C9	0x36C9 DME, usterka wewnętrzna, funkcja bezpieczeństwa: wiarygodność względna masa paliwa
+0036CA	0x36CA DME, usterka wewnętrzna, funkcja bezpieczeństwa: porównanie momentu obrotowego
+0036CB	0x36CB DME, usterka wewnętrzna, funkcja bezpieczeństwa: stosunek napędu jest nieprawdopodobny
+0036CC	Napęd 0x36CC, funkcja bezpieczeństwa: Przekaz niewiarygodny
+0036CD	0x36CD DME, wewnętrzna błędność, funkcja bezpieczeństwa: czuwanie pod kątem zębów
+0036CE	Napęd 0x36CE, funkcja bezpieczeństwa: test wyłączania wynosi negatywny
+0036CF	0x36CF DME, usterka wewnętrzna, funkcja bezpieczeństwa: masa paliwa
+0036D0	0x36D0 DME, monitorowanie błędów wewnętrznych MSC Komunikacja: awaria w bloku R2S2 / 1
+0036D2	0x36D2 DME, monitorowanie błędów wewnętrznych MSC Komunikacja: awaria w bloku R2S2 / 2
+0036D4	0x36D4 DME, błąd wewnętrzny, sterowanie Valvetronic: awaria
+0036E2	Czujnik monitorowania 0x36E2 zasilanie 5V: napięcie wykraczające poza ważny zakres
+0036E3	0x36E3 czujnik monitorowania 5V zasilanie 2: napięcie poza ważnym zakresem
+0036E4	Czujnik monitorowania 0x36E4 5V zasilanie 3: napięcie poza ważnym zakresem
+0036E5	0x36E5 DME, błędy wewnętrzne: odzyskanie oprogramowania
+0036E6	0x36E6 DME, wewnętrzny błąd: odzyskanie oprogramowania
+0036E7	0x36E7 DME, błędy wewnętrzne: reset oprogramowania
+0036FA	0x36FA Zarządzanie uruchomieniem agregatowym pętli startowej: krótko do pozytywnego obwodu
+0036FB	0x36FB Kontrola uruchomienia zestawu węża: krótki obwod do ziemi
+0036FC	0x36FC Główną kontrolę startową podwozia: przerwanie linii
+0036FD	0x36FD DME main relay, plausibility dropped prematurely
+0036FE	0x36FE DME sterowanie głównym przekaźnikiem: krótkie obwody do ziemi
+0036FF	0x36FF główny relé DME: nie spadł
+003714	Wpływ deski 0x3714, główną stażę DME, zakres pracy: Wysoki napięcie
+003719	0x3719 Valvetronic, napięcie napędowe: krótkociąg do ziemi
+00371A	0x371A Valvetronic, napięcie napędowe: przerwanie linii
+00371B	0x371B zapalenie i wstrzykiwacze relenowe, sterowanie: krótkociąg do ziemi
+00371C	0x371C zapalenie relé i sterowanie wstrzykiwaczami: krótki obwod do pozytywnego
+00371E	0x371E zapalenie i wstrzykiwacze relé, sterowanie: przerwanie linii
+00375A	0x375A Klient CBS: Wynik wartości zastępczej
+00375B	0x375B Klient CBS: Skok dostępności
+00375C	0x375C DME, ochrona przed manipulacjami: uznane jest manipulowanie programem lub danymi
+00375F	0x375F DME, fałszywy zapis: FA-CAN, wiadomość (typ pojazdu, 0x388): brakuje
+003760	0x3760 DME, nieprawidłowy zestaw danych: monitorowanie wariantów
+003761	nie odbywa się: 0x3761 Aktywizowanie funkcji, zwiększenie mocy
+003778	System chłodzenia silnika 0x3778: pompa chłodząca wyłączona z powodu nadgrzewania
+003779	0x3779 system chłodzenia silnika: wyłączenie pompy chłodzącej ze względu na nadpływ
+00377A	System chłodzenia silnika 0x377A: pompa chłodząca do blokowania
+00377B	0x377B system chłodzenia silnika, eksploatacja energii: utrata płynu chłodzącego wykryta przez pompę płynuch chłodujących
+00377C	System chłodzenia silnika 0x377C, obsługa energii: pompa napędowa w płynie chłodzącym jest zbyt niska
+00377D	przekroczył próg temperatury pompy chłodniczej 1: 0x377D system chłodzenia silnika, działanie energetyczne
+00377E	przekroczył próg temperatury pompy chłodniczej 2: 0x377E system chłodzenia silnika, działanie energetyczne
+00378F	0x378F BSD, komunikacja (pompa chłodniczej silnika): brak
+003791	0x3791 system chłodzenia silnika: brak sygnału awaryjnego lub pompy chłodzącej
+003792	0x3792 system chłodzenia silnika: pompa płynu chłodzącego z prędkością wygasła z tolerancji
+003796	0x3796 przełącznik złącza, sygnał: brakuje
+003840	0x3840 generator elektryczny: awaria
+003841	0x3841 generator elektryczny: awaria
+003842	0x3842 generator, plausibility, electrically calculated
+003843	0x3843 temperatura generatora: nadtemperatura
+003844	0x3844 generator, plausibility, electrically calculated
+003845	0x3845 generator mechanicznie: awaria
+003846	0x3846 Generator: typ incorrect
+003848	0x3848 temperatura generatora: nadtemperatura
+00384C	obliczona nadtemperatura: 0x384C temperatura wiarygodności generatora
+003850	0x3850 generator mechanicznie: awaria
+003854	0x3854 generator controller: wrong type
+003858	0x3858 Generator: typ incorrect
+00385B	0x385B generator / starter generator: coding or program status false
+00385C	0x385C generator Komunikacja: brak komunikacji
+00385D	Generator 0x385D Komunikacja: błąd autobusu
+00385F	brakuje Kodowanie: generator 0x385F / generator startowy
+003865	0x3865 bus BSD: błąd komunikacyjny
+003866	0x3866 BSD, ambasada (Sensor inteligentnej akumulatora): brakuje
+003871	0x3871 generator startowy: nieprawidłowy typ
+003872	0x3872 Zarządzanie zasilą, wykrywanie stanu akumulatora: usterka akumulatora
+003873	0x3873 Zarządzanie zasilą, wykrywanie stanu baterii: głęboki wyładowanie
+003875	Wykryte nadpłynność: 0x3875 Zarządzanie mocą, wstrząs
+003876	Wykryte pod napięciem: 0x3876 Zarządzanie mocą, pod napięciami
+003877	0x3877 Zarządzanie energią: centralne napędy
+003878	0x3878 Zarządzanie energią: centralne pod napięciem
+003879	0x3879 Zarządzanie energią elektryczną: działanie bez baterii
+00387C	0x387C Zarządzanie zasilą: rozładowanie akumulatora
+00387D	0x387D Zarządzanie zasilą: monitorowanie stanu ładowania baterii głęboko rozładowanej
+00387F	0x387F Zarządzanie prądem: naruszenie prądu w zamkniętym obwodzie
+003886	0x3886-platy napięcie, zakres pracy: Wysoki napięcie
+003887	0x3887 - napięcie deski, zakres pracy: napięcie zbyt niskie
+003888	napięcie 0x3888 deski: nieprawidłowy przełącznik analogiczny do cyfrowego
+0038A4	0x38A4 zaawansowana komunikacja, inteligentny czujnik baterii: awaria
+0038A7	0x38A7 Inteligentny czujnik baterii, kompatybilność: wersja nie jest wiarygodna
+0038A8	0x38A8 Inteligentny czujnik baterii, samodiagnostyka: błąd systemu
+0038A9	0x38A9 Inteligentny czujnik baterii, wiarygodność: Temperatura niewiarygodna
+0038AA	0x38AA Inteligentny czujnik baterii, wiarygodność: napięcie niewiarygodne
+0038AB	0x38AB Inteligentny czujnik baterii, wiarygodność: prąd niewiarygodny
+0038AC	0x38AC Inteligentny czujnik akumulatora, linia budzenia, elektryczna: krótki obwod do pozytywnego lub ziemi
+0038B2	0x38B2 Inteligentny czujnik baterii, linia budzenia, zakłócenie kabli elektrycznych
+0038B4	0x38B4 BSD, komunikacja (inteligentny czujnik baterii): nieobecny
+0038D6	0x38D6 aktywne zamontowanie silnika, elektryczne: krótki obwod do pozytywny
+0038D7	0x38D7 aktywne montaże silnika, elektryczne: skrót do ziemi
+0038D8	0x38D8 Aktywna montaż silnika, zakłócenie kabli elektrycznych
+0038EF	0x38EF linia umożliwienia, MSA, kontrola: krótki obwod do pozytywnego
+0038F0	0x38F0 linia umożliwiająca, MSA, sterowanie: krótkociąg do ziemi
+0038F1	0x38F1 linia umożliwiająca, MSA, kontrola: przerwanie linii
+0038F2	0x38F2 MSA, monitoring: start motor too slow
+0038F3	0x38F3 MSA, monitorowanie: Prędkość budowy silnika jest zbyt wolna
+003908	0x3908 battery charger: błędy wewnętrzne
+003909	0x3909 ładowarka akumulatora, monitorowanie linii: awaria
+00390A	Ładowarka baterii 0x390A: dodatkowa bateria jest wadliwa
+00390B	0x390B ładowarka akumulatora: Wady w izolacyjnych relajach lub sznurkach lub dodatkowym głębokim wyładowaniu akumulatora
+00390C	0x390C sterowanie przełącznikiem napięcia wyjściowego: krótki obwod do pozytywnego
+00390D	0x390D sterowanie przełącznikiem napięcia wyjściowego: krótki obwod do ziemi
+00390E	0x390E sterowanie przełącznikiem napięcia wyjściowego: przerwanie linii
+00393A	0x393A limitation torque engine: due wymóg awaryjny od EME emergency runmanager
+00393B	0x393B ograniczenie prędkości silnika, krok 1: As a resultEmergency run requirement from EME Emergency Run Manager
+00393C	0x393C limitation engine speed, Step 2: As a resultEmergency run requirement from EME Emergency run manager
+00393D	0x393D limitation engine speed, Step 3: As a resultEmergency run requirement from EME Emergency Run Manager
+003B94	0x3B94 LIN, Ambasada (ładowarka baterii, państwowa sieć zasilania 2, 0x5): brakuje
+003B97	0x3B97 komunikacja autobusowa LIN: brak sygnału
+003B99	System chłodzenia silnika 0x3B99: brakuje komunikacji z pompą płynu chłodzącego
+003B9A	System chłodzenia silnika 0x3B9A: Pompa chłodząca z wadą w komunikacji
+003B9B	0x3B9B LIN, wiadomość (generatora statusu LIN, 0x15). brakuje
+003B9C	0x3B9C LIN, Ambasada (Status_Wasserpumpe_LIN, 0x25): brakuje
+003B9D	0x3B9D generator LIN Knoten, komunikacja: awaria
+003BC4	0x3BC4 PT-CAN, wiadomość (status modułu ARS 0x1AC): Badanie na żywo
+003BC5	0x3BC5 PT-CAN, wiadomość (status modułu ARS 0x1AC): brakuje
+003BC6	0x3BC6 PT-CAN, wiadomość (status modułu ARS 0x1AC): nieprawidłowa suma sprawdzania
+003BC7	0x3BC7 PT-CAN, wiadomość (stan terminal, 0x130): brakuje
+003BC8	0x3BC8 PT-CAN, wiadomość (stan terminalny, 0x130): nieprawidłowa suma kontrolna / egzamin
+003BCC	0x3BCC PT-CAN, wiadomość (przepływ ciepła / klimat momentu obrotowego obciążenia, 0x1B5): brakuje
+003BCD	0x3BCD PT-CAN, wiadomość (kombinacja statusu, 0x1B4): Badanie na żywo
+003BCE	0x3BCE PT-CAN, wiadomość (kombinacja statusu, 0x1B4): brakuje
+003BCF	0x3BCF PT-CAN, wiadomość (kombinacja statusu, 0x1B4): Kontrola MIL jest nieprawdopodobna
+003BD0	0x3BD0 PT CAN, wiadomość (pozycja momentu obrotowego DSC, 0x0B6): nieprawidłowa suma kontrolna / badanie
+003BD1	0x3BD1 PT-CAN, wiadomość (pozycja momentu obrotowego DSC, 0x0B6): brakuje
+003BD2	0x3BD2 PT-CAN, wiadomość (prędkość koła, 0xCE): brakuje
+003BD3	0x3BD3 PT-CAN, wiadomość (dane przesyłania 4, 0x10A): nieprawidłowa suma kontrolna / egzamin
+003BD4	0x3BD4 PT-CAN, wiadomość (dane przesyłowe 4, 0x10A): brakuje
+003BD5	0x3BD5 PT-CAN, wiadomość (status DSC, 0x19E): brakuje
+003BD6	0x3BD6 PT-CAN, wiadomość (prędkość, 0x1A0): nieprawidłowa suma kontrolna / badanie
+003BD7	0x3BD7 PT-CAN, message (speed, 0x1A0): nieobecny
+003BD8	0x3BD8 PT-CAN, wiadomość (dane przesyłowe 2, 0x1A2): brakuje
+003BD9	0x3BD9 PT-CAN, wiadomość (status DKG, 0x37D): brakuje
+003BDA	0x3BDA PT-CAN, wiadomość (dane przesyłania 3x3B1): nieprawidłowa suma kontrolna / egzamin żywy
+003BDB	0x3BDB PT-CAN, wiadomość (dane przesyłowe 3 0x3 B1): brakuje
+003BDC	0x3BDC PT-CAN, wiadomość (proszenie torku EGS, 0xB5): nieprawidłowa suma sprawdzania / próba żywa
+003BDD	0x3BDD PT-CAN, wiadomość (proszenie o moment EGS, 0xB5): brakuje
+003BDE	0x3BDE PT-CAN, wiadomość (pozycja momentu obrotowego DKG, 0xB8): nieprawidłowa suma kontrolna / badanie
+003BDF	0x3BDF PT-CAN, wiadomość (pozycja momentu obrotowego DKG, 0xB8): brakuje
+003BE0	0x3BE0 PT-CAN, wiadomość (dane przesyłania 0xBA): nieprawidłowa suma kontrolna / egzamin żywy
+003BE1	0x3BE1 PT-CAN, wiadomość (dane przesyłowe 0xBA): brakuje
+003BE2	0x3BE2 PT-CAN, wiadomość (DKG kontrola prędkości, 0xB8): Procedura monitorowania
+003BE7	0x3BE7 PT-CAN, wiadomość (button operacyjny MSA, 0x195): brakuje
+003BEC	0x3BEC PT-CAN, Ambasada (Operacja Control Cruise, 0x194): nieprawidłowa suma kontrolna / egzamin żywy
+003BED	0x3BED PT-CAN, Ambasada (Operacja Control Cruise, 0x194): brakuje
+003BF0	0x3BF0 PT-CAN, wiadomość (Uznanie statusu kierowcy, 0x2F1): nieprawidłowa suma kontrolna
+003BF1	0x3BF1 PT-CAN, wiadomość (Uznanie statusu kierowcy, 0x2F1): brakuje
+003BF4	0x3BF4 PT-CAN, wiadomość (ZV i status drzwi, 0x2FC): brakuje
+00CD83	0xCD83 zasilanie: aktywne
+00CD85	0xCD85 PT-CAN, message (terminal status, 0x130): checksum wrong
+00CD86	0xCD86 PT-CAN, wiadomość (stan terminal, 0x130): brakuje
+00CD87	0xCD87 PT CAN błędy komunikacji: CAN Bus Off lub CAN bus wadliwy
+00CD89	0xCD89 PT-CAN, wiadomość (status wyłączenia elektrycznej pompy paliwowej, 0x135): brakuje
+00CD8B	0xCD8B PT-CAN, message (Stella demand EMF, 0x1A7): checksum wrong
+00CD8C	0xCD8C PT-CAN, wiadomość (Stella demand EMF, 0x1A7): brakuje
+00CD8F	0xCD8F PT-CAN, wiadomość (dany transmisji wyświetlacza 0x1D2): brakuje
+00CD91	0xCD91 PT-CAN, message (status EMF, 0x201): checksum wrong
+00CD92	0xCD92 PT-CAN, wiadomość (status EMF, 0x201): brakuje
+00CD95	0xCD95 PT-CAN, message (Lamp state 0x21A): lacking
+00CD98	0xCD98 PT-CAN, wiadomość (statusa przyczep, 0x2E4): brakuje
+00CD9B	0xCD9B PT-CAN, wiadomość (czas / data, 0x2F8): brakuje
+00CD9D	0xCD9D PT-CAN, message (vehicle mode, 0x315): checksum wrong
+00CD9E	0xCD9E PT-CAN, wiadomość (tryb pojazdu, 0x315): brakuje
+00CDA1	0xCDA1 PT-CAN, wiadomość (spęg ładowania zarządzania zasilą, 0x334): brakuje
+00CDA2	0xCDA2 PT-CAN, wiadomość (status kabriolet top, 0x27E): brakuje
+00CDA4	0xCDA4 PT-CAN, wiadomość (statowa przejście wstecz, 0x3B0): brakuje
+00CDA5	0xCDA5 PT-CAN, wiadomość (wykonanie zapotrzebowania na kierownictwo momentu obrotowego, 0xB1): AFS / STE wyłączone lub ukonanie obrotowego nieważne
+00CDA6	0xCDA6 PT-CAN, message (torque demand steering, 0xB1): checksum wrong
+00CDA7	0xCDA7 PT-CAN, wiadomość (wykonawanie zapotrzebowania na moment, 0xB1): brakuje
+00CDA8	0xCDA8 PT-CAN, wiadomość (pozycja momentu obrotowego AFS, 0xB9): AFS / STE wyłączony lub torem kierowniczym nieważny
+00CDA9	0xCDA9 PT-CAN, message (torque request AFS, 0xB9): checksum wrong
+00CDAA	0xCDAA PT-CAN, wiadomość (pozycja torku AFS, 0xB9): brakuje
+00CDAB	0xCDAB PT-CAN, przesłanie (połączenie napędowe z napędem momentu obrotowego koła wymagane, 0xBF): Badanie na żywo
+00CDAC	0xCDAC PT-CAN, wiadomość (połączenie napędowe z napędem momentu obrotowego koła wymagane, 0xBF): nieprawidłowa suma kontrolna
+00CDAD	0xCDAD PT-CAN, wiadomość (połączenie napędowe z napędem momentu obrotowego koła, 0xBF): brakuje
+00CDB0	0xCDB0 PT-CAN, wiadomość (okołek kierownicy, 0xC4): brakuje
+00CDB1	0xCDB1 błąd komunikacji PT CAN: wadliwy moduł DPRAM CAN
+00CDB2	0xCDB2 PT-CAN, wiadomość (pozycja o nominalny moment obrotowy 0xBB): brakuje
+00CDB3	0xCDB3 PT-CAN, message (torque request AFS, 0xB9): Loss moment too big
+00CDB4	0xCDB4 PT-CAN, wiadomość (status diagnostyczny czujnika OBD, 0x5E0): brakujące kombinowanie nadawców
+00CDB6	0xCDB6 PT-CAN, wiadomość (wykonanie zapotrzebowania na moment obrotowy, 0xB1): Moment utraty zbyt duży
+00CDB7	0xCDB7 PT-CAN, wiadomość (status pompy paliwa elektrycznego, 0x335): brakuje
+00CDB8	0xCDB8 PT-CAN, wiadomość (powinięcie terminale statusu, 0x365): brakuje
+00CDB9	0xCDB9 PT CAN, wiadomość (Sensory drzwi zabezpieczone stanem BN2000, 0x1E1): nieprawidłowa suma kontrolna
+00CDBA	0xCDBA PT-CAN, wiadomość (Sensory drzwi statusowe zabezpieczone BN2000, 0x1E1): brakuje
+00FFFF	nieznana wina

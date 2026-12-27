@@ -1,0 +1,68 @@
+009C48	mixing air flap left (LIN)
+009C49	po prawej stronie klapki powietrznej mieszania (LIN)
+009C4A	zawór świeżego powietrza / recykulacji / ciśnienia (LIN)
+009C4B	De frost flap (LIN)
+009C4C	Flap pomieszczenia (LIN)
+009C4D	W przypadku pojazdów silnikowych
+009C4E	Flap warstwy (LIN)
+009C50	Wyrzuty z zakładów do przechowywania lub do przechowania
+009C52	Wyrzuty z zakładki (LIN)
+009C53	EH (LIN)
+009C54	Autostrada (LIN)
+009C56	Wzrost stopów czujnika temperatury
+009C58	Czujnik temperatury wewnętrznej
+009C5F	Wentylacja czujnikiem temperatury
+009C61	5V wyjściowe urządzenia obwodowe
+009C62	Sprzęt do przechowywania wody
+009C63	Switch link disk
+009C6C	12V wyjściowe urządzenia obwodowe
+009C6E	czujnik słoneczny
+009C75	Podmiot / nadmiot
+009C7B	Wnętrza czujnika Fan
+009C8F	Interwencja w zakresie zarządzania energią
+009C90	Wydział sterujący jest wadliwy
+009C97	Wyrównanie
+009CA7	Modu energetycznego aktywnego
+009CA8	EKK: wyłączenie w wyniku błędu w przewodu zapalniczki laboratoryjnej
+009CA9	EKK nie odpowiada, błąd autobusu
+009CAA	EKK: wyłączenie z powodu błędu w chłodnicy obudowy.
+009CB1	EKK overcurrent
+009CB5	EKK: Inwertery nadtemperaturą
+009CB6	EKK: HV supply undervoltage or overvoltage
+009CB7	EKK: wyłączanie w związku z problemami z uruchomieniem
+009CB8	EKK: wyłączenie z powodu błędu czujnika
+009CB9	EKK: Wyłączenie z powodu błędu
+009CBB	EKK: wyłączenie z powodu komunikacji LIN BUS
+009CBE	Przycisk DTC
+00E704	CAN-BUS. physical bus error
+00E707	Can-bus off
+00E714	Can ambasada terminal status
+00E715	/Może wysłaniać temperaturę
+00E716	Czy ambasada dimming
+00E717	Czy ambasada motor danych
+00E718	Czy status ambasady ciśnienie obwodów chłodniczych
+00E719	Can embassy mileage / range
+00E71A	Czy ambasada torque 3
+00E71B	Can embassy heat flow engine
+00E71C	Czy ambasada szybkość
+00E71D	Can embassy status PDC
+00E71E	Can embassy status BFS
+00E71F	Can ambassy status FAS
+00E720	Czy ambasada Power Management kontrolę konsumentów
+00E721	Czy czujnik stanu ambasady AUC
+00E722	Can embassy status radio key
+00E723	CAN message status fog lens front
+00E724	CAN message status stratification Fund
+00E725	CAN message chassis number
+00E726	CAN message units
+00E727	CAN message światło LCD
+00E728	CAN message relative time
+00E729	CAN message status HDC
+00E72A	CAN message status water valve
+00E72B	Pompa wodna pomocnicza o statusie wiadomości CAN
+00E72C	CAN message Crash
+00E72D	CAN message Status węzeł kompresora powietrza
+00E72E	CAN message status MSA
+00E72F	TORK 2
+00E734	SIGNAŁ HV_RDY
+00FFFF	nieznana wina

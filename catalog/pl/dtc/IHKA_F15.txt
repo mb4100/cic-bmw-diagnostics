@@ -1,0 +1,378 @@
+027800	Aktywny sposób oszczędności energii
+02FF78	Wykres błędów w zakresie błędów składników tylko do celów testowych
+801160	eDH: OBD czujnik napięcia pomiędzy kanałem 1 Mosfets - krótki przejście po minusie / przerwanie przewodu
+801161	eDH: OBD czujnik napięcia pomiędzy kanałem 1 Mosfets - skrót do plus
+801162	eDH: OBD czujnik napięcia pomiędzy kanałem 1 Mosfets - przerwanie przewodu
+801163	eDH: OBD czujnik napięcia pomiędzy kanałem 1 Mosfets - nad specyfikowanym obszarem pracy
+801164	eDH: OBD czujnik napięcia pomiędzy kanałem 1 Mosfets - poniżej specyfikowanego zakresu pracy
+801165	eDH: OBD czujnik napięcia pomiędzy kanałem 1 Mosfeta - błędy w plazybilności
+801166	eDH: OBD czujnik napięcia pomiędzy kanałem 2 Mosfets - krótki przejście po minusie / przerwanie przewodu
+801167	eDH: OBD czujnik napięcia pomiędzy kanałem Mosfets 2 - krótki przejście po Plus
+801168	eDH: OBD czujnik napięcia pomiędzy kanałem 2 Mosfets - przerwanie przewodu
+801169	eDH: OBD czujnik napięcia pomiędzy kanałem 2 Mosfets - nad specyfikowanym obszarem pracy
+80116A	eDH: OBD czujnik napięcia pomiędzy kanałem 2 Mosfets - poniżej specyfikowanego obszaru pracy
+80116B	eDH: OBD czujnik napięcia pomiędzy kanałem 2 Mosfeta - błędy w plazybilności
+80116C	eDH: OBD czujnik napięcia pomiędzy kanałem 3 Mosfets - krótki przejście po minusie / przerwanie przewodu
+80116D	eDH: OBD czujnik napięcia pomiędzy kanałem 3 Mosfets - skrót do plus
+80116E	eDH: OBD czujnik napięcia pomiędzy kanałem 3 Mosfets - przerwanie przewodów
+80116F	eDH: OBD czujnik napięcia pomiędzy kanałem 3 Mosfets - nad specyfikowanym obszarem pracy
+801170	eDH: OBD czujnik napięcia pomiędzy kanałem 3 Mosfets - poniżej specyfikowanego zakresu pracy
+801171	eDH: OBD czujnik napięcia pomiędzy kanałem 3 Mosfeta - błędy w plazybilności
+801180	Zmrożenie silnika: błędy inicjalizacyjne
+801181	Zmrożenie silnika: błędy wewnętrzne silnika
+801182	Zmrożenie silnika: zablokowanie
+801186	Silnik powietrza w lewo środkowym: błędy inicjacji
+801187	Silnik powietrza w lewo środkowym: wewnętrzne błędy silnika
+801188	Silnik powietrza w środku lewo: blokada
+801189	Motoryzacja powietrza w środkowym prawo: błędy inicjalizacyjne
+80118A	Węzło powietrza w środku: błędy wewnętrzne silnika
+80118B	Silnik powietrza w środku: blokowanie
+80118F	Silnik przednie lewo: błędy inicjalizacyjne
+801190	Silnik przednie lewo: wewnętrzne błędy silnika
+801191	Silnik podnóża przedniej lewej: blokada
+801192	Płaszcz przedni prawy: błędy w inicjalizacji
+801193	Silnik przednia prawica: błędy wewnętrzne silnika
+801194	Silnik podnóżka przednia prawica: blokowanie
+801195	Płaszcz motoryzacyjna z tyłu na lewo: błędy inicjacyjne
+801196	Motoryzacja tylnej lewej części podnóża: wewnętrzne błędy silnika
+801197	Podstawy motoryzacyjne z tyłu na lewo: blokada
+801198	Płaszcz motoryzacyjna w tylnej prawej części: błędy inicjacyjne
+801199	Motoryzacja podnóża z tyłu w prawo: wewnętrzne błędy silnika
+80119A	Podłogowe silniki z tyłu na prawej stronie: blokada
+80119B	Wykład silnika z przodu na lewo: błędy w inicjacji
+80119C	Wykład silnika z przodu na lewo: błędy wewnętrzne silnika
+80119D	Wykład silnika przednie lewo: blokada
+80119E	Wykład silnika: błędy w inicjacji
+80119F	Wykład silnika z prawej przodu: błędy wewnętrzne silnika
+8011A0	Silnik przedni prawicowy: blokada
+8011A1	Poziom silnika z tyłu na lewo: błędy w inicjacji
+8011A2	Poziom silnika z tyłu na lewo: błędy wewnętrzne silnika
+8011A3	Poziom silnika z tyłu na lewo: blokada
+8011A4	Motoryzacja z tyłu na prawo: błędy w inicjacji
+8011A5	Poziom silnika z tyłu na prawo: błędy wewnętrzne silnika
+8011A6	Sławy motoryzacyjne z tyłu na prawo: blokada
+8011A7	Motory tłumienie: błędy inicjalizacyjne
+8011A8	Prężnik tłumienie: błędy wewnętrzne silnika
+8011A9	Silnik Ciśnienie zatłoczone: zablokowanie
+8011AA	Silnik powietrza świeżego: błędy w inicjalizacji
+8011AB	Silnik powietrza świeżego: wewnętrzne błędy silnika
+8011AC	Silnik do przepływu świeżego powietrza: blokowanie
+8011AF	Odczuwalniki temperatury pary: krótki wstrzyknięcie po przekroczeniu lub przerwie
+8011B0	Odczuwalnik temperatury pary: krótki wstrzyknięcie do minus
+8011B1	Wypełniacz wymiennika ciepła na lewo: krótki po plusie lub przerwie
+8011B2	Część przełączników ciepła na lewo: krótki termin do minus
+8011B3	Wypełniacz wymiennika ciepła po prawej stronie: krótki po plusie lub przerwie
+8011B4	Węglowodrętówka z prawej strony: krótki koniec do minus
+8011B5	Temperatura powietrza na lewo: krótki wstrzyknięcie po plusie lub przerwie
+8011B6	Temperatura powietrza na lewo: krótki wstrzyknięcie do minus
+8011B7	Wypłynnik Temperatura powietrza na prawej stronie: krótki wstrzyknięcie po plusie lub przerwie
+8011B8	Płynnik temperatury powietrza na prawej stronie: krótki wstrzyknięcie do minus
+8011B9	Potencjalem warstwa na lewo: krótki wstrzyknięcie po plusie lub przerwie
+8011BA	Potencjalem warstwa po lewej stronie: krótkość minus
+8011BB	Potencjalem warstwa po prawej stronie: krótki okres po plusie lub przerwie
+8011BC	Potencjalem warstwa po prawej stronie: krótkość minus
+8011BF	Poziom pomiaru zewnętrznego 5 voltów: napięcie ponad 8 voltów
+8011C0	Poziom pomiaru zewnętrznego 5 voltów: napięcie poniżej 2 voltów
+8011C1	FBM-Taste 1: przyciskać lub zatrzymywać dłużej niż x sekundy
+8011C2	FBM-Taste 2: Przycisk lub ustawienie przez dłużej niż x sekundy
+8011C3	Przyciski FBM 3: przyciski lub wyciski dłużej niż x sekundy
+8011C4	Klawisze FBM 4: klawisze przyciskane lub zatwierdzone dłużej niż x sekundy
+8011C5	Przyciski FBM 5: przyciski lub wyciski dłużej niż x sekundy
+8011C6	Klawisze FBM 6: klawisze przyciskane lub zatwierdzone dłużej niż x sekundy
+8011C7	FBM Klawisze 7: klawisze przyciskane lub zatwierdzone dłużej niż x sekundy
+8011C8	FBM-Taste 8: Przycisk lub ustawienie przez dłużej niż x sekundy
+8011C9	Przyciski Eject: przyciski przyciski lub przyciski dłużej niż x sekundy
+8011CA	Klawisze MODE: klawisze przyciśnięte lub zatwierdzone przez dłużej niż x sekundy
+8011CB	TP, AM/FM, TRF: klawiszek przyciskowany lub zatwierdzony dłużej niż x sekundy
+8011CE	Przyciski ON/OFF: przyciski przyciskowe lub zatwierdzone dłużej niż x sekundy
+8011CF	Moduł FBM nie podłączony
+8011D5	Gotowe urządzenie do ogrzewania stałego, pęcherz powietrzny: zabezpieczenie bloków
+8011D7	Gotowe urządzenie do ogrzewania stałego, pompa wodna: krótki przełączenie po przekroczeniu lub przerwie
+8011D8	Gotowe urządzenie do ogrzewania stałego, pompa wodna: krótki przewód według masy
+8011D9	Gotowe urządzenie do ogrzewania, przełącznik: krótki bieg po przekroczeniu lub przerwie
+8011DA	Węże stałe, przełącznik: krótko zamknięte według masy
+8011DB	Gotowe urządzenie do ogrzewania stałego, pompa dozująca: zamknięcie kursu po przekroczeniu lub przerwie
+8011DC	Gotowy urządzenie do ogrzewania stałego, pompę do wysyłania: krótki przewód według masy
+8011DF	Gotowe urządzenie: wykryto nadpłynność
+8011E0	Elektryczne urządzenia do ogrzewania stałego: wykryto pod napięciem
+8011E1	Elektryczne urządzenia: nadgrzewanie (elektryczne urządzenie zamknięte)
+8011E2	Gotowe urządzenie do ogrzewania stałego: Gotowe jest zamknięte
+8011E6	Gotowe urządzenie do ogrzewania stałego: rozpad płomienia
+8011E7	Gotowe urządzenie do ogrzewania stałego: rozpad płomienia - powtarzający się rozpad w cyklu ogrzewania
+8011E8	Elektryczne urządzenie do ogrzewania stacjonarnego: płomień - brak startu
+8011EC	Gotowość stacjonarna: komunikacja LIN - bit error
+8011EF	Standheizgerat: LIN-Kommunikation - Signal mit Ungultigkeitssignatur
+8011F0	Gotowe urządzenie do ogrzewania stałego: przekroczanie maksymalnego wymogu ogrzewania
+8011F4	Gotowe ogrzewanie: Wyłączenie zależne od systemu - Wyłączenie dla konsumentów
+8011F5	Gotowe urządzenie: Wyłączenie w zależności od systemu - osiągnięte rezerwy paliwa
+8011F6	Elektryczne ogrzewanie: krótkie lub przerwane w linii ogrzewania
+8011F7	Elektryczne grzejniki: błędy w komunikacji
+8011F8	Elektryczne grzejniki: nadtemperatura
+8011FA	Elektryczne ogrzewanie: podpłyn lub nadpłyn
+801203	Stopień przeczytania: błędy wewnętrzne
+801204	Stopień odcinka: krótki lub zablokowany
+801205	Stopień przepływu: Aktywne ograniczenie nadtemperatury
+801206	Stopień przepływu: wykryto nadpłynę lub podpłynność
+801207	Stopień przepływu: przerwanie silnika
+801208	Stopień odbioru: Aktywne ograniczenie prądu
+801209	Stopień przeczytania: błędy w komunikacji
+80120A	LIN: niepowodzone adresowanie samochodu
+80120C	Wewnętrzne błędy w systemie podatkowym
+80120D	Wykryte pod napięciem
+80120E	Wykryto nadpłynność
+80120F	Nie można komunikować się z AC_LIN1
+801210	Nie można komunikować się z AC_LIN2
+801211	Kodowanie: Urządzenie sterowania nie jest kodowane
+801212	Kodowanie: nieprawdopodobne dane podczas transakcji
+801213	Kodowanie: nielegalne podpisywanie danych
+801214	Kodowanie: Kodowanie nie pasuje do pojazdu
+801215	Kodowanie: wystąpiły błędy w kodowaniu
+801218	eKMV: Wyłączenie w związku z nadprzedzeniem lub pod napięciem
+801219	eKMV: zmniejszenie mocy ze względu na nadtemperaturę przełączników
+80121A	Lin-bus: prędkość przełączenia w stosunku do masy
+801222	Kompresor: wyłączony z powodu braku uwalniania DME
+801223	Kompresor: wyłączone z powodu funkcjonalnych warunków obszaru
+801224	Kompresor: wyłączony z powodu nadciśnienia w cyklu chłodniczego
+801225	Kompresor: wyłączony z powodu nadciśnienia w cyklu chłodnego środka
+801228	Zarządzanie energią elektryczną: zmniejszenie wydajności pęcherza
+80123A	Węgiel włączający się do urządzenia dźwiękowego: wyłączone z powodu nadpłynności
+80123B	Węgiel włączający się do urządzenia dźwiękowego: wyłączony z powodu niedopuszczalności
+80123C	Diski dyskowe: nie wykrywamy wersji sprzętu
+801247	Wykonanie wyborów: odwołanie z powodu błędu w eKMV
+801248	Główne elementy: wyłączenie, zapobieganie z powodu niskiej napięcia w zakresie zarządzania energią elektryczną (wyłączenie konsumenta)
+801249	Główne źródła energii elektrycznej: wyłączenie ze względu na zarządzanie mocą wysokiego napięcia (HVPM)
+80124A	Władze stacjonarne: nie mogły zostać uruchomione z powodu zarządzania mocą wysokiego napięcia (HVPM)
+80124B	Wyrzuty: wyłączone z powodu nieprawidłowego sygnału czujnika ciśnienia
+80124C	Wyrzuty: wyłączone z powodu zaporówki z lampy chłodnej
+80124D	eKMV: Zatrzymanie z powodu błędów w klimatyce obróbki z chłodnymi środkami
+80124E	eKMV: Wyłączenie z powodu błędu w obudowie zapalniczki do przechowywania wysokiego napięcia
+801251	eKMV: Odłączone z powodu problemów z uruchomieniem
+801252	eKMV: błędy wewnętrzne
+801253	eKMV: Redukcja mocy z pracy na lodówce lub grzewce poprzez zarządzanie energią
+801254	Sterowanie, konserwacja: zapobieganie wielokrotnemu aktywowaniu między dwoma cyklami jazdy
+801257	Temperatura wnętrza wypełniacza (nieprzepełnione powietrzem, kompensacja słoneczna): wykryto defekt
+801261	Ogrzewanie trzeciej serii, moduł PTC: przerwanie
+801262	Ogrzewanie trzeciej serii, moduł PTC: krótki
+801263	Ogrzewanie w trzeciej serii siedzeń, przechowywanie: krótkie zakończenie
+801264	Ogrzewanie w trzeciej kolejce siedzenia, podmuch: przerwanie
+801269	Gotowe urządzenie do ogrzewania: Niewystarczający przepływ ciepła (cykl wody ciepłej)
+80126A	Wykorzystywane w postaci silnika stałego: niewłaściwe urządzenie do ogrzewania (variant paliwa)
+80126B	Gotowe urządzenie: błędy wewnętrzne (sensory, aktory, elektronika)
+801372	eDH: OBD błędy pamięci RAM
+801373	eDH: OBD błędy pamięci EEPROM
+801374	eDH: OBD błędy w oprogramowaniu
+801375	eDH: OBD błędy w oprogramowaniu Watchdog
+801376	eDH: błędy OBD w peryferyjnym mikrocontrollerze
+801380	EDH: wewnętrzne błędy EDH
+801381	EDH: Lin-timeout
+801382	EDH: OBD HV czujnik napięcia nad obszarem pracy
+801383	EDH: OBD HV czujnik napięcia w obszarze pracy
+801384	EDH: Błąd w systemie - przepływ ciepła
+801385	EDH: OBD Temperaturowy czujnik płytka nad obszarem operacyjnym
+801386	EDH: OBD Temperaturowy czujnik sprzętu na obszarze pracy
+801387	EDH: Zniszczanie
+801388	EDH: OBD Temperaturowy czujnik płytka Przesłonięcie do masy / przewód przerwany
+801389	EDH: OBD Temperaturowy czujnik
+80138A	EDH: OBD Temperaturowy czujnik lodówki Przesłona baterii / przewodu
+80138B	EDH: Zamknięcie
+80138C	EDH: OBD Temperaturowy czujnik płytka w obszarze pracy
+80138D	EDH: OBD Temperaturowy czujnik ciepła w obszarze pracy
+80138E	EDH: Niewykorzystanie napięcia/nieprawdopodobna komunikacja z procesorem
+80138F	EDH: Nieprawidłowe wymaganie o ogrzewanie
+801390	EDH: OBD Temperaturowy czujnik płytka krótko do baterii
+801391	eDH: OBD HV czujnik napięcia krótki przełączenie do masy / przewodu przerwany
+801392	eDH: OBD HV czujnik napięcia włączenie krótkie do baterii
+801393	eDH: OBD HV czujnik napięcia otwarty
+801394	eDH: czujnik prądu OBD 2 plawilizacja
+801395	eDH: czujnik prądu OBD 2 otwarty
+801396	eDH: OBD HV czujnik napięcia
+801397	eDH: czujnik prądu OBD 1 playsualizacja
+801398	eDH: czujnik prądu OBD 1 otwarty
+801399	eDH: czujnik prądu OBD 1 w obszarze operacyjnym
+80139A	eDH: czujnik prądu OBD 1 nad obszarem operacyjnym
+80139B	eDH: Sensor prądu OBD 1 Przesłanie do masy / przewodu przerwane
+80139C	eDH: czujnik prądu OBD 1 przełączenie do baterii
+80139D	eDH: OBD Temperature Sensor Platina Plausiblizacja
+80139E	eDH: OBD Temperature Sensor Platina otwarta
+80139F	eDH: czujnik prądu OBD 2 w obszarze pracy
+8013A0	eDH: czujnik prądu OBD 2 nad obszarem operacyjnym
+8013A1	eDH: OBD czujnik prądu 2 Przesłonięcie do masy / przewodu
+8013A2	nieprzekonane
+8013A3	Nieprawidłowe funkcjonowanie elektrycznych przewodników ogrzewających
+8013A4	eDH: czujnik prądu OBD 2 przełączenie do baterii
+8013A5	eDH: czujnik prądu OBD 3 Przesłonięcie do masy / przewodu
+8013A6	eDH: czujnik prądu OBD 3 krótki przewód do baterii
+8013A7	eDH: OBD czujnik temperatury
+8013A8	eDH: OBD czujnik temperatury
+8013A9	eDH: OBD błędy pamięci ROM
+8013AA	eDH: czujnik prądu OBD 3 otwarty
+8013AB	eDH: czujnik prądu OBD 3 nad obszarem operacyjnym
+8013AC	eDH: czujnik prądu OBD 3 w obszarze operacyjnym
+8013AD	eDH: czujnik prądu OBD 3 plawilizacja
+8013AE	eDH: OBD czujnik napięcia nad mosfetem 1 - Przesłonięty po masie / przewodzie
+8013AF	eDH: OBD czujnik napięcia nad mosfetem 1 - krótki przewód baterii
+8013B0	eDH: czujnik napięcia OBD nad mosfetem 1 - otwarty
+8013B1	eDH: OBD czujnik napięcia nad Mosfets 1 - nad obszarem pracy
+8013B2	eDH: czujnik napięcia OBD nad Mosfets 1 - pod obszarem pracy
+8013B3	eDH: czujnik napięcia OBD nad mosfetem 1 - plawizja
+8013B4	eDH: OBD czujnik napięcia nad mosfetem 2 - Przesłonięty po masie / przewodzie
+8013B5	eDH: OBD czujnik napięcia nad mosfetem 2 - krótki przewód baterii
+8013B6	eDH: czujnik napięcia OBD nad mosfetem 2 - otwarty
+8013B7	eDH: OBD czujnik napięcia nad Mosfets 2 - w obszarze operacyjnym
+8013B8	eDH: czujnik napięcia OBD nad Mosfets 2 - nad obszarem pracy
+8013B9	eDH: czujnik napięcia OBD nad mosfetem 2 - plazybilność
+8013BA	eDH: OBD czujnik napięcia nad mosfetem 3 - Przesłonięty po masie / przewodzie
+8013BB	eDH: OBD czujnik napięcia nad mosfetem 3 - krótki odcinek po baterii
+8013BC	eDH: czujnik napięcia OBD nad mosfetem 3 - otwarty
+8013BD	eDH: OBD czujnik napięcia nad Mosfets 3 - w obszarze operacyjnym
+8013BE	eDH: OBD czujnik napięcia nad Mosfets 3 - nad obszarem pracy
+8013BF	eDH: OBD czujnik napięcia nad Mosfetem 3 - plazybilność
+8013C0	EKMV: OBD czujnik temperatury Platina 1
+8013C1	eKMV: OBD Sensor Temperatura Platina 1
+8013C2	eKMV: OBD czujnik temperatury Platina 1
+8013C3	eKMV: OBD Sensor Temperatury Platina 1 Powyżej zakresu wartości
+8013C4	eKMV: OBD Sensor Temperatury Platina 1 poniżej zakresu słynnego
+8013C5	eKMV: OBD Sensor Temperatura Platina 1
+8013C6	EKMV: OBD Sensor Temperatury Platina 2
+8013C7	eKMV: OBD Sensor Temperatura Platina 2
+8013C8	EKMV: OBD czujnik temperatury Platina 2
+8013C9	eKMV: OBD Sensor Temperatura Platina 2 Powyżej zakresu wartości płynnej
+8013CA	eKMV: OBD Sensor Temperature Platina 2 poniżej zakresu wartości słynnego
+8013CB	eKMV: OBD czujnik temperatury Platina 2
+8013CC	EKMV: OBD HV czujnik napięcia krótki zakres masy / przerwanie przewodów
+8013CD	EKMV: OBD HV czujnik napięcia krótkoterminowy do baterii
+8013CE	EKMV: OBD HV sensor napięcia przerwany
+8013CF	EKMV: OBD HV czujnik napięcia nad przedziałem wartościowym
+8013D0	EKMV: OBD HV czujnik napięcia poniżej zakresu wartości bieżącej
+8013D1	EKMV: OBD HV czujnik napięcia
+8013D2	EKMV: OBD napięcie na kierowcy silnika krótki przełączenie po masie / przerwanie przewodów
+8013D3	EKMV: OBD napięcie na silniku krótkoterminowe po baterii
+8013D4	eKMV: OBD napięcie przy przerwie silnika
+8013D5	eKMV: OBD napięcie na kierowcy silnika powyżej przedziału słonecznego
+8013D6	eKMV: OBD napięcie na kierowcy silnika poniżej przedziału biegłych wartości
+8013D7	EKMV: OBD napięcie na silnikowym kierowcy
+8013D8	EKMV: OBD Sensor Elektryczny Faza 1 Krótki zakres masy / Przerwanie przewodów
+8013D9	EKMV: OBD Sensor Elektryczny Faza 1
+8013DA	EKMV: OBD czujnik prądu faza 1 przerwana
+8013DB	eKMV: czujnik prądu OBD faza 1 nad zakresem wartości prawdopodobnej
+8013DC	eKMV: OBD czujnik prądu faza 1 poniżej wartości prawdopodobnej
+8013DD	eKMV: OBD Sensor Elektryczny Faza 1
+8013DE	EKMV: OBD Sensor Elektrowy Faza 2 Krótki przełączenie do masy / przerwanie przewodów
+8013DF	EKMV: OBD Sensor Elektryczny Faza 2 Przesłonięcie do baterii
+8013E0	EKMV: OBD-Sensor prądu faza 2 przerwana
+8013E1	eKMV: OBD czujnik prądu faza 2 powyżej zakresu wartości prawdopodobnej
+8013E2	eKMV: czujnik prądu OBD faza 2 poniżej wartości prawdopodobnej
+8013E3	eKMV: OBD Sensor Elektryczny Faza 2
+8013E4	EKMV: OBD Sensor Elektryczny Faza 3 Krótki zakres masy / przerwanie przewodów
+8013E5	EKMV: OBD Sensor Elektryczny Faza 3
+8013E6	EKMV: OBD czujnik prądu faza 3 przerwana
+8013E7	eKMV: OBD czujnik prądu faza 3 powyżej zakresu wartości prawdopodobnej
+8013E8	eKMV: OBD czujnik prądu faza 3 poniżej wartości prawdopodobnej
+8013E9	eKMV: OBD Sensor Elektryczny Faza 3
+8013EA	eKMV: OBD błędy pamięci RAM
+8013EB	eKMV: OBD błędy pamięci ROM
+8013EC	EKMV: OBD błędy pamięci EEPROM
+8013ED	eKMV: OBD błędy w oprogramowaniu
+8013EE	eKMV: OBD błędy w oprogramowaniu Watchdog
+8013EF	eKMV: OBD błędy Micro-controller perifery
+8013F0	eKMV: OBD czujnik prądu DC krótki przełączenie do masy / przerwanie przewodów
+8013F1	EKMV: OBD czujnik prądu DC
+8013F2	EKMV: OBD czujnik prądu DC
+8013F3	eKMV: OBD czujnik prądu DC powyżej zakresu prawdopodobieństwa
+8013F4	eKMV: OBD czujnik prądu DC poniżej wartości prawdopodobnej
+8013F5	EKMV: OBD czujnik prądu DC
+8013F6	Badanie funkcjonowania eKMV (OBD)
+8013FA	Działalność urządzenia do przechowywania
+8013FB	Większa liczba błędów w pamięci RAM (IHKA)
+8013FC	Pomyślenie:
+8013FD	EEPROM błędy pamięci (IHKA)
+8013FE	Wyrzuty w czasie eksploatacji oprogramowania (IHKA)
+8013FF	Oprogramowanie błędy obserwacyjne (IHKA)
+E7041E	Moduł sterowania IuK-CAN
+E70BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+E70C1E	AC-LIN: Motor nie reaguje na defrosting
+E70C20	AC-LIN: silnik nie reaguje
+E70C21	AC-LIN: silnik powietrza w prawo środkowe nie odpowiada
+E70C23	AC-LIN: silnik podnóża lub podnóża lewy nie odpowiada
+E70C24	AC-LIN: silnik, skrzynię po prawej stronie nie odpowiada
+E70C25	AC-LIN: silnik tylnej lewej skrzyni nie odpowiada
+E70C26	AC-LIN: silnik tylna skrzynię po prawej stronie nie odpowiada
+E70C27	AC-LIN: silnik nie reaguje
+E70C28	AC-LIN: silnik przednia prawica nie reaguje
+E70C29	AC-LIN: Motoryzacja tylnej lewy nie odpowiada
+E70C2A	AC-LIN: silnik z tyłu na prawo nie odpowiada
+E70C2B	AC-LIN: silnik nie reaguje na ciśnienie tłumienia
+E70C2C	AC-LIN: silnik nie reaguje
+E70C2D	AC-LIN: Stopień odczytu nie odpowiada
+E70C2E	AC-LIN: Elektryczny grzejnik nie reaguje
+E70C2F	AC-LIN: Nie reaguje na ogrzewanie stacjonarne
+E70C30	EKMV nie odpowiada
+E70C31	eKMV: Odłączone z powodu błędów komunikacyjnych LIN
+E70C32	AC-LIN: Ogrzewanie trzeciej serii nie odpowiada
+E70C3A	/ EDH nie odpowiada .
+E71400	/Mówienie (0x2CA, temperatura zewnętrzna):
+E71401	0x202, zmarszczek: Wypadek
+E71402	Przesłanie (0x3F9, dane linii napędowej 2): Wypadek
+E71403	Wiadomość (0x330, odległość / zasięg): Wypadek
+E71404	Wiadomość (0x12F, przyczepy): Wypadek
+E71405	Wiadomość (0x393, regulacja jasności LCD): Wypadek
+E71406	Przesłanie (0x3B3, Power Management, Consumer Control): Wypadek
+E71407	0x3D3, status czujnika słonecznego:
+E71408	Informacja (0x22A, status BFS): Wypadek
+E71409	Przesłanie (0x2D2 Status Ciśnienie: Chłodny obwod): Wypadek
+E7140A	Przesłanie (0x232, status FAS): Wyłączenie
+E7140B	Przesłanie (0x2D1, status przyczepy płytka V): Wypadek
+E7140C	Przesłanie (0x23E, Status Climate Fund): Wypadek
+E7140E	Przesłanie (0x2D0, status czujnika AUC): Wypadek
+E7140F	Przesłanie (0x3FA, Status Ślubu Funduszu Klimatycznego):
+E71410	Przesłanie (0x2D6, status kompresora klimatycznego)
+E71411	Informacja (0x2CF, status pompy dodatkowej wody): Wypadek
+E71412	0x2C2, Temperatura jest funduszem: Wypadek
+E71413	Przesłanie (0x0A5, biegówka 1): Wypadek
+E71414	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+E71415	Wiadomość (0x3FB, dane linii napędowej 1): Wypadek
+E71416	Przesłanie (0x1B9, zarządzanie ciepłem, sterowanie silnikiem):
+E71417	Sygnał (temperatura na zewnątrz w 0x2CA): niedopuszczalny
+E71418	Sygnał (Steuerung_Beleuchtung_Schalter w 0x202): impfangen ungultig
+E71419	Sygnał (status_propulsion_vehicle w 0x3F9): nieprawidłowo przyjmowany
+E7141A	Sygnał (temperatura_motora_prędkości w 0x3F9): nieprawidłowo odbiór
+E7141B	Sygnał (Status_Klemme w 0x12F): impfangen ungultig
+E7141C	Sygnał (Status_Solarsensor_BF w 0x3D3):
+E7141D	Sygnał (Status_Solarsensor_FA w 0x3D3):
+E7141E	Sygnał (Status_Sitzheizung_BF w 0x22A):
+E7141F	Sygnał (Status_Sitzklima_BF w 0x22A):
+E71420	Sygnał (Daten_Drucksensor_Kaltekreislauf w 0x2D2): impfangen
+E71421	Sygnał (Status_Sitzheizung_FA w 0x232): impfangen ungultig
+E71422	Sygnał (Status_Sitzklima_FA w 0x232): impfangen ungultig
+E71423	Sygnał (Daten_Beschlag_Scheibe_V w 0x2D1): impfangen ungultig
+E71424	Sygnał (Status_AC_Fond w 0x23E):
+E71425	Sygnał (Bedienung_Schichtung_FAH w 0x23E): niewykorzystany
+E71426	Sygnał (Bedienung_Schichtung_BFH w 0x23E): nieprzyjemny
+E71429	Sygnał (Daten_Sensor_AUC w 0x2D0): impfangen ungultig
+E7142A	Sygnał (temperatura_Soll_BFH w 0x3FA): nieprzyjemny
+E7142B	Sygnał (temperatura_Soll_FAH w 0x3FA): nieprzyjemny
+E7142C	Sygnał (Status_Klima_Kompressor_Kupplung w 0x2D6):
+E7142D	Sygnał (Status_Zusatzwasserpumpe w 0x2CF): impfangen ungultig
+E7142E	Sygnał (temperatura_przewodnictwo_FAH w 0x2C2): nieprawidłowy
+E7142F	Sygnał (temperatura_przegląd_BFH w 0x2C2): nieprzyjemny
+E71431	Sygnał (jest_prędkość obrotu_motora_kręgu w 0x0A5): nieprawidłowo przyjmuje
+E71432	Sygnał (prędkość_pojazd_głośność w 0x1A1): nieprawidłowo przyjmowany
+E71433	Sygnał (Ziel_LCD_Leuchtdichte w 0x393): niewłaściwy
+E71434	Sygnał (Dampfung_LCD_Leuchtdichte w 0x393): impfangen ungultig
+E71435	Sygnał (Steuerung_Leistung_Verbraucher w 0x3B3): niewykorzystany
+E71436	Sygnał (Steuerung_Standverbraucher w 0x3B3): impfangen ungultig
+E71437	Sygnał (Steuerung_Leistung_Sonderverbraucher w 0x3B3): impfangen ungultig
+E71438	Status sygnału_Warmestrom_DME w 0x1B9): impfangen ungultig
+E71439	0x3A0, stan pojazdu: Wypadek
+E7143A	Wiadomość (0x38C, sterowanie kompresorem klimatycznym): Wypadek
+E7143B	Sygnał (Freigabe_Klimakompresor w 0x38C): impfangen ungultig
+E7143C	Sygnał (Leistung_Klimakompresor_Maximal w 0x38C): nieprzyjemny
+E7143D	Przesłanie (0x1FA, status pamięci wysokiej napięcia 1): Wypadek
+E7143E	Sygnał (Ist_temperature_heat exchanger_high-voltage memory in 0x1FA): nieprzyjemny
+E7143F	Sygnał (Anforderung_Kuhlung_Hochvoltspeicher w 0x1FA): niewykorzystany
+E71440	Wiadomość (0x389, status węzła: wysokiej napięcia akumulator: Wypadek
+E71441	Sygnał (Status_Kalteabsperrventil_Klima w 0x389): impfangen ungultig
+E71448	Wiadomość (0x30B, Status silnika Start Auto): Wypadek
+E71449	Sygnał (Status_Funktion_MSA w 0x30B):
+E7144D	Sygnał (data_temperatura_disk_V w 0x2D1): nieprawidłowo odbiór
+FFFFFF	nieznane miejsce błędu

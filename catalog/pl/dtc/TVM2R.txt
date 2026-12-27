@@ -1,0 +1,24 @@
+00AA88	Dummmy DTC
+00AA89	Wykryto nadpłynność
+00AA8A	Niezkodzona rada podatkowa
+00AA8B	Nie udało się dokonać transakcji z kodami danych
+00AA8C	Sygnacja danych sieciowych nieprawidłowa
+00AA8D	Nieprawidłowo zakodowany system podatkowy
+00AA8E	Transakcja danych w kodzie z nieprawdziwymi danymi
+00AA8F	Aktywny sposób oszczędności energii
+00AA90	W przypadku fatalnego błędu , host wywołał reset z INIC
+00AA9A	Wewnętrzne błędy urządzeń sterowania Hardware
+00AA9B	Właściwe urządzenia sterowania
+00AA9D	Wyjście FBAS 1: krótki termin
+00AA9E	Wyjście FBAS 1: przerwanie lub błędne wylot
+00AA9F	Przesłoneczne anteny 1
+00AAA0	Antenna 1 nieprzełączona, wysoka impedencja
+00AAA1	Przesłoneczne anteny 2
+00AAA2	Antenna 2 nieprzełączona, wysoka impedencja
+00AAA3	Przesłoneczne anteny 3
+00AAA4	Antenna 3 nieprzełączona, wysoka impedencja
+00AAA5	Wyjście FBAS 2: Przerwanie lub błędne wylot
+00AAA6	Wynik FBAS 2: krótki termin
+00DBD0	MOST_RING_DIAGNOSIS
+00DBD2	Podstawowy element nadawcy-przejmujący (FOT): temperatura przekracza krytyczny progi
+00FFFF	nieznane miejsce błędu

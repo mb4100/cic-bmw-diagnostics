@@ -1,0 +1,113 @@
+024D00	Aktywny sposób oszczędności energii
+02FF4D	DM_DUMMY_APL
+481700	Wewnętrzne błędy
+481703	Błąd w oprogramowaniu
+48170B	CODING_EVENT_NOT_CODED
+48170C	CODING_EVENT_TRANSACTION_FAILED
+48170D	Właściwie to jest to, że nie ma żadnych informacji.
+48170E	CODING_EVENT_WRONG_VEHICLE
+48170F	Właściwy organ odpowiedzialny za:
+481710	CSM_E_ERROR_EVENT
+481714	Maksymalna liczba aktywacji osiągnięta przed krachem
+481715	Maksymalna liczba aktywacji bez pasów
+481719	Traktor jest zablokowany
+48171A	Złamało się łącze ciągnika
+481720	Silnik ciągnika nieprzełączony
+481721	Przewód 6 (motora czujnika węgla) Szybki przewód do U_Batt
+481722	Przewód 6 (motora czujnika węgla) Krótki przewód według masy
+481723	Przerwanie linii 6 (motora czujnika węgla)
+481724	Silnik Hallsensor - nieprawdopodobna sekwencja sygnałowa
+481725	Przewód 6 (motory z czujnikiem węgla) niewiarygodnej wartości pomiarowej
+481726	Przewody 8 lub 9 (motory) Krótki przewód do U_Batt
+481727	Przewody 8 lub 9 (motory) Krótki przewód według masy
+48172B	Przewód 3 (paszeta z czujnikiem w pomieszczeniu) Przerwanie
+48172C	Przewód 2 (paszeta, masa) Przerwa
+48172D	Przewody 2 lub 3 (pasy odczuwalne) U_Batt
+48172E	Przewody 2 lub 3 (pasy odczuwalne)
+48172F	Przewód 4 (pasy z czujnikiem,prędkość) Przerwa
+481730	Przewód 4 (płaszczasowy,prędkość) Krótki przejście do U_Batt
+481731	Przewód 4 (pasy odczuwalne,prędkość) Krótki przewód według masy
+481732	Leitung 4 (Hallsensor Gurtband,Geschwindigkeit) nieprawdopodobny sygnał-sekwencja
+481733	Połączenie linii 5 (pasy z czujnikiem, kierunek)
+481734	Przewód 5 (płaszczasowy, kierunkowy) Szybki przewód do U_Batt
+481735	Przewód 5 (płaszczasowy, kierunkowy) Krótki przewód po masy
+481736	Sensor Hall Gurtband - nieprawdopodobny sygnał-sekwencja
+481737	Nieprawidłowe wewnętrzne zasilanie czujnika
+DC440A	FA-CAN: Moduł sterowania Autobus OFF
+DC4BFF	Właściwie to jest to, że
+DC5400	Wiadomość wykrycia preCrash (PCSH_RCOG, ID 0x104): Timeout
+DC5401	Wiadomość wykrycia przedkrasu (PCSH_RCOG, ID 0x104) Sygnał Sumy próby (CRC_PCSH_ RCOG): błędy
+DC5402	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Sygnał Żywy Zahler (ALIV_PCSH_ RCOG)
+DC5403	Wiadomość rozpoznanie przedkrasu (PCSH_RCOG, ID 0x104) Signal Alive numerator (ALIV_PCSH_ RCOG) : błędy
+DC5405	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Kwalifikacja sygnałowa (QU_FN_PCSH_ RCOG) : Ungultig
+DC5406	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Sygnał Zeit bis Kollision (T_COLI_PRD) : Nieprzyzwoity
+DC5410	Wiadomość Gierrate (VYAW_VEH, 0x19F)
+DC5411	Większość danych przekazywanych w systemie jest udostępniana w formie:
+DC5412	Botschaft Gierrate (VYAW_VEH, 0x19F) Sygnał Żywy Zahler (ALIV_VYAW _VEH) : Ungultig
+DC5413	Wielkość przekazu (VYAW_VEH, 0x19F) Sygnał żywy liczby (ALIV_VYAW _VEH) : błędy
+DC5414	Botschaft Gierrate (VYAW_VEH, 0x19F) Sygnał Gierrate
+DC5416	Botschaft Gierrate (VYAW_VEH, 0x19F) Kwalifikacja sygnału (QU_VYAW _VEH) : Ungultig
+DC5420	Większa akceleracja (ACLNX_MASSCNTR, ID 0x199)
+DC5421	Większość z nich jest wyłączona z następujących pozycji:
+DC5422	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Sygnał Żywy Zahler (ALIV_ACLNx_COG) : Ungultig
+DC5423	Większość z nich nie jest w stanie osiągnąć wartości określonych w załączniku I.
+DC5424	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Sygnał Langsbescheunigung Schwarpunkt (AClNX_COG): Ungultig
+DC5426	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Kwalifikacja sygnału (QU_ACLNx_COG) : Ungultig
+DC5430	Powiadomienie o przyśpieszeniu (ACLNY_MASSCNTR, ID 0x19A): Timeout
+DC5431	Powiadomienie o przyśpieszeniu poprzecznym (ACLNY_MASSCNTR, ID 0x19A) Sygnał Sumy próby (CRC_ACLNY _COG) : błędy
+DC5432	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Sygnał żywy Zahler (ALIV_ACLNY _COG) : Ungultig
+DC5433	Większość z nich nie jest w stanie osiągnąć wartości określonych w załączniku I.
+DC5434	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Sygnał Querbeschleunaigung Schwerpunktu (ACL NY_COG): Ungultig
+DC5436	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Kwalifikacja sygnału (QU_ACLNY _COG) : Ungultig
+DC5440	Wiadomość prędkość pojazdu (V_VEH, ID 0x1A1): Timeout
+DC5441	Wiadomość prędkość pojazdu (V_VEH, ID 0x1A1) Sygnał Suma próby (CRC_V_VEh) : błędy
+DC5442	Informacja o prędkości pojazdu (V_VEH, ID 0x1A1) Signal Alive numer (ALIV_V_VEh) : Nieważne
+DC5443	Wiadomość prędkość pojazdu (V_VEH, ID 0x1A1) Signal Alive numer (ALIV_V_VEh) : błędy
+DC5445	Wiadomość prędkość pojazdu (V_VEH, ID 0x1A1) Sygnał prędkości pojazdu ( V_VEH_COG): Nieważne
+DC5446	Informacja o prędkości pojazdu (V_VEH, ID 0x1A1) Sygnał kwalifikacyjny (QU_V_VEh_COG): Nieważny
+DC5450	Większość z nich nie jest w stanie osiągnąć wyników.
+DC5451	Powiadomienie o skutecznym układzie przedniej osi (STEA_FTAX_EFFV, ID 0x302)
+DC5452	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Sygnał Żywy Zahler (ALIV_STEA_FTX_EFGV) : Ungultig
+DC5453	Większość z nich jest w stanie wypełnić się za pomocą systemów, które są w stanie wykorzystać.
+DC5454	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Sygnał Lenkwinkel
+DC5455	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Kwalifikacja sygnału (QU_STEA_FTX_EFGV) : Ungultig
+DC5460	Przesłanie moment hamulcowy (AVL_BRTORQ_SUM, ID 0xEF): Timeout
+DC5461	Większość zestawów w celu uzyskania odpowiednich informacji:
+DC5462	Wiadomość moment hamulcowy (AVL_BRTORQ_SUM, ID 0xEF) Sygnał żywy numer (ALIV_AVL_ BRTORQ _SUM) : Nieprawidłowe
+DC5463	Wiadomość moment hamulcowy (AVL_BRTORQ_SUM, ID 0xEF) Sygnał żywy numer (ALIV_AVL_ BRTORQ _SUM) : błędy
+DC5465	Większość zestawów i urządzeń, które są włączone do obrotowych systemów, nie jest zgodna z wymogami niniejszego rozporządzenia.
+DC5466	Informacja o prędkości hamulca (AVL_BRTORQ_SUM, ID 0xEF) Sygnał Qualifier Prędkość hamulca sumy (QU_AVL_ BRTORQ _SUM) : nieprawidłowe
+DC5468	Sygnał sumę momentu hamulcowego Żądanie kierowcy (AVL_BRTORQ_SUM_DVCH) : Nieważne
+DC5469	Wiadomość prędkość hamulca (AVL_BRTORQ_SUM, ID 0xEF) Sygnał Qualifier Prędkość hamowania
+DC5470	Powiadomienie węgiel jazdy (ANG_ACPD, ID 0xD9): Timeout
+DC5471	Powiadomienie o kącie jazdy pedalu (ANG_ACPD, ID 0xD9) Sygnał Sumy próby (CRC_ANG_ACDP) : błędy
+DC5472	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Sygnał żywy Zahler (ALIV_ANG_AC PD) : Ungultig
+DC5473	Powiadomienie o kącie jazdy pedalu (ANG_ACPD, ID 0xD9) Signal Alive numer (ALIV_ANG_AC PD) : błędy
+DC5475	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Sygnał Winkel Fahhpedal (AVL_ANG_AC PD) : Ungultig
+DC5476	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Kwalifikacja sygnału Winkel Faherpedal (QU_AVL_ANG_AC PD) : Ungultig
+DC5480	Większa liczba wpisów: Timeout
+DC5481	Wiadomość Klem (ID 0x12F) Sygnał Suma próby (CRC_KL CRC) : błędy
+DC5482	Botschaft Klemmen (ID 0x12F) Sygnał Żywy Zahler (ALIV_COU_KL) : Ungultig
+DC5483	Większa liczba sygnału (ALIV_COU_KL): błęd
+DC5484	Wiadomość Przyczep (ID 0x12F) Sygnał stanu pojazdu (ST_VEH_CON): Nieważny
+DC5485	Botschaft Klemmen (ID 0x12F) Status sygnału Klemmen: Ungultig
+DC5490	Informacja o statusie pasów/rozmieszczeniu siedzeń (ST_BLT_CT_SOCCU, ID 0x297): Timeout
+DC5491	Botschaft Gurtstatus/Sitzbelegung (ST_BLT_CT_SOCCU, ID 0x297) Signal Gurtstatus Fahrer (SW_BLTB_SW_DR) : Ungultig
+DC5492	Botschaft Gurtstatus/Sitzbelegung (ST_BLT_CT_SOCCU, ID 0x297) Sygnał Gurtstatus Beifahrer (SW_BLTB_SW_PS): Ungultig
+DC54A0	Większość z nich nie jest w stanie wykorzystać w celu uzyskania odpowiednich informacji.
+DC54A1	Botschaft Turkontakte/Klappen/Zentralverriegelung (STAT_ZV_KLAPPEN, ID 0x2FC) Sygnał Turkontakt Fahrer (ST_DSW_DRD) : Ungultig
+DC54A2	Botschaft Turkontakte/Klappen/Zentralverriegelung (STAT_ZV_KLAPPEN, ID 0x2FC) Sygnał Turkontakt Beifahrer (ST_DSW_PSD): Ungultig
+DC54B1	Botschaft CRASH (ID 0x1FE) Sygnał Uberschreitung Beschleunigungsschwelle (ST_EXCE_THRV_ACLN): Ungultig
+DC54B2	Botschaft CRASH (ID 0x1FE) Sygnał Anzahl ausgeloste Zundpillen (QUAN_TRG_SQBS)
+DC54C0	Powiadomienie o stanie pojazdu (FZZSTD, ID 0x3A0): Timeout
+DC54C2	Informacja o stanie pojazdu (FZZSTD, ID 0x3A0) Sygnał Status zasilania energii (ST_ENERG_FZM): Nieważne
+DC54C3	Powiadomienie o stanie pojazdu (FZZSTD, ID 0x3A0) Sygnał Blokowanie błędu pamięci (ST_ILK_ERRM_FZM) : Nieprawidłowe
+DC54D0	Relacyjny czas (ID 0x328): Timeout
+DC54D1	Botschaft Relativzeit (ID 0x328) Sygnał Sekundenzahler relativ (T_SEC_COU_REL)
+DC54F0	Przesłanie Kilometro (ID 0x330): Timeout
+DC54F1	Pozycja "Botschaft Kilometerstand" (ID 0x330)
+DC5500	Wiadomość Temperatura zewnętrzna (A_TEMP, ID 0x2CA): Timeout
+DC5501	Wiadomość temperatura zewnętrzna (A_TEMP, ID 0x2CA) Sygnał temperatura zewnętrzna (TEMP_EX) : Niewłaściwy
+DC5511	Powiadomienie Status Stabilizacja DSC (ST_STAB_DSC, ID 0x173) : Sygnał Sumy próby (CRC_ST_STOB_DSc) : błędy
+DC5513	Wiadomość Status Stabilizacja DSC (ST_STAB_DSC, ID 0x173) : Signal Alive numer (ALIV_ST_STOB_DSc) : błędy
+FFFFFF	nieznane miejsce błędu

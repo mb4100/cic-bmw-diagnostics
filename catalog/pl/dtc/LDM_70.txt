@@ -1,0 +1,86 @@
+0062CC	0x62CC - Błędy w systemie podatkowym
+0062CD	0x62CD - Błędy w danych kodujących
+0062CE	0x62CE - Wypłaty nad napięciem
+0062CF	0x62CF - Niewykorzystanie napięcia
+0062D1	0x62D1 - Wyłączenie zabezpieczenia przez główny komputer
+0062D2	0x62D2 - Płaskość pedalu
+0062D3	0x62D3 - V_DSC i V_ANZ nieprawdopodobne
+0062D4	0x62D4 - Wyłączenie przez urządzenie sterowania silnikiem
+0062D5	0x62D5 - Zarządzanie stanem parkowym
+0062D6	0x62D6 - Wyłączenie przez urządzenie sterujące hamulcami
+0062D8	0x62D8 - Wyłączenie przez komory
+0062DA	0x62DA - Twardy wyłączenie napędu
+0062DB	0x62DB - Twardy wyłączenie hamulca
+0062DC	0x62DC - Niewłaściwe przewody budzenia
+0062DE	0x62DE - Wykręcenie bezpieczeństwa PT-CAN
+0062DF	0x62DF - Niewykonane błędy w uruchomieniu urządzenia
+0062E2	0x62E2 - NVC Moduł Stan
+0062E6	0x62E6 - Sygnały o stanie pedalu
+0062E7	0x62E7 - Zustand Gierraten sygnał
+0063AC	0x63AC - Płuszczność KOMBI Sygnał nieprzyjemny
+0063AD	0x63AD - Szacuje się, że w ciągu ostatnich kilku lat
+0063AE	0x63AE - Twardy wyłączenie przez komputer monitorujący
+0063AF	0x63AF - Wyłączenie zabezpieczenia przez komputer monitorujący
+0063B0	0x63B0 - DAF nieprogramowany
+0063B3	0x63B3 - Zmniejszenie prędkości hamowania
+0063B5	0x63B5 - Zarządzanie stanem parkowym
+0063CE	0x63CE - Niewłaściwe kalibracje
+0063D0	0x63D0 - Sensor FRR SG Zustand (Wskazówka)
+0063D8	0x63D8 - Interfejs AHM
+0063D9	0x63D9 - Interfejs ASE / ACSM / MRSZ
+0063DA	0x63DA - Interfejs CAS
+0063DB	0x63DB - Interfejs CIC_GW
+0063DC	0x63DC - Interfejs DDE / DME
+0063DD	0x63DD - Interfejs DSC
+0063DE	0x63DE - Interfejs EGS
+0063DF	0x63DF - Interfejs KOMBI
+0063E0	0x63E0 - LDM Interface
+0063E1	0x63E1 - Interfejs LM
+0063E2	0x63E2 - Interfejs FRR
+0063E6	0x63E6 - Interfejs SZL / LWS
+0063E8	0x63E8 - Schnittstelle DSC - Radgeschwindigkeiten Signal ungultig
+0063E9	0x63E9 - Interfejs DSC - Prędkości kolarne
+0063EA	0x63EA - Interfejs EMF
+0063EB	0x63EB - Interfejs FRMFA
+00CE47	0xCE47 - Autobus błędy w komunikacji PT-CAN
+00CE4B	0xCE4B - Autobus błędy komunikacyjne SF-CAN
+00CE4F	0xCE4F - Wiadomość Nawigacja GPS 2, ID 34Ch
+00CE50	0xCE50 - Informacja o systemie nawigacji wiadomości, ID 34Eh
+00CE51	0xCE51 - Wiadomość niezgodność grafki nawigacyjnej, ID 348h
+00CE52	0xCE52 - Wiadomość Navigation Graph, ID 278h
+00CE53	0xCE53 - Wiadomość Synchronizacja Navigation Graph, ID 27Ah
+00CE55	0xCE55 - Młody komunikat Temperatura zewnętrzna / czas względny, ID 310h
+00CE56	0xCE56 - Przesłanie do dowództwa, ID 194h
+00CE57	0xCE57 - Wiadomość Blinken, ID 1F6h
+00CE58	0xCE58 - Przesłanie obrotowe 1 PT-CAN, ID A8h
+00CE59	0xCE59 - Przesłanie, bieg 2, ID A9h
+00CE5A	0xCE5A - Przesłanie obrotowe 3 PT-CAN, ID AAh
+00CE5C	0xCE5C - Przesłanie prędkości PT-CAN, ID 1A0h
+00CE5D	0xCE5D - Wiadomość danych napędowych, ID BAh
+00CE5E	0xCE5E - Połączenie: Kilometrość / odległość, ID 330h
+00CE5F	0xCE5F - Powiadomienie o statusie zatłoczenia, ID 130h
+00CE60	0xCE60 - Powiadomienie w kącie kierowniczym PT-CAN, ID C4h
+00CE61	0xCE61 - Wymaganie wysyłania wiadomości o napędzie napędowym, ID BFh
+00CE62	0xCE62 - Przekaz prasowy PT-CAN, ID 2B2h
+00CE63	0xCE63 - Przesłanie prędkości roweru PT-CAN, ID CEh
+00CE64	0xCE64 - Wielkość napędu 1, ID B4h
+00CE65	0xCE65 - /Mówienie moment kołowy, napęd 2, ID ACh
+00CE66	0xCE66 - Większość bramek, ID E1h
+00CE67	0xCE67 - Wielkość ruchu, ID 374h
+00CE68	0xCE68 - Przesłanie Zeszytowanie pasów, ID 2F1h
+00CE69	0xCE69 - Wiadomość Daty przyspieszenia, ID 2B3h
+00CE6A	0xCE6A - Informacja o statusie załącznika, ID 2E4h
+00CE6B	0xCE6B - Powiadomienie status DSC PT-CAN, ID 19Eh
+00CE6C	0xCE6C - Informacja o statusie czujników docierających zabezpieczony BN2000, ID 1E1h
+00CE6E	0xCE6E - Wiadomość wymagania prędkości koła, ID D5h
+00CE6F	0xCE6F - Wiadomość wymaganie momentu docelowego, ID BBh
+00CE70	0xCE70 - Powiadomienie Status Kombi, ID 1B4h
+00CE72	0xCE72 - Powiadomienie status EMF PT-CAN, ID 201h
+00CE73	0xCE73 - Wskazówka o pozycji EMF, ID 1A7h
+00CE76	0xCE76 - Wiadomość dane czujników przestrzennej obserwacji, ID 70Fh
+00CE77	0xCE77 - Powiadomienie status FRR, ID 760h
+00CE78	0xCE78 - Wiadomość Objekty FRR, ID 740h-75Fh
+00CE79	0xCE79 - Wiadomość dane z przemiany na linię frontową, ID 719h
+00CE80	0xCE80 - Wiadomość danych silnika, ID 1D0h
+00CE83	0xCE83 - Status sygnału, ID 314h
+00FFFF	nieznane miejsce błędu

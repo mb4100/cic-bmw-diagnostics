@@ -1,0 +1,23 @@
+009E28	Miejsce błędu: SG wewnętrzny
+009E2B	Miejsce błędu: błędy przełącznika HL
+009E2C	Miejsce błędu: błędy przełącznika HR
+009E2D	Miejsce błędu: błędy przełącznika HML
+009E2E	Miejsce błędu: błędy przełącznika HMR
+009E2F	Miejsce błędu: błędy VL
+009E30	Miejsce błędu: błędy w kształtowaniu VR
+009E31	Miejsce błędu: błędy VML
+009E32	Miejsce błędu: błędów w procesorze VMR
+009E33	Miejsce błędu: przewody ścienne HL
+009E34	Miejsce błędu: przewody HR
+009E35	Miejsce błędu: przewody ścienne HML
+009E36	Miejsce błędu: przewody ścienne HMR
+009E37	Miejsce błędu: przewody ścienne VL
+009E38	Miejsce błędu: przewody ścienne VR
+009E39	Miejsce błędu: przewody ścienne VML
+009E3A	Miejsce błędu: przewody ścienne VMR
+009E3B	Miejsce błędu: Wypływ przełącznika
+009E3C	Lokalizacja błędu: głośnik z tyłu
+009E3D	Miejsce błędu: głośnik przedni
+009E40	Miejsce błędu: EEPROM
+00E204	Miejsce błędu: CAN-Low, fizyczne błędy autobusowe
+00E207	Miejsce błędu: kontroler CAN, bus off

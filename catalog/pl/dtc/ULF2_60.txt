@@ -1,0 +1,14 @@
+00A368	Wewnętrzne błędy pamięci (Error_Memory_Failure).
+00A36A	Zblokowany klucz Cradle (Error_Stuck_Cradle_Key).
+00A36B	błędy w inicjacji Bluetooth (error_Bluetooth_failure).
+00A36C	Antenna Bluetooth nie podłączona lub uszkodzona (error_Bluetooth_Antenna_Fault).
+00A36D	Przeciętność pomiarowana na urządzeniu sterującym (error_Battey_voltage_Fault).
+00A36E	Utrzymano nadwyżkę temperatury w FOT (error_FOT_Temperature_Fault).
+00A36F	Testuje się w trakcie startu (Error_Failed_Power_On_Self_Test).
+00A370	Procesor jest uszkodzony (error_DSP_failure).
+00D68D	MOST Bus nie został przebudzony (Error_Wakeup_Failed)
+00D68E	Chociaż wysyłano wyłączenie, światło nie wyłączyło się.
+00D690	Diagnozowanie złamania pierścienia (Error_Ring_Diagnose)
+00D691	Długie i/lub trwałe odblokowania (Error_Unlock_Long)
+00D692	Urządzenie wyłączyło się ze względu na nadmierną temperaturę (error_temp_shutdown)
+00FFFF	nieznane miejsce błędu

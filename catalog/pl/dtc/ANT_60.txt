@@ -1,0 +1,14 @@
+00A508	Antenna-SV. Błąd w zasobie anteny
+00DAC4	Zewnętrzna pamięć pamięci RAM nie udało się sprawdzić.
+00DAC5	Audio_Tuner nie zdał testu.
+00DAC6	Chip CDSP nie przeszedł testu samodzielnego.
+00DAC7	Data_Tuner nie zdał testu.
+00DAC8	EEPROM nie przeszedł testu samodzielnego.
+00DAC9	Wewnętrzne zasilanie 8,5V nie udało się przeprowadzić testu samodzielnego.
+00DACA	Powstał reset obserwacyjny (wypadki HW lub SW).
+00DACE	Error_Light_Not_Off.
+00DAD0	Wykonano diagnozę złamania pierścienia (Error_Ring_Diagnose).
+00DAD1	Długie lub częste odblokowania (Error_Unlock_Long).
+00DAD2	Różnorodność nie ma związku.
+00DAD3	Błąd w podłączeniu różnorodności do anten.
+00FFFF	nieznana lokalizacja błędu

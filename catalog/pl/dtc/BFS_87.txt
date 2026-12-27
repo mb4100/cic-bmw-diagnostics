@@ -1,0 +1,97 @@
+009E48	nie Hall pulses SLV
+009E49	nie Hall pulses SHV
+009E4A	No Hall pulses LNV
+009E4B	No Hall pulses SNV
+009E4C	No Hall pulses KHV
+009E4D	No Hall pulses FEH
+009E4E	Słuszny silnik SLV
+009E4F	Wypłata silnika SHV
+009E50	Wypłata silnika LNV
+009E51	S.N.V. silnika błędu
+009E52	Wypłata silnika KHV
+009E53	FEH napędowego silnika
+009E54	Error NTC heating field
+009E55	Poło ogrzewania poduszków błędu
+009E56	Error heating field back
+009E57	Wpływ napędu zasilania błędów wewnętrznych U12s lub U12H
+009E58	Grzew krótkotrwałkowy lub napięcie napędowe wewnętrzne kl30s
+009E59	Wewnętrzny błąd EEPROM
+009E5A	Modus energetyczny aktywny
+009E5B	Wyłączenie błędu SVS
+009E5C	Rozwiązanie błędu FEH
+009E5D	Rozwiązanie błędów
+009EA8	nie Hall pulses SLV
+009EA9	nie Hall pulses SHV
+009EAA	No Hall pulses LNV
+009EAB	No Hall pulses SNV
+009EAC	No Hall pulses KHV
+009EAD	No Hall pulses FEH
+009EAE	Słuszny silnik SLV
+009EAF	Wypłata silnika SHV
+009EB0	Wypłata silnika LNV
+009EB1	S.N.V. silnika błędu
+009EB2	Wypłata silnika KHV
+009EB3	FEH napędowego silnika
+009EB4	Error NTC heating field
+009EB5	Poło ogrzewania poduszków błędu
+009EB6	Error heating field back
+009EB7	Wpęty napędowe napędu napędowego U12
+009EB8	Grzew krótkotrwałkowy lub napięcie napędowe wewnętrzne kl30s
+009EB9	Wewnętrzny błąd EEPROM
+009EBA	Modus energetyczny aktywny
+009EBB	Wyłączenie błędu SVS
+009EBC	Rozwiązanie błędu FEH
+009EBD	Rozwiązanie błędów
+009F08	nie Hall pulses SLV
+009F09	nie Hall pulses SHV
+009F0A	No Hall pulses LNV
+009F0B	No Hall pulses SNV
+009F0C	No Hall pulses KHV
+009F0D	No Hall pulses FEH
+009F0E	Słuszny silnik SLV
+009F0F	Wypłata silnika SHV
+009F10	Wypłata silnika LNV
+009F11	S.N.V. silnika błędu
+009F12	Wypłata silnika KHV
+009F13	FEH napędowego silnika
+009F14	Error NTC heating field
+009F15	Poło ogrzewania poduszków błędu
+009F16	Error heating field back
+009F17	Wpęty napędowe napędu napędowego U12
+009F18	Grzew krótkotrwałkowy lub napięcie napędowe wewnętrzne kl30s
+009F19	Wewnętrzny błąd EEPROM
+009F1A	Modus energetyczny aktywny
+009F1B	Wyłączenie błędu SVS
+009F1C	Rozwiązanie błędu FEH
+009F1D	Rozwiązanie błędów
+009F68	nie Hall pulses SLV
+009F69	nie Hall pulses SHV
+009F6A	No Hall pulses LNV
+009F6B	No Hall pulses SNV
+009F6C	No Hall pulses KHV
+009F6D	No Hall pulses FEH
+009F6E	Słuszny silnik SLV
+009F6F	Wypłata silnika SHV
+009F70	Wypłata silnika LNV
+009F71	S.N.V. silnika błędu
+009F72	Wypłata silnika KHV
+009F73	FEH napędowego silnika
+009F74	Error NTC heating field
+009F75	Poło ogrzewania poduszków błędu
+009F76	Error heating field back
+009F77	Wpęty napędowe napędu napędowego U12
+009F78	Grzew krótkotrwałkowy lub napięcie napędowe wewnętrzne kl30s
+009F79	Wewnętrzny błąd EEPROM
+009F7A	Modus energetyczny aktywny
+009F7B	Wyłączenie błędu SVS
+009F7C	Rozwiązanie błędu FEH
+009F7D	Rozwiązanie błędów
+00E344	CAN low, fizyczny błąd autobusu
+00E347	- Wyłącz kontroler, autobus
+00E384	CAN low, fizyczny błąd autobusu
+00E387	- Wyłącz kontroler, autobus
+00E444	CAN low, fizyczny błąd autobusu
+00E447	- Wyłącz kontroler, autobus
+00E484	CAN low, fizyczny błąd autobusu
+00E487	- Wyłącz kontroler, autobus
+00FFFF	nieznana wina

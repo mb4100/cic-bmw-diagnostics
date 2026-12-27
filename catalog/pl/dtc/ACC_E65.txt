@@ -1,0 +1,17 @@
+005D0C	Błąd urządzenia sterowania
+005D0E	napięcie robocze
+005D0F	Error lens heating
+005D10	Parametry aplikacji plausibility
+005D14	sensor niezgodny
+005D25	Wstrzymanie temperatury SCU
+00CD35	ACC safety shutdown ogrzewanie hamowania
+00CD36	Wartość docelowa ACC reakcji błędu przez silnik i przekładkę
+00CD37	Poziom przyspieszenia wdrażania błędu w przypadku hamowania
+00CD38	ACC nieznany przez Partnersteuergeraet
+00CD39	ACC tymczasowo niedostępny ze względu na inicjalizację DSC lub pod napięciem
+00D147	Error CAN controller
+00D17C	otrzymuj wartość błędu
+00D17D	nieprawdopodobny sygnał otrzymany
+00D17E	W czasie przyjmowania
+00D181	nieprawdopodobny sygnał wysłany
+00D182	CAN Timeout podczas transmisji

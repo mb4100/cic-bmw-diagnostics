@@ -1,0 +1,149 @@
+022A00	Modu oszczędzania energii - aktywny --- (modu transportu aktywny)
+02FF2A	Diagnostic master - Dummy Application DTC --- (test diagnostic master; drobne błędy)
+480500	Klawisze - Przewód 1 - Przekaz krótkotrwałego (przekładek 30)
+480501	Klawisze - Strona 1 - Masa krótkiego zamknięcia (płytka 31)
+480502	Klawisze - Połączenie 1 - Przerwanie
+480503	Klawisze - Przewód 2 - Przekazywanie krótkotrwałego zasięgu (przekleja 30)
+480504	Klawisze - Strona 2 - Masa krótkiego zakończenia (płyt 31)
+480505	Klawisze - Połączenie 2 - Przerwanie
+480506	Klawisze - Linię 3 - Przekazywanie krótkotrwałego (przekładek 30)
+480507	Klawisze - Strona 3 - Masa krótko zamknięta (płytka 31)
+480508	Klawisze - Połączenie 3 - Przerwanie
+480509	Klawisze - Przewód 4 - Przekazywanie krótkotrwałego (przekładek 30)
+48050A	Klawisze - Strona 4 - Masa krótkiego zamknięcia (płyt 31)
+48050B	Klawisze - Połączenie 4 - Przerwa
+48050C	Klawisze - Połączenie 5 - Przekazywanie krótkotrwałego (przekładek 30)
+48050D	Klawisze - Połączenie 5 - Masa krótko zamknięta (tłumaczenie 31)
+48050E	Klawisze - Połączenie 5 - Przerwanie
+480510	Klawisze - funkcja - stale wyłączone (klawisze przyciskane)
+480511	Przewodnik budzący - nieprawdopodobne zmarszczki15
+480512	Prędkość - DFA_EMF Frequency over limit
+480513	Geschwindigkeit - DFA_EMF Frequenz unter Limit (nie więcej niż sygnał)
+480514	Przekazywanie napięcia - Urządzenie sterujące - Nadpłynność
+480515	Przekazywanie napięcia - Urządzenie sterujące - Pod napięciem
+480516	Przekazywanie napięcia - Pociągi kablowe - Nadpłynność
+480517	Przekazywanie napięcia - Pociągów kablowych - Pod napięciem
+480518	Urządzający wewnętrzny - Siemens - Główne błędy
+480519	Aktywator - nadtemperatura
+48051A	Aktywator - Przyciągacz kablowy - Nieprzewiduje się odtrzymanie lub rozciąganie linii
+48051D	Aktuator - Pociągów kablowych - Ustalenie czasu wycofania
+48051F	Aktywator - Łącznik kablowy - Przeprowadzono przełomowanie
+480521	Aktywator - przyciągacz kablowy - pozycja montażu w czasie wycofania
+480522	Aktywator - przyciągacz kablowy - Timeout losing
+480523	Prędkość - pojazd i tylna osi nie są wiarygodne
+480524	Klawisze - Oświetlenie funkcjonalne - Przekazywanie krótkotrwałego zasilacza (przekładnik 30)
+480525	Klawisze - Światło funkcjonalne - Masa krótkoterminowa (płuczka 31)
+480526	Przyciski - Światło funkcjonalne - Przerwanie
+480527	Przewody budzące - nieprawdopodobne
+480528	Przewodnik budzący - nieprawdopodobnie
+480529	Klawisze - Funkcja - Brak druku
+48052A	Przyciski - funkcja - uszkodzony ciąg
+48052B	Przekazywanie napięcia - Pociągów kablowych - Przerwa
+48052C	Aktywator - Łącznik kablowy - Rozciąganie linii
+48052E	Interfejs DSC - Nieprawdopodobne wymaganie
+48052F	Aktywator - maks.
+480530	Interfejs DSC - nie inicjowany
+480541	Urząd podatkowy wewnętrzny - Siemens - Reserve
+480542	Urząd podatkowy wewnętrzny - Siemens - Reserve
+480543	Urząd podatkowy wewnętrzny - Siemens - Reserve
+480588	Kodujące - Niekodujące dane podatkowe
+4805CC	Urząd zarządzający wewnętrzny - Siemens - Główne błędy - ECU_INT_RESERVED_01
+4805CD	Urząd zarządzający wewnętrzny - Siemens - Główne błędy - ECU_INT_RESERVED_02
+4805CE	Urząd zarządzający - Siemens - Główne błędy - ECU_INT_RESERVED_03
+4805CF	Urząd zarządzający wewnętrzny - Siemens - Główne błędy - ECU_INT_RESERVED_04
+4805D0	Urząd zarządzający wewnętrzny - Siemens - Główne błędy - ECU_INT_RESERVED_05
+4805D1	Urząd zarządzający - Siemens - Główne błędy - ECU_INT_RESERVED_06
+4805D2	Urząd zarządzania wewnętrznego - Siemens - Główne błędy - ECU_INT_RESERVED_07
+4805D3	Urząd zarządzający wewnętrzny - Siemens - Główne błędy - ECU_INT_RESERVED_08
+4805D4	Urząd zarządzający wewnętrzny - Siemens - Główne błędy - ECU_INT_RESERVED_09
+4805D5	Urządzenie sterowania wewnętrzne - Siemens - Generalne błędy w sprzęcie
+D3840A	BUS (FA-CAN) - OFF
+D38BFF	Diagnostyczny mistrz - Dummy Network DTC
+D39428	Wiadomość błędna (temperatura zewnętrzna, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Timeout
+D3942C	Nieprawidłowe przesyłanie: Kombi, Kombi_Basis - Nieważne
+D3944E	Błąd w sygnale (numer pojazdu, ID: numer pojazdu) nadawcy: CAS, FEM - nieważne
+D39482	Błąd w wiadomości (numer pojazdu, ID: Numer pojazdu) Transmitter: CAS, FEM - Timeout
+D39485	Nieprawidłowe przesyłanie sygnału (numer pojazdu, ID: Numer pojazdu)
+D394AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) Transmisory: FEM, JBBF - Timeout
+D394AF	Nieprawidłowe przesyłanie sygnału (stan pojazdu, ID: FZZSTD)
+D394B0	Nieprawidłowe przesyłanie: FEM, JBBF
+D394B1	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: FEM, JBBF - Nie zdefiniowany
+D394B2	Nieprawidłowe przesyłanie: FEM, JBBF
+D394B3	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: FEM, JBBF - Nie zdefiniowany
+D394B8	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Timeout
+D394B9	Wiadomości błędne (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - sumę kontrolną
+D394BA	Wiadomość (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Alive
+D394BB	Błąd sygnałowy (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Długość
+D394BE	Większość danych przekazywanych przez jednostkę wysyłającą jest niezależna od wartości danych przekazywanego przez jednostkę.
+D394BF	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego załącznika.
+D394F2	Błąd w przesyłce (kilometrowa długość / zasięg, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - Timeout
+D394F5	Błąd sygnałowy (km/obszar, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - długość
+D394F6	Błąd w sygnale (km/obszar, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - nieważne
+D394F8	Błąd w przesyłaniu (przeciśnienie, ID: KLEMMEN) Transmitter: CAS, FEM - Timeout
+D394F9	Błąd w przesyłaniu (przeciski, ID: KLEMMEN) Transmitter: CAS, FEM - sumę czekową
+D394FA	Błąd w przesyłaniu (przyciski, ID: KLEMMEN) Transmitter: CAS, FEM - Alive
+D394FB	Niewłaściwe sygnały (klemy, ID: KLMY) nadawcy: CAS, FEM - Lange
+D394FC	Błąd sygnałowy (klemy, ID: KLMEN) nadawca: CAS, FEM - nieważny
+D394FD	Błąd sygnałowy (klemy, ID: KLEMMEN) Transmitter: CAS, FEM - nie zdefiniowany
+D39512	Błąd sygnału (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - nieważny
+D3951A	Błąd sygnału (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - nieważny
+D39570	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) nadawca: DME1 - Timeout
+D39571	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Przekaźnik: DME1 - Suma czekowa
+D39572	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Live
+D39573	Nieprawidłowe przesyłanie sygnału (prędkość napędu czwartego momentu, ID: WMOM_DRV_4)
+D39577	Nieprawidłowe przesyłanie sygnału (prędkość napędu czwartego momentu, ID: WMOM_DRV_4) Transmitter: DME1 - kwalifikacja
+D39578	Nieprawidłowe przesyłanie sygnału (połączenie czwartego momentu ruchu, identyfikacja: WMOM_DRV_4)
+D39579	Nieprawidłowe przesyłanie sygnału (prędkość napędu czwartego momentu, ID: WMOM_DRV_4)
+D3957A	Nieprawidłowe przesyłanie sygnału (połączenie czwartego momentu ruchu, identyfikacja: WMOM_DRV_4)
+D3957B	Nieprawidłowe przesyłanie sygnału (prędkość napędu czwartego momentu, ID: WMOM_DRV_4)
+D3958C	Błąd w wiadomości (relacyjny czas, ID: RELATIVE TIME) Transmitter: Kombi, Kombi_Basis - Timeout
+D3958F	Błąd sygnału (czas względny, ID: czas względny) nadawca: kombi, kombi_base - długość
+D39590	Błąd w sygnale (czas relatywny, ID: czas relatywny) nadawca: Kombi, Kombi_Basis - niezgodne z prawem
+D39591	Większość danych przekazywanych w systemie komunikacji jest niezależna od danych przekazujących.
+D395BC	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Timeout
+D395BD	Błąd w wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC)
+D395BE	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Alive
+D395BF	Nieprawidłowe przesyłanie sygnału (status stabilizacji DSC, ID: ST_STAB_DSC)
+D395C2	Błąd sygnału (status stabilizacji DSC, ID: ST_STAB_DSC) nadawca: DSC_modul - nieważny
+D395C3	Większość danych przekazywanych w systemie DSC jest niezgodna z danymi przekazywanymi w systemie C.
+D39646	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Timeout
+D39647	Błąd w przekazywaniu (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Sumę czekową
+D39648	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Live
+D39649	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Lange
+D3964C	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) nadawca: DME1 - Nieważny
+D3964D	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Nie zdefiniowany
+D39660	Błąd w wiadomości (pozycja parkowa, ID: PRQ_PBRK) Transmitter: DSC_Modul - Timeout
+D39661	Błąd w wiadomości (pozycja parkowa, ID: PRQ_PBRK) Transmisor: DSC_Modul - sumę czekową
+D39662	Błąd w wiadomości (pozycja parkowa, ID: PRQ_PBRK) Transmitter: DSC_Modul - Alive
+D39663	Nieprawidłowe przesyłanie sygnału (wymaganie parkowego hamulca, ID: PRQ_PBRK)
+D39666	Działalność sygnałowa (wymaganie parkowe, ID: PRQ_PBRK)
+D39667	Niewłaściwy sygnał (pożyczalny wymóg parkowania, ID: PRQ_PBRK) nadawca: DSC_Modul - kwalifikacja
+D39668	Działalność sygnałowa (wymaganie parkowe, ID: PRQ_PBRK)
+D39669	Działalność sygnałowa (wymaganie parkowego hamulca, ID: PRQ_PBRK)
+D396A6	Wiadomości błędne (powtórny czas Klemme 30 błędnie sterowany, ID: FLLUPT_KLEMME_30G_F) Transmitter: FEM, JBBF - Timeout
+D396AC	Błąd w wiadomości (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Timeout
+D396B0	Błąd sygnałowy (przed upływem okresu zasięgu, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Nieważne
+D39744	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Timeout
+D39745	Błąd w wiadomości (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Summa przechowywana
+D39746	Wiadomość błędna (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Alive
+D39747	Działalność sygnałowa (danych napędu 2, ID: DT_PT_2) Transmitter: DME1 - Lange
+D397EA	Błąd w wiadomości (LCD regulacja jasności, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Timeout
+D397ED	Błąd sygnałowy (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - Lange
+D399AB	Wypływ sygnału (dane napędu 2, ID: DT_PT_2) Transmitter: DME1 - Nieprawidłowy
+D39A3E	Większa liczba błędów sygnałowych (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Qualifier
+D39B68	Wiadomość błędna (temperatura_bremza, ID: TEMP_BRK) Transmitter: DSC_modul - Timeout
+D39B69	Błąd w wiadomości (temperatura, identyfikacja: TEMP_BRK) nadawca: DSC_Modul - sumę sprawdzoną
+D39B6A	Wiadomość błędna (temperatura, identyfikacja: TEMP_BRK) Transmitter: DSC_Modul - Live
+D39B6C	Nieprawidłowy odbiór sygnału (temperatura_obrzesła, ID: TEMP_BRK) Transmitter: DSC_Modul - niezgodny
+D39B6D	Błąd sygnałowy (temperatura_bremza, ID: TEMP_BRK) Transmitter: DSC_modul - nie zdefiniowany
+D3AC05	Błąd sygnałowy (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+D3AC0D	Wypłaty sygnałowe (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Nie zdefiniowany
+D3AC1A	Błąd sygnału (numer pojazdu, ID: numer pojazdu) nadawca: CAS, FEM - niewypowiedziany
+D3AC2A	Błąd sygnałowy (km/obszary, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Nie zdefiniowany
+D3AC2C	Błąd sygnałowy (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+D3AC2E	Błąd sygnału (powtórny czas przechowywania Klem 30 błędnie sterowany, ID: FLLUPT_KLEMME_30G_F) nadawca: FEM, JBBF - nieważne
+D3AC2F	Większość danych przekazywanych przez urządzenia, które są włączone do systemu komunikacyjnego, jest niezgodne z wymogami określonymi w niniejszej decyzji.
+D3AC30	Błąd sygnałowy (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Nie zdefiniowany
+D3AC67	Błąd sygnału (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Qualifier
+D3AD01	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - kwalifikacja
+FFFFFF	nieznane miejsce błędu

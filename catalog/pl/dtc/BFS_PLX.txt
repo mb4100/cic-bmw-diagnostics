@@ -1,0 +1,201 @@
+009E48	nie Hall pulses SLV
+009E49	No Hall pulses SHV
+009E4A	No Hall pulses LNV
+009E4B	nie Hall pulses SNV
+009E4C	No Hall pulses KHV
+009E4D	No Hall pulses FEH
+009E4E	No Hall pulses STV
+009E4F	No Hall pulses LBV
+009E50	No Hall pulses AFR
+009E51	Wypłata silnika SLV
+009E52	Wypłata silnika SHV
+009E53	Wypłata silnika LNV
+009E54	S.N.V. napędowego silnika
+009E55	Wypłata silnika KHV
+009E56	Wypłynność silnika FEH
+009E57	STV silnika błędnego
+009E58	Wypłata silnika LBV
+009E59	Wypłynny silnik AFR
+009E5A	Error pole szybkiego ogrzewania NTC pillow
+009E5B	Error pole szybkiego ogrzewania NTC rest
+009E5C	Error rest heater field NTC pillow
+009E5D	Error restheat field NTC rest
+009E5E	Error poduszka szybkiego ogrzewania
+009E5F	Wyrzucanie błędu
+009E60	Error rest heater pole pillow
+009E61	Error rest heater back
+009E62	błędy krótkie kierowca grzejnika lub wadliwy NTC
+009E63	Error air supply cushion and backrest
+009E64	Poduszkę do kontroli klimatycznej
+009E65	Wypłata siedzenia klimatycznego
+009E66	Error silnika aktywnego siedzenia
+009E67	Error Active seat magnet
+009E68	błędy Aktywny przełącznik ciśnienia siedzenia
+009E69	Error lordosis valves
+009E6A	Error lordosis pompa
+009E6B	Wpływ napędu napędowego błędu wewnętrznego U12s lub U12H
+009E6C	wewnętrzne napięcie napędowe kl30s
+009E6D	Wewnętrzny błąd EEPROM
+009E6E	Modu energetycznego aktywnego
+009E6F	S.V.S.
+009E70	Rozwiązanie błędów FEH
+009E71	LDC
+009E72	Error switch MFS switch
+009E73	błędy EFL przekroczyć zakres dostosowania
+009E74	Błąd przekraczający zakres dostosowania EFL
+009E75	błędy EFL sektor energii odnawialnej
+009E76	błędyUEKB current detection error
+009E77	Error normalization SLV
+009EA8	nie Hall pulses SLV
+009EA9	No Hall pulses SHV
+009EAA	No Hall pulses LNV
+009EAB	nie Hall pulses SNV
+009EAC	No Hall pulses KHV
+009EAD	No Hall pulses FEH
+009EAE	No Hall pulses STV
+009EAF	No Hall pulses LBV
+009EB0	No Hall pulses AFR
+009EB1	Wypłata silnika SLV
+009EB2	Wypłata silnika SHV
+009EB3	Wypłata silnika LNV
+009EB4	S.N.V. napędowego silnika
+009EB5	Wypłata silnika KHV
+009EB6	Wypłynność silnika FEH
+009EB7	STV silnika błędnego
+009EB8	Wypłata silnika LBV
+009EB9	Wypłynny silnik AFR
+009EBA	Error pole szybkiego ogrzewania NTC pillow
+009EBB	Error pole szybkiego ogrzewania NTC rest
+009EBC	Error rest heater field NTC pillow
+009EBD	Error restheat field NTC rest
+009EBE	Error poduszka szybkiego ogrzewania
+009EBF	Wyrzucanie błędu
+009EC0	Error rest heater pole pillow
+009EC1	Error rest heater back
+009EC2	błędy krótkie kierowca grzejnika lub wadliwy NTC
+009EC3	Error air supply cushion and backrest
+009EC4	Poduszkę do kontroli klimatycznej
+009EC5	Wypłata siedzenia klimatycznego
+009EC6	Error silnika aktywnego siedzenia
+009EC7	Error Active seat magnet
+009EC8	błędy Aktywny przełącznik ciśnienia siedzenia
+009EC9	Error lordosis valves
+009ECA	Error lordosis pompa
+009ECB	Wpływ napędu napędowego błędu wewnętrznego U12s lub U12H
+009ECC	wewnętrzne napięcie napędowe kl30s
+009ECD	Wewnętrzny błąd EEPROM
+009ECE	Modu energetycznego aktywnego
+009ECF	S.V.S.
+009ED0	Rozwiązanie błędów FEH
+009ED1	LDC
+009ED2	Error switch MFS switch
+009ED3	błędy EFL przekroczyć zakres dostosowania
+009ED4	Błąd przekraczający zakres dostosowania EFL
+009ED5	błędy EFL sektor energii odnawialnej
+009ED6	błędyUEKB current detection error
+009ED7	Error normalization SLV
+009F08	nie Hall pulses SLV
+009F09	No Hall pulses SHV
+009F0A	No Hall pulses LNV
+009F0B	nie Hall pulses SNV
+009F0C	No Hall pulses KHV
+009F0D	No Hall pulses FEH
+009F0E	No Hall pulses STV
+009F0F	No Hall pulses LBV
+009F10	No Hall pulses AFR
+009F11	Wypłata silnika SLV
+009F12	Wypłata silnika SHV
+009F13	Wypłata silnika LNV
+009F14	S.N.V. napędowego silnika
+009F15	Wypłata silnika KHV
+009F16	Wypłynność silnika FEH
+009F17	STV silnika błędnego
+009F18	Wypłata silnika LBV
+009F19	Wypłynny silnik AFR
+009F1A	Error pole szybkiego ogrzewania NTC pillow
+009F1B	Error pole szybkiego ogrzewania NTC rest
+009F1C	Error rest heater field NTC pillow
+009F1D	Error restheat field NTC rest
+009F1E	Error poduszka szybkiego ogrzewania
+009F1F	Wyrzucanie błędu
+009F20	Error rest heater pole pillow
+009F21	Error rest heater back
+009F22	błędy krótkie kierowca grzejnika lub wadliwy NTC
+009F23	Error air supply cushion and backrest
+009F24	Poduszkę do kontroli klimatycznej
+009F25	Wypłata siedzenia klimatycznego
+009F26	Error silnika aktywnego siedzenia
+009F27	Error Active seat magnet
+009F28	błędy Aktywny przełącznik ciśnienia siedzenia
+009F29	Error lordosis valves
+009F2A	Error lordosis pompa
+009F2B	Wpływ napędu napędowego błędu wewnętrznego U12s lub U12H
+009F2C	wewnętrzne napięcie napędowe kl30s
+009F2D	Wewnętrzny błąd EEPROM
+009F2E	Modu energetycznego aktywnego
+009F2F	S.V.S.
+009F30	Rozwiązanie błędów FEH
+009F31	LDC
+009F32	Error switch MFS switch
+009F33	błędy EFL przekroczyć zakres dostosowania
+009F34	Błąd przekraczający zakres dostosowania EFL
+009F35	błędy EFL sektor energii odnawialnej
+009F36	błędyUEKB current detection error
+009F37	Error normalization SLV
+009F68	nie Hall pulses SLV
+009F69	No Hall pulses SHV
+009F6A	No Hall pulses LNV
+009F6B	nie Hall pulses SNV
+009F6C	No Hall pulses KHV
+009F6D	No Hall pulses FEH
+009F6E	No Hall pulses STV
+009F6F	No Hall pulses LBV
+009F70	No Hall pulses AFR
+009F71	Wypłata silnika SLV
+009F72	Wypłata silnika SHV
+009F73	Wypłata silnika LNV
+009F74	S.N.V. napędowego silnika
+009F75	Wypłata silnika KHV
+009F76	Wypłynność silnika FEH
+009F77	STV silnika błędnego
+009F78	Wypłata silnika LBV
+009F79	Wypłynny silnik AFR
+009F7A	Error pole szybkiego ogrzewania NTC pillow
+009F7B	Error pole szybkiego ogrzewania NTC rest
+009F7C	Error rest heater field NTC pillow
+009F7D	Error restheat field NTC rest
+009F7E	Error poduszka szybkiego ogrzewania
+009F7F	Wyrzucanie błędu
+009F80	Error rest heater pole pillow
+009F81	Error rest heater back
+009F82	błędy krótkie kierowca grzejnika lub wadliwy NTC
+009F83	Error air supply cushion and backrest
+009F84	Poduszkę do kontroli klimatycznej
+009F85	Wypłata siedzenia klimatycznego
+009F86	Error silnika aktywnego siedzenia
+009F87	Error Active seat magnet
+009F88	błędy Aktywny przełącznik ciśnienia siedzenia
+009F89	Error lordosis valves
+009F8A	Error lordosis pompa
+009F8B	Wpływ napędu napędowego błędu wewnętrznego U12s lub U12H
+009F8C	wewnętrzne napięcie napędowe kl30s
+009F8D	Wewnętrzny błąd EEPROM
+009F8E	Modu energetycznego aktywnego
+009F8F	S.V.S.
+009F90	Rozwiązanie błędów FEH
+009F91	LDC
+009F92	Error switch MFS switch
+009F93	błędy EFL przekroczyć zakres dostosowania
+009F94	Błąd przekraczający zakres dostosowania EFL
+009F95	błędy EFL sektor energii odnawialnej
+009F96	błędyUEKB current detection error
+009F97	Error normalization SLV
+00E344	K-CAN: uszkodzenie linii autobusowej
+00E347	/ złączony kontroler, autobus
+00E384	K-CAN: uszkodzenie linii autobusowej
+00E387	/ złączony kontroler, autobus
+00E444	K-CAN: uszkodzenie linii autobusowej
+00E447	/ złączony kontroler, autobus
+00E484	K-CAN: uszkodzenie linii autobusowej
+00E487	/ złączony kontroler, autobus
+00FFFF	nieznana wina

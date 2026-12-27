@@ -1,0 +1,84 @@
+0093A8	ZK0 / Airbag Driver 1. etap
+0093A9	ZK1 / Belt tenser driver
+0093AA	ZK2 / pasażerski pas
+0093AB	ZK3 / Airbag Passenger 1. etap
+0093AC	ZK4 / Seat airbag front left
+0093AD	ZK5 / Seat airbag front right
+0093AE	ZK6 / Side airbag rear left
+0093AF	ZK7 / Side airbag rear right
+0093B0	ZK8 / Curtainairbag left
+0093B1	ZK9 / Curtainairbag right
+0093B2	ZK10 / Security battery clampe
+0093B3	ZK11 / Airbag Passenger 2. etap
+0093B4	ZK12 / Airbag Driver 2. etap
+0093B5	ZK13 / Belt tensioner rear left
+0093B6	ZK14 / Belt Tencer Rear Right
+0093B7	ZK15 / AUX1
+0093B8	ZK8 / Knee Airbag Driver
+0093B9	ZK9 / Knee Airbag Passenger
+0093BA	Kierowca pasma kontaktowego
+0093BB	Pasażerski paszport
+0093BC	Z tyłu lewej strony pas kontaktowy
+0093BD	Z tyłu w prawo
+0093BE	Przewód odłączony (POS)
+0093BF	Pas. Airbag Off Switch (POS) odwrotnie
+0093C0	Pass. Airbag Off Switch (POS) POS-Output Positiv i Inverse nie komplementaer
+0093C1	SBE
+0093C2	SBE Seat mat
+0093C3	OC3
+0093C4	OC3 - Data pamięć pełna
+0093C5	OC3 - System nie jest jeszcze włączony
+0093C6	Sprzedawca SLV
+0093C7	S.L.V. Pasażer
+0093C8	W górę w lewo
+0093C9	W górę w prawo
+0093CA	MRSA B- kolumna X left
+0093CB	MRSA B- kolumna X right
+0093CC	MRSA B- kolumna Y left
+0093CD	MRSA B- kolumna Y right
+0093CE	MRSA drzwi lewy
+0093CF	MRSA Door right
+0093D0	Wpływ zasilania - zbyt niskie napięcie
+0093D1	Wpływ zasilania - Nad napięciem
+0093D2	Lampa paszynowa (POL)
+0093D3	CBD -Block - CRC Błąd w pisaniu danych kodujących
+0093D4	Minimum one crashtelegram is stored
+0093D5	Pamięć crashtelegram - trzy crashtelegrama są przechowywane
+0093D6	Centralny ECU - ECU nie jest zamknięte
+0093D7	Centralny ECU - błęd wewnętrzny
+0093D8	OC3 - System nie może być włączony
+0093D9	W górę w lewo - niewłaściwy zakres pomiaru
+0093DA	W górę w lewo - dane z czujników nie są wiarygodne
+0093DB	WYJSZNY - nieprawidłowy zakres pomiaru
+0093DC	W górę po prawej stronie - Dane czujników nie są wiarygodne
+0093DD	MRSA B- kolumna X po lewej stronie - niewłaściwy zakres pomiaru
+0093DE	MRSA B- kolumna X w lewo - dane czujników nie są wiarygodne
+0093DF	MRSA B- kolumna X: prawy - nieprawidłowy zakres pomiaru
+0093E0	MRSA B- kolumna X po prawej - dane czujników nie są wiarygodne
+0093E1	MRSA B- kolumna Y po lewej stronie - niewłaściwy zakres pomiaru
+0093E2	MRSA B- kolumna Y w lewo - dane z czujników nie są wiarygodne
+0093E3	MRSA B- kolumna Y prawy - nieprawidłowy zakres pomiaru
+0093E4	MRSA B- kolumna Y po prawej - dane czujników niewiarygodne
+0093E5	MRSA Drzwi lewe - niewłaściwy zakres pomiaru
+0093E6	Drzwi MRSA po lewej stronie - dane czujników nie są wiarygodne
+0093E7	MRSA Droga - nieprawidłowy zakres pomiaru drzwi
+0093E8	Droga drzwi MRSA - dane czujników nie są wiarygodne
+0093E9	Lampa ostrzegawcza (AWL)
+0093EB	Wynik TCU
+0093EC	Rozmiar EEPROM nie pasuje do wersji SW-Version
+0093ED	Centralne ECU/Satelity - Nieznany błąd
+0093EE	MRSA Drzwi po lewej stronie - czujnik ciśnienia poza zakresem pomiaru
+0093EF	MRSA Drzwi po lewej stronie - Absolutny ciśnienie poza zakresem pomiaru
+0093F0	MRSA Drzwi po lewej stronie - Różnica ciśnienia absolutnego poza zakresem pomiaru
+0093F1	MRSA Droga drzwi - czujnik ciśnienia poza zakresem pomiaru
+0093F2	MRSA Drzwi w prawo - Absolutny ciśnienie poza zakresem pomiaru
+0093F3	MRSA Droga drzwi - Różnica ciśnienia absolutnego poza zakresem pomiaru
+0093F4	Drzwi MRSA po lewej stronie - Absolutny brak prasowania
+0093F5	MRSA Drzwi w prawo - Absolutny brak przenoszenia ciśnienia
+0093F6	W celu zapewnienia zgodności z wymogami określonymi w art. 3 ust. 1 lit. b) i c) niniejszego rozporządzenia, należy stosować systemy kontrolne.
+0093FB	SBR - funkcja - brak sygnału prędkości
+009408	napięcie zasilania - niskie napięcie w PDC
+00940A	napięcie zasilania - nad napięciem w PDC
+00C944	Autobus Wiring błędy - Allg.
+00C947	Błąd komunikacji autobusowej
+00FFFF	Nieznana lokalizacja błędu

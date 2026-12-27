@@ -1,0 +1,19 @@
+023100	Aktywny sposób oszczędności energii
+02FF31	DiagnoseMaster Dummy Aplikacja DTC #1
+B7F000	Wpływ błędów
+B7F002	Wnieśnik błędy
+B7F003	Wyrzucanie błędów
+B7F004	Diagnoza błędów ATC
+B7F00B	Światło nie wygasło .
+B7F00C	błędy w trybie bezpieczeństwa
+B7F00D	Kodowanie błędu:nie kodowane
+B7F00E	Błąd w kodowaniu: niewłaściwy pojazd
+B7F00F	Błąd w kodowaniu: błędy w podpisaniu
+B7F010	Błąd kodujący: Transmisja nie udała się
+B7F011	błędy w kodowaniu: nieprawidłowe dane
+D5443F	Węzły odbiorcze: nie odebrały wiadomości; pełna bufera
+D54440	Włączone systemy monitorowania wywołały reset.
+D54442	Podstawowy element nadawcy-przejmujący (FOT): temperatura przekracza krytyczny progi
+D54445	W przypadku fatalnego błędu , host wywołał reset z INIC
+D54BFF	DiagnoseMaster Dummy Network DTC #2
+FFFFFF	nieznane miejsce błędu

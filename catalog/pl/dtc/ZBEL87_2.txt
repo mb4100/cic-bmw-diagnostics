@@ -1,0 +1,5 @@
+00A2CB	Nieprawidłowe przesunięcie
+00A2CC	Aktywny sposób oszczędności energii
+00E2C4	Bus Low błędy w przewodzie
+00E2C7	Autobus błędy komunikacyjne
+00FFFF	nieznane miejsce błędu

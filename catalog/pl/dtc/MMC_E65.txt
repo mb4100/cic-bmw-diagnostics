@@ -1,0 +1,10 @@
+009D28	mechaniczny obciążenie płytki CD
+009D29	mechaniczny wyrzut płyty CD
+009D2A	wyświetlacz mechaniczny
+009D2B	wyrzucenie magazynu błędów
+009D2C	dostęp do zabezpieczenia błędu
+00D54E	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D550	Ring diagnosis check done (error_Ring_diagnose).
+00D551	to long or/and to much unlock (error_unlock_long)
+00D552	wyłączone ze względu na wysoką temperaturę wewnątrz urządzenia (Error_TempShu
+00FFFF	nieznana pamięć błędu podstawowego DTC

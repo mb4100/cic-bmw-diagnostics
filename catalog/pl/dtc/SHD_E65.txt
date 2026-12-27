@@ -1,0 +1,9 @@
+00A088	Error operacyjny
+00A089	Error Sunroof unit TSSR
+00A08A	Dyming błędu
+00A08B	Napęd błędu
+00A08C	Error normalizacja
+00DA04	K_CAN_LOW
+00DA07	Błąd CAN_Controller
+00DA43	Error_when_sending_NM_message - WYJĄCY RELEVANTY DO DEVELOPMENT
+00FFFF	Nieznana lokalizacja błędu

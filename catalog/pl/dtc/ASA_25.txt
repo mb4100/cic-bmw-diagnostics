@@ -1,1 +1,195 @@
+021600	Modu oszczędzania energii - aktywny [VSM_EVENT_OPMODE] (modu oszczędziania energii)
+02FF16	Diagnosemaster - Dummy Application DTC [DM_TEST_APPL] (Diagnosemaster)
+160000	Sekua - NVM_E_WRITE_FAILED (sekua)
+160001	Sekcu - NVM_E_READ_FAILED (Secu)
+160002	Sekucja - NVM_E_CONTROL_FAILED (sekucja)
+160003	Sekcu - NVM_E_ERASE_FAILED (Secu)
+160004	Sekucja - NVM_E_READ_ALL_FAILED (sekucja)
+160005	Sekua - NVM_E_WRITE_ALL_FAILED (sekua)
+160006	W celu uzyskania informacji na temat tego rodzaju informacji należy określić:
+160007	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160008	Sekcja - DEM_EVENT_ELMCSI (sekcja)
+160009	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+16000A	DEM_EVENT_KFC_CODING_DATA_OUT_OF_BOUNDS_S12X
+16000B	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16000C	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy uwzględnić:
+16000D	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16000E	W celu uzyskania odpowiednich informacji należy uwzględnić następujące parametry:
+16000F	Secu - DEM_EVENT_KFC_ROM (Secu)
+160010	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy określić:
+160011	Sekua - DEM_EVENT_KFC_S12_WATCHDOG (sekua)
+160012	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160013	Sekua - DEM_EVENT_KFC_S12_FLASH (sekua)
+160014	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160015	Sekua - DEM_EVENT_KFC_S12_FR_SEND (sekua)
+160016	Sekua - DEM_EVENT_KFC_FR_SEND (sekua)
+160017	Seku - DEM_EVENT_KFC_OS_ERROR
+160018	Sekucja - DEM_EVENT_KFC_WDG_1MS (sekucja)
+160019	W celu uzyskania odpowiedniej informacji należy zwrócić uwagę na:
+16001A	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16001B	W celu uzyskania odpowiednich informacji należy podjąć decyzję w sprawie:
+16001C	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16001D	Posiadają one w celu zapewnienia zgodności z wymogami określonymi w ust. 1 lit. b) i c).
+16001E	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16001F	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności w przypadku urządzeń zestawionych w celu zapewnienia funkcjonowania systemu operacyjnego, należy uwzględnić:
+160020	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić:
+160021	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160022	W odniesieniu do tych danych należy uwzględnić:
+160023	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględnić:
+160024	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160025	Seku - DEM_EVENT_KFC_MOTOR_OC
+160026	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy podkreślić:
+160027	W odniesieniu do danych osobowych, które są dostępne w systemie DEM_EVENT_KFC_ANALOG_SIGNALS_NOT_VALID (Secu)
+160028	Seku - DEM_EVENT_KFC_OFFSET_CALIB_FAILED
+160029	Sekua - DEM_EVENT_KFC_ELMOSH_S_E_LINK (sekua)
+16002A	W celu uzyskania odpowiednich informacji, należy podjąć decyzję o udzielenie pomocy.
+16002B	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+16002C	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie, należy stosować następujące zasady:
+16002D	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględnić:
+16002E	Sekua - DEM_EVENT_KFC_ELMOSH_FAULTPIN_LOW (sekua)
+16002F	Seku - DEM_EVENTKFC_5V0A_UNDERVOLTAGE (Secu)
+160030	W odniesieniu do tych danych należy uwzględniać:
+160031	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy podkreślić:
+160033	W celu uzyskania odpowiednich informacji należy podjąć decyzję w sprawie:
+160034	Posiadają się w nim następujące informacje:
+160035	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności w przypadku tych, w których system operacyjny jest oparty na systemie DEM_EVENT_KFC_SMCURR (Secu)
+160036	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia zgodności z wymogami określonymi w ust. 1 lit. a) i (ii) niniejszego rozporządzenia, należy uwzględnić:
+160037	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy podkreślić:
+160038	Seku - DEM_EVENT_KFC_BRAKE (Secu)
+160039	W odniesieniu do tego rodzaju systemów, w przypadku których nie ma zastosowania systemu DEM_EVENT_KFC_ADC (Secu)
+16003A	W celu uzyskania odpowiednich informacji należy zwrócić uwagę na:
+16003B	W celu uzyskania odpowiednich informacji należy zwrócić uwagę na:
+16003C	Seku - DEM_EVENT_KFC_MAF
+16003E	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+16003F	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności:
+160041	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności w przypadku urządzeń zestawionych na rynku, należy uwzględnić:
+160042	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160043	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160045	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160046	Sekucja - DEM_EVENT_KFC_S12_STM_ERROR (sekucja)
+160047	W celu uzyskania odpowiednich informacji o tym, co należy zwrócić uwagę na potrzeby wprowadzania w życie niniejszego rozporządzenia, należy podjąć decyzję w sprawie:
+160048	Seku - DEM_EVENT_KFC_TEMP (secu)
+160049	Sekcja - DEM_EVENT_KFC_TAR_STEA_TIMEOUT (sekcja)
+16004A	W odniesieniu do tego rodzaju systemów, w których wprowadzone są środki, należy uwzględnić:
+16004C	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować:
+16004D	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące parametry:
+16004E	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględniać:
+16004F	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględniać:
+160050	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności w przypadku urządzeń o wysokiej jakości, należy uwzględnić:
+160051	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160052	Seku - DEM_EVENT_KFC_PCHARGE_OC_OR_POWERSTAGE_SC (sek)
+160053	W celu uzyskania odpowiednich informacji należy zwrócić uwagę na to, że w przypadku sytuacji, w której nie ma żadnych danych dotyczących bezpieczeństwa, należy podjąć decyzję o przyznaniu pomocy.
+160054	Sekcja - DEM_EVENT_KFC_SAFETY_SWITCH_1_SC (sekcja)
+160055	Właściwe organy są odpowiedzialne za nie.
+160056	Seku - CODING_EVENT_WRONG_VEHICLE (Seku)
+160057	Seku - CODING_EVENT_TRANSACTION_FAILED (Seku)
+160058	Sekcja - CODING_EVENT_INVALID_DATA (sekcja)
+160059	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy określić:
+16005A	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie.
+16005B	W tym przypadku należy uwzględnić:
+16005C	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy uwzględnić następujące zmiany:
+16005D	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+16005E	DEM_EVENT_KFC_MOTORPHASE_OC (Secu)
+16005F	Sekucja - DEM_EVENT_KFC_NOT_CONFIGURED_IN_TRESOS (sekucja)
+160060	W odniesieniu do tego rodzaju systemów operacyjnych, w przypadku których systemy operacyjne nie są zgodne z wymogami określonymi w art. 3 ust. 1 lit. b) i (ii) niniejszego artykułu:
+160061	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy uwzględnić:
+160062	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności:
+160063	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+160064	W celu uzyskania odpowiednich informacji należy zwrócić uwagę na potrzeby:
+160065	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160066	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160067	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+160068	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160069	W celu uzyskania odpowiedniej informacji o tym, co należy zwrócić uwagę na potrzeby wprowadzenia w życie decyzji Komisji (UE) 2015/849.
+16006A	Sekcja - DEM_EVENT_KFC_FR_KLEMEN (sekcja)
+16006B	Seku - DEM_EVENT_KFC_TAR_STEA_MAXTIMEOUTS (Secu)
+16006C	W odniesieniu do tego rodzaju systemów operacyjnych, w szczególności w przypadku tych, które mają zastosowanie w przypadku urządzeń lotniczych, należy uwzględnić:
+16006D	Sekua - DEM_EVENT_KFC_ELMOS_ON (sekua)
+16006E	Sekucja - DM_Queue_DELETED (Secu)
+16006F	Sekua - DM_Queue_FULL (sekua)
+160070	Seku - DEM_EVENT_ZFLS_UNDERVOLTAGE (sek)
+160071	W celu uzyskania odpowiednich informacji należy zwrócić uwagę na:
+160072	W przypadku pojazdów silnikowych, o których mowa w ust. 1 lit. a) lub b)
+160073	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+160075	Posiadają one w celu zapewnienia zgodności z wymogami określonymi w ust. 2 lit. b) i c) niniejszego rozporządzenia.
+160076	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie, należy uwzględnić:
+160077	Sekua - DEM_EVENT_KFC_FEE_TEST (sekua)
+160078	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160079	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16007A	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględnić:
+16007B	W odniesieniu do tego rodzaju systemów, które są stosowane w celu zapewnienia bezpieczeństwa, należy uwzględnić następujące zasady:
+16007C	Właściwy organ ochrony zdrowia i ochrony zdrowotnych
+16007D	Właściwe informacje dotyczące tego rodzaju informacji
+16007E	Seku - DM_EVENT_ZEITBOTSCHAFTTIMEOUT
+16007F	W przypadku pojazdów silnikowych, w których nie występuje żadna obciążenie lub obciążenie, w przypadku pojazdu silnikowego lub pojazdu silno-przewodniczącego lub pojazdu, w którym nie występują obciążenia lub obciążenia.
+160080	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględniać:
+160081	W celu uzyskania odpowiedniej informacji należy zwrócić uwagę na to, że w przypadku potrzeb określonych w załączniku do rozporządzenia (WE) nr 1083/2008 wprowadzone zostały następujące zmiany:
+160082	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+160083	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy podkreślić:
+160084	Secu - DEM_EVENT_KFC_INFO_FRPHYS_STATUS_UP (Secu)
+160085	W celu uzyskania odpowiednich informacji należy podjąć decyzję w sprawie:
+160086	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględniać:
+160087	W celu uzyskania odpowiedniej informacji w sprawie tego rodzaju rozwiązań należy uwzględnić:
+160088	Sekcja - DEM_EVENT_KFC_NO_SERVICE_ICM (sekcja)
+160089	W przypadku, w przypadku gdy systemy operacyjne nie są zgodne z wymogami określonymi w art. 2 ust. 1 lit. a) i (ii) niniejszego rozporządzenia, należy uwzględnić następujące parametry:
+16008A	W przypadku pojazdów silnikowych, w których nie występuje silnik silnikowy, w przypadku pojazdu silnikowego lub silnika silnikowo-przewodniczącego lub silnika elektrycznego (w przypadku pojazdu)
+16008B	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy uwzględniać:
+16008C	Seku - DEM_EVENT_KFC_TSENSOR
+16008D	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie należy stosować następujące zasady:
+16FFFF	Sekua - DEM_EVENT_ERRHDL_MIN (sekua)
+480200	Urządzenie sterowania wewnętrzne - błędy urządzenia sterowania, uszkodzenie końcowego stopnia lub konstrukcji (urządzenie sterowanie wewnętrznego)
+480201	Urząd podatkowy wewnętrzny - błędy w urządzeniu podatkowym, błędne przebiegi obliczania (urząd podatkowa wewnętrznie)
+480202	Ogólne - Porównanie numerów jazdy z CAS (ogólne)
+480203	Wyroby z tytułu przywozu do urządzenia objętego postępowaniem (w przypadku, w przypadku gdy jest to możliwe)
+480204	Wypłata napędowa ASA - Nadpłata (opłata napięcia ASA)
+480205	Silnik zastępczy - Blokada, silnik zastępcza nie jest w pełni dostępny (silnik zastępca)
+480206	Ogólne - błędy w kodzie danych (ogólne)
+480207	Silnik zamienny - czujnik pozycji silnika, czujnik pozicji silnika zamiennego niewłaściwy (silnik zamiennym)
+480208	W przypadku pojazdów silnikowych i silników silników silnika silnika silnikowego, w przypadku silników silnik silnika silnia silnika silna silnika silnica silnika silniczo-silnika silnika siły silnika silniku silnika silników silnikowo-silnika (silnik silnika)
+480209	Wykorzystanie silnika stacjonarnego - System silnika stacji (silnik stacyjny)
+48020A	Silnik zastępczy - Zatrzymał się silnik zastępcy
+48020B	Ogólne - Samoobjawienie (ogólne)
+48020C	Ogólne - Monitoring funkcjonowania silnika/aktywatora (ogólne)
+48020D	Główne - czujnik śladów (Główne)
+48020E	Ogólne - obliczanie różnorodności (ogólne)
+48020F	Ogólne - błędy flash (ogólne)
+480210	Urząd zarządzający wewnętrznie - system operacyjny
+480211	Ogólne - Klemy oddzielenia 30 (ogólne)
+480213	Pozycja inicjalizacyjna silnika zastępczego (silnik zastępczy)
+CE841F	BUS - Flexray - błędy fizycznej autobusu (BUS - Flexray)
+CE8420	BUS - Flexray - błąd kontrolera (BUS - Flexray)
+CE8BFF	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie, należy stosować odpowiednie przepisy dotyczące systemu diagnostycznego (DM_TEST_COM).
+CE9428	Wiadomość - temperatura zewnętrzna - Timeout
+CE942C	Wiadomość - Temperatura zewnętrzna - Nie dopuszczalne
+CE944E	Wiadomość - Numer jazdy - Nieważne
+CE9482	Wiadomość - Numer jazdy - Timeout
+CE94AC	Wiadomość - Status pojazdu - Timeout
+CE94B2	Informacja - Status pojazdu - Nieważne
+CE94B3	Informacja - Status pojazdu - Nieodpowiedziana
+CE94F2	Wiadomość - Kilometrowa odległość / zasięg - Timeout
+CE94F6	Informacja - Kilometrowa wysokość / zasięg - Niezgodny z prawem
+CE94F8	Wiadomość - Przyczepy - Timeout
+CE94F9	Wiadomość - Klemy - Sumę czekową
+CE94FA	Wiadomość - Klemeny - Żywe
+CE94FC	Informacje - Klemeny - Niezgodne z prawem
+CE94FD	Wiadomość - Przyczepy - Nie zdefiniowana
+CE958C	Wiadomość - Relacyjny czas - Timeout
+CE9590	Informacje - Czas względny - Niezgodnie z prawem
+CE9591	Informacja - Czas względny - Nie zdefiniowana
+CE9744	Wiadomość - Dane napędu 2 - Timeout
+CE9745	Wiadomość - Dane linii napędowej 2 - Kwota kontroli
+CE9746	Wiadomość - Dane napędu 2 - żywe
+CE988D	Wiadomość - Wykonaj kąt jazdy
+CE988E	Informacja - Wykonawcy rzędu kierowniczego - Kwotę czekową
+CE988F	/Wydarzenie - Wykonawcy, /przewodniczący
+CE9891	Informacja - Wykorzystanie rzędu w kącie kierowniczym - Nieważne
+CE9892	Informacja - Zastosowanie kąta jazdy - Nie zdefiniowana
+CE99AB	Informacja - Dane napędu 2 - Nieważne
+CEA400	BUS - Flexray - błąd kontrolera - niewykonanie inicjalizacji (BUS - Flexray)
+CEA401	BUS - Flexray - błąd kontrolera - utrata synchronizacji (BUS - Flexray)
+CEA402	BUS - Flexray - błąd sterownika - zatrzymanie stanu POC (BUS - Flexray)
+CEAC05	Wiadomość - Temperatura zewnętrzna - Nie zdefiniowana
+CEAC0D	Wiadomość - Dane linii napędowej 2 - Nie zdefiniowana
+CEAC1A	Wiadomość - Numer jazdy - Nieodpowiedziana
+CEAC2A	Informacja - Kilometrowa wysokość / zasięg - Nie zdefiniowana
 FFFFFF	Nieznane miejsce usterki

@@ -1,0 +1,97 @@
+005D4C	Węzeł bezpieczeństwa
+005D4D	Węzeł kierujący
+005D4E	Własność węglowa
+005D4F	Wartość przepływu
+005D50	Przetwarzanie czujnika ciśnienia VA
+005D51	Przetwarzanie czujnika ciśnienia HA
+005D52	Wypłaty czujnik pozycji włączenia
+005D53	Przekazywanie czujnika skrzyżowego przyspieszenia
+005D54	Ucz się czujnika ciśnienia VA
+005D55	Ucz się czujnika ciśnienia HA
+005D57	Ucz się czujnika skrzyżowego przyspieszenia
+005D5A	Konsynencja LWL
+005D5B	Konsynencja ciśnienia VA
+005D5C	Konsynencja ciśnienia HA
+005D5D	Konsynstans czujnika skrzyżowego przyspieszenia
+005D5E	Konsistencje Strommessung Propventile
+005D5F	Konsynstans pomiaru prądu węzły przełącznika
+005D60	Sensor stanów
+005D61	KL30 ARS-SG
+005D62	ECU wewnętrzne
+005D64	Błędy w danych kodujących
+005D65	Status zaworu kierującego
+005D67	Konsynencja numer jazdy
+005D69	Nieprawidłowe zapisy
+005D6C	Wstęp do eksploatacji: RV z napędem
+005D6D	Wprowadzenie do użytku: RV bez celu
+005D6E	Włączone do użytku: bezbłędne węzły FS i VA do p_VA
+005D6F	Włączenie: uszkodzony czujnik p_HA
+005D70	Wprowadzenie do użytku: węgiel do lub (nie ukierunkowane na przewody FS i HA)
+005D71	Wprowadzanie do obrotu: FS unbestr. to (blokowanie zawodu lub zakręt paliwa lub HA unbestr.)
+005D72	Wprowadzenie w życie: FS unbestr.
+005D73	Wprowadzenie do użytku:
+005D74	Wprowadzenie do użytku: silnik ciągły VA
+005D75	Wprowadzenie do użytku: węzeł FS lub skrzyni FS lub węzeła VA zawieszony otwarty lub zarówno DS lub węże odwrotne lewy defekt
+005D76	Wprowadzenie w życie: wymiana czujników ciśnienia
+005D77	Wprowadzanie do użytku: zbyt powolne budowanie ciśnienia lub oznakowanie VA pVA(l) (problema VBL)
+005D78	Wstęp do użytku: VAL VA zamknięty
+005D79	Wstęp do użytku: uszkodzony wyciek VA lub pVA
+005D7A	Włączone: Nieprawidłowy czujnik lub czujnik pVA
+005D7D	Wprowadzenie do użytku: silnikowy silnik HA stały
+005D7E	Włączone: Sensor pVA lub Sensor pHA defekt
+005D7F	Wprowadzenie w życie: HA_Ventila zamknięta
+005D80	Wprowadzenie do użytku: za wolne budowanie ciśnienia/HA lub linii docelowej HA pHA(l) (problema VBL)
+005D81	Wstęp do użytku: podział HA zawiesza się otwarty lub zniszczony podział odwrotny
+005D82	Wprowadzenie do użytku: węzeł HA zawiesza się otwarcie lub węzełek odwrotny jest uszkodzony.
+005D83	Wprowadzenie w życie: błędy dynamiczne HA/VA
+005D84	Wstęp do użytku: zbyt wolne budowanie ciśnienia (VA i HA)
+005D85	Wprowadzenie w życie: Kennline HA
+005D8A	Wprowadzenie w życie: błędy w linii identyfikacyjnej VA
+005D8B	Wprowadzenie do użytku: błędy w linii identyfikacyjnej HA
+00626C	Konsistenz Querbeschleunigung może sygnalizować
+00626D	Sensor ARS Konsistenz Querbeschleunigung
+006271	Przewiduje się, że przełącznik FS i VA nie jest włączony lub czujnik P_VA jest uszkodzony.
+006272	Przewiduj kontrolę: bezbłędnie do przełączników FS i HA
+006273	Przewodnik: FS OK, VA i HA węzły otwarte
+006274	Przewidywalna kontrola: FS nieobmyślnie i VA OK
+006275	Przewiduje się, że FS jest włączony bez ostrzeżenia, a przełącznik VA otwarty, przełącznik HA OK.
+006276	Przeglądanie predryfu: zawory VA otwarte
+006277	Przewiduje się, że przepływ wentylacji jest zbyt wysoki.
+006278	Przewiduje się przeprowadzenie kontroli: nadwyżka ciśnienia okresowego (przypuszczalnie olej jest zbyt zimny)
+006279	Przewiduje się, że ciśnienie obrotowe stale jest zbyt wysokie
+00627A	Prędkość przejścia: silnik zatrzymany
+00627B	Predrive Check: włącz się do resetu podczas jazdy
+006288	Włączone: aQuer sensor analogiczny uszkodzony
+006289	Wprowadzenie w życie: aKrewny sensor analogiczny
+00628A	Włączenie: LL błąd lub błąd predrive zapobiega uruchomieniu włączenia
+00628B	Wykonanie: Odstawione od wprowadzenia w życie
+00D1C7	PT-CAN Bus Off
+00D1C8	F-CAN Bus Off
+00D1DC	CAN Status_Quittier._Motor_ARS
+00D1DD	CZAN - Akceleracja
+00D1DE	CAN prędkość węglowa Gieer DSC
+00D1DF	CZN prędkość pojazdu
+00D1E0	CAN temperatura zewnętrzna
+00D1E1	CAN Motoryzacja temperatury wody węgla
+00D1E2	CAN Status Przycisnąć 15
+00D1E3	CAN Status Klem 50 Zakład stopnia
+00D1E4	CAN zakres kierownicy
+00D1E5	CAN silnik prędkości
+00D1E6	Rodzina VL lub wielkość HL
+00D1E7	Komfort / Sport
+00D1E8	CAN Gradient kąt kierownicy
+00D1E9	- Pan kierowca.
+00D1EA	Warunek EDCK Program Komfort/ Sport
+00D1EB	CAN odległość kilometrów
+00D1ED	CAN Status DSC
+00D1F1	CAN prędkość wiadomości
+00D1F2	CAN przesłanie Status przyczep
+00D1F5	F-CAN STWA_TOP
+00D1F6	F-CAN RTR_PO_AVL
+00D1F7	F-CAN ROLL_ANG_VDC_EST
+00D1F8	F-CAN RATE_ANG_VDC_EST
+00D1F9	F-CAN HGLV_FH
+00D1FA	F-CAN HGLV_FRH
+00D1FB	F-CAN HGLV_RLH
+00D1FC	F-CAN HGLV_RRH
+00D1FD	F-CAN ACLN_ACRO_1

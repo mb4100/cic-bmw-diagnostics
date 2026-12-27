@@ -1,0 +1,24 @@
+00A388	Czerwony sygnał wejścia RGB poza zakresem tolerancji
+00A389	Zielony sygnał wejścia RGB poza zakresem toleracji lub uszkodzony łączność RGB
+00A38A	Niebieski sygnał wejścia RGB poza zakresem tolerancji
+00A38B	Synchronizacja sygnału wchodzenia RGB poza zakresem tolerancji
+00A38C	Sygnał wejściowy FBAS 1 (MMC) wyłączony z tolerancji
+00A38D	Sygnał wejściowy FBAS 2 (AUX) wyłączony z tolerancji
+00A38E	Sygnał wejściowy FBAS 3 (NIVI) wyłączony z tolerancji - ewentualnie przez AVM
+00A38F	Napęty odległego ładowania poza zakresem tolerancji
+00A390	Prąd odległego ładowania poza zakresem tolerancji
+00A391	Sygnał wyjściowy FBAS niezdolny do tolerancji
+00A392	Czerwony sygnał wyjścia RGB1 poza zakresem tolerancji
+00A393	Zielony sygnał wyjściowy RGB1 poza zakresem tolerancji lub uszkodzony łącz RGB
+00A394	Niebieski sygnał wyjścia RGB1 poza zakresem tolerancji
+00A395	Czerwony sygnał wyjścia RGB2 poza zakresem tolerancji
+00A396	Zielony sygnał wyjścia RGB2 poza zasięgiem tolerancji lub wadliwy związek RGB
+00A397	Niebieski sygnał RGB Output2 poza zakresem tolerancji
+00A398	Wewnętrzny błąd urządzenia
+00A399	ECU zostało ustawione w trybie pasywnym (MOST active, no application)
+00A39A	zabezpieczenie 3.3V wadliwe (najbardziej aktywne, bez zastosowania)
+00DBCE	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00DBD0	Zastanawianie w czasie kontroli diagnozy pierścienia (Error_Ring_Diagnose).
+00DBD1	to long or/and to much unlocks (error_unlock_long)
+00DBD2	Jedno urządzenie zostało wyłączone przez over temp (Error_Temp_Shutdown).
+00FFFF	Nieznana lokalizacja błędu

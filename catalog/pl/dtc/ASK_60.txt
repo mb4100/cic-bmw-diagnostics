@@ -1,0 +1,27 @@
+00A18B	DSP Flash CRC
+00A18C	Wykryto przepływ nadprzyrządowy
+00A18D	Wykryto nadtemperaturę w miniadysku
+00A18E	Wykryto włączenie mini-disków
+00A18F	Minidisc: wykryto awarię mechaniczną podczas ładowania
+00A190	Wykonanie obciążenia mini-disk - wykryto awarię przełącznika
+00A191	Błąd kierowcy I2C
+00A192	DSP samodzielny test nie udał się
+00A193	Interfejs TABII nie odpowiada.
+00A194	ST10 RAM nie udało się samodzielnie sprawdzić
+00A195	ST10 Flash CRC Check DAF nie udało się
+00A196	ST10 Flash CRC check PAF failed
+00A197	ST10 Samotestowa komunikacja DSP nie działała
+00A198	ST10 Samotest Mini-Disc TABII komunikacja nie działa
+00A199	ST10 Watchdog timeout
+00A19A	DSP has lost audio synchronation(obsolete)
+00A19B	DSP watchdog timeout
+00A19C	Mikrofon niepołączony lub skrót
+00A19D	AUX niepołączony
+00A1A1	Nieprawidłowy ACK od otrzymanego DSP (zostały)
+00A1A2	DSP odresetowany po trzech próbach komunikacji
+00A1A3	Powtórne uruchomienie CODEC z powodu uruchomienia DSP w ciągu 10 sekund
+00A1A4	DSP boot timeout
+00A1A5	DSP lub CODEC nie mogą być inicjowane w ciągu 30 sekund.
+00A1A6	nieoczekiwany reset DSP
+00A1A7	ST10 Flash CRC sprawdzenie Bootloader nie działał
+00FFFF	Nieznana lokalizacja błędu

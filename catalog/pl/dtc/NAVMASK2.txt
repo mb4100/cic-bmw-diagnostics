@@ -1,0 +1,5 @@
+00A3E8	0xA3E8: Antenna GPS nie jest podłączona.
+00A3E9	0xA3E9: Antenna GPS jest zamknięta.
+00A3EA	0xA3EA: GPS odbiór uszkodzony
+00A3EB	0xA3EB: Wypłynęta żółtka
+00FFFF	nieznane miejsce błędu

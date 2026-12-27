@@ -1,0 +1,366 @@
+023900	Aktywny sposób oszczędności energii
+02FF39	DM_TEST_APPL
+480B80	KL30 nadpłynność
+480B81	KL30 Podpłyn
+480B82	KL15N nadpłynność
+480B83	KL15N Podpłyn
+480B90	Błędy w systemie podatkowym
+480B91	błędy w przewodniku Flexray: przeprowadzono reset sekwencjonowania mocy
+480B92	Nieprawidłowy zapasowy
+480B93	Błąd w kodujących danych: fałszywy pojazd (VIN)
+480B94	Błąd w kodujących danych: niepowodzona transakcja
+480B95	Nieprawidłowe kodowanie danych: błędne podpis
+480B96	Urządzenie podatkowe niezakodowane
+480B97	Błędy w kodowaniu danych: nieprawidłowe dane
+480B98	Błąd w kodujących danych: nieprawidłowa wersja
+480BA0	Promiar przepływu proporcjonalny, nie do odbioru
+480BA1	Przeciwkość pomiaru przewodu proporcjonalnego, niekalibrowany
+480BA2	Promiar przepływu proporcjonalny do wału VA, niewykrywalny
+480BA3	Przeciwkość pomiaru przepływu proporcjonalna do wali VA, nie kalibrowana
+480BA4	Węzeł kierunkowy do pomiaru prądu, niewiarygodny
+480BA5	Przeciwkowalnia, nie kalibrowana
+480BA6	Przepływ pomiaru węgla, nieprzewidywalny
+480BA7	Przeciwkość, nie kalibrowana
+480BA8	Przeciwkowanie nie jest bezpieczne
+480BA9	Węzeł zabezpieczający, niekalibrowany
+480BB0	Ucz się czujnika ciśnienia VA, punkt zero nie można było nauczyć
+480BB1	Wykrycie czujnika ciśnienia, błędne parametry czujnika
+480BB2	Wykrywanie czujnika ciśnienia VA, niekalibrowane
+480BB3	Ucz się czujnika ciśnienia HA, punkt zero nie można było nauczyć
+480BB4	Ucznienie czujnika ciśnienia, błędne parametry czujnika
+480BB5	Ucznienie czujnika ciśnienia, nie kalibrowane
+480BB6	Oferta czujników ciśnienia zbyt dużych (w przypadku silnika stojącego)
+480BC0	Przekazywanie czujnika ciśnienia VA, nadpłynność
+480BC1	Przekazywanie czujnika ciśnienia VA, pod napięciem
+480BC2	Przekazywanie czujnika ciśnienia VA, odbicie
+480BC3	Przekazywanie czujnika ciśnienia VA, masa rozbicia
+480BC4	Przekaz czujnika ciśnienia HA, nadpłynność
+480BC5	Przekaz czujnika ciśnienia HA, pod napięciem
+480BC6	Przetwarzanie czujnika ciśnienia HA, odbicie
+480BC7	Przetwarzanie czujnika ciśnienia HA, masę rozbicia
+480BC8	Przekaz czujnika pozycji, nadpłynność
+480BC9	Przekazywanie czujnika pozycji przełącznikowej, pod napięciem
+480BCA	Sensor schallowany, sygnał do niedrig
+480BCB	Sensor stawiania, sygnał do wysokości
+480BCC	Sensor stanu, nadpłynność
+480BCD	Sensor stanów, pod napięciem
+480BCE	Sensor stanów budowlanych, usunięcie
+480BCF	Sensor stanu, masa rozbicia
+480BD0	Wykluczone lub przerwane drzewo do czujnika
+480BD1	Wykluczone lub przerwane drzewo kablowe
+480BE0	Wyrobka bezpieczeństwa, krótkoterminowa KL30
+480BE1	Władza zabezpieczająca, włączenie krótkie KL31
+480BE2	Szybkie, otwarte przewody
+480BE3	Węzeł zabezpieczający, węzeł krótkoterminowy
+480BE4	Węzeł kierujący, włączenie krótkie KL30
+480BE5	Wyróżnienie węzłowe
+480BE6	Węzeł kierujący, przewodnik otwarty
+480BE7	Węzeł kierujący, węzeł krótkoterminowy
+480BE8	Przewód odkurzający, krótkoterminowy KL30
+480BE9	Wyrzuty z zakładów do przechowywania
+480BEA	Węzeł do przepływu, otwarty
+480BEB	Węzeł do przepływu, węzeł krótkoterminowy
+480BEC	Przeciwkościowy zawór VA, krótkoterminowy KL30
+480BED	Przeciwkościowy zawór VA, krótkoterminowy KL31
+480BEE	Przeciwkościowy zawór VA, przewód otwarty
+480BEF	Wartość przepływu
+480BF0	Przeciwkościowy przełącznik HV, krótkoterminowy KL30
+480BF1	Przeciwkościowy przełącznik HV, krótkoterminowy KL31
+480BF2	Przeciwkościowy przewodnik, przewodnik otwarty
+480BF3	Przeciwkościowy zawór HA, węzeł krótkotrwały
+480BF4	Władze bezpieczeństwa, błędy w obserwacji internetowej
+480BF5	Kłady włączania, błędy w monitorowaniu sieci
+480BF6	Wypływ węgla, błędy w obserwacji w internecie
+480BF7	Proporcjonalny ventil VA, błędy w obserwacji online
+480BF8	Proporcjonalny dźwigni węża, błędy w obserwacji w internecie
+480C00	Sygnał silnikowy
+480C01	Sygnał silnika (Fzg. steht)
+480C02	Olstand zu niedrig oder kein Signal (Fzg. fahrt)
+480C0A	Status węża kierowniczego nie do odbicia
+480C0B	Cały system ciśnienia.
+480C10	Wytrzymałość ciśnienia VA, zbyt niskie ciśnienie
+480C11	Stawność ciśnienia VA, zbyt wysokie ciśnienie
+480C12	Konstancja ciśnienia HA, zbyt niskie ciśnienie
+480C13	Konstancja ciśnienia HA, nadmierna presja
+480C14	Sensor ciśnienia VA Signal zbyt niski (bez wad hydraulicznych)
+480C15	Sensor ciśnienia VA Signal zbyt wysoki (bez błędów hydraulicznych)
+480C16	Sensor ciśnienia HA Signal zbyt niski (bez wad hydraulicznych)
+480C17	Sensor ciśnienia HA Sygnał zbyt wysoki (bez wad hydraulicznych)
+480C20	Zbyt wysoki gradient kątowy
+480C22	Zbyt wysoka wielkość błędu sygnału skrzyżowego przyspieszenia
+480C30	PreDrv: Węzeł FS i VA nieprzewidywalnie wyłączone lub pVA sensor uszkodzony
+480C31	PreDrv: bezbłędnie do przewodu FS i HA
+480C32	PreDrv: za mało prądu objętościowego (lub otwarte węzły VA i HA)
+480C33	PreDrv: bezpłynnie do przewodu FS
+480C34	PreDrv: węzeł FS niezawiera się, a węzełek VA jest otwarty
+480C35	PreDrv: Ventila VA jest otwarta
+480C36	PreDrv: osłona FS, HA, VA lub SD, nadmiar prądu (bez wad hydraulicznych, błędów SG)
+480C37	PreDrv: Ciśnienie obrotowe jest tymczasowo zbyt wysokie z powodu głębokiej temperatury
+480C38	PreDrv: Ciśnienie obrotowe stale zbyt wysokie (minimum 15 min)
+480C39	Silnik zatrzymany w trakcie jazdy (problema DME/DDE)
+480C3A	Włączenia SG podczas jazdy (przerwanie lub reset SG)
+480C3B	PreDrv: Sensory ciśnienia wymienione
+480C3C	PreDrv: wymiana zaworu proporcjonalnego
+480C3D	PreDrv: węzeł do przepływu, przyciskający się w pozycji przepływającej
+480C3E	PreDrv: węzeł do odciągania się w pozycji bez odciągnięcia
+480C40	PreDrv: Faza ogrzewania ze względu na głęboką temperaturę
+480C41	PreDrv: Ciśnienie obrotowe jest tymczasowo zbyt wysokie
+480C42	PreDrv: Ventila VA przyciska się przed badaniem.
+480C43	PreDrv: Ventila VA przyciska się po testowaniu.
+480C50	Diagnoza własna: brak rozpoczęcia z powodu przyczyny zewnętrznej
+480C51	Diagnozowanie własne: przerwanie przez tester lub warstwę LL
+480C53	Diagnoza własna: odwołanie z powodu przyczyny zewnętrznej
+480C5F	Diagnoza własna: błędy zbiorowe
+480CD0	Wprowadzenie do użytku: zbyt wysokie ciśnienie drogowe na przedniej lub tylnej osi (dynamiczny test VA)
+480CD1	Wstęp do użytku: VALVA zatłumacza się otwarty lub czujnik ciśnienia VA jest uszkodzony (ciśnienie mniejsze niż 20 bar w wyniku testu dynamicznego VA)
+480CD2	Wstęp do użytku: zwięzienie zaworu VA lub uszkodzenie czujnika ciśnienia VA (ciśnienie mniejsze niż 70 bar przy badaniu dynamicznym VA)
+480CD3	Wstęp do użytku: nie osiągnięty ciśnienie docelowe przedniej osi (ciśnienie duże 70 bar przy dynamicznej próbie VA)
+480CD4	Wstęp do eksploatacji: zbyt szybkie złożenie ciśnienia przedniej osi (dynamiczny test VA)
+480CD5	Wstęp do użytku: zbyt wolny wbudowanie ciśnienia przedniej osi (dynamiczny test VA)
+480CD6	Wstęp do użytku: osiągnięcie ciśnienia przedniej osi, przejście pod pasem tolerancji (dynamiczny test VA)
+480CD7	Wprowadzenie w życie: osiągnięcie ciśnienia przedniej osi, przekroczenie pasma tolerancji (dynamiczny test VA)
+480CD8	Wstęp do użytku: zbyt wysokie ciśnienie końcowe na przedniej osi (dynamiczny test VA)
+480CE0	Wprowadzenie do użytku: nadmiar ciśnienia drogowego na przedniej lub tylnej osi (test dynamiczny HA)
+480CE1	Wprowadzenie do użytku: Ciśnienie zaworu HA (ciśnienie mniejsze niż 20 bar podczas badania dynamicznego HA)
+480CE2	Wstęp do użytku: zatłoczenie zaworu HA (ciśnienie mniejsze niż 70 bar przy testowaniu dynamicznym HA)
+480CE3	Wprowadzenie do użytku: nie osiągnięte ciśnienie od tyłu (ciśnienie duże niż 70 bar przy testowaniu dynamicznym HA)
+480CE4	Wstęp do eksploatacji: zbyt szybkie wbudowanie ciśnienia w tylnej osi (test dynamiczny HA)
+480CE5	Wstęp do eksploatacji: zbyt wolny wbudowy ciśnienia (testa dynamicznego HA)
+480CE6	Wstęp do użytku: osiągnięcie ciśnienia docelowego od tyłu, przejście poniżej pasma tolerancji (test dynamiczny HA)
+480CE7	Wstęp do użytku: osiągnięcie ciśnienia docelowego od tyłu, przekroczenie pasma tolerancji (test dynamiczny HA)
+480CE8	Wstęp do eksploatacji: zbyt wysokie ciśnienie końcowe na tylnej osi (test dynamiczny HA)
+480CE9	Wstęp do eksploatacji: różnica ciśnienia przedniej osi i tylnej osi zbyt duża (rozdział wielkości 7 bar przy testowaniu dynamicznym HA)
+480CEA	Wprowadzenie w życie: trwałe powietrze w systemie (dynamiczny test HA), pomiar: wprowadzenie do eksploatacji po 10 min powtórzyć
+480CEB	Wprowadzenie do użytku: łącznik FS wysyłany otwarty lub bez prądu objętościowego (ciśnienie mniejsze niż 20 bar przy dynamicznej próbie VA i HA)
+480CEC	Wprowadzenie do użytku: Węzeł FS przepływa otwarty lub niewiele prądu objętościowego (ciśnienie mniejsze niż 70 bar w przypadku testów dynamicznych VA i HA)
+480CED	Wstęp do użytku: nie osiągnięto ciśnienia docelowego (ciśnienie większe niż 70 bar w przypadku testów dynamicznych VA i HA)
+480CEE	Wstęp do użytku: zbyt powolne budowanie ciśnienia (test dynamiczny VA i HA)
+480CF0	Wprowadzenie do użytku: Korrelacja prądu/ciśnienia na przedniej osi jest zbyt niska
+480CF1	Wprowadzenie do użytku: Korrelacja prądu/ciśnienia na przedniej osi zbyt wysoka
+480CF2	Wprowadzenie w życie: Korrelacja prądu/ciśnienia na tylnej linii jest zbyt niska
+480CF3	Wprowadzenie do użytku: Korrelacja prądu/ciśnienia na tylnej osi zbyt wysoka
+480CF4	Wprowadzenie do użytku: nadwyżka ciśnienia bezpieczeństwa (ciśnienie większe niż 180 bar przy testowaniu prądu/ciśnienia)
+480CF5	Wprowadzenie do użytku: zmniejszenie ciśnienia w przypadku nadmiernej prędkości (przyciski)
+480CFA	Wprowadzenie do obrotu: brak uruchomienia z powodu przyczyny zewnętrznej
+480CFB	Wprowadzenie do użytku: wycofanie przez tester lub warstwę LL
+480CFC	Wprowadzenie w życie: wycofanie z powodu przyczyny zewnętrznej
+480D00	Wykorzystanie prądu RK-L zbyt wysokie
+480D01	Wypłata prądu RK-L zbyt niska
+480D02	Wykorzystanie prądu RK-R zbyt wysokie
+480D03	Wypłata prądu RK-R zbyt niska
+480D04	Wysokość VL, nie do wiedzy
+480D05	Wysokość VR, niemożliwe do uznania
+480D06	Wysokość HL, nie do wiedzy
+480D07	Wysokość HR, nie do wiedzy
+480D08	Prędkość koła VL niewyraźna
+480D09	Prędkość koła VR niewyraźna
+480D0A	Prędkość koła HL niewyraźna
+480D0B	Prędkość koła HR niewyraźna
+480D10	Wypływ węzłów kołowych na lewo, krótki zakres KL30
+480D11	Wykorzystanie węzłów kołowych na lewo, krótki termin KL31
+480D12	Wykorzystanie węzłów kołowych po prawej stronie, krótki zakres KL30
+480D13	Wykorzystanie węzłów kołowych w prawo, krótki termin KL31
+D7441F	FlexRay physical bus error
+D74420	FlexRay controller error
+D74BFF	DM_TEST_COM
+D75400	Wiadomość (55.3.4, prędkość pojazdu): nie otrzymała
+D75401	Wiadomość (55.3.4, prędkość pojazdu): wyprzedzone
+D75402	Wiadomość (55.3.4, prędkość pojazdu): błędy żywe
+D75403	Wiadomość (55.3.4, prędkość pojazdu): błędy CRC
+D75410	Wiadomość (40.1.4, torem biegówki 1): nie otrzymana
+D75411	Przesłanie (40.1.4, torem biegówki 1): wygasły
+D75412	Wiadomość (40.1.4, torem torbony 1): błędy żywe
+D75413	Wiadomość (40.1.4, biegówka 1): błęd CRC
+D75420	Przesłanie (39.1.2, należy udział sterowanie kierownictwo): nie otrzymał
+D75421	Przesłanie (39.1.2, należy udział sterowanie kierownictwo): wygasły
+D75422	Przesłanie (39.1.2, należy udział sterowanie kierownictwo): błędy żywe
+D75423	Wiadomość (39.1.2, należy udział sterowanie kierownictwo): CRC błędy
+D75430	Wiadomość (55.0.2, skrzyżowe przyspieszanie: nie otrzymuje
+D75431	Przesłanie (55.0.2, skrzyżowanie akcenty): wyprzedane
+D75432	Wiadomość (55.0.2, skrzyżowe przyspieszanie: błędy żywe
+D75433	Wiadomość (55.0.2, akcent skrzyżowania): błędy CRC
+D75440	Wiadomość (272.4.8, konfiguracja przełącznika dynamiki jazdy): nie otrzymała
+D75441	Wiadomość (272.4.8, konfiguracja przełącznika dynamiki jazdy): wygasła
+D75442	Wiadomość (272.4.8, konfiguracja przełącznika dynamiki jazdy): błędy żywe
+D75443	Wiadomość (272.4.8, konfiguracja przełącznika dynamiki jazdy): błędy CRC
+D75450	Przesłanie (116.0.2, Klemmen): nie otrzymane
+D75451	116.0.2, Klemmen: wyprzedzone
+D75452	116.0.2, Klemmen: Żywe błędy
+D75453	Wiadomość (116.0.2, Klemmen): błędy CRC
+D75460	Wiadomość (252.1.4, temperatura zewnętrzna): nie otrzymana
+D75461	Wiadomość (252.1.4, temperatura zewnętrzna): wygasła
+D75470	Wiadomość (230.0.2, dane linii napędowej 2): nie otrzymała
+D75471	Wiadomość (230.0.2, data napędu 2): wygasła
+D75472	Wiadomość (230.0.2, dane linii napędowej 2):
+D75473	Wiadomość (230.0.2, dane linii napędowej 2): błęd CRC
+D75480	Wiadomość (18.0.1, dane Roll-Over Sensor): nie otrzymała
+D75481	Botschaft (18.0.1, Data Roll-Over Sensor): wybrany
+D75482	Wiadomość (18.0.1, dane z czujnika Roll-Over): błędy żywe
+D75483	Wiadomość (18.0.1, dane czujnika Roll-Over): błędy CRC
+D75490	Przesłanie (276.4.8 km): nie otrzymane
+D75491	Wysł (276.4.8 km): wyprzedzone
+D754A0	Przesłanie (39.1.2, wymóg rozkładający chwilowy moment): nie otrzymane
+D754A1	Wiadomość (39.1.2, wymóg rozkładający moment napędu): nie wystąpiła
+D754A2	Wiadomość (39.1.2, wymóg dystrybucja momentów: błędy żywe
+D754A3	Wiadomość (39.1.2, wymóg rozkładu momentu napędowego): CRC błędy
+D754B0	Wiadomość (109.0.2, zachowanie kierownictwa pojazdu): nie otrzymała
+D754B1	Wskazówka (109.0.2, zachowanie kierownictwa pojazdu): wygasł
+D754B2	Wiadomość (109.0.2, zachowanie kierownictwa pojazdu): błędy żywe
+D754B3	Wiadomość (109.0.2, zachowanie kierownictwa pojazdu): błędy CRC
+D754C0	Wiadomość (3.0.1, status węzłów kołowych VL): nie otrzymana
+D754C1	Wiadomość (3.0.1, status węzłów kołowych VL): wygasła
+D754C2	Przesłanie (3.0.1, status węzłów kołowych VL): błędy żywe
+D754C3	Wiadomość (3.0.1, status węzłów kołowych VL): błędy CRC
+D754D0	Przesłanie (4.0.1, status węzłów rowerowych VR): nie otrzymane
+D754D1	Wiadomość (4.0.1, status węzłów kołowych VR): wygasła
+D754D2	Przesłanie (4.0.1, status węzłów kołowych VR): Żywy błąd
+D754D3	Wiadomość (4.0.1, status węzłów kołowych VR): błęd CRC
+D754E0	Przesłanie (1.0.1, status węzłów kołowych HL): nie otrzymano
+D754E1	Przesłanie (1.0.1, status węzłów kołowych HL): wygasły
+D754E2	Przesłanie (1.0.1, status węzłów kołowych HL): błędy żywe
+D754E3	Przekazanie (1.0.1, status węzłów kołowych HL): błędy CRC
+D754F0	Wiadomość (2.0.1, Status węzłów rowerowych HR): nie otrzymana
+D754F1	Wskazówka (2.0.1, Status węzłów kołowych HR): wygasła
+D754F2	Wiadomość (2.0.1, status węzłów kołowych HR): Żywy błąd
+D754F3	Wiadomość (2.0.1, status węzłów kołowych HR): błędy CRC
+D75500	Wiadomość (7.0.1, wysokość pojazdu): nie otrzymała
+D75501	Wiadomość (7.0.1, wysokość pojazdu): wyprzedzona
+D75502	Wiadomość (7.0.1, wysokość pojazdu): błędy żywe
+D75503	Wiadomość (7.0.1, wysokość pojazdu): błędy CRC
+D75510	Wiadomość (55.0.2, pośpieszczenie długoterminowe): nie otrzymała
+D75511	Wskazówka (55.0.2, zrównoważony ruch akceleracyjny)
+D75512	Przesłanie (55.0.2, poświęcony prędkości: błędy żywe
+D75513	Wiadomość (55.0.2, poświęcona przyspieszeniu): błędy CRC
+D75520	Wiadomość (47.1.2, status stabilizacji DSC): nie otrzymała
+D75521	Przesłanie (47.1.2, status stabilizacji DSC): wygasły
+D75522	Wiadomość (47.1.2, status stabilizacji DSC): Żywe błędy
+D75523	Wiadomość (47.1.2, status stabilizacji DSC): błędy CRC
+D75530	Przesłanie (43.3.4, jest sumą momentu hamulcowego): nie otrzymano
+D75531	Przesłanie (43.3.4, jest sumą prędkości hamulcowej): wygasła
+D75532	Wiadomość (43.3.4, jest sumą momentu hamulcowego): błędy żywe
+D75533	Wiadomość (43.3.4, jest sumą prędkości hamulcowej): błędy CRC
+D75540	Wiadomość (40.3.4, napęd biegówkowych 5): nie otrzymuje
+D75541	Wiadomość (40.3.4, napęd biegów 5): wygasł
+D75542	Wiadomość (40.3.4, napęd biegówki 5): Żywy błąd
+D75543	Wiadomość (40.3.4, napęd biegów 5): błędy CRC
+D75550	Wiadomość (259.3.4, status poziom regulacji pojazdu): nie otrzymano
+D75551	Informacja (259.3.4, status poziom regulacji pojazdu): wygasły
+D75552	Wiadomość (259.3.4, status poziom regulacji pojazdu): błędy żywe
+D75553	Wiadomość (259.3.4, status poziom regulacji pojazdu): błędy CRC
+D75560	Wiadomość (56.0.2, Głupie prędkości pojazdu): nie otrzymała
+D75561	Wskazówka (56.0.2, prędkość pojazdu): wyprzedano
+D75562	Wiadomość (56.0.2, żądna prędkość pojazdu): Żywy błąd
+D75563	Wiadomość (56.0.2, Głupkość pojazdu): błędy CRC
+D75570	Przesłanie (63.1.4, Coordynowana suma momentu hamulcowego): nie otrzymało
+D75571	Przesłanie (63.1.4, Coordinowana suma momentu hamulcowego): wygasł
+D75572	Wiadomość (63.1.4, Wystarczająco koordynowana suma momentu hamowania): błędy żywe
+D75573	Przesłanie (63.1.4, Coordynowana suma momentu hamulcowego): błędy CRC
+D75580	Wiadomość (46.0.1, jest koło prędkości): nie otrzymuje
+D75581	Wiadomość (46.0.1, jest ruch kolejowy): wygasł
+D75582	Wiadomość (46.0.1, jest koło prędkości): błędy żywe
+D75583	Wiadomość (46.0.1, jest koła prędkości): błędy CRC
+D75590	Wiadomość (41.3.4, napęd biegówki 1): nie otrzymuje
+D75591	Wiadomość (41.3.4, napęd biegów 1): wygasł
+D75592	Wiadomość (41.3.4, napęd biegów 1): błędy żywe
+D75593	Wiadomość (41.3.4, napęd biegów 1): błędy CRC
+D76C00	Sygnał (55.3.4, prędkość_pojazd_głośność): Wartość nieprawidłowa
+D76C01	Sygnał (55.3.4, prędkość_pojazd_głośność): Kwalifikacja nieważna
+D76C02	Sygnał (55.3.4, prędkość_poświetlenie_pojazdu): Kwalifikacja błędna
+D76C03	Sygnał (55.3.4, stan pojazdu): Wartość nieważna
+D76C10	Sygnał (40.1.4, Ist_rot_motor_cork wave): Wartość nieprawidłowa
+D76C11	Sygnał (40.1.4, Ist_Rotance_Motor_Curve wave): Kwalifikacja nieważna
+D76C12	Sygnał (40.1.4, Ist_Rotance_Motor_Curve wave): Kwalifikacja błędna
+D76C20	Sygnał (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): Wert ungultig
+D76C21	Sygnał (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): Kwalifikacja niezależna
+D76C22	Sygnał (39.1.2, Soll_angle_HA_control_part value): Kwalifikacja błędna
+D76C30	Sygnał (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): Wert ungultig
+D76C31	Sygnał (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): Kwalifikacja niezależna
+D76C32	Sygnał (39.1.2, Soll_angle_VA_control_parts value): Kwalifikacja błędna
+D76C40	Sygnał (55.0.2, Querbeschleunigung_Schwerpunkt): Wert ungultig
+D76C41	Sygnał (55.0.2, Querbeschleunigung_Schwerpunkt): Kwalifikacja nieprzyzwoity
+D76C42	Sygnał (55.0.2, skrzyżowe przyspieszanie_centracja): Kwalifikacja błędna
+D76C43	Sygnał (55.0.2, skrzyżowe przyspieszanie_głośność): Amplicja błędu nieprawidłowa
+D76C50	Sygnał (272.4.8, Anforderung_Konfiguration_Schalter_Fahrdynamik): Wert ungultig
+D76C60	Sygnał (116.0.2, Status_Klemme): Wert ungultig
+D76C61	Sygnał (116.0.2, Status_Klemme_15n): Wert ungultig
+D76C70	Sygnał (252.1.4, temperatura_wyjścia): Wartość niezgodna
+D76C80	Sygnał (230.0.2, temperatura_motora_prędkość): Wartość nieprawidłowa
+D76C90	Sygnał (18.0.1, prędkość jazdy_pojazd_czerwony dany): wartość nieprawidłowa
+D76C91	Sygnał (18.0.1, prędkość jazdy_pojazd_czerwone dane): Kwalifikacja nieważna
+D76C92	Sygnał (18.0.1, prędkość jazdy_pojazd_czerwone dane): Kwalifikacja błędna
+D76CA0	Sygnał (276.4.8, Wegstrecke_Kilometer): Wert ungultig
+D76CB0	Sygnał (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): Wert ungultig
+D76CB1	Sygnał (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): Kwalifikacja niezależna
+D76CB2	Sygnał (39.1.2, wymóg_zmiana_odpływ_przekazanie_moment oczekiwania): Kwalifikacja błędna
+D76CC0	Sygnał (109.0.2, Charakteristische_Geschwindigkeit): Wert ungultig
+D76CC1	Sygnał (109.0.2, Charakteristische_Geschwindigkeit): Kwalifikacja niezawodna
+D76CC2	Sygnał (109.0.2, charakterystyczna_prędkość): Kwalifikacja błędna
+D76CC3	Sygnał (109.0.2, charakterystyczna prędkość): Amplituda błędu nieważna
+D76CD0	Sygnał (3.0.1, Beschleunigung_Rad_VL): Wert ungultig
+D76CD1	Sygnał (3.0.1, Beschleunigung_Rad_VL): Kwalifikacja nieprzyzwoity
+D76CD2	Sygnał (3.0.1, przyspieszenie_Rad_VL): Kwalifikacja błędna
+D76CE0	Sygnał (4.0.1, Beschleunigung_Rad_VR): Wert ungultig
+D76CE1	Sygnał (4.0.1, Beschleunigung_Rad_VR): Kwalifikacja niewykorzystana
+D76CE2	Sygnał (4.0.1, przyspieszenie_Rad_VR): Kwalifikacja błędna
+D76CF0	Sygnał (1.0.1, Beschleunigung_Rad_HL): Wert ungultig
+D76CF1	Sygnał (1.0.1, Beschleunigung_Rad_HL): Kwalifikacyjny nieprzyzwoity
+D76CF2	Sygnał (1.0.1, przyspieszenie_rad_HL): błędne kwalifikacje
+D76D00	Sygnał (2.0.1, Beschleunigung_Rad_HR): Wert ungultig
+D76D01	Sygnał (2.0.1, Beschleunigung_Rad_HR): Kwalifikacja niewykorzystana
+D76D02	Sygnał (2.0.1, przyspieszenie_rad_HR): błędne kwalifikacje
+D76D10	Sygnał (7.0.1, wysokość_pojazdu_VL): Wartość nieprawidłowa
+D76D11	Sygnał (7.0.1, wysokość_pojazdu_VL): Kwalifikacja nieważna
+D76D12	Sygnał (7.0.1, wysokość_pojazdu_VL): Kwalifikacja błędna
+D76D13	Sygnał (7.0.1, wysokość_pojazdu_VR): Wartość nieprawidłowa
+D76D14	Sygnał (7.0.1, wysokość_pojazdu_VR): Kwalifikacja nieważna
+D76D15	Sygnał (7.0.1, wysokość_wozów_VR): Kwalifikacja błędna
+D76D16	Sygnał (7.0.1, wysokość_pojazdu_HL): Wartość nieprawidłowa
+D76D17	Sygnał (7.0.1, wysokość_pojazdu_HL): Kwalifikacja nieważna
+D76D18	Sygnał (7.0.1, wysokość_pojazdu_HL): Kwalifikacja błędna
+D76D19	Sygnał (7.0.1, wysokość_pojazdu_HR): Wartość nieprawidłowa
+D76D1A	Sygnał (7.0.1, wysokość_pojazdu_HR): Kwalifikacja nieważna
+D76D1B	Sygnał (7.0.1, wysokość_pojazdu_HR): Kwalifikacja błędna
+D76D30	Sygnał (55.0.2, Langsbeschleunigung Schwerpunkt): Wert ungultig
+D76D31	Sygnał (55.0.2, Langsbeschleunigung Schwerpunkt): Kwalifikacja nieprzyzwoity
+D76D32	Sygnał (55.0.2, przyśpieszenie wzdłuż położenia): Kwalifikacja błędna
+D76D40	Sygnał (3.0.1, Funktion_Radknoten_VL): Kwalifikacja nieprzeznaczająca
+D76D41	Sygnał (3.0.1, funkcja_kodek_VL): Kwalifikacja błędna
+D76D50	Sygnał (4.0.1, Funktion_Radknoten_VR): Kwalifikacja nieprzekraczająca
+D76D51	Sygnał (4.0.1, funkcja_kodek_VR): Kwalifikacja błędna
+D76D60	Sygnał (1.0.1, Funktion_Radknoten_HL): Kwalifikacyjny nieprzyzwoity
+D76D61	Sygnał (1.0.1, funkcja_kodek_HL): Kwalifikacja błędna
+D76D70	Sygnał (2.0.1, Funktion_Radknoten_HR): Kwalifikacyjny nieprzekraczający
+D76D71	Sygnał (2.0.1, funkcja_kodek_HR): Kwalifikacja błędna
+D76D80	Sygnał (47.1.2, Funktion_FDR): Kwalifikacja nieprzeznaczająca
+D76D81	Sygnał (47.1.2, funkcja_FDR): Kwalifikacja błędna
+D76D90	Sygnał (47.1.2, Funktion_ABS): Kwalifikacyjny nieprzyzwoity
+D76D91	Sygnał (47.1.2, funkcja_ABS): błędne kwalifikacje
+D76DA0	Sygnał (47.1.2, Funktion_ASC): Kwalifikacja nieprzyzwoity
+D76DA1	Sygnał (47.1.2, funkcja_ASC): Kwalifikacja błędna
+D76DB0	Sygnał (43.3.4, Ist_bremsmoment_sum): Wartość nieważna
+D76DB1	Sygnał (43.3.4, Ist_Bremsmoment_sum): Kwiality nieważne
+D76DB2	Sygnał (43.3.4, Ist_Bremsmoment_sum): Kwialityfikatory błędne
+D76DC0	Sygnał (40.3.4, Soll_Radmoment_Antriebsstrang_Summe_Koordiniert): Wert ungultig
+D76DD0	Sygnał (259.3.4, Funktion_LCS): Kwalifikacyjny nieprzyzwoity
+D76DD1	Sygnał (259.3.4, funkcja_LCS): Kwalifikacja błędna
+D76DE0	Sygnał (56.0.2, prędkość jazdy_pojazd): Wartość nieprawidłowa
+D76DE1	Sygnał (56.0.2, prędkość samochodu): Kwalifikacja nieważna
+D76DE2	Sygnał (56.0.2, prędkość pojazdu): Kwalifikacja błędna
+D76DF0	Sygnał (63.1.4, Soll_bremsmoment_sum_coordinated): Wartość nieprawidłowa
+D76DF2	Sygnał (63.1.4, Soll_Bremsmoment_Summ_Coordinated): Kwalifikacja błędna
+D76E00	Sygnał (230.0.2, Status_Drive_Vehicle): Wartość nieprawidłowa
+D76E10	Sygnał (230.0.2, Status_Gangwahl_Antrieb): Wert ungultig
+D76E20	Sygnał (46.0.1, Ist_Rad_HL): wartość nieprawidłowa
+D76E21	Sygnał (46.0.1, Ist_Rad_HL): Kwalifikacja nieważna
+D76E22	Sygnał (46.0.1, Ist_Rad_HL): Kwalifikacja błędna
+D76E30	Sygnał (46.0.1, Ist_Turn_Rad_HR): Wartość nieprawidłowa
+D76E31	Sygnał (46.0.1, Ist_Rad_HR): Kwalifikacja nieważna
+D76E32	Sygnał (46.0.1, Ist_Rad_HR): Kwalifikacja błędna
+D76F01	Sygnał (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): Kwalifikacja nieprzyzwoity
+D76F02	Sygnał (41.3.4, Ist_Radmoment_Driver Strang_Sum): Kwalifikacja błędna
+D76F10	Wiadomość (72.1.2, wskaźnik pary parowe pasywny): nie otrzymała
+D76F11	Wiadomość (72.1.2, wskaźnik parowy udział pasywny): wygasł
+D76F12	Wiadomość (72.1.2, wskaźnik parowy udział pasywny): błędy żywe
+D76F13	Wiadomość (72.1.2, wskazanie parowy udział pasywny): CRC błędy
+D76F14	Sygnał (72.1.2, Vorgabe Dampfer Anteil passiv): Wert ungultig
+FFFFFF	nieznane miejsce błędu

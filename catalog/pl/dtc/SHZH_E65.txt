@@ -1,0 +1,18 @@
+009B28	ECU defektywne
+009B29	Nie uruchomić
+009B2A	Zapalenie
+009B2B	Nadmiar/podmiar napięcia
+009B2C	Światło obce
+009B2D	Nadgrzewanie
+009B2E	Heater locking
+009B2F	Nieprawidłowy obwód pompy do pomiaru
+009B30	uszkodzony obwód pęcherza powietrza spalinowego
+009B31	element żarówki / czujnik komory spalania jest wadliwy
+009B32	uszkodzony obwód pompy wodnej
+009B33	nieprawidłowy obwód zaworu kontrolnego
+009B34	włączenie paliwa
+009B35	b) błędy wiarygodności
+009B36	funkcjonalny tryb jest wadliwy
+00E784	CAN Low wire error
+00E787	błąd komunikacyjny
+00FFFF	Nieznana lokalizacja błędu

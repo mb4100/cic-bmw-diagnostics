@@ -1,0 +1,42 @@
+009C48	Wyrzuty z powietrza (LIN)
+009C4A	Świeże powietrze/klep do przepływu (LIN)
+009C4D	Wykorzystany w oparciu o systemy elektryczne
+009C54	Autostrzeżenie (LIN)
+009C56	Temperaturowe podnóżki
+009C58	Wnętrza czujnika temperatur
+009C5F	Temperaturowe przewiewcze
+009C61	5V zasilający
+009C62	Temperaturowe wypary
+009C63	Wykrywacz referencyjny dysku scenariusza
+009C6C	12V zasilacz
+009C75	Podpłyn/nadpłyn
+009C90	Niewłaściwy system podatkowy
+009CA7	Aktywny sposób oszczędności energii
+00E704	CAN Bus fizyczne błędy autobusu
+00E707	CAN Bus OFF
+00E714	CAN przesłanie Status przyczep
+00E715	CAN wiadomość temperatura zewnętrzna
+00E716	CAN przesłanie dimming
+00E717	CAN przesłanie danych silników
+00E718	CAN Status wiadomości Ciśnienie obwodów
+00E719	CAN Przesłanie Kilometry/Dolność
+00E71A	CAN Przesłanie Moment obrotowy 3
+00E71B	CAN przesłanie silnik napędowy
+00E71C	CAN prędkość wiadomości
+00E71D	CAN Status wiadomości PDC
+00E71E	CAN Status wiadomości BFS
+00E71F	CAN status FAS
+00E720	CAN Embassy Powermanagement Kontrola konsumpcji
+00E721	CAN Botschaft Status Sensor AUC
+00E722	CAN Status wiadomości
+00E725	CAN wiadomość numer jazdy
+00E728	CAN wiadomość Relatywny czas
+00E72A	CAN status ustawień
+00E72B	CAN wiadomość Status pompy dodatkowej wody
+00E72D	CAN status kompresora klimatycznego
+00E72E	CAN Status wiadomości MSA
+00E72F	CAN status przesłania
+00E730	CAN status wiadomości HHS
+00E733	CAN wiadomość Typ pojazdu
+00E737	CAN wiadomość czas przepływu
+00FFFF	nieznane miejsce błędu

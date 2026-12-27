@@ -1,0 +1,16 @@
+00A388	Rot-Signal vom RGB Eingang ausserhalb der Toleranz
+00A389	Sygnał gruen z wejścia poza tolerancję lub łączność RGB nieprawidłowy
+00A38A	Niebieski sygnał z RGB Eingang ausserhalb der Toleranz
+00A38B	Synchronizacja z RGB Eingang ausserhalb der Toleranz
+00A38C	Wyposażenie włączenia FBAS poza tolerancją
+00A392	Rot-Signal z RGB Ausgang1 poza granicami Toleranz
+00A393	Sygnał gruen z wyjścia RGB1 poza tolerancją lub związek RGB błędny
+00A394	Niebieski sygnał z RGB Ausgang1 poza granicami Toleranz
+00A395	Sygnał Rot z RGB Ausgang2 poza granicami Toleranz
+00A396	Sygnał gruen z wyjścia RGB2 poza tolerancją lub związek RGB błędny
+00A397	Niebieski sygnał z RGB Ausgang2 poza granicami Toleranz
+00DBCE	Choć wysyłano wyłączanie, światło nie wygasło.
+00DBD0	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00DBD1	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00DBD2	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

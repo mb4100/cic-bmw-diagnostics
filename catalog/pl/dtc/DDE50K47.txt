@@ -1,0 +1,372 @@
+000000	XXXX Nieznane miejsce błędu
+003E90	(0) Prędkość węglowa
+003E91	(0) Prędkość węglowa
+003EA0	(0) Prędkość węglowa
+003EA1	(0) Prędkość węglowa
+003EB0	(0) Calculacja prędkości
+003EC0	(0) Przekaźnik fal podłogowych
+003EC1	(0) Przekaźnik fal podłogowych
+003ED0	(0) Przekaźnik fal podłogowych
+003ED1	(0) Przekaźnik fal podłogowych
+003EE0	(280) Węglowe okłady temperatury
+003EE1	(279) Węglowe błędy średniej temperatury
+003EE2	(277) Węglowodporny
+003EF3	(0) Węglowodporny (nv)
+003F00	(568) Częstość ładowania
+003F01	(567) Sprężarki ładowania
+003F02	(565) Częstość ładowania
+003F03	(566) Prężarówki do ładowania
+003F10	(0) Wskaźniki pedalowe
+003F11	(0) Wskaźniki pedalowe
+003F13	(0) Wskaźniki pedalowe
+003F20	(0) PGS
+003F21	(0) PGS
+003F23	(0) PGS
+003F30	(403) Sensor prądu
+003F31	(402) Sensor prądu
+003F40	(0) Sensor prądu Offsmaxmin (nv)
+003F41	(0) Sensor prądu Offsmaxmin (nv)
+003F50	(0) Sygnał prędkości jazdy
+003F51	(0) Sygnał prędkości jazdy
+003F52	(0) Sygnał prędkości jazdy
+003F53	(0) Sygnał prędkości jazdy
+003F62	(1280) Sygnał prędkości jazdy nad CAN
+003F70	(275) Sprzęt do przechwytywania temperatury powietrza
+003F71	(274) Sprzęt do wciągania temperatury powietrza
+003F80	(115) Wykorzystujące okresy temperatury otoczenia (nv)
+003F81	(114) Wykorzystujący okropne temperatury (nv)
+003F90	(0) Sprężarki olejowe (nv)
+003F91	(0) Sprężarki olejowe (nv)
+003FA0	(0) ścieżka błędu czujnika temperatury oleju (nv)
+003FA1	(0) ścieżka błędu czujnika temperatury oleju (nv)
+003FA3	(0) ścieżka błędu czujnika temperatury oleju (nv)
+003FB0	(259) Miernik masy powietrza
+003FB1	(258) Miernik masy powietrza
+003FC0	(257) Mierniki masy powietrza
+003FD0	(257) Mierniki masy powietrza
+003FD8	(0) Miernika masy powietrza
+003FE0	(0) Miernik masy powietrza (nv)
+003FE1	(0) Miernik masy powietrza (nv)
+003FF0	(0) Miernik masy powietrza (nv)
+003FF1	(0) Miernik masy powietrza (nv)
+004000	(0) Sensor temperatury paliwa (nv)
+004001	(0) Sensor temperatury paliwa (nv)
+004010	(0) Przeciwkoprężnik gazowy przed filtrem cząstek (nv)
+004011	(0) Przeciwkoprężnik gazowy przed filtrem cząstek (nv)
+004020	(0) Wypuszczalnia gazów przed filtrem cząstek (nv)
+004021	(0) Wypuszczalnia gazów przed filtrem cząstek (nv)
+004030	(0) Gotowy czujnik przed katalizatorem (nv)
+004031	(0) Gotowy czujnik przed katalizatorem (nv)
+004040	(0) DFP for SRC error of tank 1 (nv)
+004041	(0) DFP for SRC error of tank 1 (nv)
+004050	(0) DFP for SRC error of tank 2 (nv)
+004051	(0) DFP for SRC error of tank 2 (nv)
+004060	(8745) Sprężarki powietrzne (włączone do urządzenia sterującego)
+004061	(8744) Sprężarki powietrzne (włączone do urządzenia sterującego)
+004072	(0) Przełączniki łączące
+004073	(0) Przełączniki łączące
+004083	(0) Światło hamulcowe / przełącznik hamulcowy
+004093	(0) Error path for AccPed and Brake Plausibility (nv)
+0040A0	(0) Sygnał obciążenia generatora
+0040A1	(0) Sygnał obciążenia generatora
+0040B0	(0) Szlak 1 dla ciśnienia klimatyzacji (nv)
+0040B1	(0) Szlak 1 dla ciśnienia klimatyzacji (nv)
+0040B2	(0) Szlak 1 dla ciśnienia klimatyzacji (nv)
+0040B3	(0) Szlak 1 dla ciśnienia klimatyzacji (nv)
+0040C0	(0) Ścieżka błędu 2 dla ciśnienia klimatyzacji (nv)
+0040C1	(0) Ścieżka błędu 2 dla ciśnienia klimatyzacji (nv)
+0040D0	(0) Ścieżka błędu dla analogowego ciśnienia klimatyzacji (nv)
+0040D1	(0) Ścieżka błędu dla analogowego ciśnienia klimatyzacji (nv)
+0040E0	(0) Generator
+0040F0	(0) System filtrów cząstek (nv)
+004100	(0) Wynik efektywności klimatycznej
+004101	(0) Wynik efektywności klimatycznej
+004102	(0) Wynik efektywności klimatycznej
+004103	(0) Wynik efektywności klimatycznej
+004112	(0) Szkodliwa ścieżka etapu mocy klimatyzacji (nv)
+004113	(0) Szkodliwa ścieżka etapu mocy klimatyzacji (nv)
+004120	(5782) DDE główne
+004121	(5782) DDE główne
+004130	(5141) Węzeł drogowy KS B+
+004141	(5142) Przewód drogowy KS B
+004152	(5143) Węzeł dralny Uet Untbr
+004153	(5144) Węzeł dralny Uet Untbr
+004160	(0) pompę przednią
+004161	(0) pompę przednią
+004162	(0) pompę przednią
+004163	(0) pompę przednią
+004170	(0) Pompa do podawania dodatków (nv)
+004171	(0) Pompa do podawania dodatków (nv)
+004172	(0) Pompa do podawania dodatków (nv)
+004173	(0) Pompa do podawania dodatków (nv)
+004180	(4624) Printery ładownicze KS B+
+004191	(4625) Printer prasowy KS B
+0041A2	(4626) Printery ładownicze
+0041A3	(4627) Printery ładownicze
+0041B0	(8514) Producentów spalin węgla KS B+
+0041C0	(0) Kontrola przełącznika powietrza
+0041C1	(0) Kontrola przełącznika powietrza
+0041C2	(0) Kontrola przełącznika powietrza
+0041C3	(0) Kontrola przełącznika powietrza
+0041D1	(8513) Producenci gazu spalin KS
+0041E2	(1159) Producenci gazu spalin
+0041E3	(0) Producenci gazu spalin
+0041F0	(0) Elektryczne
+0041F1	(0) Elektryczne
+0041F2	(0) Elektryczne
+0041F3	(0) Elektryczne
+004203	(1648) Gluowy system podatkowy
+004211	(1649) Glukówka na cylindry 1
+004212	(1649) Glukówka na cylindry 1
+004213	(1649) Glukówka na cylindry 1
+004221	(1650) Glujowe żarówki na cylindry 2
+004222	(1650) Glujowe żarówki na cylindry 2
+004223	(1650) Glujowe żarówki na cylindry 2
+004231	(1651) Światła glukowe na cylindry 3
+004232	(1651) Światła glukowe na cylindry 3
+004233	(1651) Światła glukowe na cylindry 3
+004241	(1652) Światła glukowe na cylindry 4
+004242	(1652) Światła glukowe na cylindry 4
+004243	(1652) Światła glukowe na cylindry 4
+004251	(0) Światła glukowe na cylindry 5 (nv)
+004252	(0) Światła glukowe na cylindry 5 (nv)
+004253	(0) Światła glukowe na cylindry 5 (nv)
+004261	(0) Światła glukowe na cylindrze 6 (nv)
+004262	(0) Światła glukowe na cylindrze 6 (nv)
+004263	(0) Światła glukowe na cylindrze 6 (nv)
+004271	(0) Światła glukowe w cylindrze 7 (nv)
+004272	(0) Światła glukowe w cylindrze 7 (nv)
+004273	(0) Światła glukowe w cylindrze 7 (nv)
+004281	(0) Światła glukowe na cylindrze 8 (nv)
+004282	(0) Światła glukowe na cylindrze 8 (nv)
+004283	(0) Światła glukowe na cylindrze 8 (nv)
+0042A0	(0) Gluehrelais (nv)
+0042A1	(0) Gluehrelais (nv)
+0042A2	(0) Gluehrelais (nv)
+0042A3	(0) Gluehrelais (nv)
+0042B1	(0) Gluehrelais (nv)
+0042B2	(0) Gluehrelais (nv)
+0042C0	(0) Lampa sterowania ciśnieniem oleju
+0042C1	(0) Lampa sterowania ciśnieniem oleju
+0042C2	(0) Lampa sterowania ciśnieniem oleju
+0042C3	(0) Lampa sterowania ciśnieniem oleju
+0042D0	(1616) Status awarii w fazie napędowej dla MIL (nv)
+0042D1	(1616) Status awarii w fazie napędowej dla MIL (nv)
+0042D2	(1616) Status awarii w fazie napędowej dla MIL (nv)
+0042D3	(1616) Status awarii w fazie napędowej dla MIL (nv)
+0042E2	(0) Przesunięcie regulacji ciśnienia kolejowego
+0042F2	(0) Przełączanie regulacji prędkości
+004302	(4752) Kwota regulacyjna
+004303	(4753) Węzeł regulacyjny
+004310	(4754) KS B+
+004321	(4755) KS B
+004332	(144) Węzeł do ruchu kolejowego
+004333	(145) Węzeł do ruchu kolejowego
+004340	(146) KS B+
+004351	(145) KS B
+004360	(4213) Przeciwkowanie węglowe
+004361	(4214) Przeciwkowy zawór regulacyjny
+004362	(4215) Węzeł napędowy
+004378	(137) Test regulacyjny zaworu prądowego (nv)
+004382	(4728) Test ustawiania podciśnienia węzła
+004390	(4677) Czujniki temperatury powietrza
+004391	(4678) Przewódźci na temperaturę powietrza
+004397	(4759) Testa ustawienniczego węzła wielkościowego
+0043A0	(0) Ścieżka błędu dla aktywatora relé startowego (nv)
+0043A1	(0) Ścieżka błędu dla aktywatora relé startowego (nv)
+0043A2	(0) Ścieżka błędu dla aktywatora relé startowego (nv)
+0043A3	(0) Ścieżka błędu dla aktywatora relé startowego (nv)
+0043B0	(0) Status awarii w fazie mocy dla światła systemu (nv)
+0043B1	(0) Status awarii w fazie mocy dla światła systemu (nv)
+0043B2	(0) Status awarii w fazie mocy dla światła systemu (nv)
+0043B3	(0) Status awarii w fazie mocy dla światła systemu (nv)
+0043C0	(0) ścieżka awarii krótkotruki do akumulatora dla etapu zasilania TVA (nv)
+0043D1	(0) ścieżka błędu dla krótkotruki do ziemi dla etapu mocy TVA (nv)
+0043E2	(0) ścieżka awarii bez obciążenia i nadmiar temperatury dla etapu mocy TVA (nv)
+0043E3	(0) ścieżka awarii bez obciążenia i nadmiar temperatury dla etapu mocy TVA (nv)
+0043F0	(0) Elektryczne grzejniki
+0043F1	(0) Elektryczne grzejniki
+0043F2	(0) Elektryczne grzejniki
+0043F3	(0) Elektryczne grzejniki
+004410	(513) Cylindry do wstrzykiwacza 1
+004411	(513) Cylindry do wstrzykiwacza 1
+004412	(513) Cylindry do wstrzykiwacza 1
+004413	(513) Cylindry do wstrzykiwacza 1
+00441A	(0) Cylindr 1_1
+00441B	(0) Cylindr 1_1
+00441C	(513) Cylindry do wstrzykiwacza 1_1
+00441D	(0) Cylindr 1_1
+004420	(514) Cylinder do wstrzykiwacza 2
+004421	(514) Cylinder do wstrzykiwacza 2
+004422	(514) Cylinder do wstrzykiwacza 2
+004423	(514) Cylinder do wstrzykiwacza 2
+00442A	(0) Cylindry do wstrzykiwacza 2_1
+00442B	(0) Cylindry do wstrzykiwacza 2_1
+00442C	(514) Cylindry wstrzykiwacze 2_1
+00442D	(0) Cylindry do wstrzykiwacza 2_1
+004430	(515) Cylindry do wstrzykiwacza 3
+004431	(515) Cylindry do wstrzykiwacza 3
+004432	(515) Cylindry do wstrzykiwacza 3
+004433	(515) Cylindry do wstrzykiwacza 3
+00443A	(0) Cylindry do wstrzykiwacza 3_1
+00443B	(0) Cylindry do wstrzykiwacza 3_1
+00443C	(515) Cylindry 3_1
+00443D	(0) Cylindry do wstrzykiwacza 3_1
+004440	(516) Cylindry do wstrzykiwacza
+004441	(516) Cylindry do wstrzykiwacza
+004442	(516) Cylindry do wstrzykiwacza
+004443	(516) Cylindry do wstrzykiwacza
+00444A	(0) Cylindry 4_1
+00444B	(0) Cylindry 4_1
+00444C	(516) Cylindry 4_1
+00444D	(0) Cylindry 4_1
+004450	(0) Wstrzykiwacz cylinder 5 (nv)
+004451	(0) Wstrzykiwacz cylinder 5 (nv)
+004452	(0) Wstrzykiwacz cylinder 5 (nv)
+004453	(0) Wstrzykiwacz cylinder 5 (nv)
+00445A	(0) Cylindry wstrzykiwacze 5_1 (nv)
+00445B	(0) Cylindry wstrzykiwacze 5_1 (nv)
+00445C	(0) Cylindry wstrzykiwacze 5_1 (nv)
+00445D	(0) Cylindry wstrzykiwacze 5_1 (nv)
+004460	(0) Wstrzykiwacz cylinder 6 (nv)
+004461	(0) Wstrzykiwacz cylinder 6 (nv)
+004462	(0) Wstrzykiwacz cylinder 6 (nv)
+004463	(0) Wstrzykiwacz cylinder 6 (nv)
+00446A	(0) Cylindry wstrzykiwacze 6_1 (nv)
+00446B	(0) Cylindry wstrzykiwacze 6_1 (nv)
+00446C	(0) Cylindry wstrzykiwacze 6_1 (nv)
+00446D	(0) Cylindry wstrzykiwacze 6_1 (nv)
+0044A0	(512) Wstrzykiwacze Bank 1
+0044A1	(512) Wstrzykiwacze Bank 1
+0044A2	(0) Wstrzykiwacze Bank 1
+0044A3	(512) Wstrzykiwacze Bank 1
+0044AA	(0) Wstrzykiwacze Bank 1_1
+0044AB	(0) Wstrzykiwacze Bank 1_1
+0044AC	(512) Wstrzykiwacze Bank 1_1
+0044AD	(0) Wstrzykiwacze Bank 1_1
+0044B0	(0) Wstrzykiwacze Bank 2 (nv)
+0044B1	(0) Wstrzykiwacze Bank 2 (nv)
+0044B2	(0) Wstrzykiwacze Bank 2 (nv)
+0044B3	(0) Wstrzykiwacze Bank 2 (nv)
+0044BA	(0) Wstrzykiwacze Bank 2_1 (nv)
+0044BB	(0) Wstrzykiwacze Bank 2_1 (nv)
+0044BC	(0) Wstrzykiwacze Bank 2_1 (nv)
+0044BD	(0) Wstrzykiwacze Bank 2_1 (nv)
+004501	(1025) Regulamin w zakresie emisji gazów spalinowych
+004507	(1026) Regulamin w zakresie emisji gazów spalinowych
+004521	(4629) regulacja ciśnienia ładowania
+004530	(4628) regulacja ciśnienia ładowania
+004560	(4224) Płynność prądu kolejowego
+004570	(0) Płynność ciśnienia kolejowego regulowana przez maksymalny przepływ
+004580	(4226) Płynność prądu kolejowego regulowana
+004590	(135) Płasność prądu kolejowego regulowana przez Minpres
+0045A0	(136) Płynność druku kolejowego
+0045C0	(0) Płynność prądu kolejowego
+004600	(4240) Płynność druku kolejowego
+004610	(0) Płynność druku kolejowego
+004620	(4242) Płynność prasowa prasowa regulowana negdevclosPCV
+004630	(135) Płynność druku kolejowego
+004640	(136) Płynność druku kolejowego
+004650	(0) Płuszczność prasowa prasowa regulacja prasowa P/I (nv)
+004660	(0) napięcie zasilania
+004661	(0) napięcie zasilania
+004670	(0) napięcie spożywcze 1
+004671	(0) napięcie spożywcze 1
+004680	(1603) napięcie spożywcze 2
+004681	(1602) napięcie żywieniowe 2
+004690	(0) napięcie żywieniowe 3
+004691	(0) napięcie żywieniowe 3
+0046A0	(512) Administracja podatkowa wewnętrzna 1
+0046A1	(512) Administracja podatkowa wewnętrzna 1
+0046A2	(512) Administracja podatkowa wewnętrzna 1
+0046A3	(512) Administracja podatkowa wewnętrzna 1
+0046B0	(512) Rzecznik podatkowy wewnętrzny 2
+0046B1	(512) Rzecznik podatkowy wewnętrzny 2
+0046B2	(512) Rzecznik podatkowy wewnętrzny 2
+0046B3	(512) Rzecznik podatkowy wewnętrzny 2
+0046C0	(0) Rada ds. Podatkowych wewnętrzna 3
+0046D0	(0) Rada podatkowa wewnętrzna 4
+0046D1	(0) Rada podatkowa wewnętrzna 4
+0046D2	(0) Rada podatkowa wewnętrzna 4
+0046D3	(0) Rada podatkowa wewnętrzna 4
+0046E3	(0) Internalny doradca podatkowy 5
+0046F0	(0) Rada podatkowa wewnętrzna 6
+0046F1	(0) Rada podatkowa wewnętrzna 6
+004703	(0) Internalny doradca podatkowy 7
+004711	(0) Rada podatkowa wewnętrzna 8
+004712	(0) Rada podatkowa wewnętrzna 8
+004713	(0) Rada podatkowa wewnętrzna 8
+004723	(0) Internalny doradca podatkowy 9
+004730	(4756) Kwota regulacji zaworu regulacja prądu
+004731	(4757) Kwota regulacji zaworu regulacja prądu
+004732	(4758) Kwota regulacji zaworu
+004740	(0) Władze krajowe 11
+004750	(0) Internalny doradca podatkowy 12
+004753	(0) Internalny doradca podatkowy 12
+004763	(0) Rada podatkowa wewnętrzna 13 (nv)
+004772	(0) Główny organ podatkowy wewnętrzny
+004773	(0) Główny organ podatkowy wewnętrzny
+004780	(0) Rzecznik ds. podatkowych wewnętrznie 15
+004781	(0) Rzecznik ds. podatkowych wewnętrznie 15
+004782	(0) Rzecznik ds. podatkowych wewnętrznie 15
+004783	(0) Rzecznik ds. podatkowych wewnętrznie 15
+0047A0	(0) MFC error path for Misfire cylinder 0 (nv)
+0047B0	(0) MFC error path for Misfire cylinder 1 (nv)
+0047C0	(0) MFC error path for Misfire cylinder 2 (nv)
+0047D0	(0) MFC error path for Misfire cylinder 3 (nv)
+0047E0	(0) MFC error path for Misfire cylinder 4 (nv)
+0047F0	(0) MFC error path for Misfire cylinder 5 (nv)
+0048A2	(0) CAN obserwacja ambasady ASC1
+0048B2	(0) CAN obserwacja ambasady ASC2
+0048C2	(0) CAN Ambasada w Europie
+0048D2	(0) CAN obserwacja ambasady INSTR2
+0048E2	(0) CAN obserwacja ambasady INSTR3
+0048F2	(0) CAN Bus
+0048F3	(0) CAN Bus
+004900	(0) Interwencja momentalna (nv)
+004910	(0) faultpath CAN B (nv)
+004912	(0) faultpath CAN B (nv)
+004913	(0) faultpath CAN B (nv)
+004920	(0) Przesunięcie biegów (nv)
+004A02	(0) Przyczep 15
+004A03	(0) Przyczep 15
+004A10	(0) Interfejs danych bitserialne BSD
+004A13	(0) Interfejs danych bitserialne BSD
+004A30	(0) Wielofunkcyjny przełącznik
+004A31	(0) Wielofunkcyjny przełącznik
+004A32	(0) Wielofunkcyjny przełącznik
+004A33	(0) Wielofunkcyjny przełącznik
+004A41	(0) EWS błędy interfejsu
+004A42	(0) EWS błędy interfejsu
+004A43	(0) EWS błędy interfejsu
+004A50	(0) EWS EEPROM Wymiana kodu błędna
+004A51	(0) EWS EEPROM Wymiana kodu błędna
+004A60	(0) EWS manipulacja
+004A61	(0) EWS manipulacja
+004A62	(0) EWS manipulacja
+004A63	(0) EWS manipulacja
+004A70	(0) Pole oznaczenia FMTC_trq2qBas_MAP błędne
+004A80	(0) ścieżka błędu wykrytej oddzielonej rurki powietrznej
+004A92	(0) CAN obserwacja ambasady ASC3
+004AA2	(0) CAN monitorowanie ambasady EGS2
+004AB0	(0) Elektryczne grzejniki
+004AC0	(0) Elektryczne grzejniki 2 (nv)
+004AD0	(0) Elektryczne grzejniki 3 (nv)
+004AE0	(0) E-Boxluefter
+004AE1	(0) E-Boxluefter
+004AE2	(0) E-Boxluefter
+004AE3	(0) E-Boxluefter
+004AF0	(0) Wykrywacz
+004AF1	(0) Wykrywacz
+004B00	(0) Temperatura przepływu
+004B10	(4630) Przewodniki ruchu
+004B11	(4631) Regulaminy jazdy
+004B20	(0) Elektryczne
+004B30	(0) Elektryczny przewodnik 2 (nv)
+004B40	(0) Elektryczny dróg 3 (nv)
+004B50	(0) Porównanie ilości
+004B60	(0) Kompensacja przepływowa
+004B71	(0) ZMS Pulsacja
+004B80	(0) Płuszczność prądu pod kątem napięcia (nv)
+004B90	(0) Przeglądanie prądu start
+00CD87	(0) CAN Bus

@@ -1,0 +1,61 @@
+021900	Modu oszczędności energii_aktywny
+021908	Kodowanie: urządzenie sterowania nie jest kodowane
+021909	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02190A	Kodyzacja: nieważne podpisywanie danych kodujących
+02190B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02190C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02190D	Kodyzacja: Kodyzowane dane nie kwalifikowane
+02FF19	DM_TEST_APPL
+44003C	Przyczepka 30: Pod napięciem
+44003D	Przyczepka 30: nad napięciem
+44003E	Przyczepka 30: przerwanie przewodu
+44003F	Przyczep 30b: pod napięciem
+440040	Przyczepka 30b: Przerwa przewodów
+44007C	Czujnik pozycji silnika
+44007D	Silnik zastępczy: błędy obwodu obciążenia
+44007E	Obwodem obciążenia elektrycznego: nieprawidłowy
+44007F	Urządzenie sterujące: błędy wewnętrzne (Watchdog)
+440080	Urządzenie sterowania: nadtemperatura
+440083	Urządzenie kontrolne: EEPROM błędy w czytaniu i pisaniu
+440084	Urząd zarządzający: EEPROM End of Life
+4400FA	Urządzenie podatkowe: nieokodowane
+4400FB	Dane kodujące: nie do wiedzy
+4400FC	Urządzenie podatkowe: nieuprawniona wymiana krzyżowa
+4400FD	Określony moment poza linią momentu
+4400FE	Szukanie ataku: nie do wiary
+4400FF	Odporność okręgu przyczepnego: niepoważna
+440100	Urządzenie sterowania: błędy w całym systemie
+440101	Dotarł do końca trwałości biegów
+440102	Włosy i pozostałości
+440103	Klasyfikacja: brakuje
+440104	Pierwsza kalibracja: brakuje
+440105	Kalibracja: błędna
+440108	Urządzenie sterowania: błędy wewnętrzne (watchdog, nieoczekiwany reset)
+440109	Urządzenie sterowania: błędy wewnętrzne (watchdog, wyłączony)
+44010F	Urządzenie sterowania: błędy wewnętrzne
+440110	Nieprawidłowe wynagrodzenie z tytułu ofsetów
+440113	Fałszywe opracowanie - Nie pasuje się do wersji pojazdu
+440114	Fałszywe opracowywanie - Przewody do dystrybucji kołowych ATCx5L nie pasuje do wersji pojazdu
+440115	VTG: Odchylenie zakątki kalibracji poza tolerancją
+440116	VTG: Klasifikacja nie jest w stanie zostać wypełniona
+440117	Wszystkie zespoły dystrybutorskie zawieszone na czas
+440118	Wszystkie napędy dystrybutorów czasowo wyłączone - Ochrona aktualizacji
+440119	Nieoczekiwane wyłączenie PWM
+44011A	Sensor poglądu silnika: błędny
+44011B	Określony moment poza linią rozpoznawczą
+44011C	Funkcja zabezpieczająca: prędkość węża wyłączona
+CF441F	LMV, FlexRay: błędy w przewodzie
+CF4420	LMV, FlexRay: błędy logiczne
+CF4BFF	DM_TEST_COM
+CF5401	Przesłanie (moment słoneczny, 43.1.4) brakuje, odbiorca LMV (A-FlexRay), nadawca DSC (A-flexRay)
+CF5408	Brak wiadomości (km, 276.4.8), odbiorca LMV (A-FlexRay), nadajnik kombowy (FA-CAN)
+CF5409	Przesłanie (przyłącza, 116.0.2) brakuje, odbiorca LMV (A-FlexRay), nadawca CAS (Body-CAN)
+CF5412	Przesłanie (prędkość_pojazdu, 55.3.4) brakuje, odbiorca LMV (A-FlexRay), nadawca ICM_QL (A-flexRay)
+CF5440	Przesłanie (Sollmoment, 43.1.4) błędne, odbiorca LMV (A-FlexRay), nadawca DSC (A- FlexRay)
+CF5449	Przesłanie (przekład, 116.0.2) błędne, odbiorca LMV (A-FlexRay), nadawca CAS (Body-CAN)
+CF5453	Wiadomość (prędkość_samochód, 55.3.4) błędna, odbiorca LMV (A-FlexRay), nadawca ICM_QL (A-flexRay)
+CF5480	Schnittstelle DSC (Sollwertvorgabe Drehmoment, 43.1.4): Signal ungultig
+CF5488	Schnittstelle Kombi (Kilometerstand, 276.4.8): Signal ungultig
+CF5489	Schnittstelle CAS (Klemmen, 116.0.2): Signal ungultig
+CF5493	Interfejs ICM_QL(prędkość_wozje, 55.3.4) Sygnał nieprawidłowy
+FFFFFF	nieznane miejsce błędu

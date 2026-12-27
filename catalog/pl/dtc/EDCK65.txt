@@ -1,0 +1,38 @@
+005FCC	Zbyt mała przednia część sygnału przyspieszenia
+005FCD	Zbyt duży przedni sygnał przyspieszenia
+005FCE	Sygnał przyspieszania lewy front nieprawdopodobny
+005FD0	/Sygnał przyspieszenia jest zbyt mały.
+005FD1	/Sygnał przyspieszony jest zbyt duży /
+005FD2	Szybki sygnał przedni prawy niewiarygodny
+005FD4	Sygnał przyspieszenia z tyłu jest zbyt mały .
+005FD5	Sygnał przyspieszenia z tyłu jest zbyt duży
+005FD6	Sygnał przyspieszenia z tyłu w prawo niewiarygodny
+005FD8	Sygnały przyspieszenia są ogólnie nieprawdopodobne
+005FE1	przekroczona maksymalna wartość korekty kąta kierownictwa
+005FE2	CAN Bus off (up VS2)
+005FE4	Walowy front OverCurrent
+005FE5	Węzeły tylne Nadprzemiany
+005FE6	Władza błędu frontu
+005FE7	Węzeł błędu rear axle
+005FE8	Węzeły z krótkim obwodem przednie
+005FE9	Węzeły krótkotrwałkowe z tyłu osi
+005FF0	Prędkość pojazdu CAN: przedawkowanie lub nieważność
+005FF1	zbyt duże odchylenie: analogiczne koło lewo
+005FF2	zbyt duże odchylenie: analogiczne koło w prawo
+005FF3	Przednia lewa koła CAN: zbyt duże odchylenie
+005FF4	Przednia prawica koła CAN: zbyt duże odchylenie
+005FF5	Temperatura zewnętrzna CAN: przedawkowanie lub nieważne
+005FF6	Możliwość przebiegu: czas wypoczynku lub nieważność
+005FF7	Węg kierownicy CAN: Timeout lub nieważne
+005FF8	Prędkości koła CAN: przedawkowanie lub nieprawidłowe
+005FF9	EDCK niezkodzony
+005FFA	Napęty napędowe Sensory akcelerowe: zbyt duże odchylenie
+005FFB	Deviation terminal EDC zbyt duży
+005FFC	Deviation terminal 30 zbyt duży
+005FFD	Deviation Wakeup line too big
+005FFE	Odchylenie KL_EDC line too big
+005FFF	Status terminala CAN: wygraną lub nieważna
+006004	EDCK-SW w trybie dewelopera
+00600A	EEPROM error
+00D747	CAN bus off
+00FFFF	nieznana wina

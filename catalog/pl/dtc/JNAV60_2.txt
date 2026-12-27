@@ -1,0 +1,19 @@
+00A3E8	Antenna GPS nie podłączona.
+00A3E9	Podłączenie anteny GPS.
+00A3EA	Odbiornik GPS nie działa.
+00A3EB	GYRO nie działa.
+00A3EC	Nie ma sygnału pulsu prędkości.
+00A3ED	SDRAM nie działa.
+00A3F2	CF card wyłączony.
+00A3F4	HDD wyłączony.
+00A3F5	EEPROM z większości procesorów nie działa.
+00A3F6	EEPROM of CNS CPU out of order.
+00A3F7	Flash memory nie działa.
+00A3F8	Sprawdzenie połączenia VICS FM nie powiodło się.
+00A3F9	Sprawdzenie połączenia VICS HF nie powiodło się.
+00A3FA	Odbiornik VICS nie działa
+00D7CE	Wyłączenie wysłano, ale Light się nie wyłączyło.
+00D7D0	Działalność diagnostyczna (Error_Ring_Diagnose)
+00D7D1	Długie i/lub częste odblokowania (Error_Unlock_Long).
+00D7D2	Urządzenie wyłączone z powodu nadmiarów temperatury (Error_Temp_Shutdown).
+00FFFF	nieznany obszar błędu

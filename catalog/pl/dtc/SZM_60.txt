@@ -1,0 +1,19 @@
+009FE0	Moduł kolumny kierowniczej: uszkodzenie czujnika korytarza / uszkodzenia silnika przełącznika
+009FE1	Moduł kolumny kierowniczej: Wady silnika
+009FE2	Moduł kolumny kierowniczej: Kontrola danych pozycji sumy nieważne
+009FE3	Moduł kolumny kierowniczej: nieważne kwotę kontrolną parametrów
+009FE4	E60/Sun rollo: motor wadliwy
+009FE5	E60/Sun rollo: Kwotę kontrolną parametrów nieważna
+009FE6	E63/grzewkowanie siedziska: MOS wadliwy w kierunku kierowcy
+009FE7	E63/grzewko siedzenia: CTN wadliwy w kierunku kierowcy
+009FE8	E63/Ogrzewanie siedzenia: Parametry kontrolne sumy nieważne
+009FE9	energetyczny modus aktywny
+009FEA	Beleuchtungsteuerung: kontrola parametrów osłabiających sumy nieważna
+009FEB	E60/MFS: button gets stuck
+009FEC	Moduł kolumny kierowniczej: silnik przełącznika jest wadliwy
+009FED	Moduł kolumny kierowniczej: inicjowane dane dotyczące pozycji
+009FEE	E63/grzewko siedzenia: wadliwy pasażer MOS
+009FEF	E63/grzewko siedzenia: wadliwy pasażer CTN
+00E244	Wykorzystanie danych z systemem CAN-low, fizyczny błąd autobusu
+00E247	Kontrolator, autobus wyłączony
+00FFFF	Nieznana lokalizacja błędu

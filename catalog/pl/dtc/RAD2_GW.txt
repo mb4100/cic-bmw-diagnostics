@@ -1,0 +1,17 @@
+00A168	IPC Start Error.
+00A169	IPC operacja błędna.
+00A16A	CRC Flash ROM błędy.
+00A16B	CRC GW Tabela błędu.
+00A16C	EEPROM błędy.
+00A16D	aktywny w trybie oszczędzania energii.
+00E184	Błąd linii CAN High/Low.
+00E187	CAN Bus OFF błędy.
+00E18C	Urządzenie nie zaakceptowało ani nie potwierdziło wiadomości monitorowania.
+00E18D	Urządzenie Wake Up próbowało obudzić sieć 3 razy bez sukcesu.
+00E18E	Chociaż Shutdown(Execute) został wysłany światło nie wyłączyło się (Error_Light_Not_Off).
+00E18F	Centralny rejestr nie pasuje do konfiguracji debetowej (Error_Registry_New).
+00E190	Ring Diagnosis Check done (error_Ring_diagnose).
+00E191	to long and/or to many unlocks (Error_Unlock_Long).
+00E192	Urządzenie wyłączyło się z powodu wysokiej temperatury (Error_Temp_Shutdown).
+00E194	Nie otrzymano CLAMP_STATUS przez CAN.
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,367 @@
+020000	Aktywny sposób oszczędności energii
+02FF00	DM_test_APP
+030100	FH FAH, otwarte relaje, brakujące napięcia wyjściowego: klej relaja lub zabezpieczenie uszkodzone lub krótkie po masie
+030101	FH FAH, zamknięcia relażowe, bez napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie uszkodzone lub krótkie po masie
+030102	FH FAH, otwierające relaje: krótkie zakończenie do ubatt lub przyczepki relajowej
+030103	FH FAH, zamknięcia relajowe: krótkie zamknięcie po ubatt lub kleju relajowego
+030105	FH FAH, halogen A: Halogen uszkodzony lub przerwany
+030106	FH FAH, halogen B: Halogen uszkodzony lub przerwany
+030107	FH FAH, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03010A	FH FAH, halogen A: krótkość według masy
+03010B	FH FAH, halogen B: krótkość według masy
+03010C	FH FAH, element A: krótki termin do Ubatt
+03010D	FH FAH, hallelement B: krótki termin do Ubatt
+03010E	FH FAH, halogen A: Przerwa przewodów
+03010F	FH FAH, halogen B: przerwanie przewodów
+030110	FH FAH, elementy węglowe pokazujące niewłaściwą kierunek obrotu: polerowanie włącza lub drzewa kablowego
+030111	FH FAH, ruch niewłaściwego silnika: polerowanie włącza lub drzewa kablowego
+030112	FH FAH: Timeout, nie wykrywanie bloków
+030114	FH FAH: przejście z pozycji zerowej, utrata norm
+030115	FH FAH: nieprawidłowa linia identyfikacyjna, brak norm
+030116	FH FAH: temperatura silnika przekroczyła 90% progu
+030117	FH FAH: Przerwanie jazdy przez nadtemperaturę
+030118	FH FAH: brak uruchomienia silnika z powodu nadpędności/podpędności
+030119	FH_FAH: Nieprawidłowe kody danych
+03011C	FH FAH: brak inicjalizacji ze względu na niejasne warunki randkowe
+03011D	FH FAH: Wstrzymanie zasilania przez nadpłynność
+03011E	FH FAH: Nie można sterować silnikiem, nie ma napięcia w wejściu reletarzowym
+030180	FH BFH, otwieranie relaju, brak napięcia wyjściowego: przyczepka relajowa lub zabezpieczenie uszkodzone lub krótkie po masie
+030181	FH BFH, zamknięcia relażowe, bez napięcia wyjściowego: przyczepki relażowe lub zabezpieczenia uszkodzone lub krótkie po masie
+030182	FH BFH, otwierające relaje: krótkie zakończenie do ubattów lub klejnotów relajowych
+030183	FH BFH, zamknięcia relasowe: zamknięcie krótkie do ubatt lub kleju relasowego
+030185	FH BFH, halogen A: Halogen uszkodzony lub przerwany
+030186	FH BFH, halogen B: falą lub przerwą przewodów
+030187	FH BFH, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03018A	FH BFH, halogen A: krótki zakres według masy
+03018B	FH BFH, halogen B: krótkość według masy
+03018C	FH BFH, Hallelement A: Krótki kurs do Ubatt
+03018D	FH BFH, hallelement B: krótki kurs do Ubatt
+03018E	FH BFH, halogen A: przerwanie przewodów
+03018F	FH BFH, halogen B: przerwanie przewodów
+030190	FH BFH, elementy z niewłaściwym kierunkiem obrotu: podłącze lub drutka kablowa
+030191	FH BFH, ruch niewłaściwego silnika: polerowanie włącza lub drzewa kablowego
+030192	FH BFH: Timeout, bez wykrywania bloków
+030194	FH BFH: przejście z pozycji zerowej, utrata norm
+030195	FH BFH: nieprawidłowa linia identyfikacyjna, brak normy
+030196	FH BFH: temperatura silnika przekroczyła 90% progu
+030197	FH BFH: Przerwanie jazdy z powodu nadtemperatury
+030198	FH BFH: brak uruchomienia silnika ze względu na nadpłynność/niedopłynność
+030199	FH_BFH: Nieprawidłowe kody danych
+03019C	FH BFH: brak inicjalizacji ze względu na nieodpowiednie warunki randkowe
+03019D	FH BFH: Wstrzymanie zasilania z powodu nadpłynności
+03019E	FH BFH: nie można sterować silnikiem, nie ma napięcia w wejściu do relet
+030340	Centrum sterowania (SZL): błędy wewnętrzne w sprzęcie
+030341	Centrum kierownicze (SZL), linia kierownicza Blinker: Nie dozwolony kod
+030342	Schaltzentrum Lenksaule (SZL), Lenkstock Blinker: Nieprawdopodobne sygnały BC/FLA-Taster
+030343	Centrum sterowania (SZL), linia blinker: klawiszek zawieszony (FAS/ BC/ FLA)
+030344	Centrum sterowania (SZL), ster ster Wischer: Nie dozwolony kod
+030345	Centrum sterowania (SZL), ster ster Wischer: Brak interwałowego okresu
+030346	Schaltzentrum Lenksaule (SZL), Lenkstock Wischer: Taster Regensensor nieprawdopodobne sygnały
+030347	Centrum sterowania (SZL), kierownicę Wischer: LED klawiszek czujnik regensów ma krótki przełączenie według masy
+030348	Centrum sterowania (SZL), kierownicy Wiischer: Klawiszek jest włączony (SWS,AIC)
+030349	Centrum sterowania (SZL), ogrzewanie kierownicze: klawiszek zawieszony
+03034A	Centrum sterowania (SZL), ogrzewanie sterów: niewłączone klawisze lub LED
+03034B	Centrum sterowania (SZL), ogrzewanie kierownicze: LED podłączenie krótkie według masy
+03034C	Centrum sterowania (SZL), hupe: klawiszek jest zawieszony
+03034D	K-LIN 16, Centrum sterowania (SZL): błędy w komunikacji
+030350	K-LIN_16 SZL: Brak klucza LIN
+030351	K-LIN_16 SZL: Nieprawidłowa wersja
+030352	K_LIN 16, centralne sterowanie (SZL): (ST_SZL_LIN) Żywy błęd z zakładnikiem
+030401	Wielofunkcyjny kierownicę MFL: błędy wewnętrzne
+030402	Wielofunkcyjny kierownicę (MFL): błędny lewy blok przełącznika
+030403	Wielofunkcyjny kierownicę MFL: błędny blok przełącznika po prawej stronie
+030404	Wielofunkcyjny kierownicę (MFL)
+030405	Wielofunkcyjny kierownicę (MFL): sprzeczność granicy
+030406	Wielkofunkcyjny kierownicę (MFL): Wippe sprzeczność
+030410	K-LIN_11 MFL: Brak klucza LIN
+030411	K-LIN_11 MFL: Niewłaściwa wersja
+030412	K-LIN_11 MFL: nieoczekiwana lin-slave
+030413	K_LIN_11 wiadomość(ST_STW_LIN): błędy w załodze
+030414	K_LIN_11 wiadomość(ST_STW_LIN): błędy w sumie próbnej
+030480	Elektrownia kierownicza (LRE), ogrzewanie kierownicze Obciążenie: błędy wewnętrzne
+030481	Elektroniczne sterowanie kierownicą (LRE), ogrzewanie kierownicze NTC_kontakt: błędy wewnętrzne
+030482	Elektrownia kierownicza (LRE), podgrzewanie kierowniczo krótkoterminowe
+030483	Elektrownia kierowcy (LRE), ogrzewanie kierowcy: błędy wewnętrzne
+030484	Elektronika sterów (LRE), wibracja sterów: napięcie poza zasięgiem złotych
+030485	Elektronika sterów (LRE), wibracja sterów: przekroczenie dopuszczalnego przyjmowania prądu
+030486	Elektronika kierowcy (LRE), wibracja kierowcy: nadtemperatura
+030487	Elektrownia sterująca (LRE) Aktywator: przerwanie przewodu
+030488	Aktywator elektroniki kierowniczej (LRE): krótki przełącznik według masy
+030490	K-LIN_11 LRE: Brak klucza LIN
+030491	K-LIN_11 LRE: Niewłaściwa wersja
+030492	K-LIN_11 LRE: nieoczekiwany lin-slave
+030493	Wiadomość (CTR_VIB_STW): błędy żywego zapłaty
+030494	Wiadomość (CTR_VIB_STW): Wyłączenie
+030495	Wiadomość (CTR_VIB_STW): błąd wyników próbnych
+802080	Czujnik ciśnienia: krótki wstrzyknięcie według masy
+802081	Czujnik ciśnienia: przełom lub krótki przełącznik po plus
+802082	Potencjometr powłoki funduszowej: krótkość według masy
+802083	Potencjeometr powłok funduszy: przełom lub krótki przewlek po plus
+802084	Ogrzewanie pleców, relaje: krótko zakończone według masy
+802085	Ogrzewanie pleców, relaje: przewody do relaju przerwane lub krótkie po plus
+80208B	System oczyszczania reflektorów (SRA): przełączony po krótkim przełączeniu, przyczepień do wiązania lub przełączony z wiązaniem do SRA
+80208C	System oczyszczania reflektorów (SRA): uszkodzenie relaju lub przerwanie włączenia do relaju
+80208D	Wstrzykiwacz: zablokowany
+80208E	Węże tylne, relaje: uszkodzony relaj lub przerwany przewód do relaju
+80208F	Węzełowe, relaje: skrótowanie po plusie, klejnot lub przełączenie od relaju do węzełowego przerwane
+802090	AUC-Sensor: krótki przełącznik po przekroczeniu lub przerwaniu przewodu
+802091	Czujnik AUC: krótki wstrzyknięcie według masy
+802092	Czujnik AUC: nieprzekładający się sygnału PWM
+802093	Kompresor: krótki przełącznik po przekroczeniu lub przerwaniu przewodu
+802094	Kompresor: krótki zakład w masie
+802095	Pompa dodatkowa: krótki przełącznik po przekroczeniu lub przerwaniu przewodu
+802096	Pompa dodatkowej wody: krótki zakres masy
+802097	Sprzęt wodny: przełączenie po przełączeniu lub przerwaniu przewodów
+802098	Sprzęt wodny: krótki zakres po masie
+802099	Pompa do prania przedniej: przerwanie przewodów lub przełączenie krótkie po plus
+80209A	Pompa do prania przedniej: krótki zakres po masie
+80209B	Centralne zamykanie, zamykanie relaja: uszkodzony relaj lub zabezpieczenie F04 otwarte
+80209C	Centralne zamykanie, zamykanie relayów: krótki zamknięcie po plusie lub kleju relayów
+80209D	Zamknięcie centralne, zamknięcie relaja: uszkodzony relaj lub zabezpieczenie F04 otwarte
+80209E	Środkowe zamykanie, zamykanie relaja: krótki zamknięcie po plusie lub kleju relay
+80209F	Centralne zamknięcie, zabezpieczenia relasowe: uszkodzone lub otwarte zabezpieczenie F03
+8020A0	Centralne zamykanie, zabezpieczenia relajowe: krótki zamknięcie po plusie lub kleju relajowego
+8020A1	Centralne zamykanie, rełej Selektywne zamykanie kierowcy: defekt lub otwarty zabezpieczenie F03
+8020A2	Centralne zamknięcie, rełej Selektywne zamknięcie kierowcy: krótki przełączenie po plusie lub kleju rełej
+8020A3	DC-DC-Wandler_2: Przerwanie przewodów lub krótki odcinek po Plus
+8020A4	Przesłaniacz DC-DC_2: nadtemperatura
+8020A5	DC-DC-Wandler_2: Wady
+8020A7	Pompa do prania wody z tyłu: przerwanie przewodów lub krótki przewód po plus
+8020A8	Pompa do prania wody z tyłu: krótki zakres po masie
+8020A9	Słoneczne koło, tył: przerwanie przewodów
+8020AA	Słoneczne roło, tylne: krótkie zakończenie
+8020AB	Oświetlenie, ogrzewanie: przerwanie przewodów lub krótki przełączenie po plus
+8020AC	Oświetlenie, ogrzewanie: krótki koniec po masie
+8020B3	Centralne zamykanie, napęd tylny: przerwanie przewodu lub krótki przełączenie po Plus
+8020B4	Środkowe zamknięcie, napęd tylny: krótki zakład według masy
+8020B5	Centralne zamykanie, napęd tylny: przerwanie przewodów lub krótki zakres po Plus
+8020B6	Centralne zamykanie, napęd tylny: krótko zamknięte według masy
+8020B7	Czujnik czołgu na lewo: krótki zakres w masie
+8020B8	Czujnik czołgu na lewo: krótki przełącznik po przełączeniu lub przerwaniu przewodów
+8020B9	Linki czujników zbiornika: Signal ungultig
+8020BA	Czujnik czołgu w prawo: krótki zakres masy
+8020BB	Czujnik czołgu w prawo: krótki przełączenie po przerwie przewodów lub przełączeniu
+8020BC	Tanksensor rechts: Signal ungultig
+8020BD	Podnoszący okna, przejazd przedni, przełącznik: krótki wstrzyknięcie według masy
+8020C1	Podnoszący okna, kierowcy z tyłu, przełączniki: krótkie zamknięcie według masy
+8020C2	Kierowcy z tyłu, przełączniki: krótki wstrzyknięcie według masy
+8020C5	Węzeł wodny pasażera: krótki przełącznik po przerwie lub przerwie przewodów
+8020C6	Węzeł wodny pasażerów: krótki zakład według masy
+8020C7	Kompresor: przerwanie przewodu lub krótki przełączenie po Plus
+8020C8	Kompresor kopulacyjny: krótki przełącznik według masy
+8020C9	Bistable Relais Front: Przerwanie przewodu, KL30F nie może być uruchomiony
+8020CA	Bistable Relay Front: Przerwanie przewodu, KL30F niewyłączające
+8020CB	Niewykorzystany włączenie włącza, nieaktywowany KL30F
+8020CC	Szybkie odcinko relay: wyłączenie przewodów, KL30F niewyłączalny
+8020CD	PHEV przełącznik: przełączenie lub przełączenie do plus
+8020CE	PHEV: przełącznik krótkowy według masy
+8020D0	Wpływ zasilania czujnika: krótki przejście w stosunku do dodatku lub przerwy
+8020D1	Wpływ zasilania czujnika: krótki przejście w stosunku do minus
+8020D7	Centralne zamknięcie płytki tylnej Kontakt: płytka tylna jest zatwierdzona, zamek jest uszkodzony lub krótko zamknięty według masy
+8020D8	Centralne zamknięcie zamek tylny kontakt: zamek tylwy jest zatwierdzony, zamek uszkodzony lub zamknięty w zależności od masy
+8020D9	Centralne zamknięcie SCA tylne kontakt:SCA i tylne zamek zatykane, szczelnia uszkodzona lub krótkie zamknięcie według masy
+8020DA	Sensor baterii, przewód WakeUp (WUP): krótki wstrzyknięcie Plus
+8020DB	Sensor baterii, przewodnik WakeUp (WUP): wstrzymanie po masie lub przerwaniu przewodnika
+8020DE	Sensor baterii: PWM-Signal ungultig
+8020E6	Włączenie: zdolność do startu
+8020E7	Aktywny przyczep 30B: osiągnięcie granicy zdolności startowej lub długo aktywny o godzinie 30B
+8020E8	Przyczepka 30F Odłączenie odłączania
+8020E9	DC-DC-Wandler_1: Przerwanie przewodów lub krótki przełączenie po Plus
+8020EA	Przesłaniacz DC-DC_1: nadtemperatura
+8020EB	Własność włącza DC-DC_1: usterka
+802102	Wykryte pod napięciem
+802103	Wykryte nadpłynność
+802104	Dane kodujące: Moduł niekodujący
+802105	Dane kodujące: odwołanie transakcji
+802106	Dane kodujące: błędy w podpisaniu
+802107	Dane kodujące: znaki zaproszenia nie są zgodne z numerem jazdy
+802108	Dane kodujące: odwołanie z powodu nieprawidłowych danych
+8021BD	Podnoszący okna, przejazd w przodu, przełącznik: przełącznik jest zawieszony
+8021C1	Podnoszący okna, pasażerowie z tyłu, przełącznik:
+8021C2	Kierowcy z tyłu, przełącznik: przełącznik wisi
+8021D1	Hybrydowy zawór klimatyczny: krótki wstrzyknięcie po przełączeniu lub przerwaniu przewodów
+8021D2	Hybrydowy zawór klimatyczny: krótki wstrzyknięcie według masy
+8021D3	Przyczepka 30F: brak odłączenia/resetu, ponieważ włączenie przyczepy-30B jest błędne
+8021D4	Przyczep 30F: brak resetu/wyłączenia, ponieważ wymóg sterowania prądem KL30_f jest nieprawidłowy/wstrzymuje się
+8021D5	Koprocesor, fałszywa wersja SW
+8021D6	Koprocesor, bez SW
+8021E0	Działalność wejściowych JBBF poprzez kontaktowanie się z zakrętami
+C90468	Moduł sterowania ciałem-CAN Autobus wyłączony
+C90BFF	DM_test_COM
+C90C7E	K-LIN_3 Wyświetlacz: Carcode nieważny
+C90C7F	K-LIN_3 Wyświetlacz: Nie zdefiniowany kod samochodowy
+C90C80	K-LIN_3 Wischer: wykryto błędy HW
+C90C81	K-LIN_3 Wyświetlacz: wykryto blokadę
+C90C82	K-LIN_3 Wischer: wykryto przeciążenie
+C90C85	K-LIN_3 RLS: Sensor deszczu z wadą sprzętu
+C90C86	K-LIN_3 RLS: nie opt.
+C90C87	K-LIN_3 RLS: nadtemperatura
+C90C89	K-LIN_3 RLS: błędy w czujniku światła
+C90C8A	K-LIN_3 RLS: błęd kalibracji czujnika światła
+C90C8B	K-LIN_3 RLS: Sensor światła wiarygodności
+C90C8C	K-LIN_3 RLS: Sensor słoneczny
+C90C8D	K-LIN_3 RLS: błędy czujnika przyczepy
+C90C93	K-LIN_3 Wnętrze lustra: błędy wewnętrzne (tylko do I-450)
+C90C94	K-LIN_3 lustrze wewnętrzne: krótki odcinek elektrochromy do plus
+C90C95	K-LIN_3 lustra wewnętrzna: elektrochromy krótki zakres po masie
+C90C96	K-LIN_3 Wnętrze lustra: błędy w elektrochromie
+C90C97	K-LIN_3 lustra wewnętrzna: błędy w czujniku światła elektrochrom 1
+C90C98	K-LIN_3 lustra wewnętrzna: błędy w czujniku światła elektrochrom 2
+C90C99	K-LIN_3 lustra wewnętrzna: błędy w czujniku
+C90C9A	K-LIN_3 lustra wewnętrzna: błąd w wyświetleniu kompasu
+C90C9B	K-LIN_3 lustra wewnętrzna: ETC krótko po plus
+C90C9C	K-LIN_3 lustra wewnętrzna: ETC krótko zamknięta według masy
+C90C9D	K-LIN_3 RLS: błędy w danych kodujących, niezgodny indeks kodujący
+C90C9E	K-LIN_3 RLS: brak danych kodujących
+C90C9F	K-LIN_3 RLS: niewłaściwa wersja, uszkodzony czujnik przyczepy lub uszkodzone czujnik światła przedniego
+C90CA0	K-LIN_3 UGDO: brak danych kodujących
+C90CA1	K-LIN_3 UGDO: błędne dane kodujące, JBBFE
+C90CA2	K-LIN_3 UGDO: błędne kody danych, UGDO
+C90CA3	K-LIN_3 UGDO: kodowanie, przemiana czasu
+C90CA4	K-LIN_3 UGDO: kod, nieważny adres
+C90CA5	K-LIN_3 UGDO: Kodujące, niewykonane
+C90CA7	K-LIN_3 lustry wewnętrzne: niewłaściwa wersja
+C90CA8	K-LIN_3 lustra wewnętrzna: Brak lustra LIN
+C90CA9	K-LIN_3 RLS: Brak klucza LIN
+C90CAA	K-LIN_3 UGDO: Brak klucza LIN
+C90CAB	K-LIN_3 Wischer: Brak klucza LIN
+C90CAC	K-LIN_3 lustra wewnętrzna: nieoczekiwana lin-slave
+C90CAD	K-LIN_3 RLS: nieoczekiwana lin-slave
+C90CAF	K-LIN_3 UGDO: nieoczekiwany lin-slave
+C90CB1	K-LIN_3 UGDO: Wprowadzona niewłaściwa wersja
+C90CB2	K-LIN_3 UGDO: kodowanie, nieważny indeks kodowania
+C90CBE	K-LIN_5 Blok przełącznikowy - Siedziba-Mem/Masaż BFH: błędy w EEPROM
+C90CBF	K-LIN_5 Blok przełącznikowy Siedziba-Mem/Masaż BFH: błąd nadmiar obciążenia PWM
+C90CC3	K-LIN_5 Słoneczne koło pasażera z tyłu: krótki zakończenie
+C90CC4	K-LIN_5 Słoneczne koło pasażera z tyłu: przerwanie przewodów
+C90CC5	K-LIN_5 Słoneczny rolnik pasażerski z tyłu: wewnętrzne błędy w elektronikach
+C90CC7	K-LIN_5 Blok przełącznika - Siedzenie / masaż
+C90CC8	K-LIN_5 Słoneczne koło pasażera z tyłu: zawieszony przełącznik
+C90CC9	K-LIN_5 Przełącznik bloku siedzącego/masażującego BFH: niewłaściwa wersja zastosowana
+C90CCA	K-LIN_5 pokrycie ładowania: Brak ładowania LIN
+C90CCB	K-LIN_5 Blok przełącznikowy - Siedzenie / Masaż BFH: Brak lin-slaw
+C90CCC	K-LIN_5 Słoneczne koło pasażera z tyłu: Brak LIN-Slave
+C90CCD	K-LIN_5 pokrycie ładowania: nieoczekiwana klawa LIN
+C90CCE	K-LIN_5 blok przełącznika Siedziba-Mem/Masaż BFH: nieoczekiwany lin-slave
+C90CCF	K-LIN_5 Słoneczne koło pasażera z tyłu: nieoczekiwany LIN-Slave
+C90CD1	K-LIN_5,7 Słoneczny rolnik kierowca/pojazdca z tyłu: temperatura zewnętrzna jest zbyt niska
+C90CD2	K-LIN_16 SZL: Brak lin-slave (tylko do F25 I250)
+C90CD3	K-LIN_16 SZL: nieoczekiwana lin-slave (tylko do F25 I250)
+C90CD4	K-LIN-5: F18 Przełącznik do siedzenia BF Fund: Brak lin-slaw
+C90CD5	K-LIN-5: F18 Przełącznik do siedzenia BF Fund: nieoczekiwana lin-slave
+C90CD6	K-LIN-5: F18 Przełącznik do ustawiania siedzeń BF Fund: Klawiszek jest włączony
+C90CD7	K-LIN-5 F18 Przełącznik do siedzenia BF Fund: EEPROM błędy
+C90CD8	K-LIN-5 F18 Przełącznik do siedzenia BF Fund: przeciążenie pinów PWM
+C90D3E	K-LIN_6 Przełącznik do ogrzewania siedzenia z tyłu na prawej stronie: błędy w EEPROM
+C90D3F	K-LIN_6 Przełącznik do ogrzewania siedzenia w tylnej prawej części: Przesłona PWM
+C90D41	K-LIN_6 BFH: czujnik temperatury podłogi, wstrzykiwacz krótki
+C90D42	K-LIN_6 BFH: czujnik temperatury
+C90D43	K-LIN_6 BFH: czujnik temperatury podłogi, niewiarygodny sygnał
+C90D44	K-LIN_6 ogrzewanie siedzenia BFH: poduszki z czujnikiem temperatury, zamknięcie krótkie
+C90D45	K-LIN_6 ogrzewanie siedzenia BFH: poduszki z czujnikiem temperatury, przełom
+C90D46	K-LIN_6 BFH: poduszki z czujnikiem temperatury, niewiarygodny sygnał
+C90D47	K-LIN_6 BFH: Maty ogrzewające, krótkie po masie
+C90D48	K-LIN_6 BFH: Maty do ogrzewania, przepływ kablowy lub krótki okres po Plus
+C90D49	K-LIN_6 BFH: poduszki do ogrzewania, krótkie po masie
+C90D4A	K-LIN_6 BFH: poduszki do ogrzewania, przełomowe lub krótkie połączenie
+C90D4D	K-LIN_6 BFH: temperatura płytki, zbyt wysoka
+C90D50	K-LIN_6 ogrzewanie siedzenia FAH: czujnik ciepła podłogę, krótko zamknięty
+C90D51	K-LIN_6 ogrzewanie siedzenia FAH: czujnik temperatury, łup, przełom
+C90D52	K-LIN_6 ogrzewanie siedzenia FAH: czujnik temperatury podłogi, niewiarygodny sygnał
+C90D53	K-LIN_6 ogrzewanie siedzenia FAH: poduszki z czujnikiem temperatury, zamknięcie krótkie
+C90D54	K-LIN_6 ogrzewanie siedzenia FAH: poduszki czujnika temperatury, przełom
+C90D55	K-LIN_6 ogrzewanie siedzenia FAH: czujnik temperatury poduszki, nieprawdopodobny sygnał
+C90D56	K-LIN_6 Szefowe ogrzewanie FAH: Maty ogrzewające, krótkie po masie
+C90D57	K-LIN_6 Szybkie ogrzewanie FAH: Maty do ogrzewania, łamanie przewodów lub krótko zamknięcie po Plus
+C90D58	K-LIN_6 Szefowe ogrzewanie FAH: poduszki do ogrzewania, krótko zamknięte według masy
+C90D59	K-LIN_6 ogrzewanie siedzenia FAH: poduszki do ogrzewania, przełomowe lub krótkie połączenie
+C90D5C	K-LIN_6 ogrzewanie siedzenia FAH: temperatura płytki, zbyt wysoka
+C90D60	K-LIN_6 xAUC_Sensor: błędy wewnętrzne czujnika
+C90D71	K-LIN_6 BFH: Brak systemu LIN
+C90D72	K-LIN_6 FAH: Brak systemu LIN
+C90D73	K-LIN_6 Przełącznik do ogrzewania siedzenia z tyłu na lewo: Brak klucza LIN
+C90D74	K-LIN_6 xAUC_Sensor: Brak klucza LIN
+C90D76	K-LIN_6 BFH: Nieoczekiwany ładunek LIN
+C90D77	K-LIN_6 ogrzewanie siedzenia FAH: Nieoczekiwany ładunek LIN
+C90D78	K-LIN_6 Przełącznik do ogrzewania siedzenia z tyłu na lewo: Nieoczekiwany sługa LIN
+C90D79	K-LIN_6 xAUC_Sensor: Nieoczekiwany słup LIN
+C90D7B	K-LIN_6 Przełącznik do ogrzewania siedziska w tylnej części: przycisnąć klawiszek po lewej stronie
+C90D7C	K-LIN_6 Przełącznik do ogrzewania siedzenia z tyłu: przycisnąć klawiszek po prawej stronie
+C90D7F	K-LIN_6 Przełącznik do ogrzewania siedzących w tylnej lewej części: błędy w EEPROM
+C90D80	K-LIN_6 Przełącznik do ogrzewania siedzenia w tylnej lewej części: Przesłania PWM
+C90D83	K-LIN_6 Przełącznik do ogrzewania siedzenia z tyłu na prawo: Brak lin-slaw
+C90D84	K-LIN_6 Przełącznik do ogrzewania siedzenia z tyłu na prawo: Nieoczekiwany sługa LIN
+C90D85	K-LIN_6 ogrzewanie siedzenia BF: czujnik temperatury, podłogę, krótko zamknięty
+C90D86	K-LIN_6 ogrzewanie siedzenia BF: czujnik temperatury, łup, przełom
+C90D87	K-LIN_6 ogrzewanie siedzenia BF: czujnik temperatury podłogi, niewiarygodny sygnał
+C90D88	K-LIN_6 ogrzewanie siedzenia BF: poduszki z czujnikiem temperatury, zamknięcie krótkie
+C90D89	K-LIN_6 ogrzewanie siedzenia BF: poduszki z czujnikiem temperatury, przełom
+C90D8A	K-LIN_6 ogrzewanie siedzenia BF: czujnik temperatury poduszki, niewiarygodny sygnał
+C90D8B	K-LIN_6 ogrzewanie siedzenia BF: Maty ogrzewające, krótkie po masie
+C90D8C	K-LIN_6 ogrzewanie siedzenia BF: Maty do ogrzewania, podłogi, przepływ kabli lub krótki okres po plusie
+C90D8D	K-LIN_6 ogrzewanie siedzenia BF: poduszki ciepłe, krótkie po masie
+C90D8E	K-LIN_6 ogrzewanie siedzenia BF: poduszki do ogrzewania, przełomowe lub krótkie połączenie
+C90D8F	K-LIN_6 ogrzewanie siedzenia BF: temperatura płyty, zbyt wysoka
+C90D90	K-LIN_6 ogrzewanie siedzenia FA: czujnik temperatury, podłogę, krótko zamknięty
+C90D91	K-LIN_6 ogrzewanie siedzenia FA: czujnik temperatury
+C90D92	K-LIN_6 ogrzewanie siedzenia FA: czujnik temperatury podłoga, niewiarygodny sygnał
+C90D93	K-LIN_6 ogrzewanie siedzenia FA: poduszka czujnika temperatury, zamknięcie krótkie
+C90D94	K-LIN_6 ogrzewanie siedzenia FA: poduszki czujnika temperatury, przełom
+C90D95	K-LIN_6 ogrzewanie siedzenia FA: poduszki czujnika temperatury, niewiarygodny sygnał
+C90D96	K-LIN_6 ogrzewanie siedzenia FA: Maty ogrzewające, podłoże, krótkie po masie
+C90D97	K-LIN_6 ogrzewanie siedzenia FA: Maty do ogrzewania, podłogi, przepływ kabli lub krótki okres po plusie
+C90D98	K-LIN_6 ogrzewanie siedzenia FA: poduszki ciepłowe, krótkie po masie
+C90D99	K-LIN_6 ogrzewanie siedzenia FA: poduszki do ogrzewania, przełomowe lub krótkie połączenie
+C90D9A	K-LIN_6 ogrzewanie siedzenia FA: temperatura płyty, zbyt wysoka
+C90D9B	K-LIN_6 BF: Brak systemu LIN
+C90D9C	K-LIN_6 ogrzewanie siedzenia FA: brakująca klawa LIN
+C90D9D	K-LIN_6 BF: Nieoczekiwana lin-slave
+C90D9E	K-LIN_7 Blok przełącznikowy - Siedziba-Mem/Masaż FAH: błędy w EEPROM
+C90D9F	K-LIN_7 Blok przełącznikowy Siedziba-Mem/Masaż FAH: błąd nadmiar obciążenia PWM
+C90DA1	K-LIN_7 Słoneczne koło kierowcy z tyłu: krótkie zakończenie
+C90DA2	K-LIN_7 Słoneczne koło kierowcy z tyłu: przerwanie przewodów
+C90DA3	K-LIN_7 Słoneczne koło kierowcy z tyłu: błędy wewnętrzne w elektronikach
+C90DA5	K-LIN_7 Blok przełącznika - Siedziba / masaż
+C90DA6	K-LIN_7 Słoneczne koło kierowcy z tyłu: zawieszony biegnik
+C90DA7	K-LIN_7 Blok przełącznikowy - Siedzenie-Mem/Massage FAH: Fałszywa wersja
+C90DA8	K-LIN_7 Blok przełącznika Siedzieć/Masaż FAH: Brak lin-slaw
+C90DA9	K-LIN_7 Słoneczne koło kierowcy z tyłu: Brak lin-slave
+C90DAA	K-LIN_7 Blok przełącznikowy Siedzenie-Mem/Masaż FAH: Nieoczekiwany LIN-Slave
+C90DAB	K-LIN_7 Słoneczne koło kierowcy z tyłu: Nieoczekiwany LIN-Slave
+C90DAD	K-LIN_6 ogrzewanie siedzenia FA: Nieoczekiwany ładunek LIN
+C90DAE	K-LIN_11 LRE: Brak klucza LIN (tylko do F25 I250)
+C90DAF	K-LIN_11 LRE: nieoczekiwana lin-slave (tylko do F25 I250)
+C90DB0	K-LIN_11 MFL: Brak lin-slave (tylko do F25 I250)
+C90DB1	K-LIN_11 MFL: nieoczekiwana lin-slave (tylko do F25 I250)
+C90DB2	K-LIN_16 SZL: Fałszywa wersja (tylko do F25 I250)
+C90DB3	K-LIN_11 LRE: Fałszywa wersja (tylko do F25 I250)
+C90DB4	K-LIN_6 ogrzewanie siedzenia FAH: przyczepka relażowa lub wyjście krótkoterminowe
+C90DB5	K-LIN_6 FAH: błędy wewnętrzne urządzeń sterujących
+C90DB6	K-LIN_6 ogrzewanie siedzącowe BFH: przyczepka relekcyjna lub wyjście krótkotrwałe
+C90DB7	K-LIN_6 BFH: błędy wewnętrzne urządzeń sterujących
+C90DB8	K-LIN_6 ogrzewanie siedzenia FA: przyczepka relażowa lub wyjście krótkoterminowe
+C90DB9	K-LIN_6 FA: błędy wewnętrzne urządzeń sterujących
+C90DBA	K-LIN_6 ogrzewanie siedzenia BF: przyczepka relażowa lub wyjście krótkoterminowe
+C90DBB	K-LIN_6 BF: błędy wewnętrzne urządzeń sterujących
+C90DBC	K-LIN_7 EMB: Brak klucza LIN
+C90DBD	K-LIN_7 EMB: nieoczekiwana lin-slave
+C90DBE	K-LIN_7 Emblem: Zmiana końcowa
+C90DBF	K-LIN_7 Emblem: Emblem zablokowany
+C91402	Id2BF Timeout węgla wodnego
+C91404	ID246 Status klimatyczny Timeout
+C91405	ID246 Kompresorówka niezawodna
+C91406	ID246 Płaszcz z tyłu Nieprawidłowe
+C91407	ID246 Pompa dodatkowej wody Nieważna
+C91408	ID2A6 Wischer Timeout
+C9140B	ID1E7 Ogrzewanie siedzące FA Nieważne
+C9140C	ID1E8 Ogrzewanie siedzenia BF Nieważne
+C9140D	ID12F przyczep Timeout
+C9140E	ID246 Kompresor_kopel_niewłaściwy
+C91414	ID2BF Walowe zawory wodne
+C91416	FHSHD Timeout
+C91417	Id2A0 Kontrola centralna zamykanie Timeout
+C91418	ID24B Status czujników tursowych Timeout
+C91420	Koprocesor: aktywne błyski
+C91421	ID97 Status precrash master: kwotę czekową
+C91422	ID97 Status precrash master: Timeout
+FFFFFF	nieznane miejsce błędu

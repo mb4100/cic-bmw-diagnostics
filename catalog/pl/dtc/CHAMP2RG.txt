@@ -1,0 +1,2 @@
+00A168	Aktywny sposób oszczędności energii
+00FFFF	nieznane miejsce błędu

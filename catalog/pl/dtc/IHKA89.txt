@@ -1,0 +1,48 @@
+009C48	Mieszane powietrze damper left (LIN)
+009C49	Mixed air flap right (LIN)
+009C4A	Świeży powietrze / płytka powietrza z recyklingu (LIN)
+009C4B	Defrost (LIN)
+009C4C	Flap przestrzenny (LIN)
+009C4E	Wyrzuty węgla (LIN)
+009C52	Węzeł powietrzający (LIN)
+009C54	Automatyczne adresy (LIN)
+009C56	Wzrost stopów czujnika temperatury
+009C58	Sensor temperatury wewnętrznej
+009C5F	Wentylacja czujnikiem temperatury
+009C61	5V urządzenia peryferyjne
+009C62	Czujnik temperatury wyparnika
+009C6C	12V urządzenia peryferyjne
+009C6E	czujnik słoneczny
+009C75	Podmiot / nadmiot
+009C7B	Wewnętrzny czujnik Fan
+009C90	Wydział sterujący jest wadliwy
+009C97	Potencjometr warstwy
+009CA7	Modu energetycznego aktywnego
+00E704	CAN bus physical bus errors
+00E707	CAN Bus OFF
+00E714	Status terminale CAN message
+00E715	Wysyłanie wiadomości CAN
+00E716	Zmniejszenie wartości wiadomości CAN
+00E717	CAN message engine data
+00E718	Okres chłodniczego ciśnienia
+00E719	CAN Embassy km / reach
+00E71A	TORK 3
+00E71B	Włączenie do silnika
+00E71C	Rate wiadomości
+00E71D	CAN message status PDC
+00E71E	CAN message status BFS
+00E71F	CAN message status FAS
+00E720	Wskazówka CAN Zarządzanie zasilami
+00E721	Czujnik stanu wiadomości CAN AUC
+00E722	CAN message status radio key
+00E725	CAN message chassis number
+00E728	CAN message relative time
+00E72A	CAN message status water valve
+00E72B	Pompa wodna pomocnicza o statusie wiadomości CAN
+00E72D	CAN message Status węzeł kompresora powietrza
+00E72E	CAN message status MSA
+00E72F	CAN message status lampka główna
+00E730	CAN message status HHS
+00E733	Typ pojazdu ambasady CAN
+00E737	Przekaz zasilania w czasie opóźnienia wiadomości CAN
+00FFFF	nieznana wina

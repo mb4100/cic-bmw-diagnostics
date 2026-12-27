@@ -1,0 +1,40 @@
+009B48	Procesor wadliwy
+009B49	Nieprawidłowy blok przełącznika
+009B4A	Stałe niskie napięcie
+009B4B	Modu oszczędzania energii aktywny
+009B4E	CAN_Low, awaria fizyczna
+009B4F	Kontrolator, wyłącz bus.
+009B50	Centralny blokada silnika ER defekt
+009B51	Centralny silnik zamykający COM wadliwy
+009B52	Centralny silnik VR/ZS wadliwy
+009B53	Otwieracz elektryczny: wad motorycznych
+009B54	SCA motor wadliwy
+009B55	Sensor zamknięcia zabezpieczającego dla dzieci wadliwy
+009B56	Senzor centralnego blokowania ER jest wadliwy
+009B57	Wypłynny czujnik SCA
+009B58	Otwarcie elektryczne: wadliwy czujnik
+009B59	Otwarcie elektryczne: odblokowanie bez TAG
+009B5A	Niewłaściwe światło do przepływu
+009B5B	Warning lamp door defective
+009B5C	Światło środowiskowe
+009B5D	Światło z pączkiem jest wadliwe
+009B60	Power window defect hold out
+009B61	Power window defect hold out
+009B62	Mechaniczność okna mocno ściśle
+009B63	Wykluczone czujnik Hall
+009B64	Transistor bridge wadliwy
+009B65	Właszczność przyczepy silnika nie jest wiarygodna
+009B66	Pozycja okna nieważna
+009B67	Nieważna linia charakterystyczna
+009B68	Wartość temperatury nie jest wiarygodna
+009B69	Widrość słupów koła magnetycznego nieważna
+009B6F	uszkodzona ochrona przed zmiażdżaniem
+009B70	Horyzontalny lustro silnik wadliwy
+009B71	Motor węgla pionowego wadliwy
+009B72	Flap motor wadliwy
+009B73	Niewłaściwe ogrzewanie w lustrze
+009B74	Przecinek ogrzewania w lustrze
+009B75	Pozycja lustra pionowego poti wadliwy
+009B76	Pozicja lustra poziom poti defective
+00DC04	CAN_Low, awaria fizyczna
+00DC07	Kontrolator, wyłącz bus.

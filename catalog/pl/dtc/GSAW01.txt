@@ -1,0 +1,271 @@
+021800	Aktywny sposób oszczędności energii
+021808	Kodowanie: urządzenie sterowania nie jest kodowane
+021809	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02180A	Kodowanie: podpis danych kodujących nieważne
+02180B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02180C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF18	Wpis błędu w zakresie błędów składników tylko do celów testowych
+420002	Elektryczny zawór sterujący ciśnieniem głównym Ciśnienie: krótki wstrzyknięcie po Plus
+420006	Elektryczny podciśnieniowy zawór główny ciśnienie: krótki zakład po masie lub przerwie
+420007	Elektryczny zawór sterujący ciśnieniem Główny ciśnienie: błędna prąd odwrotny
+420012	Elektryczny zawór sterujący ciśnieniem C2: krótki zakres po Plus
+420013	Elektryczny zawór sterujący ciśnieniem C2: błędny prąd odwrotny
+420016	Elektryczny zawór sterujący ciśnieniem C2: krótki przełącznik po masie lub przerwie
+420032	Elektryczny zawór sterowania ciśnieniem E: krótki wstrzyknięcie po Plus
+420033	Elektryczny zawór sterujący ciśnieniem C3: błędny prąd odwrotny
+420036	Elektryczny zawór sterujący ciśnieniem C3: krótki przełącznik po masie lub przerwie
+420042	Elektryczny zawór sterujący ciśnieniem C1: krótki zakres po Plus
+420046	Elektryczny zawór sterujący ciśnieniem C1: przełączenie po masie lub przerwie
+420047	Elektryczny zawór sterujący ciśnieniem C1: błędna prąd odwrotny
+420052	Elektryczne przełącznik do przełącznika pod wpływem ciśnienia: krótki wstrzyknięcie po Plus
+420053	Elektryczne przełącznik do przełącznika pod wpływem ciśnienia: błędny prąd odwrotny
+420056	Elektryczne przełączniki pod wpływem ciśnienia: przełączanie po masie lub przerwie
+420071	S2 - Krótko zamknięte według masy
+420072	S2 złącza magnetycznego: krótki wstrzyknięcie po przekroczeniu lub przerwie
+4200F1	S1 - Szybkie zamknięcie po masie
+4200F2	S1 złącza magnetycznego: krótki przełącznik po przekroczeniu lub przerwie
+420101	Magnetyczny obudowa zamykacza: krótko zamknięta według masy
+420102	Własne zamykanie: krótkie zamknięcie po przekroczeniu lub przerwie
+420106	Magnet osłonięty: obudowa nie jest błędnie zamknięta w P
+420107	Magnet osłonięty: obłok błędnie zamknięty w P
+420112	Elektryczny zawór sterujący ciśnieniem B1: krótki przełącznik po Plus
+420113	Elektryczny zawór sterujący ciśnieniem B1: błędny prąd odwrotny
+420116	Elektryczny zawór sterujący ciśnieniem B1: krótki przełącznik po masie lub przerwie
+420122	Elektryczny zawór sterujący ciśnieniem C4: krótki zakres po Plus
+420123	Elektryczny zawór sterujący ciśnieniem C4: błędny prąd odwrotny
+420126	Elektryczny zawór sterujący ciśnieniem C4: krótki przełącznik po masie lub przerwie
+420201	Wykręcenie przełomowe: zawieszające się w pozycji otwartej
+420211	Wykręcenie przełącznika: zawieszone w pozycji zamkniętej
+4202E1	Przeglądanie przemieszczania przepływu 8: 6-przewodowe łącze C2 lub B1 błędnie otwarte; 8-przewód łączeC2 lub C4 błędnie Otwarte
+420391	Przeglądanie przemieszczania przepływu 1: 6-przewodowe łącze B2 błędnie otwarte; 8-przewód łącza B2 błądnie otwarte
+4203A1	Przeglądanie przemiany: przepływy 2: 6-przewodowe łącze C1 lub B1 błędnie otwarte; 8-przewody: przepłwy C1 lubB1 błędno otwarte
+4203B1	Przeglądanie przejściowe Gatunek 3: 6-gatunek: łącze C1 lub C3 błędnie otwarte; 8-gatunek łącze c1 lub c3 błędne otwarte
+4203C1	Przesłoneczne monitorowanie przepływu 4: 6-przewodowe łącze C1 lub C2 błędnie otwarte; 8-przewód: łączeC1 lub C4 błędnie Otwarte
+4203D1	Przeglądanie przejściowe Przewody 5: 6-przewody: łącze C2 lub C3 błędnie otwarte; 8-przewód: łączenie C1 lub C2 błędnie Otwarte
+4203E1	Przesłoneczne monitorowanie przepływu 6: 6-przewody: łącze C2 lub B1 błędnie otwarte; 8-przewód: łączenie C2 lub C4 błędnie Otwarte
+4204F1	Przesłoneczne monitorowanie przepływu 7: 6-przewodowe biegówki: niepodstawione; 8-przewódki biegów: łącze C2 lub C3 błędnie otwarte
+420511	Wpływ zasilania: Niskiego napięcia
+420521	Wpływ zasilania: nad napięciem
+420602	Sensor prędkości napędu: krótki wstrzyknięcie do plus
+420606	Sensor prędkości ruchu: Przesłonięcie po masie lub przerwie
+420622	Sensor prędkości skrzyżowania: krótki przełączenie do Plus
+420626	Przekaźnik prędkości skrzyżowania: przełączenie po masie lub przerwie
+420671	Węzeł magnetyczny 1 lub 2: Przyczep mechaniczny
+420701	Przesłonecznik temperatury biegów: krótki przewód w masie
+420704	Sensor temperatury biegówkowych 1: przekroczenie górnego progu
+420705	Przekaźnik temperatury biegów 1 lub 2: sygnał wstrząśnięty
+420709	Przesłonecznik temperatury przechowywania: krótki bieg po przekroczeniu lub przerwie
+42070A	Sensor temperatury biegówkowych 1: podchodzenie poniżej progu
+420711	Sensor temperatury 1 urządzenie sterujące: krótki zakład według masy
+420713	Sensor temperatury 1 urządzenie sterujące: przełączenie krótkie po przekroczeniu lub przerwie
+420714	Sensor temperatury 1 urządzenie sterujące: przekroczenie górnego progu
+420715	Czujnik temperatury 1 lub 2 urządzenie sterujące: sygnał w powietrzu
+42071A	Sensor temperatury 1 urządzenie sterujące: podchodzenie poniżej progu
+420731	Sensor temperatury 2 urządzenie sterujące: krótki zakład według masy
+420733	Sensor temperatury 2 urządzenie sterujące: krótki przełączenie po przekroczeniu lub przerwie
+420734	Sensor temperatury 2 urządzenie sterujące: przekroczenie górnego progu
+42073A	Sensor temperatury 2 Urządzenie sterowania: poniżej progu
+420743	Sensor prędkości: nieprawdopodobność prędkość wejścia i prędkością silnika w R
+420753	Sensor prędkości: nieprawdopodobność prędkość wejścia i prędkością silnika w D (połączenie C1 błędnie otwarte)
+420852	Kierownik: błędy pamięci RAM
+420872	Urządzenie sterowania: ROM błędy głośnika
+420892	Urządzenie sterowania: błędy w procesorze
+4208C2	Urządzenie sterowania: błędny proces programowy
+4208E2	Kontrola napędu: wykryto niewłaściwą drogę jazdy
+4208F2	Kontrola napędowa: błędny moment negatywnego działania (motory)
+420911	Urządzenie sterowania: ROM
+420921	Urządzenie sterowania: EEPROM błędny dostęp
+421021	Urządzenie sterowania: RAM z wadą dostępu
+421191	Urządzenie sterowania: błędy w komunikacji między procesorem a kierowcą
+421251	Pomp elektromagnetyczny: krótki zakres masy
+421252	Pomp elektromagnetyczny: temperaturę oleju jest zbyt wysoka
+421254	Pomp elektromagnetyczny: krótki przełączenie po przekroczeniu lub przerwie
+421256	Pomp elektromagnetyczny: podział w pozycji otwartej
+421257	Elektryczne pompy olejne: nad napięciem
+421258	Pomp elektromagnetyczny: pod napięciem
+421271	Sensor prędkości ruchu: brak sygnału
+421278	Sensor prędkości ruchu: błędy w wiarygodności
+421421	Sensor pozycji: sygnał Hangendes
+421423	Sensor pozycji biegów: krótki wstrzyknięcie do Plus
+421429	Sensor pozycji biegów: krótki zakład według masy
+421433	Wybór: sygnał do ruchowego przejścia na krótki wstrzyknięcie po Plus
+421437	Szybkość: sygnał do ruchowego przejścia krótkoterminowego po masie lub sygnał - pozycja wskazówek plus lub pozycja wskaźników minus - pozycja krótkoterminna po plus
+421461	Sensor prędkości skrzyżowania: brak sygnału
+421468	Sensor prędkości wjazdu: błędy w wiarygodności
+421473	Płuszczalność w D: prędkość wejściowa przekładów do prędkości silnika (połączenie C1 i C2 błędnie otwarte)
+421502	Urządzenie sterowania: błędy CAN
+421711	Sensor pozycji biegów: neutralność nie nauczona
+421741	Przesłoneczne monitorowanie przepływu 1 w ruchu: 6-przewodowe przekładniki: przyczepienie łącza B1 lub C2; 8-przewódki: przyczepność łączaB1 lub C2 lub C3
+421742	Przesłoneczne monitorowanie przepływu 1 w ruchu: 6-przewodowe przekładniki: przyczep C3; 8-przewotowe przekładnice: przyczepy C4
+421751	Przesłoneczne monitorowanie przepływu 1: 6-przewodowe skrzyżowanie: przyczepność B1 lub C2 lub C3; 8-przewód: przyczepy B1 lubC2 lubC4
+421761	Przesunięcie monitorowania przepływu 2: 6-przewodowe skrzyżowanie: przyczep C2 lub C3; 8-przewód: przyczepy C2, C3 lub C4
+421771	Przesłoneczne monitorowanie przepływu 3: 6-przewodowe łącze: łącze B1 lub C2; 8-przewód łączeB1 lub C2 lub C4
+421781	Przesunięcie monitorowanie przepływu 4: 6-przewodowe łącze: łącze B1 lub C3; 8-przewód łączeB1 lub C2 lub C3 łącze
+421791	Przesunięcie przechowywanie przepływu 5: 6-przewodowe łącze: łącze B1 lub C1; 8-przewód łączeB1 lub C4 lub C3
+4217A1	Przesłoneczne monitorowanie przepływu 6: 6-przewodowe łącze: łącze C1 lub C3; 8-przewód łącze c1 lub C3
+4217B1	Przesłoneczne monitorowanie przepływu 7: 6-przewodowe skrzyżowania: niepodstawione; 8-przewodowo skrzyżowanie: przyczepienie B1 lub C1 lub C4
+4217C1	Przesunięcie przejściowe: Przewody 8:6 łącza: niepodstawione; Przewody 8-stopniowe: przyczep C1 lub C3 lub C4
+421801	Elektryczny zawór sterujący ciśnieniem C1: Maksymalny ciśnienie
+421811	Elektryczny zawór sterowania ciśnieniem C2: Maksymalny ciśnienie
+421821	Elektryczny zawór sterowania ciśnieniem C3: Maksymalny ciśnienie
+421831	Elektryczny zawór sterujący ciśnieniem B1: Maksymalny ciśnienie
+421841	Elektryczny zawór sterowania ciśnieniem C4: Maksymalny ciśnienie
+421851	Kontrola napędowa: interlock-stop-klinki
+421861	Przegląd: błędy w posiadaniu opcji wyboru i wyświetlanie kombinowe
+421871	Kontrola napędowa: błędne pozycja opcji
+421891	Kontrola napędowa: błędny pozytywny ruch momentu (motora)
+4218A1	Safe state impossible
+4218B1	Sprzęt sterowania czujnikiem temperatury: nieprawdopodobność czujnik 1 i czujnik 2
+4218D2	Urządzenie sterowania: wykryto zamek siłowy w niewłaściwej kierunku jazdy
+4218E2	Urządzenie sterowania: wykryto niepożądane zamykanie mocy
+4218F2	Urządzenie sterowania: wyłączenie elektrycznego podruchowego i magnetycznego podruszacza poprzez sterowanie silnikiem
+421901	Sensor temperatury biegówki 2: krótkość po masie
+421904	Sensor temperatury biegówkowych 2: przekroczenie górnego progu
+421909	Przesłonecznik temperatury biegów: krótki przełączenie po przekroczeniu lub przerwie
+42190A	Sensor temperatury biegówkowych 2: podchodzenie poniżej progu
+421911	Przełącznik prasowy 1: przełączenie krótkie według masy
+421912	Przełącznik prasowy 1: przełączenie krótkie po przekroczeniu lub przerwie
+421921	Przełącznik prasowy 2: krótki przełącznik według masy
+421922	Przełącznik prasowy 2: krótki przełączenie po przekroczeniu lub przerwie
+421931	Przełącznik do prądu starego 3: przełączenie krótkie według masy
+421932	Wykładnik prasowy 3: krótki przełącznik po przekroczeniu lub przerwie
+421941	Przełącznik prasowy 4: krótki zakład według masy
+421942	Wykładnik prasowy 4: krótki przełącznik po przekroczeniu lub przerwie
+421951	Przełącznik prasowy 5: krótki zakres masy
+421952	Wykładnik prasowy 5: krótki przełącznik po przekroczeniu lub przerwie
+421964	Elektryczna pompa olejowa: nadpłynność
+421965	Elektryczna pompa olejowa: pod napięciem
+42196A	Elektryczna pompa olejowa: zbyt niska prędkość pompy
+421971	Szybkie przepływy na masę
+421973	Sprzęt napędowy elektryczny: sygnał stanu krótkoterminowy po przejściu lub przerwie
+421975	Elektryczne napędy olejowe: pod napięciem
+42197A	Elektryczne napędy olejowe: błędy w sygnale stanu
+42197B	Elektryczny sterownik pompy ołpowej: A/D oszałamiacz błędny
+42197C	Sprzęt elektryczny: silnik zablokowany lub nadprędkość obrotu
+42197D	Elektryczne sterowanie pompą olejową: błędny sygnał sterowania PWM
+42197E	Elektryczne napędy olejowe: pod napięciem lub nad napięciem
+421984	Elektryczna pompa olejowa: zbyt wysoka temperatura biegówki
+421992	Elektryczne pompy olejowe rełejne: krótki zakres po plus
+422001	Urządzenie kierownicze: nieuprawnione zwolnienie z uruchomienia silnika
+CF040A	CAN (FA-CAN): błędy w przewodzie lub błędy elektryczne
+CF0486	CAN (A-CAN): błędy w przewodzie lub błędy elektryczne
+CF0BFF	Niepotrzebne / Żadnego wykrycia diagnostyki! (interfejs: Test Diagnosemaster)
+CF1401	Przesłanie (tłumaczenie torem 1, 0xA5): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1402	Przesłanie (przewodnik torówki 1, 0xA5): nieprawdopodobne; odbiorca: EGS, nadawca: DME/DDE
+CF1403	Wiadomość (tłumienie biegów 1, 0xA5): nieprawda kwota próby; odbiorca: EGS, nadawca: DME/DDE
+CF1411	Przesłanie (tlenik torówki 2, 0xA6): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1412	Przesłanie (tłumaczenie torem 2, 0xA6): nie aktualne; odbiorca: EGS, nadawca: DME/DDE
+CF1413	Wiadomość (tłumienie torówki 2, 0xA6): nieprawda suma; odbiorca: EGS, nadawca: DME/DDE
+CF1421	Przesłanie (tłumaczenie torem 3, 0xA7): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1422	Przesłanie (tłumaczenie torem 3, 0xA7): nieobecne; odbiorca: EGS, nadawca: DME/DDE
+CF1423	Wiadomość (tłumienie torbów 3, 0xA7): nieprawda suma próby; odbiorca: EGS, nadawca: DME/DDE
+CF1431	Wiadomość (strona napędowa 1, 0x3FB): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1441	Wiadomość (strona napędowa 2, 0x3F9): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1442	Wiadomość (strona napędowa 2, 0x3F9): nieobecna; odbiorca: EGS, nadawca: DME/DDE
+CF1443	Wiadomość (strona napędowa 2, 0x3F9): fałszywa suma próby; odbiorca: EGS, nadawca: DME/DDE
+CF1451	Przesłanie (pod kątem pedalu, 0xD9): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1452	Przesłanie (pod kątem pedalu jazdy, 0xD9): nie aktualne; odbiorca: EGS, nadawca: DME/DDE
+CF1453	Wiadomość (pod kątem pedalu jazdy, 0xD9): fałszywa suma dowodu; odbiorca: EGS, nadawca: DME/DDE
+CF1461	Przesłanie (OBD status, 0x397): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1481	Przesłanie (Radmoment 3, 0x145): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF1482	Wiadomość (Radmoment 3, 0x145): nie aktualna; Odbiorca: EGS, nadawca: DME/DDE
+CF1483	Wiadomość (Radmoment 3, 0x145): nieprawda; Odbiorca: EGS, nadawca: DME/DDE
+CF14A1	Wiadomość (zabezpieczenie napędu, 0x1D0): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF14A2	Wiadomość (zabezpieczenie napędu, 0x1D0): nieobecna; odbiorca: EGS, nadawca: DME/DDE
+CF14A3	Wiadomość (przewodnik zabezpieczający, 0x1D0): fałszywa suma dowodu; odbiorca: EGS, nadawca: DME/DDE
+CF14B1	Przesłanie (Radmoment 1, 0x8F): brakuje, odbiorca: EGS, nadawca: DME/DDE
+CF14B2	Wiadomość (Radmoment 1, 0x8F): nie aktualna; Odbiorca: EGS, nadawca: DME/DDE
+CF14B3	Wiadomość (Radmoment 1, 0x8F): Kłamna suma dowodu, odbiorca: EGS, nadawca: DME/DDE
+CF14C1	Przesłanie (status MSA, 0x30B): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF14C2	Przesłanie (status MSA, 0x30B): nie aktualne; odbiorca: EGS, nadawca: DME/DDE
+CF14C3	Informacja (status MSA, 0x30B): nieprawda; odbiorca: EGS, nadawca: DME/DDE
+CF14E1	Wiadomość (danych linii napędowej 4, 0x1FC): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF14F2	Wiadomość (Status Start Power Drive, 0x2B3): brak; odbiorca: EGS, nadawca: DME/DDE
+CF1601	Przesłanie (numer obrotu, 0x254): brakuje; odbiorca: EGS, nadawca: DSC
+CF1611	Przesłanie (stabilizacja DSC, 0x173): brakuje; odbiorca: EGS, nadawca: DSC
+CF1612	Wiadomość (stabilizacja DSC, 0x173): nie aktualna; Odbiorca: EGS, nadawca: DSC
+CF1613	Wiadomość (stabilizacja DSC, 0x173): Kłamna suma dowodu; Odbiorca: EGS, nadawca: DSC
+CF1621	Wiadomość (jest sumą momentu hamulcowego, 0xEF): brakuje; odbiorca: EGS, nadawca: DSC
+CF1622	Wiadomość (jest sumą prędkości hamulcowej, 0xEF): nie aktualna; Odbiorca: EGS, nadawca: DSC
+CF1623	Wiadomość (jest sumą prędkości hamulcowej, 0xEF): nieprawda suma próby; odbiorca: EGS, nadawca: DSC
+CF1631	Wiadomość (status zatrzymania pojazdu, 0x2ED): brakuje; odbiorca: EGS, nadawca: DSC
+CF1632	Wiadomość (statysowy stan pojazdu, 0x2ED): nie aktualna; Odbiorca: EGS, nadawca: DSC
+CF1633	Przekaz (status zatrzymania pojazdu, 0x2ED): Kłamna suma próby; Odbiorca: EGS, nadawca: DSC
+CF1701	Przesłanie (statysowy przełącznik pamięci, 0x197): brakuje; odbiorca: EGS, nadawca: GWS
+CF1702	Przesłanie (statysowy przełącznik pamięci, 0x197): nie aktualne; odbiorca: EGS, nadawca: GWS
+CF1703	Wiadomość (statusz przełącznika, 0x197): nieprawda kwota dowodu; odbiorca: EGS, nadawca: GWS
+CF1811	Przesłanie (przekręcanie torów, 0x163): brakuje; odbiorca: EGS, nadawca: DSC
+CF1812	Przesłanie (przekręcanie linii kolejowej, 0x163): nie aktualne; Odbiorca: EGS, nadawca: DSC
+CF1813	Przesłanie (przekręcanie toru, 0x163): nieprawda kwota próby; odbiorca: EGS, nadawca: DSC
+CF1821	Przesłanie (przekręcanie torów, 0x199): brakuje; odbiorca: EGS, nadawca: DSC
+CF1822	Przesłanie (przekręcanie linii kolejowej, 0x199): nie aktualne; odbiorca: EGS, nadawca: DSC
+CF1823	Wiadomość (przekręcanie torów, 0x199): nieprawda kwota dowodu; odbiorca: EGS, nadawca: DSC
+CF1831	Przesłanie (przekręcanie linii kolejowej, 0x19A): brakuje; odbiorca: EGS, nadawca: DSC
+CF1832	Przesłanie (przekręcanie linii kolejowej, 0x19A): nie aktualne; Odbiorca: EGS, nadawca: DSC
+CF1833	Wiadomość (przekręcanie drogi, 0x19A): Kłamna kwota dowodu; Odbiorca: EGS, nadawca: DSC
+CF1841	Wiadomość (konfiguracja przełącznika dynamiki jazdy, 0x3A7): brakuje; odbiorca: EGS, nadawca: DSC
+CF1842	Wiadomość (konfiguracja przełącznika dynamiki jazdy, 0x3A7): nieobecna; odbiorca: EGS, nadawca: DSC
+CF1843	Wiadomość (konfiguracja przełącznika dynamiki jazdy, 0x3A7): nieprawda; odbiorca: EGS, nadawca: DSC
+CF1851	Przesłanie (przekręcanie toru, 0x1A1): brakuje; odbiorca: EGS, nadawca: DSC
+CF1852	Przesłanie (przekręcanie torów, 0x1A1): nie aktualne; odbiorca: EGS, nadawca: DSC
+CF1853	Wiadomość (przekręcanie drogi, 0x1A1): Kłamna suma próby; Odbiorca: EGS, nadawca: DSC
+CF1861	Przesłanie (przekręcanie linii kolejowej, 0x19F): brakuje; odbiorca: EGS, nadawca: DSC
+CF1862	Przesłanie (przekręcanie linii kolejowej, 0x19F): nie aktualne; Odbiorca: EGS, nadawca: DSC
+CF1863	Wiadomość (przekręcanie drogi, 0x19F): Kłamna suma próby; Odbiorca: EGS, nadawca: DSC
+CF1871	Przesłanie (przekręcanie torów, 0x2E0): brakuje; odbiorca: EGS, nadawca: DSC
+CF1872	Przesłanie (przekręcanie torów, 0x2E0): nie aktualne; odbiorca: EGS, nadawca: DSC
+CF1873	Wiadomość (przekręcanie toru, 0x2E0): nieprawda kwota próby; odbiorca: EGS, nadawca: DSC
+CF1881	Przesłanie (przyjazdowy, 0x302): brakuje; odbiorca: EGS, nadawca: DSC
+CF1882	Przesłanie (przyjazd, 0x302): nieobecne; odbiorca: EGS, nadawca: DSC
+CF1883	Wiadomość (przeciwokowy zakres, 0x302): nieprawda kwota wyników; odbiorca: EGS, nadawca: DSC
+CF1901	Przesłanie (czas względny, 0x328) nie ma; odbiorca: EGS, nadawca: KOMBI
+CF1911	Wiadomość (temperatura zewnętrzna, 0x2CA): brak; odbiorca: EGS, nadawca: KOMBI
+CF1931	Przesłanie (kilometrówka/obszar, 0x330): brakuje; odbiorca: EGS, nadawca: KOMBI
+CF2001	Przesłanie (przeciśnienie, 0x12F): brakuje; odbiorca: EGS, nadawca: BDC
+CF2002	Przesłanie (klemeny, 0x12F): nie aktualne; Odbiorca: EGS, nadawca: BDC
+CF2003	Przesłanie (przeciśnienie, 0x12F): Kłamna suma próby; Odbiorca: EGS, nadawca: BDC
+CF2011	Przesłanie (klemeny, 0x1E1): brakuje; odbiorca: EGS, nadawca: BDC
+CF2012	Wiadomość (klemeny, 0x1E1): nie aktualna; Odbiorca: EGS, nadawca: BDC
+CF2013	Przesłanie (przeciśnięcie, 0x1E1): fałszywa suma dowodu; odbiorca: EGS, nadawca: BDC
+CF2021	Wiadomość (status pojazdu, 0x3A0): brakuje; nadawca: ZGW; odbiorca: EGS
+CF2101	Przesłanie (przesłania, 0x207): brakuje; odbiorca: EGS, nadawca: BDC
+CF2102	Przesłanie (przesłania , 0x207): nie aktualne; odbiorca: EGS, nadawca: BDC
+CF2103	Przesłanie (przesłania , 0x207): Kłamna suma dowodu; Odbiorca: EGS, nadawca: BDC
+CF2301	Wiadomość (bezpieczeństwo kontaktowe, 0x297): brakuje; odbiorca: EGS, nadawca: ACSM
+CF2302	Wiadomość (bezpieczeństwo kontaktowe, 0x297): nie aktualna; Odbiorca: EGS, nadawca: ACSM
+CF2303	Wiadomość (bezpieczeństwo kontaktowe, 0x297): nieprawda kwota dowodu; odbiorca: EGS, nadawca: ACSM
+CF2501	Wiadomość (Status eksploatacji, 0x2E4): brakuje; odbiorca: EGS, nadawca: AHM
+CF2621	Wiadomość (dany pokazują prędkość napędu, 0x3FD A-CAN): brakuje; odbiorca: EGS, nadawca: AE
+CF2622	Wiadomość (dany pokazują prędkość napędu, 0x3FD, A-CAN): nieobecna; odbiorca: EGS, nadawca: AE
+CF2623	Wiadomość (dany pokazujące prędkość napędu, 0x3FD, A-CAN): Kłamna suma dowodu; odbiorca: EGS, nadawca: AE
+CF2901	Wiadomość (danych pozycji napędu napędowego, 0x212): brakuje; odbiorca: EGS, nadawca: AE
+CF2911	Wiadomość (dany pokazują prędkość napędu, 0x3FD, FA-CAN): brakuje; odbiorca: EGS, nadawca: AE
+CF2912	Wiadomość (dany pokazują linię napędową, 0x3FD, FA-CAN): nieobecna; odbiorca: EGS, nadawca: AE
+CF2913	Wiadomość (danych pokazujące prędkość napędu, 0x3FD, FA-CAN): Kłamna kwota dowodu; odbiorca: EGS, nadawca: AE
+CF2A01	Przesłanie (zestaw baterii wysokiego napięcia, 0x433): brakuje; odbiorca: EGS, nadawca: AE
+CF2A11	Przesłanie (status E-Motor Trakcja Długotrwałe, 0x192): brakuje; odbiorca: EGS, nadawca: AE
+CF2A12	Wiadomość (status E-Motor Trakcja długotrwałej, 0x192): nie aktualna; Odbiorca: EGS, nadawca: AE
+CF2A13	Wiadomość (status E-Motor Trakcja Długotrwałe, 0x192): Kłamna suma próby; Odbiorca: EGS, nadawca: AE
+CF2A21	Przesłanie (power management 0x3C9): brakuje; odbiorca: EGS, nadawca: DME/DDE
+CF2B01	Przesłanie (status pamięci wysokiej napięcia, 0x112): brakuje; odbiorca: EGS, nadawca: SME
+CF2C11	Schnittstelle DME/DDE (Kurbelwellenmoment Motorsteuerung/Getriebesteuerung, 0xA5): Signal ungultig
+CF2C14	Sygnał (Ist-Moment Kurbelwelle Fahrerwunsch, 0xA7), niewinny
+CF2C21	Interfejs DME/DDE (tłoczność torówki, 0xA5): sygnał jest nieważny lub oznacza złą jakość sygnału
+CF2C44	Sygnał (Drehmoment Kurbelwelle 2, 0xA6): nieprzyjemny
+CF2CE1	Signal (Winkel Fahrpedal, 0xD9): Signal ungultig oder kennzeichnet eine schlechte Qualitat der Signale
+CF2D01	Sygnał (OBD-Status Diagnosecyclus, 0x397): niezawodny
+CF2D54	Sygnał (przewodniczący, 0x3FB): nieważny
+CF2DC4	Sygnał (status pojazdu napędowego, 0x3F9): nieważny
+CF2E01	Sygnał (moment hamulcowy, 0xEF): nieznośny
+CF2EC2	Sygnał (Radgeschwindigkeit hinten links, 0x254): nieprzekraczający
+CF2ED2	Sygnał (Radgeschwindigkeit hinten rechts, 0x254): nieprzyjemny
+CF2EE2	Sygnał (Radgeschwindigkeit vorne links, 0x254): nieprzekraczający
+CF2EF2	Sygnał (Radgeschwindigkeit vorne rechts, 0x254): nieprzyjemny
+CF2F81	Sygnał (Klemmenstatus, 0x12F): nieprzyjemny; Empfanger: EGS, Sender: BDC
+CF2FC2	Schnittstelle DSC (Fahrbahnneigung , 0x163): Signal ungultig oder kennzeichnet eine schlechte Qualitat des Signals
+CF3104	Sygnał (Bedienung Wahlhebel, 0x197): niewinny
+CF3251	Sygnał (Schaltwippe, 0x207): ungultig; Empfanger: EGS; Sender: BDC
+CF3501	Sygnał (status hamulca kierowcy, 0x173): nieprawdziwy
+CF3704	Sygnał (Sollstatus Antrieb, 0x2B3): nieprzyjemny
+CF3852	Sygnał (MSA, 0x30B): Sygnały niezależne lub oznaczone jakość sygnałów
+FFFFFF	nieznane miejsce błędu

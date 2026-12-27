@@ -1,0 +1,181 @@
+022C00	Modu oszczędności energii - aktywny
+02FF2C	Diagnosemaster - Dumpy Application DTC
+481E00	Urząd podatkowy wewnętrzny - Dostawcy - Nieprzepuszczalne pamięć błędna
+481E01	Urządzenie podatkowe Intern - Dostawca - błędny proces flash
+481E02	PMA błędy funkcjonalne - wykryte ręcznie
+481E03	PMA błędy funkcjonalne - Geoffnete Tur
+481E04	PMA błędy w funkcjonowaniu - błędne uznanie
+481E05	PMA błędy funkcjonowania - błędny wybór błyskawicy
+481E06	PMA Nieprawidłowe funkcjonowanie - wykryte błędy
+481E07	PMA błędy funkcjonalne - Nie ma odpowiedniej trasy do zaparkowania
+481E08	Linki czujników - stażystka czujnika - aktualizacja łączy czujnika
+481E09	Urządzenie sterujące wewnętrzne - nadtemperatura
+481E11	Kodowanie - nieważne dane
+481E12	Kodujące - Niekodujące dane podatkowe
+481E15	Przekazywanie napięcia Lokalne pod napięciem
+481E16	Przekazywanie napięcia Lokalne nadpłynność
+481E17	Sensorki - Sensor napięcia po lewej stronie - Przesłanie krótkie do UBat (KL30)
+481E18	Sensorki - Tensiowy czujnik po lewej stronie - Krótki przełączenie według masy (KL31)
+481E19	Reserve_Preservation
+481E1A	Reserve_Preservation
+481E1B	Czujniki lewicowe - Zasilanie - Podpłyn z urządzenia sterującego
+481E1D	Sensory Links - Stażystka czujników - Flashfehler
+481E1E	Linki czujników - stażystka czujnika - HW/SW Niezgodność
+481E1F	Aktualizacja czujników - nie wykonywana
+481E20	Źródło: łącze czujników - ogólne
+481E21	Sensorów - Tensiowy czujnik w prawo - Krótki przejście do UBat (KL30)
+481E22	Sensorów - Napędy Sensor po prawej stronie - Krótki przełączenie według masy (KL31)
+481E23	Reserve_Preservation
+481E24	Sensorki - prawe lub lewe - krótkie wstrzymanie według masy
+481E25	Prawa czujnika - Przekazywanie - Podpływ lub nadpłyn
+481E26	Sensorpiny - prawe lub lewe - krótkie przejście do UBatt
+481E27	Sensor Rechts - Stażysta w zakresie czujników - Flashfehler
+481E28	Sensor Rechts - Stażystka w zakresie czujników - HW/SW Inkompatibilitat
+481E29	Sensor Rechts - Stażystka czujnika - Aktualizacja czujnika Rechts fehlerhaft
+481E2A	Czujniki lewicowe - Ogólne - nadtemperatura
+481E2B	Sensor Rechts - Allgemein - Nieważne odpowiedzi na dane
+481E2C	Szybkie czujniki - Zasilanie - Podpłyn lub nadpłyn
+481E2D	Reserve_Preservation
+481E2E	Reserve_Preservation
+481E2F	Sensor Rechts - Stażystka w zakresie czujników - Fehlerbehandlung LIN
+481E30	Czujniki lewicowe - Ogólne - Ślepotliwość - błędy montażowe
+481E31	Kodowanie - niepowodzona transakcja
+481E32	Kodujące - błędne podpis
+481E33	Kodujące - fałszywe pojazd
+481E3A	Reserve_Preservation
+481E3B	Czujniki lewicowe - Przekazywanie - Nadpłynność urządzenia sterowania
+481E3C	Reserve_Preservation
+481E3D	Czujnik prawny - Przekazywanie - Pod napięciem z urządzenia sterowania
+481E3E	Czujnik prawny - Przekazywanie - Nadpłynność urządzenia kierowniczego
+481E3F	Sensor Rechts - Allgemein - Dejustage erkannt
+481E40	Czujnik prawy - Ogólny - Nadmiar temperatury
+481E41	Reserve_Preservation
+481E42	Reserve_Preservation
+481E43	Linki czujników - stażystka czujnika
+481E44	Sensor prawy - Ogólne - Ślepoty - błędy montażowe
+481E45	PMA nieprawidłowe funkcjonowanie - maksymalna prędkość przejścia na parkingu
+481E46	Reserve_Preservation
+481E49	Urządzenie sterowania wewnętrzne - błędny RAM
+481E4A	Linki czujników - stażystka czujnika
+481E4B	Sensor Rechts - Stażystka czujników - Signalpfad fehlerhaft
+481E4C	Linki czujników - ogólne - nieważne odpowiedzi na dane
+481E52	Reserve_Preservation
+481E53	Reserve_Preservation
+481E54	Reserve_Preservation
+481E55	Reserve_Preservation
+481E56	Reserve_Preservation
+481E57	Reserve_Preservation
+481E58	Reserve_Preservation
+481E59	Reserve_Preservation
+481E5A	Reserve_Preservation
+481E5B	Reserve_Preservation
+481E7D	Urządzenie sterowania wewnętrzne - ROM błędne
+481E7E	Sensor Rechts - Senzor interny Parametersatz ungultig - Defaultwerte
+481E7F	Linki czujników - Intern czujnik Parametersatz ungultig - Defaultwerte
+D4041F	Będy autobusowe (Flexray) - Będy fizyczne
+D40420	Bomby autobusowe (flexray) - błędy kontrolerów
+D40BFF	Diagnostyczny mistrz - Dummy Network DTC
+D40D1E	błąd autobusowy (LIN_X) - błąd czujnika po lewej stronie
+D40D1F	błąd autobusowy (LIN_X) - błąd czujnika w prawo
+D41428	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 3 ust. 1 lit. b) rozporządzenia (UE) nr 1308/2013.
+D4142C	Wypływ sygnału (temperatura zewnętrzna, ID: A_TEMP) - Nieprawidłowy
+D4144E	Działalność w systemie jazdy - nieważne
+D4144F	Błąd w komunikowaniu (odległość PDC z tyłu, ID: GAP_PDC_RS) - Timeout
+D41450	Wypłaty sygnałów (Blink, ID: Blink) - Nieważne
+D41451	Blinky, ID: Blinken) - Timeout
+D41482	Błąd w wiadomości (numer jazdy, ID: Numer jazdy) - Timeout
+D4149D	Niewłaściwy sygnał (status elektrycznej kierownictwa przedniej osi, ID: ST_EST) - kwalifikacja
+D4149E	Wyróżnienia w zakresie funkcji PDC, ID: ST_FN_PDC
+D414AC	Błąd w przesyłce (status pojazdu, ID: FZZSTD) - Timeout
+D414B2	Właściwe informacje o niewłaściwych warunkach pojazdu
+D414B3	W przypadku pojazdów o charakterystycznym znaczeniu niewyraźnym, w przypadku pojazdu o charakterystycznym znaczeniu o charakterystycznych znaczeniu wyrazistym, należy podać następujące informacje:
+D414B8	Błąd w wiadomości (prędkość pojazdu, ID: V_VEH) - Timeout
+D414BA	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) - żywe
+D414BE	Wypłaty sygnałowe (prędkość pojazdu, ID: V_VEH) - Nieprawidłowe
+D414BF	Działalność sygnałowa (prędkość pojazdu, ID: V_VEH) - Nieodpowiedziana
+D414C2	Wiadomości (poświetlność pojazdu, ID: VYAW_VEH) - Timeout
+D414C4	Wiadomość błędna (pośpieszczenie pojazdu, ID: VYAW_VEH) - żywe
+D414C8	Działalność sygnałowa (przyjazd na wysokiej prędkości pojazdu, ID: VYAW_VEH) - Nieprawidłowe
+D414E8	b) błędy w przesyłaniu (jest kątem kierowniczym przedniej osi, ID: AVL_STEA_FTAX) - Timeout
+D414EA	b) błędy w przesyłaniu (jest skrzynią przednią, ID: AVL_STEA_FTAX) - Alive
+D414EE	Błąd sygnałowy (jest przednią osią kierownicą, ID: AVL_STEA_FTAX) - nieprawidłowy
+D414EF	Błąd sygnałowy (jest przednią stroną, ID: AVL_STEA_FTAX) - Nie zdefiniowany
+D414F2	Błąd w przesyłce (km/obszar, ID: KILOMETERSTAND) - Timeout
+D414F6	Działalność sygnałowa (km/dłuż, ID: KILOMETERSTAND) - Nieprawidłowe
+D414F8	Błąd w przesyłce (klemy, ID: KLMEN) - Timeout
+D414FA	Błąd w przesyłce (przeciśnienia, ID: PRZECZY) - żywe
+D414FC	Wypłaty sygnałowe (klemy, ID: KLMY) - Nieważne
+D414FD	Wyrzuty w przypadku, w których nie występuje żądza lub żądza
+D41508	Nieprawidłowy - nieprawidłowe
+D41509	Wyróżnienia w zakresie funkcji PDC, ID: ST_FN_PDC
+D4151C	Działalność sygnałowa (zdolna akceleracja, ID: ACLNX_MASSCNTR) - nieprawidłowy
+D4151D	Wyróżnienie w przypadku pojazdu - nie jest określone.
+D41544	Większa liczba błędów w komunikacie (zastosowanie skrzyżowania, ID: ACLNY_MASSCNTR) - Alive
+D41548	Wyrzuty w przypadku błędów sygnałowych (świat pośredni, ID: ACLNY_MASSCNTR) - Nieprawidłowe
+D41549	Działalność sygnałowa (świat pośredni, ID: ACLNY_MASSCNTR) - Nie zdefiniowana
+D41570	Większa liczba danych, które są dostępne w systemie:
+D4157A	Nieprawidłowy - nieprawidłowe
+D4157B	Dysponujący system jest nieodpowiedzialny.
+D4158C	Wiadomości (powiązane czas, ID: POwiązane czas) - Timeout
+D4158E	Działalność sygnałowa (odległość PDC wstecz, ID: GAP_PDC_RS) - Nieprawidłowe
+D41590	Działalność sygnałowa (w czasie względnym, ID: W czasie względnim) - Nieprawidłowe
+D415A0	Błąd w wiadomości (status załącznika, ID: STAT_ANHAENGER) - Timeout
+D415A4	Wyróżnienia w systemie przenoszącym się do urządzeń i urządzeń
+D415A5	Wyróżnienia w systemie przenośnym (status załącznika, ID: STAT_ANHAENGER)
+D415BC	Większość informacji o niewielkiej liczbie danych przekazywanych w systemie jest udostępniana w systemie:
+D415C2	Nieprawidłowy - nieprawidłowe
+D415C4	Błąd w wiadomości (statystyka elektrycznej kierownictwa przedniej osi, ID: ST_EST) - Timeout
+D415C6	Błąd w komunikacji (statystyka elektrycznej kierownictwa przedniej osi, ID: ST_EST) - żywe
+D415C8	Niewłaściwe wprowadzanie do obrotu - nieprawidłowe
+D415CA	Większa liczba błędów w wiadomościach (status kierownictwa tylnej osi, ID: ST_STE_BAX) - Timeout
+D415D0	Wyróżnienia w zakresie systemów sterujących
+D415D1	Działalność sygnałowa (status kierownictwa wstecz, ID: ST_STE_BAX) - Nie zdefiniowana
+D4161C	Błąd w wiadomości (kolenie tolerancji, ID: TOMA_WHL) - Timeout
+D41620	Błąd w sygnale (kolenie tolerancyjna, ID: TOMA_WHL) - Nieprawidłowe
+D41621	Wyróżnienia w sygnałach - Nie zdefiniowane
+D41638	Błąd w wiadomości (rozmiar koła, ID: MILE_WHL) - Timeout
+D4163A	Błąd w wiadomości (rozbieżność koła, ID: MILE_WHL) - żywe
+D4163E	Działalność sygnałowa (rozbieżność koła, ID: MILE_WHL) - Nieprawidłowa
+D41652	Błąd w wiadomościach (ZV i zatłoczenie, ID: STAT_ZV_KLAPPEN) - Timeout
+D41656	Wyrzuty sygnałowe (ZV i stan zapału, ID: STAT_ZV_KLAPPEN) - Nieprawidłowe
+D41657	Wyrzuty sygnałowe (ZV i stan zapału, ID: STAT_ZV_KLAPPEN) - Nie zdefiniowane
+D41686	Błąd w przesyłce (parki przewozowe, ID: PKG_LNG) - Timeout
+D41696	Wiadomość (status asystenta parkingowego 2, ID:ST_PMA_2) - Timeout
+D41697	Wiadomość (status systemu parkowania 2, ID: ST_SY_PKG_2) Timeout
+D416A7	Błąd w wiadomości (powiadomienie o odległości PDC przede mną, ID: GAP_PDC_FS) - Timeout
+D416AB	Działalność sygnałowa (dostanie PDC przedniej, ID: GAP_PDC_FS) - nieprawidłowe
+D4171C	Wypłaty sygnałowe (parki przewozowe, ID: PKG_LNG) - Nieprawidłowe
+D41727	Większość z nich jest w stanie zaparkować.
+D4172A	Wiadomość (status systemu Parken 2, ID: ST_SY_PKG_2)
+D41744	Wiadomości błędne (danych linii napędowej 2, ID: DT_PT_2) - Timeout
+D4176A	Błąd w przesyłce (parki przewozowe, ID: PKG_LNG) - Alive
+D41779	Wyróżnienie w przypadku pojazdów lotniczych
+D4177A	Nieprawidłowe błędy sygnalizacyjne (Status system parken 2, ID: ST_SY_PKG_2)
+D417BF	Wyróżnienia w zakresie energii elektrycznej i energii elektryczna
+D417D6	Działalność w systemie "Signal Error" (Status Parking Assistant 2, ID:ST_PMA_2) - Kwalifikacja
+D4181C	Działalność sygnałowa (parki przewozowe, ID: PKG_LNG) - Nie zdefiniowana
+D41825	Działalność w systemie "Signal Error" (Status Parking Assist 2, ID:ST_PMA_2) - Nie zdefiniowana
+D4182A	Wyróżnienie sygnału (Status system parken 2, ID: ST_SY_PKG_2) Nie zdefiniowane
+D418DC	Wiadomość błędna (status funkcji PDC, ID: ST_FN_PDC) - Timeout
+D41932	Wiadomość zawiera błędy (czas/data, ID: WORK_DATUM) - Timeout
+D41936	Wyrzuty w czasie (godzina/data, ID: DATY) - Nieważne
+D41937	Działalność sygnału (godzina/data, ID: CZYTA_DATUM) - Nie zdefiniowana
+D419AB	Nieprawidłowy - DT_PT_2
+D41A28	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 5 ust. 1 lit. b) rozporządzenia (UE) nr 1308/2013.
+D41A2C	Nieprawidłowy - nieprawidłowe
+D41A2D	Wyróżnienia w systemie parkingowym - nie zdefiniowane
+D41A3E	Działalność w przypadku błędów sygnałowych (prędkość pojazdu, ID: V_VEH) - Kwalifikacja
+D41A3F	Działalność w przypadku pojazdów
+D41A53	Błąd sygnałowy (jest przednią stroną biegów, ID: AVL_STEA_FTAX) - Kwalifikacja
+D41A57	Wyróżnienia w zakresie zrównoważonego zwiększenia prędkości, ID: ACLNX_MASSCNTR
+D41A62	Wyróżnienia w zakresie pojazdów silnikowych
+D41A84	Niewykorzystanie danych o charakterystyce i charakterze
+D41A98	Działalność linii (działalności koła, ID: MILE_WHL) - Kwalifikacja
+D41B2C	Większość z nich jest w stanie osiągnąć maksymalną wartość.
+D41B2F	Błąd w wiadomości (pośpieszenie długoterminowe, ID: ACLNX_MASSCNTR) - Alive
+D42C05	Wypłaty sygnałowe (temperatura zewnętrzna, ID: A_TEMP) - Nie zdefiniowane
+D42C0A	Wypłaty sygnałowe (Blink, ID: Blink) - Nie zdefiniowane
+D42C0D	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) - Nie zdefiniowana
+D42C67	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie identyfikacyjnym
+D42D47	Większa liczba błędów sygnałowych (status kierownictwa tylnego osi, ID: ST_STE_BAX) - Kwalifikacja
+FFFFFF	nieznane miejsce błędu

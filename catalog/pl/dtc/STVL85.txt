@@ -1,0 +1,77 @@
+009628	Wojskowy reset UP
+009629	Połączenie z systemem monitorowania czasu
+00962A	Nielegalny opcode UP
+00962B	nieprawidłowy numer ciała
+00962C	Wady w czasie systemu
+00962D	Time out ID 01H (STVL)
+00962E	Id 02H
+00962F	Time out ID 03H (STVR)
+009630	Time out ID 04H
+009631	Time out ID 05H (SBSL)
+009632	Time out ID 06H
+009633	Time out ID 07H (SBSR)
+009634	Time out ID 08H (SASR)
+009635	Time out ID 09H (SIM)
+009636	Time out ID 0AH (SIM)
+009637	Time out ID 0BH (SBSL)
+009638	Time out ID 0CH (SBSR)
+009639	Time out ID 0DH (SIM)
+00963A	Time out ID 0EH
+00963B	Time out ID 0FH
+00963C	Time out ID 20H (SBSL)
+00963D	Time out ID 21H (SBSR)
+00963E	Time out ID 22H ()
+00963F	Time out ID 71H (SIM)
+009640	Kodujące dane
+009641	Stack Overflow
+009642	Pre-Drive-Check_3 : to few telegrams
+009643	Pre-Drive-Check_3 : błęd danych w telegramach
+009644	Pre-Drive-Check_3: błąd przenoszenia
+009645	nieprawdopodobna ciężkość awarii
+009646	Obwod odpaleniowy H/L-Side-Switch1 (E85: nie używany)
+009647	Okres detonacyjny krótkotrwałkowy1 (E85: niewykorzystany) do ziemi
+009648	Okres detonacyjny krótkotrwałkowy1 (E85: nie używany) do Plus
+009649	Okres detonacji pigułek do detonacji rezystorowych1 (E85: nie stosowany) do nielicznych
+00964A	Okres detonacji pigułek do detonacji rezystorowych1 (E85: nie używany) do dużych
+00964B	Okres detonacji pigułek do detonacji rezystorowych1 (E85: nie używany) nie mierzony
+00964C	Okres detonacyjny przerwania1 (E85: nie wykorzystywany)
+00964D	Obwod ten (E85: nie wykorzystywany)
+00964E	Pojemność detonacji obwód detonacyjny1 (E85: nie wykorzystywany)
+00964F	Szybkość odcinka wybuchu (E85: nie używana)
+009650	Przerwanie obwód wyładowy obwód detonacyjny1 (E85: nie wykorzystywany)
+009651	Wykres krótkotrwałości lub przerwy obwodu detonacyjnego H/L-Side-Switch2 (E85: nie stosowany)
+009652	Okres detonacyjny krótkotrwałkowy2 (E85: nie wykorzystywany) do ziemi
+009653	Okres detonacyjny krótkotrwałkowy2 (E85: nie wykorzystywany) do Plus
+009654	Okres detonacyjny pigułek do detonacji rezystorowych2 (E85: nie używany) do nielicznych
+009655	Okres detonacji pigułek do detonacji rezystorowych2 (E85: nie używany) do dużych
+009656	Okres detonacji pigułek do detonacji rezystorowych2 (E85: nie używany) nie mierzony
+009657	Okres detonacyjny przerwania2 (E85: nie używany)
+009658	Okres detonacyjny napięcia2 (E85: nie używany) N.O.
+009659	Pojemność detonacji obwód detonacyjny2 (E85: nie używany) N.I.O.
+00965A	Szybkość, w której nie występuje żądza
+00965B	Przerwanie obwód wyładowy obwód detonacyjny2 (E85: nie wykorzystywany)
+00965D	Error w trasach alarmu
+00965E	Algorytmowe parametry niezgodne
+00965F	EAM parametry niespójne
+009660	Aktywowana detonacja
+009661	b) błędy w parności czujnika ciśnienia
+009662	czujnik ciśnienia błędy zegarka SRDY
+009663	czujnik ciśnienia Obszar danych błęd oscylacyjny początkowy
+009664	czujnik ciśnienia EEPROM niezgodny
+009665	czujnik ciśnienia samokontrola czas wyłączenia
+009666	błąd filtra czujnika ciśnienia
+009667	COP-Watchdog błędny
+009672	czujnik ciśnienia Obszar danych nie jest wiarygodny
+009673	czujnik ciśnienia ciśnienie delta nieprawdopodobne
+009674	czujnik ciśnienia
+009675	czujnik ciśnienia
+009676	czujnik ciśnienia błędy SIORX przewyższenie
+009677	Modu oszczędzania energii aktywny
+009678	Nie udało się komunikować się z Detonation-Ic.
+009679	Przecinek krótki lub przerywany z zakrętów z niskiej strony ZK1
+00967A	Przecinek krótkowy lub przerywany High-Side Switch ZK1
+00967B	Przecinek krótki lub przerywany z zakrętów w dół-bocznych ZK2
+00967C	Przełącznik ze skrótem lub przerwą w wysokości boków ZK2
+00967D	System sterowania napięciem ASE poniżej niższej wartości ograniczającej
+00967E	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+00967F	Kodowanie niepełne

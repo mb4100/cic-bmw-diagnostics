@@ -1,0 +1,107 @@
+024900	Aktywny sposób oszczędności energii
+02FF49	Diagnostyczne błędy testowe: aplikacja
+803A00	Podnoszący okna FAT: zasilanie napięcia
+803A01	Osiągnięcie ośrodka BFT: zasilanie napięcia
+803A02	Podnoszący okna FATH: zasilanie napięcia
+803A03	Osiągnięcie ośrodka BFTH: zasilanie napięcia
+803A04	Podnoszący okna FAT: włącznik końcowy
+803A05	Wynikające z systemu BFT: włącznik końcowy
+803A06	Podnoszący okna FATH: włącznik końcowy
+803A07	Ośrodek BFTH: włącznik końcowy
+803A0B	Szacunek w zakresie podatkowych
+803A0C	Przewodnik do pomiaru temperatury: krótki wstrzyknięcie do minus
+803A0D	Drutki pomiarowe temperatury w lewo: krótki przewód do minus
+803A0E	Drutka pomiaru temperatury po prawej stronie: krótki wstrzyknięcie do minus
+803A0F	Przewodnik pomiaru temperatury: krótki wstrzyknięcie po plus
+803A10	Drutki pomiaru temperatury w lewo: krótki przewód po plus
+803A11	Drutka pomiaru temperatury po prawej stronie: krótki wstrzyknięcie po plus
+803A12	Przedni przewód pomiaru temperatury: przerwanie
+803A13	Drutki pomiaru temperatury po lewej stronie: przerwanie
+803A14	Węzeł pomiaru temperatury po prawej stronie: przerwanie
+803A15	Ostatnie pigułki przeciwpożarowe z lewej strony: krótkie po minusie lub przerwie
+803A16	Działalność końcowa zapalniczki przeciwpożarowej po prawej stronie: krótko zakończenie po minusie lub przerwie
+803A17	Dalsze pigułki ognia z lewej strony: krótkie zakończenie po Plus
+803A18	Działalnik przeciwpożarowy w prawej części: krótki koniec po Plus
+803A19	Opieki przeciwpożarowe: krzyż
+803A1A	Wykluczanie urządzenia do wyłączenia przez przyciski
+803A1B	Wykluczanie urządzenia do wypuszczania przez przewód pomiaru temperatury
+803A1C	Wykluczanie wypuszczalnika przez drutę pomiaru temperatury w dół lewo
+803A1D	Wykluczanie z ulotki przez drutę pomiarową temperatury w dół prawej
+803A1E	Szencer ciśnienia butelka powietrza: przerwanie
+803A1F	Flaska magnetyczna: przerwa
+803A20	Flaska magnetyczna: krótko zamknięta
+803A21	Wykluczanie instalacji powietrznych
+803A22	PinPuller 1: Krótkość
+803A23	Wypuszczalnia PinPuller 2: Krótki wylot
+803A24	PinPuller 3: Krótkie zakończenie
+803A25	Szczegółowe wyjście PinPuller 4: Krótki zakończenie
+803A26	Szybkie wyjście element siły 1: krótki zamknięcie
+803A27	Wypływ siłowy 2: krótki zakończenie
+803A28	Wypływ PinPuller 1: Przerwanie
+803A29	Wypływ awaryjny PinPuller 2: przerwanie
+803A2A	/Zwycięstwo PinPuller 3: Przerwanie
+803A2B	Wypływ awaryjny PinPuller 4: przerwanie
+803A2C	Szybki wyjście element siły 1: przerwanie
+803A2D	Połączenie siłowe 2: przerwanie
+803A2E	Wypłata na wypadek awarii
+803A2F	Wykluczalny gazowy czujnik stopnia 1 Gazy oksydacyjne
+803A30	Szacunkowy czujnik gazu rozpędowego poziom 1 Gazy redukcyjne
+803A31	Wypłynność czujnika gazu podrażniającego poziom 2 Gazy oksydacyjne
+803A32	Wykluczalny czujnik gazu podrażniającego poziom 2 Gazy redukcyjne
+803A33	Sensor gazu podrażniającego: błędny przekaz danych
+803A34	Sensor gazu podrażniającego: błędy wewnętrzne
+803A35	Sensor gazu podrażniającego: krótki wstrzyknięcie do minus
+803A36	Czujnik gazu podrażniającego: krótki przełącznik po przekroczeniu lub przerwie
+803A37	System powietrzny: za niskie ciśnienie butelki
+803A38	Radio 1: zasilanie napięcia
+803A39	Funkcja 2: zasilanie napięcia
+803A3A	WSA, sekwencja dźwięku: zasilanie napięcia
+803A3B	Światłowy dach: zasilanie napięcia
+803A3C	Światło przednie: zasilanie napięcia
+803A3D	Światło z tyłu: zasilanie napięcia
+803A3E	Strona oświetlona: zasilanie napędowe
+803A42	System sterowania SEC Audio: błędy wewnętrzne
+803A43	Światłowy dach: przerwanie
+803A44	Światło przednie: przerwanie
+803A45	Światła tylne: przerwanie
+803A46	Strona oświetlona: Przerwa
+803A47	Głośnik komory prasowej po lewej stronie: wstrzymanie krótkie
+803A48	Głośnik komory prasowej po prawej stronie: krótki zakład
+803A49	Głośniki z komory ciśnieniowej po lewej stronie: Przerwa
+803A4A	Głośnik kamery przenośnej w prawo: przerwanie
+803A4B	Centrum zabezpieczenia/przyjacielki: Klawisze nie do odczytu
+803A4C	Przycisk Alarm Reset: Przerwanie
+803A4D	Które antykidnapy: przerwanie
+803A4E	Klawisze wyjścia awaryjnego: przerwanie
+803A4F	Klawisze Selektywne ZV: Przerwanie
+803A50	Wyrzuty z tytułu podatku
+803A51	Sługa SEC Audio: Wypadek
+803A52	Działalność w systemie LVDS
+803A53	Działalność w systemie SEC MWS
+803A54	Wykluczalnia SEC: Wypadek
+803A59	S.A. włącza: zasilanie napięcia
+803A5A	Opieka dodatkowa ochrona: przewyższenie poziomu KM
+803A5B	Grzewanie płytka przednia po lewej stronie: zasilanie napięcia
+803A5C	Ogrzewanie Płyty przedniej w prawo: zasilanie napięcia
+803A5D	Ogrzewanie płytki bocznej: zasilanie napięcia
+803A5E	Ogrzewanie płytki przedniej w lewo: krótko po minus
+803A5F	Ogrzewanie płytki frontowej po prawej stronie: krótkość do minus
+803A60	Gotowanie płytki bocznej w lewo: krótko po minus
+803A61	Ogrzewanie płytki bocznej w prawo: krótko po minus
+803A62	Gotowanie płyty przedniej w lewo: przerwanie
+803A63	Ogrzewanie płytki przodu w prawo: przerwanie
+803A64	Ogrzewanie płytki bocznej lewej: przerwanie
+803A65	Gotowanie płytki bocznej prawej: przerwanie
+803A66	Bateria na pokładzie: zasilanie napięcia
+803A67	Bateria dodatkowa: zasilanie napędowe
+803A68	Bateria dodatkowa: nie jest w porządku
+803A69	Przewodnik Wyrzucenie odcinka: przerwanie
+803A6A	Przewód odcinkowy: przerwanie
+803A6C	Kontakcie separarelais: Nieprzyzwoity stan
+803A6D	Podatkowa rada SEC podstawa: błędy wewnętrzne
+DB4468	Moduł sterowania systemem CAN
+DB4BFF	Diagnostyczny mistrz błędów testowych: sieć
+DB4C00	Autobus Sec-CAN
+DB4C09	Wykluczenie modułu sterowania Sec-CAN
+DB4C1E	LIN_1 błąd autobusu IBS
+FFFFFF	nieznane miejsce błędu

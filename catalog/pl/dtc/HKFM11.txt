@@ -1,0 +1,80 @@
+020D00	Aktywny sposób oszczędności energii
+02FF0D	Wpis błędu w zakresie błędów składników tylko do celów testowych
+801701	Błąd wewnętrzny w urzędzie podatkowym
+801703	HKL: Wykryte pod napięciem
+801704	HKL: Wykryto nadpłynność
+801706	HKL ochrona gier aktywna
+801707	silnik HKL po lewej stronie: krótki wstrzyknięcie do Plus
+801708	silnik HKL po lewej stronie: przełączenie krótkie po minus lub KL30
+801709	Silnik HKL po lewej stronie: przerwanie
+801710	Motor HKL po prawej stronie: Przesłanie do Plus
+801711	Motor HKL po prawej stronie: krótki zakres do minus lub KL30 Ubezpieczenie uszkodzone
+801712	Węglowodany silnik w prawo: Przerwanie
+801713	Szenadnik HKL 1 po lewej stronie: Przesłanie w czasie krótkim po minusie lub przerwie
+801714	Szencer HKL 1 po lewej stronie: krótki wstrzyknięcie do Plus
+801715	Szacunek HKL 2 po lewej stronie: krótki przełącznik po minusie lub przerwie
+801716	Senzor HKL 2 po lewej stronie: krótki wstrzyknięcie do Plus
+801717	HKL Hall Sensor 1 po prawej stronie: Przesłonięcie po minusie lub przerwie
+801718	HKL-Sensor Hall 1 po prawej stronie: Przesłonięcie do Plus
+801719	Senzor HKL Hall 2 po prawej stronie: krótki wstrzyknięcie po minusie lub przerwie
+801720	HKL-Sensor Hall 2 po prawej stronie: Przesłonięcie do Plus
+801721	HKL: Temperatura poza obszarem pracy
+801722	Prędkość pojazdu nie dopuszczalna
+801723	Klawiszek Przejazd: klawiszek przyciska
+801724	Prędkość pojazdu w przypadku zatłoczenia dużego zera
+801727	LARA: Wykryte nadpłynność
+801728	LARA: Temperatura poza obszarem pracy
+801729	LARA: Wykryte pod napięciem
+801730	Szacuje się, że w przypadku pojazdów elektrycznych, które są częstotliwością prądu, nie można wykorzystać żadnych urządzeń elektrycznych.
+801732	HKL - Nie można otwierać tylnej skrzyni po wyłączeniu
+801740	LARA Hallsensor 1: krótki przejście po minusie lub przerwie
+801741	LARA Hallsensor 1: Krótko po Plus
+801742	Silnik LARA: krótki wstrzyknięcie do minus
+801743	Silnik LARA: Przesłoneczność po plusie
+801744	Silnik LARA: Przerwanie
+801745	LARA Hallsensor 2: Krótki wstrzyknięcie po minusie lub przerwie
+801746	LARA Hallsensor 2: Krótko po Plus
+801747	LARA: Aktywna ochrona gier
+801749	LARA czujnik napędu zasilania Hallsensor
+801750	Utrzymanie podczas uruchomienia silnika
+801751	ASP Hall Sensor do pozycji spoilerów górnych: krótki wstrzyknięcie po minusie lub przerwie
+801752	ASP Hall Sensor dla pozycji spoilerów górnych: krótki kontakt po Plus
+801753	ASP Hall Sensor fur obere Spoiler Pozycja: Sygnał nieznany
+801754	ASP Hall Sensor dla silnika spoilowego: krótki zakres po minusie lub przerwie
+801755	Sensor ASP Hall dla silnika spoiler: krótki przełączenie po Plus
+801756	Silnik ASP: krótki wstrzyknięcie do minus
+801757	Silnik ASP: krótki po Plus
+801758	Silnik ASP: Przerwanie
+801759	ASP Szybki spoiler czyszczący klawisz
+80175A	ASP Sensor Endlage Sensor Signal nieprawdopodobny
+80175B	ASP ochrona gier aktywna
+80175C	ASP reckspoiler sprzątacz LED krótkoterminowy po minus
+80175D	ASP reckspoiler czytnik LED ma przełączenie krótkie po Plus
+80175E	Silnik ASP: krótkoterminowe przyczepy silnika
+80175F	HKFM Buzzer: Krótki kurs do minus
+801760	HKFM Buzzer: Krótki kurs po Plus
+801761	ASP Obere Endlage Sensor Signal nieprawdopodobny
+801771	Kodowanie: urządzenie sterowania nie jest kodowane
+801772	Kodowanie: wystąpiły błędy w kodowaniu
+801773	Kodyzacja: nielegalne podpisywanie danych
+801774	Kodowanie: Kodowanie nie pasuje do pojazdu
+801775	Kodowanie: nieprawdopodobne dane podczas transakcji
+CC4468	Moduł sterowania BODY-CAN
+CC4BFF	Wykrywanie błędów w sieci tylko do celów testowych
+CC5401	Nieważny status zatłoczenia ((12Fh, ST_KL)
+CC5402	Klawisze wewnętrzne nieważne(2A0h, OP_PUBU_BTL_FTWL_DR)
+CC5403	Klawisze tylne zewnętrzne i wewnętrzne nieprawidłowe (ECh, OP_PUBU_DHD_BTL_LCL)
+CC5404	Klawisze zdalnie sterowane nieważne
+CC5405	Softcloseautomatyka nieważna (ECh, ST_CT_SCA_LCL)
+CC5406	Nieważne.
+CC5407	CRC dla błędnego sygnału prędkości pojazdu(1A1h, CRC_V_VEH)
+CC5408	Żywy biegnik dla uszkodzonego sygnału prędkości pojazdu (1A1h, ALIV_V_VEH)
+CC5409	Sygnał prędkości pojazdu w czasie wyjściowym(1A1h, V_VEH_COG)
+CC540A	Kwalifikacja dla sygnału prędkości pojazdu niewyczuwalna(1A1h, QU_V_VEH_COG)
+CC540B	Żywy kontor dla danych Sygnał napędowy uszkodzony (3F9h, ALIV_DT_PT_2)
+CC540C	CRC dla danych napędowa sygnał defekt (3F9h, CRC_DT_PT_2)
+CC540D	Data Antriebsstrang Signal (3F9h, DT_PT_2)
+CC540E	Żywy licznik dla uszkodzonego sygnału przyczepy (12Fh, ALIV_COU_KL)
+CC540F	CRC w przypadku uszkodzenia sygnału przyczepy (12Fh, CRC_KL)
+CC5410	Wydarzenie w terminie czasu Klemmen-Signal (12Fh, KLEMMEN)
+FFFFFF	nieznane miejsce błędu

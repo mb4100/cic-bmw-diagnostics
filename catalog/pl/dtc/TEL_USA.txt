@@ -1,0 +1,9 @@
+00D685	Błąd NOT_TASTE_NOK
+00D687	Błąd CAN_BUS_NOK
+00D688	Błąd TELCOMANDER_INVALID_KEY
+00D689	nieznane usterki przenośne
+00D68D	Urządzenie budzące nieudane próbowało budzić sieć (Error_WakeUp_Failed).
+00D68E	Chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D690	Ring diagnosis check done (error_Ring_diagnose).
+00D691	to long or/and to much unlock (error_unlock_long)
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,101 @@
+009C48	Zmrożenie silnika
+009C49	Silnik świeży powietrze/przepływ
+009C4A	Silnik ciśnienie zatłoczone
+009C4B	Motor stopę w prawo
+009C4C	Linkowy stóp silnika
+009C4D	Poziom silnika na lewo
+009C4E	Silnik powietrza na lewo
+009C4F	Węgiel powietrza w prawo
+009C50	Silnik na prawą stronę
+009C51	Podłogę silnika w lewo
+009C52	Motor stopę w prawo
+009C53	Poziom silnika z lewej strony
+009C54	Poziom silnika z prawej strony
+009C55	PTC
+009C56	Trzecia kolejka
+009C57	Stopień końcowy
+009C58	Płynnik temperatury wewnętrznej
+009C59	Wykrywaczem temperatury pary
+009C5A	Wypełniacz wymiennika ciepła w lewo
+009C5B	Wykrywacz temperatury powietrza po lewej stronie
+009C5C	Wypełniacz wymiany ciepła w prawo
+009C5D	Wykrywacz temperatury powietrza po prawej stronie
+009C5E	Prąd silnikowy LSV
+009C5F	Wykładnik dołączony do urządzenia
+009C60	Przyciski SZM 1
+009C61	Klawisze SZM 2
+009C62	Przyciski SZM 3
+009C63	Klawisze SZM 4
+009C64	Kodyzacja wariantów SZM
+009C65	Kodujące SZM 2
+009C66	Wsparcie wewnętrzne
+009C68	Przekazywanie liniowe
+009C69	Wykorzystywane w składnikach
+009C6A	Wnętrza węglowa
+009C6B	Ogrzewanie kierownicze
+009C6C	Silnik odruchowy
+009C6D	Wykrywający się w oparciu o urządzenie
+009C6E	Pęcherz HallSensor na silniku
+009C6F	Wykorzystanie płaszczyzny
+009C70	SZM
+009C71	SZM oświetlenie poszukiwania
+009C7A	Adresy samochodowe
+009C7B	Trzecia seria Ptc
+009C7C	Trzecia seria komunikacji
+009C7D	Trzecia seria siedzeń blesa
+009C7E	Systemy ogrzewania stacjonarnego
+009C7F	Ogrzewanie stałe
+009C80	Głowe pliki do ogrzewania
+009C81	Ogrzewanie stacjonarne
+009C82	Ogrzewanie stacjonarne pompa wodna
+009C83	Ogrzewanie magnetyczne
+009C84	Ogrzewcze pompę dozującą
+009C85	Szybkie ogrzewanie, czujnik temperatur
+009C86	Ogrzewanie pod napięciem
+009C87	Ogrzewanie standardowe
+009C88	Ogrzewanie stacjonarne Sensor nadgrzewania
+009C89	Ogrzewanie stacjonarne
+009C8A	Ogrzewanie stacjonarne
+009C8B	Ogrzewanie standardowe LIN komunikacja
+009C8C	Wykorzystanie ciepła stacjonarnego
+009C8D	Ogrzewanie stacjonarne
+009CA7	Aktywny sposób oszczędności energii
+00E704	K-Can fizyczne błędy autobusowe
+00E707	Kontrolator CAN, wyłączony
+00E708	Błąd autobusu LIN
+00E714	Wiadomość (KCAN: Powermanagement Battery voltage, 3B4)
+00E715	Powiadomienie (KCAN: Kilometrowa wysokość / zasięg, 330)
+00E716	Przesłanie (KCAN: Powermanagement Konsumpcja, 3B3)
+00E717	Przesłanie (KCAN: Relatywny czas, 328)
+00E718	/Przepowiedź (KCAN: Warmestrom Motor, 1B6)
+00E719	Wiadomość (KCAN: Data silnika, 1D0)
+00E71A	Wskazówka (KCAN: Status przyczep, 130)
+00E71B	/Wydział (KCAN: temperatura zewnętrzna, 2CA)
+00E71C	Wiadomość (KCAN: prędkość, 1A0)
+00E71D	Powiadomienie (KCAN: Status klimatu SH/ZH pompa dodatkowej wody, 2EC)
+00E71E	Przesłanie (KCAN: torem 3, AA)
+00E71F	/Przepowiadanie (KCAN: Dimmung, 202)
+00E720	Przekaz (KCAN: Lcd, 2C0)
+00E721	Wiadomość (KCAN: wyświetlacz HDC, 32D)
+00E722	/Przepowiedź (KCAN: Crash, 1FE)
+00E723	Wiadomość (KCAN: Status objęcia płytka V, 2D1)
+00E724	Wydarzenie (KCAN: Status BFS, 22A)
+00E725	Powiadomienie (KCAN: Status FAS, 232)
+00E726	Przesłanie (KCAN: Status Climate Fund, 23E)
+00E727	/Słowo KCAN: Status PDC, 24A)
+00E728	/KCAN: Status Layer Fund, 2D3)
+00E729	Botschaft (KCAN: Status Sensor AUC, 2D0)
+00E72A	Wskaźnik (KCAN: Status ciśnienia krążenia, 2D2)
+00E72B	Wiadomość (KCAN: Status Sensora Słonecznego, 3D3)
+00E72C	Przesłanie (KCAN: Soll Klimafond, 3FA)
+00E72D	Informacja (KCAN: Status kompresora klimatycznego, 2D6)
+00E72E	Wydanie (KCAN: Status klimatu pompa wody dodatkowej, 2CF)
+00E72F	/Mysł (KCAN: Temperatura jest funduszem, 2C2)
+00E730	/KCAN: Status kompresora klimatycznego /Electrical, 29B)
+00E731	/KCAN: Wypuszczenie kompresora klimatycznego /Electrical, 29C)
+00E732	/KCAN: Status węzeł baterii wysokiej napięcia, 389
+00E733	Powiadomienie (KCAN: Status baterii o wysokiej napięciu, 2E9)
+00E734	Wiadomość (KCAN: Status baterii wysokiego napięcia, 2B7)
+00E735	Powiadomienie (KCAN: Status MSA, 308)
+00E736	Powiadomienie (KCAN:Status pamięci wysokiej napięcia 1, 1FA)
+00FFFF	nieznane miejsce błędu

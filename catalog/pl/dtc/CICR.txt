@@ -1,0 +1,127 @@
+0010E0	Error_Software_Fault
+00C508	Jednostka główna połączenia dla różnorodności: przerwanie linii
+00C509	Jednostka główna połączenia dla różnorodności: krótki okres do pozytywnego
+00C50A	Jednostka główna łączenia dla różnorodności: krótkoobwodnik do ziemi
+00C50C	Włączenie anten różnorodności do zakłócenia kablowego
+00C50D	Jednostka główna łączenia dla anteny DAB L-Band: otwarty obwód
+00C50F	Jednostka główna połączenia dla anteny DAB L-Band: krótka
+00C511	Jednostka główna łączenia dla anteny DAB Band III: obwód otwarty
+00C513	Jednostka główna połączenia dla anteny DAB Band III: krótka
+00C517	Jednostka główna łączenia z anteną GPS: otwarty obwód
+00C518	Jednostka główna łączenia z anteną GPS: krótki okręt do pozytywnego
+00C519	Jednostka główna łączenia z anteną GPS: krótkoobwodnik do ziemi
+00C51D	Jednostka główna łączności dla anteny wiadrowej VICS: obwód otwarty
+00C51E	Jednostka główna łączności dla anteny wiadrowej VICS: krótka
+00C51F	Odbiornik GPS: wadliwy
+00C520	Gyro: defektywne
+00C521	Akcelerometry: wadliwe
+00C522	Mapy HDD: nie są dostępne
+00C523	Mapy dysku twardego: nieczytelne
+00C524	Mapy HDD: skorumpowane
+00C525	Mapy DVD: nie są dostępne
+00C526	Mapy DVD: nieczytelne
+00C527	DVD mapy: skorumpowane
+00C528	DVD Maps: Time-consuming read error
+00C529	Nie ma GPS recepcji za ostatnie 20 kilometrów
+00C52A	Pozycjonowanie nie jest możliwe za pośrednictwem ram czasu TBD
+00C52F	Sygnał wewnętrzny w odniesieniu do kierunku horyzontalnego: nieprawdopodobny
+00C535	Obszar przechowywania ścieżki / podróży na dysku twardych: uszkodzony
+00C536	My POI storage area on the HDD: corrupt
+00C537	Cel powierzchnia przechowywania na dysku twardy: zniszczona
+00C538	Przestrzeń adresowa na dysku twardych: skorumpowana
+00C53A	Błąd obliczenia komputera nawigacyjnego
+00C53F	Największy błąd komunikacji z rozszerzaczem HiFi
+00C540	Linie wyjściowe głośników przedniej lewej: przerwanie linii
+00C541	linie wyjściowe przedniego głośnika w lewo: krótki obwod do pozytywnego
+00C542	Linie wyjściowe głośników przedniej lewej strony: krótki obwod do ziemi
+00C543	Linie wyjściowe głośników przedniej lewej: skrót między dwoma liniami
+00C544	Linie wyjściowe głośnika przednio w prawo: przerwanie linii
+00C545	Wydajność głośnika z przodu prowadzi w prawo: krótki okrąg do pozytywnego
+00C546	Linie wyjściowe głośników przednio w prawo: skrót do ziemi
+00C547	Linie wyjściowe głośników przednio w prawo: skrót między dwoma liniami
+00C548	Linie wyjściowe głośnika tylna lewej: przerwanie linii
+00C549	Linie wyjściowe głośników z tyłu w lewo: krótki okrąg do pozytywnego
+00C54A	Linie wyjściowe głośników z tyłu w lewo: skrót do ziemi
+00C54B	Linie wyjściowe głośnika z tyłu w lewo: skrót między dwiema liniami
+00C54C	Linie wyjściowe głośnika z tyłu w prawo: przerwanie linii
+00C54D	Linie wyjściowe głośnika z tyłu w prawo: krótki obwod do pozytywnego
+00C54E	Linie wyjściowe głośników z tyłu w prawo: krótkoobwodnik do ziemi
+00C54F	Linie wyjściowe głośnika z tyłu w prawo: skrót między dwoma liniami
+00C560	Kompozytowy wpis 1: brak sygnału wideo lub synchronizacji
+00C561	Kompozytowy wpis 2: brak sygnału wideo lub synchronizacji
+00C562	Kompozytowy wpis 3: brak sygnału wideo lub synchronizacji
+00C563	Połączony wpis 1: sygnał zewnętrznej tolerancji
+00C564	Wpływ kompozytowy 2: sygnał tolerancji zewnętrznej
+00C565	Połączony wpis 3: Sygnał zewnętrznej tolerancji
+00C568	RAD ON line: krótki okrążenie do pozytywnego
+00C569	Linia RAD ON: skrót do ziemi
+00C56C	Video Watch Dog co wywołano
+00C56D	Jednostka główna łączenia do mikrofonu 1: przerwanie linii
+00C56E	Jednostka główna łączenia do mikrofonu 1: krótki okrąg na pozytywny
+00C56F	Jednostka główna łączenia z mikrofonem 1: Krótkoobjście do ziemi
+00C573	Upadek sprzętu dysku twardego
+00C576	Uszkodzenie sprzętu dysku DVD
+00C579	DVD media errors
+00C57A	ATC test negatywny: dysk DVD jest wadliwy
+00C57F	Błąd w komunikacji FB
+00C580	Uszkodzenie sprzętu
+00C581	Moduł ETC nie reaguje na wiadomości o żądanie
+00C583	fan error
+00C585	b) błędy w temperaturze wewnętrznej
+00C587	Zapobieganie zasnęciu na GW
+00C588	Wykorzystanie zewnętrznego
+00C589	Wykorzystanie obciążenia zewnętrznego
+00C58A	Połączenie Flash Ethernet: status połączenia nie jest w porządku z sterownika Ethernet
+00C58C	USB VBUS główna jednostka łączenia z interfejsem użytkownika USB: krótki obwod do ziemi
+00C58D	Rozbicie obecnego procesu PIA w celu zmiany statusu pojazdu
+00C58E	Signature porting import file corrupt
+00C58F	Struktura pliku, który ma być importowany
+00C590	Plik portingu wersji do importowania nieznanego
+00C591	Rozbicie bieżącego procesu PIA poprzez interakcję z użytkownikiem
+00C592	PIA Software Error
+00C593	Niewystarczająca pamięć do zewnętrznego urządzenia przechowywania
+00C594	Błąd pisania w zewnętrznym urządzeniu przechowywania
+00C595	Błąd odczytu zewnętrznego nośnika przechowywania
+00C597	Telegram Status_Funkschlussel z jednostki kontrolnej CAS nie zawiera informacji wymaganych przez numer profilu jednostki głównej
+00C598	Wbudowana funkcja PIA nie odpowiedziała na pytanie dotyczące jej zestawu
+00C599	Funkcja PIA, która nie znalazła się w żądanie konfiguracji, wysłała zestaw
+00C59A	Wbudowana funkcja PIA nie potwierdziła ustawienia wartości ustawionej
+00C59B	Funkcja PIA zgłasza informacje o konfiguracji, nawet jeśli nie została zaproszona
+00C59C	Funkcja PIA zwraca zniekształcone informacje konfiguracyjne
+00C59D	W przypadku identyfikatorów PIA dostarczono kilka telegramów z różnymi informacjami o konfiguracji
+00C59E	Numer bieżącego profilu dostarczany przez funkcję PIA różni się od wskazanego w jednostce głównej
+00C59F	Przestrzeń robocza błędów w kodowaniu
+00C5A0	Błąd kodujący Master Section
+00C5A1	Nieprawidłowość sprzętu płytki macierzystej
+00C5A2	błędy systemu plików flash
+00C5A3	Fatal software error: new flash software
+00C5AA	Połączenie wideo: nie ma nieważnych informacji o kodowaniu do żądanej połączenia lub źródłowych % s do zatopienia.
+00C5AB	Połączenie wideo: błędy z przełącznika wideo% i podczas próby podłączenia źródła% s do zlewu% s. Nie ustanowiono połączenia
+00C5AC	Odbiorca GPS: błęd firmware
+00C5AE	Jednostka główna łączenia z anteną SDARS: otwarty obwód
+00C5AF	Jednostka główna łączenia z anteną SDARS: krótka
+00C5B0	Moduł SDARS: sektor bezpieczeństwa został usunięty
+00C5B9	Załadowanie grafiki zależnej od pojazdu nie powiodło się
+00C5BA	HDD safe mode active
+00C5BF	Moduł SDARS nieaktywny
+00E1C4	Brak linii K-CAN
+00E1C7	Błąd w komunikacji K-CAN
+00E1CC	Urządzenie nie zmniejszyło przesłania monitorowania ani nie potwierdziło (Error_Monitoring)
+00E1CD	Urządzenie przebudzenia ma trzy razy nieudane, sieć próbuje przebudzyć (Error_WakeUp_Failed)
+00E1CE	Chociaż wysyłano wyłączenie światło nie wygasło (Error_Light_Not_Off)
+00E1CF	Centralny rejestr nie pasuje do konfiguracji docelowej (Error_Registry_New)
+00E1D0	Wykonano diagnozę błędu pierścienia (Error_Ring_Diagnose)
+00E1D2	Urządzenie zostało wyłączone z powodu nadtemperatury (Error_Temp_Shutdown)
+00E1E0	Szybkość obrotowa sygnału koła: Nie
+00E1E1	Sygnałowa prędkość obrotu koła: nieprawdopodobna
+00E1E2	Wraca odwrotna sygnału: niewiarygodna
+00E1E3	Zmiana odwrotu sygnału: Nie
+00E1E4	Sygnał zewnętrzny w odniesieniu do kierunku horyzontalnego: nieprawdopodobny
+00E1E5	Sygnał zewnętrzny w odniesieniu do kierunku horyzontalnego: Nie
+00E1E6	Sygnał zewnętrzny w odniesieniu do kierunku pionowego: nieprawdopodobny
+00E1E7	Sygnał zewnętrzny w odniesieniu do kierunku pionowego: Nie
+00E1E8	Kilometraż sygnału: nieprawdopodobny
+00E1E9	Niewydolność ekranu przedniego,
+00E1EA	Sygnał PDC: nieprawdopodobny
+00E1EB	Jednostka główna nie otrzymała telegramu Status_Funkschlussel z jednostki kontrolnej CAS
+00FFFF	nieznana wina

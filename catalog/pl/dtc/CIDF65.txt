@@ -1,0 +1,8 @@
+00A488	Zewnętrzne otwarte obwody
+00A489	Wewnętrzne usterki elektroniczne
+00A48A	Przekręcanie temperatury (bez wad)
+00A48B	EEP checksum wrong
+00A48C	Modu oszczędności energii aktywny
+00E604	/Mogą być błędy .
+00E607	Można BUS OFF
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,49 @@
+025F00	Aktywny sposób oszczędności energii
+02FF5F	Wpis błędu w zakresie błędów składników tylko do celów testowych
+800600	Właściwości wewnętrznych elementów urządzenia sterującego
+800601	Władze wewnętrzne kamery
+800603	Wewnętrzne błędy w oprogramowaniu
+800604	Temperatura poniżej obszaru pracy
+800605	Temperatura nad obszarem pracy
+800606	Wykryte pod napięciem
+800607	Wykryte nadpłynność
+800608	Poziom widzenia czujnika ukryty
+800609	Wykryte poziome poziomy
+80060A	Wykrycie poziomu wzorcowego
+80060B	Wykorzystanie wrażliwości
+80060C	Senzor ALS jest uszkodzony
+800611	Kodowanie: urządzenie sterowania nie jest kodowane
+800612	Kodowanie: wystąpiły błędy w kodowaniu
+800613	Kodyzacja: nielegalne podpisywanie danych
+800614	Kodowanie: Kodowanie nie pasuje do pojazdu
+800615	Kodowanie: nieprawdopodobne dane podczas transakcji
+E0C468	Moduł sterowania BODY-CAN
+E0CBFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+E0D400	/ Przesłanie (0x2ca , temperatura zewnętrzna):
+E0D401	Wiadomość (0x1ee , funkcjonowanie klawiatury: Wypadek
+E0D402	0x3f9 , dane napędu 2): Wypadek
+E0D404	Przekaz (0x380 , numer jazdy): Wypadek
+E0D405	Wiadomość (0x3a0 , stan pojazdu): Wypadek
+E0D406	Wiadomość (0x1a1 , prędkość pojazdu): Wypadek
+E0D407	Wiadomość (0x19f, prędkość pojazdu): Wypadek
+E0D408	Powiadomienie (0x330 , odległość kilometry): Wypadek
+E0D409	Przekaz (0x21a , stan lampy): Wypadek
+E0D40C	Przesłanie (0x328 , czas względny):
+E0D40D	Informacja (0x36A, status asystenta oświetlenia): Wypadek
+E0D40E	0x3b0 , Status Gang Ruckwarts: Wypadek
+E0D40F	Przesłanie (0x12F, przyczepy) Wypadek
+E0D410	Przesłanie (0x96, status_staphlesser_remote light assistant): Wypadek
+E0EC00	Sygnał (0x1ee) unultig empfangen: Bedienung Lenkstocktaster
+E0EC01	Sygnał (0x3f9) impfangen ungultig: Status Gangwahl Antrieb
+E0EC02	Sygnał (0x380) ungaltig empfangen: Fahrgestellnummer
+E0EC03	Sygnał (0x1a1) nieprawidłowy: kondycja pojazdu, prędkość_pojazd_główność
+E0EC05	Sygnał (0x19f) nieprawidłowy: prędkość pojazdu
+E0EC06	Sygnał (0x21A) impfangen ungultig: Status Abblendlicht
+E0EC07	Sygnał (0x330) impfangen:Wegstrecke Kilometer
+E0EC08	Sygnał (0x3b0) ungultig empfangen: Status Gang Ruckwarts
+E0EC09	Sygnał (0x12F) nieprawidłowy:Status pojazdu_Statu, Status przyczep 15N
+E0EC0C	Sygnał (0x328) ungultig empfangen: Zeit Sekunde Zahler Relativ
+E0EC0D	Sygnał (0x36A) impfangen ungultig: Anzeige Fernlicht Assistant, Anfortderung Bedienung Fernlicht Assistent
+E0EC0E	Signal (0x96) ungultig empfangen: eines der Signale Pozycja Hell-Dunkel-Grenze ungultig
+E0EC0F	Sygnał (0x2ca) nieprzyjemny: Temperatura zewnętrzna
+FFFFFF	nieznane miejsce błędu

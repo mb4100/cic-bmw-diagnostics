@@ -1,0 +1,59 @@
+0057E4	Adaptacja nielegalna
+0057E6	Sygnał Motorlagesensor Daten ungultig
+0057E7	Sygnał z DSC nie do wiedzy
+0057E9	Wymaganie czasu potrzeb przez ICM nie jest wiarygodne
+0057EA	Nie spełnione warunki programowe
+0057EB	Po prawej stronie
+0057EC	Po prawej stronie
+0057ED	Błąd mechaniczny na lewo
+0057EE	Załamanie mechaniczne na prawo
+0057F0	Sygnał Motorlagesensor Daten ungultig linki
+0057F1	Sygnał Motorlagesensor Daten ungultig rechts
+005848	Urządzenie kontrolne: błędy wewnętrzne ECU
+005849	Wpływ zasilania jest zbyt niski
+00584A	Nadwyżka napięcia zasilania
+00584B	Część cyfrowa 15 i Część CAN 15 nie jest wiarygodna
+005860	Sensor okropnego temperatury momentów jednostka pozycyjna w lewo krótki zakres po masy
+005861	Sensor okropnego temperatury, jednostka stacji momentów w lewo, krótki przełącznik plus lub przerwanie przewodu
+005863	Sensor okropnego temperatury, jednostka pozycyjna momentów w prawo krótki zakres masy
+005864	Sensor okropnego temperatury jednostka stacji momentów po prawej stronie krótkoterminowej Plus lub przerwanie przewodu
+005880	Szencer silnikowy momentów jednostka pozycyjna w lewo napięcie zasilania masa lub pod napięciem
+005881	Czujnik poziomu silnika jednostka pozycji momentów lewy napięcie napędowe krótki plus
+005882	Sensor silnikowy momentów jednostka pozycyjna w prawo napięcie napędowe Przesłuch masa lub pod napięciem
+005883	Czujnik pozycji silnika momentów jednostka pozycyjna w prawo napięcie napędowe krótki zakład Plus
+005885	Wykładnik czujnika momentów po prawej stronie
+005886	Pojemnik poziomu silnika momentów po prawej stronie
+005889	Wykładnik czujników silnikowych, jednostka pozycji momentów po prawej stronie
+00588A	Wykrywacz silnika momentów - prawicowy punkt pozycji błędów sygnałowych
+0058A0	Czujnik temperatury silnik zamienny lewy masa krótkotrwałej
+0058A1	Czujnik ciepła Zastępny silnik lewy krótki przełącznik Plus lub przerwanie przewodów
+0058A3	Czujnik temperatury silnik zamienny w prawo masa krótkotrwałej
+0058A4	Czujnik temperatury Sprzęt zamienny na prawo Krótki przełącznik Plus lub przerwanie przewodów
+0058A6	Zastępny silnik momentów jednostka pozycyjna w lewej fazie fazy U, V, W krótkoterminowy plus
+0058A7	Pozycja pozycji w momencie połączenia z lewej fazy U, V, W masa krótkoterminowa
+0058A8	Zastosowanie silnika momentów jednostka stacji w lewo faza U, V, W przerwania przewodu
+0058A9	Zastępne sterowanie silnikiem po lewej
+0058AF	Zastępny silnik momentów jednostka pozycyjna w prawej fazie U, V, W krótkoterminowy plus
+0058B0	Pojemność pozycji U, V, W masa krótkoterminowa
+0058B1	Zastosowanie silnika momentów jednostka stacji w prawo U, V, W przerwanie przewodu
+0058B2	Zastosowanie silnika do prawej części błędów elektrycznych
+0058E2	Starość
+00CCCB	ICM CAN błędy komunikacyjne
+00CCCF	PT CAN błędy komunikacyjne
+00CCE2	Brakuje wiadomości ICM (powiadomienie o czasie docelowym , ICM-CAN)
+00CCE3	Wiadomość ICM (powiadanie momentu docelowego , ICM-CAN) nie aktualna
+00CCE4	Wiadomość ICM (powiadanie momentu docelowego , ICM-CAN) błędna
+00CCE5	Przesłanie (obrotowe 1, PT-CAN) oddziaływania silnika brakuje
+00CCE6	Przesłanie (obrotowe 3, PT-CAN) z kontroli silnika brakuje
+00CCE7	Brakuje wiadomości (prędkość koła, PT-CAN) od DSC
+00CCE8	Brakuje wiadomości z DSC .
+00CCE9	Brakuje wiadomości CAS (status szczepienia , PT-CAN)
+00CCEA	Brakuje wiadomości z DSC (status DSC, PT-CAN)
+00CCEB	Brakuje wiadomości (danych napędowych 2, PT-CAN) z EGS
+00CCEC	Brakuje wiadomości (godzina - data , PT-CAN) z instrumentu kombinowanego
+00CCED	Brak wiadomości (km / h , PT-CAN) z instrumentu kombinowego
+00CCEE	Brak sterowania silnikiem
+00CCEF	Brakuje wiadomości ICM (danych DSC, ICM-CAN)
+00CCF0	Informacja (dane DSC, ICM-CAN) ICM nie aktualna
+00CCF1	Wiadomość ICM (dane DSC, ICM-CAN) błędna
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,133 @@
+004F00	Poziom 2 przekładniki
+004F01	Poziom 2 RAM
+004F02	Poziom 2 Wpływ
+004F03	Poziom 2 łączenie
+004F04	Poziom 3
+004F20	NVRAM ładowanie nie do wiedzy
+004F21	Ocena ESTATE
+004F22	Przewody adaptacyjne
+004F40	Prężność przepływu pasma HE/hydrauliczna jednostka
+004F41	Przetwarzanie ciśnienia HE/hydrauliczna jednostka
+004F42	Zespół HE/jednostka hydrauliczna
+004F43	Czas włączenia HE/hydrauliczna jednostka
+004F44	Wykorzystanie HE/hydraulicznej jednostki
+004F45	Przewyższenie temperatury biegów
+004F60	Przystosowanie biegów
+004F61	Ofiera adaptacja czujnika przyspieszenia długości
+004F62	Przystosowanie łączenia
+004F63	Wyrzuty powietrza
+004F64	Mody działania
+004F65	Mody oszczędności energii
+004F66	Programy adaptacyjne Przewody nie zostały w pełni przeprowadzone
+004F67	Programy adaptacyjne Niewykonane w pełni łączenie
+004F80	Problem biegów
+004F81	Test zastąpienia nie do wiedzy
+004F82	Szybkość włożenia 1/R
+004F83	Władze państwowe
+004F84	Wydział węgla 7/6
+004F85	Włoski węzeł 4/2
+004F86	Łącznik nie rozdziela
+004FA0	Kontrola łącza
+004FA1	Obciążenie nadkładem
+005000	Ocena kontaktu z kołem silnika
+005001	Ocena kontaktu z kołem silnika w trakcie jazdy
+005002	Ocena węgielów
+005003	Ocena "Wychowanie"
+005004	Ocena wyboru programu Plus
+005005	Ocena wyboru programów minus
+005006	Ocena biegów kierowców +
+005007	Ocena przełączników kierowniczych -
+005008	Ocena hamulca ręcznego
+005100	Ocena czujnika temperatury hydraulicznej
+005101	Ocena czujnika ciśnienia hydraulicznego
+005102	Ocena przyspieszania prędkości
+005103	Przekazywanie napięcia Ubatt
+005104	Przekazywanie napięcia A
+005105	Przekazywanie napięcia B
+005106	Ocena czujnika pozycji biegów R/1 główny czujnik
+005107	Auswertung Getriebepositionssensor Schaltstange R/1 Redundant Sensor
+005108	Ocena czujnika pozycji biegów 5/3
+005109	Ocena czujnika pozycji biegów 2/4
+00510A	Ocena czujnika pozycji biegów 6/7
+00510B	Ocena biegów przywózowych
+00510C	Ocena prędkości silnika (sensor)
+00510D	Ocena czujnika pozycji łączenia czujnik główny
+00510E	Auswertung KupplungSensor pozycjiSensor redundantSensor
+005200	Wycena prędkości silnika (CAN)
+005201	Ocena prędkości koła z tyłu na lewo
+005202	Ocena prędkości koła w prawo
+005203	Ocena prędkości roweru przed lewo
+005204	Ocena prędkości koła przed prawej
+005206	Ocena sygnału hamowania
+005208	Ocena momentu obrotowego
+005209	Ocena pedału jazdy
+00520A	Ocena kąta jazdy
+00520B	Ocena przejściowego przyspieszania
+00520C	Ocena przyspieszania prędkości
+00520D	Ocena biegów bezprzewodowych
+00520E	Ocena stanu regulacji prędkości
+00520F	Ocena stanu jazdy
+005210	Ocena statusu Klemme R, 15 i 50
+005211	Wymaganie numer zamykacza
+005212	Ocena statusu podmiotu związanego
+005213	Ocena statusu systemu
+005214	Ocena statusu DSC
+005215	Ocena stanu opuszczenia
+005216	Ocena statusu kwoty DSC ASC
+005217	Ocena ciśnienia hamowania
+005218	Ocena prędkości ruchu w zakresie temperatury 1
+005219	Ocena prędkości obrotu Temperatura 2
+00521A	Ocena ograniczającej biegówności
+00521B	Ocena stanu funkcji sterowania OBD
+00521C	Ocena stanu przełącznika ciepła
+005400	Ocena Shift Lock
+005401	Ocena zwolnienia założyciela
+005402	Ocena relayów pomp hydraulicznych
+005403	Kierownictwo węglowe LED R
+005404	Kontroli żetonów LED N
+005405	Kontrola węglowa LED S/D
+005406	Kierowanie pompą do przenoszenia
+005500	Kontrola przełącznika DRV1
+005501	Sprzęt sterowniczy DRV
+005502	Kontrola przełącznika biegów PWV1
+005503	Kontrola podłącza PWV2
+005504	Kontrola przełącznika biegów PWV3
+005505	Kontrola przełącznika biegów PWV4
+005506	Kontrola zaworu sprzężania
+005507	Przekazywanie napięcia węzły magnetyczne PWV1, PWV3 i PWV4
+005508	Przekazywanie napięcia Magnety DRV1, DRV2
+005509	Przekazanie napięcia Wentila magnetowa PWV2 i wentila sprzęgu
+00CF07	Powiadomienie Bus Off PT CAN
+00CF0B	Bus Off Local CAN
+00CF12	Światło przesłania
+00CF13	Przesłanie odciski kolejowe
+00CF14	Przesłanie temperatura zewnętrzna Relatywny czas
+00CF15	Przesunięcie przełącznika
+00CF16	Przesłanie szybkość
+00CF17	Wielkość / zasięg
+00CF18	Powiadomienie o statusie zatłoczenia
+00CF19	/Przewodnik
+00CF1A	Wiadomość prędkości roweru
+00CF1B	Wiadomość: porównanie tolerancji rowerowej
+00CF1C	Status wiadomości
+00CF1D	Status DSC
+00CF1E	Status wiadomości kombo
+00CF1F	/Przepowiadanie ZV
+00CF20	Wiadomość Zarządzanie siecią
+00CF25	Przesłanie DME 1
+00CF26	DME 2
+00CF27	Przesłanie DME 3
+00CF28	Przesłanie, obrotowe 1
+00CF29	Przesłanie w momencie obrotu 3
+00CF2A	Wiadomość danych motoryzacyjnych
+00CF2B	Wiadomość M-Drive
+00CF30	/ Przesłanie Checkcontrol /
+00CF31	Wiadomość wyświetlanie danych napędowych
+00CF32	Wiadomość wymagania biegu EGS
+00CF33	Przesłanie Wymaganie na obniżenie ACC
+00CF34	Wiadomość danych napędowych
+00CF35	Przesłanie SMG 1
+00CF36	Przesłanie SMG 2
+00CF37	Przesłanie SMG 3
+00CF38	Przekazanie danych surowych
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,105 @@
+020F00	Aktywny sposób oszczędności energii
+02FF0F	Wpis błędu w zakresie błędów składników tylko do celów testowych
+482B80	GHAS Clamp 30: Pod napięciem
+482B81	GHAS Clamp 30: nad napięciem
+482B82	GHAS przyczep 30b: pod napięciem
+482B83	GHAS przyczep 30b: nad napięciem
+482B84	GHAS silnik zastępczy, czujniki holu, napięcie zasilania: poza zakresem złotych
+482B85	GHAS silnik zamienny czujnik temperatury, sygnał: temperatura nie jest wiarygodna
+482B86	GHAS silnik zastępczy Hallsensor 1, sygnał: napięcie poza zakresem złotych
+482B87	GHAS silnik zastępczy Hallsensor 2, sygnał: napięcie poza zakresem złotych
+482B88	GHAS silnik zamienny czujniki Hall, sygnały: czujnik Hall wymienia przewody sygnałowe
+482B89	GHAS silnik zastępczy czujnik temperatury, sygnał: temperatura poza zakresem żółtej.
+482B8A	GHAS czujnik temperatury oleju, sygnał: temperatura poza pozytywnym obszarem
+482B8B	GHAS silnik zastępczy, sterowanie: pomiar prądu nie jest wiarygodny
+482B8C	GHAS silnik zamienny, sterowanie: silnik+ lub silnik otwarty
+482B8D	GHAS silnik zastępczy, sterowanie: silnik+ lub silnik-krótki zakres masy
+482B8E	GHAS sterowanie silnikiem zastępczym: silnik+ lub silnik-krótki zakres po Plus
+482B8F	GHAS czujnik temperatury oleju, sygnał: temperatura nie jest wiarygodna
+482B92	GHAS silnik zastępczy, sterowanie: przeciążony i tymczasowo niedostępny kierowca końcowego silnika (włączona ochrona przed nadtemperaturą)
+482B93	GHAS silnik zastępczy, sterowanie: kierowca końcowy silnika jest przeciążony i nie jest stale dostępny
+482B94	GHAS wewnętrzne błędy w układzie sterowania: uszkodzony poziom końcowy silnika
+482B96	GHAS urządzenie sterujące: błędy inicjalizacyjne kierowcy silnika
+482B9C	GHAS błędy wewnętrzne w systemie podatkowym: nieoczekiwany reset
+482B9E	GHAS wewnętrzne błędy urządzenia sterowania: uszkodzony urządzenie sterowania
+482B9F	GHAS błędy wewnętrzne urządzeń kontrolnych: program funkcjonalnego nadzoru wywołał
+482BA0	GHAS wewnętrzne błędy urządzenia sterowania: ROM wykrył błąd
+482BA1	GHAS błędy wewnętrzne urządzeń sterowania: nieprawidłowe działanie oprogramowania
+482BA5	GHAS błędy wewnętrzne urządzeń sterowania: monitorowanie funkcji sprzętu wywołało
+482BA6	GHAS silnik zastępczy, sterowanie: wymiana silnika + i przewodów silnika
+482BA7	GHAS blokowanie: blokowanie nie wykonane na SG (brakuje kalibracji blokowania)
+482BA8	GHAS BLOCK: BLOCK przeciążony i tymczasowo niedostępny (przeterminacja nadpłynna aktywna)
+482BA9	GHAS silnik zastępczy, czujniki Hall, sygnały: niewiarygodne (pozycja silnika nie wiarygodna)
+482BAB	GHAS blokada: silnik zastępczy jest wolny
+482BAC	GHAS, funkcja DSC: nie dostępna
+482BAD	GHAS blokada: mechaniczna gra w blokadzie jest zbyt duża
+482BAE	GHAS blokada: inicjalizacja nie mogła zostać zakończona w dozwolonym czasie
+482BD0	Kodowanie: nieprawdopodobne dane podczas transakcji
+482BD1	Kodowanie: urządzenie sterowania nie jest kodowane
+482BD2	Kodowanie: wystąpiły błędy w kodowaniu
+482BD3	Kodowanie: Kodowanie nie pasuje do pojazdu
+482BD4	Kodyzacja: nielegalne podpisywanie danych
+CCC41F	GHAS FlexRay: błędy fizyczne
+CCC420	GHAS FlexRay: błędy kontrolerów
+CCCBFF	Wykrywanie błędów w sieci tylko do celów testowych
+CCD401	Brak wiadomości (56.1.2 , Słonący trasy - Efektywny kąt jazdy przedniej osi), odbiorca GHAS, nadawca ICM_QL
+CCD402	Przesłanie (40.1.4 , biegówka 1 - kąt pedalu jazdy) brakuje, odbiorca GHAS, nadawca DME1
+CCD403	Przesłanie (46.0.1 , jest prędkość koła) brakuje, odbiorca GHAS, nadawca DSC_Modul
+CCD404	Przesłanie (55.3.4 , prędkość pojazdu) brakuje, odbiorca GHAS, nadawca ICM_QL
+CCD405	Przesłanie (56.0.2 , wzorzec akceleracji pionowej - prędkość pojazdu) brakuje, odbiorca GHAS, nadawca ICM_QL
+CCD406	Przesłanie (55.0.2 , pośrednie - pośrednie) brakuje, odbiorca GHAS, nadawca ICM_QL
+CCD407	Przesłanie (47.1.2 , status stabilizacji DSC) brakuje, odbiorca GHAS, nadawca DSC_modul
+CCD408	Przesłanie (230.0.2 , dane linii napędowej 2) brak, odbiorca GHAS, nadawca DME1
+CCD409	Brak wiadomości (252.1.4, temperatura zewnętrzna), odbiorca GHAS, nadawca kombi
+CCD40A	Brak wiadomości (276.2.8 , czas względny), odbiorca GHAS, nadawca kombi
+CCD40B	Brak wiadomości (276.4.8 km - zasięg), odbiorca GHAS, nadawca kombi
+CCD40C	Przesłanie (67.0.2 , W przypadku braku dystrybucji kweremomentowej w odcinku tylnym), odbiorca GHAS, nadawca DSC_Modul
+CCD40E	Brak wiadomości (271.4.8 , Tolerancja koła), odbiorca GHAS, nadawca ICM_QL
+CCD40F	Brak wiadomości (275.7.8 , numer jazdy), odbiorca GHAS, nadawca CAS
+CCD410	Przesłanie (116.0.2 , przyczepy) brakuje, odbiorca GHAS, nadawca CAS
+CCD412	Przesłanie (41.3.4 , napęd biegów 1 - napęd biegu biegów 2) brak, odbiorca GHAS, nadawca DME1
+CCD414	Wiadomość (56.1.2 , skłonność trasy - kąt kierowniczy przedniej osi efektywności) błędy w liczniku, odbiorca GHAS, nadawca ICM_QL
+CCD415	Przesłanie (40.1.4 , biegówka 1 - kąt jazdy) błędy w numerze żywo, odbiorca GHAS, nadawca DME1
+CCD416	Przesłanie (46.0.1 , jest prędkością koła) Żywy numer błędu, odbiorca GHAS, nadawca DSC_modul
+CCD417	Wiadomość (55.3.4 , prędkość pojazdu) błędy w liczniku, odbiorca GHAS, nadawca ICM_QL
+CCD418	Wiadomość (56.0.2 , akcent na przyspieszeniu pionowym - pojazd żądliwy) błędy żywego płacącego, odbiorca GHAS, nadawca ICM_QL
+CCD419	Wiadomość (55.0.2 , pośrednia akceleracja - skrzyżowa akseleracja) błędy w liczniku, odbiorca GHAS, nadawca ICM_QL
+CCD41A	Przekaz (47.1.2 , Status stabilizacji DSC) Żywy błęd numerów, odbiorca GHAS, nadawca DSC_modul
+CCD41B	Wiadomość (230.0.2 , dane linii napędowej 2) Żywy błęd numerów, odbiorca GHAS, nadawca DME1
+CCD41D	Przesłanie (67.0.2 , Wystarczy dystrybucja czasochłonięcia wstecz) Żywy numer błędy, odbiorca GHAS, nadawca DSC_modul
+CCD41E	Informacja (55.3.4 , prędkość pojazdu) błędy w badaniu, odbiorca GHAS, nadawca ICM_QL
+CCD41F	Przesłanie (116.0.2 , przyczepy) Żywy błęd w numerze, odbiorca GHAS, nadawca CAS
+CCD420	Przesłanie (41.3.4 , napęd biegów 1 - napęd biegu biegów 2) błędy w liczniku, odbiorca GHAS, nadawca DME1
+CCD422	Przekaz (56.1.2 , Słonę trasy - Efektywny kąt jazdy przedniej osi) Nieprawidłowe badania, odbiorca GHAS, nadawca ICM_QL
+CCD423	Przesłanie (40.1.4 , biegówka 1 - kąt pedalu jazdy) Nieprawidłowe badania, odbiornik GHAS, nadawca DME1
+CCD424	Przekaz (46.0.1 , jest kołem prędkości) błędy testowe, odbiorca GHAS, nadawca DSC_modul
+CCD425	Przekaz (56.0.2 , akcent na przyspieszeniu pionowym - prędkość pojazdu) Błąd testowy, odbiornik GHAS, nadawca ICM_QL
+CCD426	Informacja (55.0.2 , długodystansowa akcentra - długodystrybująca akcentra)
+CCD427	Przekaz (47.1.2 , status stabilizacji DSC) błędy w badaniu, odbiorca GHAS, nadawca DSC_modul
+CCD428	Wiadomość (230.0.2 , dane linii napędowej 2) błędy testowe, odbiorca GHAS, nadawca DME1
+CCD42A	Wiadomość (67.0.2 , Ma być dystrybucja kweremomentów w odwrotnej linii) błędy testowe, odbiornik GHAS, nadawca DSC_modul
+CCD42B	Przesłanie (116.0.2 , przyczepy) Nieprawidłowe wyniki badań, odbiorca GHAS, nadawca CAS
+CCD42C	Przesłanie (41.3.4 , napęd biegów 1 - napęd biegu biegów 2) błędy testowe, odbiornik GHAS, nadajnik DME1
+CCEC01	Botschaft (40.1.4 , Winkel Fahrpedal) Sygnał nieokreślony, Empfanger GHAS, nadawca DME1
+CCEC02	Przesłanie (46.0.1 , jest koła prędkości) Sygnał nie zdefiniowany, odbiorca GHAS, nadawca DSC_Modul
+CCEC03	Przesłanie (55.3.4, prędkość pojazdu) Sygnał nie zdefiniowany, odbiorca GHAS, nadawca ICM_QL
+CCEC05	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleuniging Schwerpunkt) Sygnał undefined, Empfanger GHAS, Sender ICM_QL
+CCEC06	Botschaft (271.4.8 , Toleranzabgleich Rad) Sygnał nie zdefiniowany, Empfanger GHAS, Sender ICM_QL
+CCEC07	Botschaft (41.3.4 , Radmoment Antrieb 1 - RadmomentAntrieb 2) Sygnał undefined, Empfanger GHAS, Sender DME1
+CCEC09	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC0A	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Signal ungultig, Empfanger GHAS, Sender DME1
+CCEC0B	Przekaz (55.3.4, prędkość pojazdu) Sygnał nieważny, odbiorca GHAS, nadawca ICM_QL
+CCEC0C	Informacja (56.0.2 , akcent na przyspieszeniu pionowym - prędkość pojazdu) Sygnał nieważny, odbiorca GHAS, nadawca ICM_QL
+CCEC0D	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt - Querbeschleuniging Schwerpunkt) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC0E	Botschaft (47.1.2 , Status Stabilisierung DSC) Signal ungultig, Empfanger GHAS
+CCEC0F	Botschaft (230.0.2 , Daten Antriebsstrang 2) Signal ungultig, Empfanger GHAS, Sender DME1
+CCEC10	Wiadomość (252.1.4, temperatura zewnętrzna) Sygnał nie zdefiniowany, odbiorca GHAS, nadawca kombo
+CCEC13	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
+CCEC14	Botschaft (271.4.8 , Toleranzabgleich Rad) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC15	Botschaft (275.7.8 , Fahrgestellnummer) Signal ungultig, Empfanger GHAS, Sender CAS
+CCEC16	Informacja (275.1.8 , stan pojazdu) Sygnał nieważny, odbiorca GHAS, nadawca JBBF
+CCEC17	Botschaft (116.0.2 , Klemmen) Signal ungultig, Empfanger GHAS, Sender CAS
+CCEC18	Botschaft (41.3.4 , Radmoment Antrieb 1 - RadmomentAntrieb 2) Signal ungultig, Empfanger GHAS, Sender DME1
+CCEC19	Przesłanie (46.0.1 , jest prędkość koła) Sygnał nieprawidłowy, odbiorca GHAS, nadawca DSC_Modul
+CCEC20	Wiadomość (252.1.4 , temperatura zewnętrzna) Sygnał nieważny, odbiorca GHAS, nadawca kombo
+FFFFFF	nieznane miejsce błędu

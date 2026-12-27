@@ -1,0 +1,42 @@
+025E00	Aktywny sposób oszczędności energii
+02FF5E	Wpis błędu w zakresie błędów składników tylko do celów testowych
+802680	Nieprawidłowe oznaczenie funkcji
+802688	System zamknięcia: zamknij ręczne przejście jest uszkodzone
+802689	System blokady: blokady bezprzewodowe wyłączone (obciążenie cieplne)
+80268A	System odwrotny: nie udało się odwrócić dźwigni
+80268C	Nieprawidłowe oświetlenie wyszukiwania
+80268E	Przyciśnięcie klawiatury parkingowej
+80268F	Niewłaściwe urządzenie
+802690	Przycisnąć kontroler zabezpieczający
+802691	Wypuszczona próba zabezpieczająca
+802692	Sensory Hall błędy proste
+802694	Dwa błędy w czujnikach Hall
+802695	Lever niegodny pozycja
+802696	Wykryte pod napięciem
+802698	Wykryto nadpłynność
+80269A	ROM Check CRC32 nie ma
+E0840A	Wykluczenie modułu sterowania FA-CAN
+E08486	Autobuz modułu sterowania A-CAN
+E08BFF	Wykrywanie błędów w sieci tylko do celów testowych
+E09400	Brak wiadomości (danych pokazujące napęd napędowy, 0x3FD), odbiorca GWS (FA-CAN), nadawca EGS (FA- CAN)
+E09402	Wiadomość (danych pokazujące napęd napędu, 0x3FD) nie aktualna, odbiorca GWS (FA-CAN), nadawca EGS (FA- CAN)
+E09404	Wiadomość (dany pokazujące napęd napędowy, 0x3FD) Kłamna suma próby, odbiorca GWS (FA-CAN), nadawca EGS (FA- CAN)
+E09408	Przesłanie brakuje, odbiorca GWS (FA-CAN), nadawca CAS (FA- CAN)
+E0940A	Przesłanie (dyminacja, 0x202) brakuje, odbiorca GWS (FA-CAN), nadawca FRM (FA- CAN)
+E0940C	Przesłanie (regulacja jasności LCD, 0x393) brakuje, odbiorca GWS (FA-CAN), nadawca KOMBI (FA- CAN)
+E0940E	Brakuje wiadomości (prędkość pojazdu, 0x1A1), odbiorca GWS (FA-CAN), nadawca ICM (FA- CAN)
+E09410	Brakuje wiadomości (danych pokazujące napęd, 0x3FD), odbiorca GWS (A-CAN), nadawca EGS (A- CAN)
+E09412	Wiadomość (danych wyświetlenia napędu napędowego, 0x3FD) nie aktualna, odbiorca GWS (A-CAN), nadawca EGS (A- CAN)
+E09414	Wiadomość (danych pokazujące napęd napędowy, 0x3FD) Kładka próby fałszywa, odbiorca GWS (A-CAN), nadawca EGS (A- CAN)
+E09418	Przesłanie brakuje, odbiorca GWS (A-CAN), nadawca CAS (A- CAN)
+E09420	Przesłanie (czas relatywny, 0x328) nie ma, odbiorca GWS (FA-CAN), nadawca kombi (FA- CAN)
+E09422	Brakuje wiadomości (stan pojazdu, 0x3A0) odbiorca GWS (FA-CAN), nadawca JBE (FA- CAN)
+E09424	Brakuje wiadomości (danych linii napędowej 2, 0x3F9), odbiorcy GWS (FA-CAN), nadawca (DME)
+E0AC00	Schnittstelle EGS (Daten Anzeige Getriebestrang, FA-CAN): Signal ungultig
+E0AC04	Schnittstelle CAS (Klemmen, FA-CAN): Signal ungultig
+E0AC06	Schnittstelle FRM (Dimmung): Signal ungultig
+E0AC08	Interfejs KOMBI (regulacja jasności LCD): sygnał nieprzyzwoity
+E0AC0A	Interfejs ICM (prędkość pojazdu): Signal nieprawidłowy
+E0AC20	Schnittstelle EGS (Daten Anzeige Getriebestrang, A-CAN): Signal ungultig
+E0AC24	Schnittstelle CAS (Klemmen, A-CAN): Signal ungultig
+FFFFFF	nieznane miejsce błędu

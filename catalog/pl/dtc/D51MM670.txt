@@ -1,0 +1,600 @@
+003E90	Czujnik oświata skrzyżowego
+003E91	Czujnik oświata skrzyżowego
+003E95	czujnik temperatury wejściowej powietrza 2
+003E96	czujnik temperatury wejściowej powietrza 2
+003E97	czujnik temperatury wejściowej powietrza 2
+003EA5	czujnik temperatury wejściowej powietrza 2
+003EA6	czujnik temperatury wejściowej powietrza 2
+003EB0	rpm obliczenie
+003EB5	czujnik masy powietrza 2
+003EB6	czujnik masy powietrza 2
+003EC0	Cenzor osłony
+003EC1	Cenzor osłony
+003EC7	monitoring Master/Slave
+003ED5	czujnik masy powietrza 2
+003ED6	czujnik masy powietrza 2
+003ED7	czujnik masy powietrza 2
+003EE0	czujnik temperatury płynu chłodniczego
+003EE1	czujnik temperatury płynu chłodniczego
+003EE2	czujnik temperatury płynu chłodniczego
+003EE3	czujnik temperatury płynu chłodniczego
+003EE5	czujnik masy powietrza 2
+003EE6	czujnik masy powietrza 2
+003EE7	czujnik masy powietrza 2
+003EF3	czujnik temperatury płynu chłodzącego Plausibilitaet
+003EF5	czujnik temperatury wejściowej powietrza 2 (Referenzsignal fuer luftmassensor)
+003EF6	czujnik temperatury wejściowej powietrza 2 (Referenzsignal fuer luftmassensor)
+003EF7	czujnik temperatury wejściowej powietrza 2 (Referenzsignal fuer luftmassensor)
+003F00	czujnik ciśnienia różnorodności
+003F01	czujnik ciśnienia różnorodności
+003F02	czujnik ciśnienia różnorodności
+003F03	czujnik ciśnienia różnorodności
+003F05	MIL OFF
+003F10	potencjometr modułu pedałowego przyspieszacza 1
+003F11	potencjometr modułu pedałowego przyspieszacza 1
+003F12	potencjometr modułu pedałowego przyspieszacza 1
+003F13	potencjometr modułu pedałowego przyspieszacza 1
+003F15	MIL On
+003F20	potencjometr modułu pedałowego akceleratora 2
+003F21	potencjometr modułu pedałowego akceleratora 2
+003F23	potencjometr modułu pedałowego akceleratora 2
+003F25	boost air hose monitoring
+003F30	czujnik ciśnienia kolejowego
+003F31	czujnik ciśnienia kolejowego
+003F35	boost air hose monitoring w czasie ruchu
+003F40	czujnik ciśnienia kolejowego
+003F41	czujnik ciśnienia kolejowego
+003F47	Zbyt duża ocena przełącznika break-light/break-test
+003F48	Zbyt duża ocena przełącznika break-light/break-test
+003F50	sygnał prędkości jazdy
+003F51	sygnał prędkości jazdy
+003F52	sygnał prędkości jazdy
+003F53	sygnał prędkości jazdy
+003F57	aktywator ciśnienia wielokrotnego
+003F62	sygnał prędkości jazdy ueber CAN
+003F67	Aktywator ciśnienia wielokrotnego 2
+003F70	czujnik temperatury wejściowej powietrza
+003F71	czujnik temperatury wejściowej powietrza
+003F72	czujnik temperatury wejściowej powietrza
+003F77	aktywator ciśnienia wielokrotnego
+003F80	czujnik temperatury otoczenia (nv)
+003F81	czujnik temperatury otoczenia (nv)
+003F82	czujnik temperatury otoczenia (nv)
+003F87	Aktywator ciśnienia wielokrotnego 2
+003F90	czujnik ciśnienia oleju (nv)
+003F91	czujnik ciśnienia oleju (nv)
+003F97	aktywator ciśnienia wielokrotnego
+003FA0	czujnik temperatury oleju
+003FA1	czujnik temperatury oleju
+003FA2	czujnik temperatury oleju
+003FA3	czujnik temperatury oleju
+003FA7	Aktywator ciśnienia wielokrotnego 2
+003FB5	monitoring Master/Slave
+003FB6	monitoring Master/Slave
+003FB7	monitoring Master/Slave
+003FC0	czujnik masy powietrza
+003FC5	monitorowanie ścieżki błędu typu master/slave w przypadku nieodwracalnych błędów (BIT2 jest ustawiony w statusie bytu 2)
+003FD0	czujnik masy powietrza
+003FE0	czujnik masy powietrza
+003FE1	czujnik masy powietrza
+003FE5	monitorowanie ścieżki błędu typu master/slave w przypadku nieodwracalnych błędów (BIT3 jest ustawiony w bajtie stanu 2)
+003FF0	czujnik masy powietrza
+003FF1	czujnik masy powietrza
+003FF5	monitorowanie ścieżki błędu typu master/slave w przypadku nieodwracalnych błędów (BIT0 ustawiony jest w bajtie stanu 2)
+004000	czujnik temperatury paliwa
+004001	czujnik temperatury paliwa
+004005	monitorowanie ścieżki błędu przewodnika/niewolnika w przypadku wyłączania pojazdu (BIT4 ustawiony jest w bajtie stanu 2)
+004010	czujnik przeciwciśnienia wydechowego przed filtrem cząstek
+004011	czujnik przeciwciśnienia wydechowego przed filtrem cząstek
+004015	monitorowanie ścieżki błędu typu master/slave w przypadku błędów odwracalnych (BIT5 ustawiony jest w bajtie stanu 2)
+004020	czujnik temperatury wydechu przed filtrem cząstek
+004021	czujnik temperatury wydechu przed filtrem cząstek
+004025	monitorowanie ścieżki błędów typu master/slave w przypadku błędów odwracalnych (BIT6 ustawiony jest w bajtie stanu 2)
+004030	czujnik temperatury wydechu przed katalizatorem
+004031	czujnik temperatury wydechu przed katalizatorem
+004032	czujnik temperatury wydechu przed katalizatorem
+004035	monitorowanie ścieżki błędu typu master/slave w przypadku błędów odwracalnych (BIT1 jest ustawiony w stanie bytu 2)
+004040	DFP for SRC error of tank 1 (nv)
+004041	DFP for SRC error of tank 1 (nv)
+004042	DFP for SRC error of tank 1 (nv)
+004060	Sensor prądu środowiskowego (wdrożony w ECU)
+004061	Sensor prądu środowiskowego (wdrożony w ECU)
+004062	Sensor prądu środowiskowego (wdrożony w ECU)
+004063	Sensor prądu środowiskowego (wdrożony w ECU)
+004065	monitoring Master/Slave faultpath for private CAN (BIT7 is set in status byte 2)
+004072	przełącznik złącza
+004073	przełącznik złącza
+004075	monitoring Master/Slave faultpath for Mil Lamp activation
+004082	przełącznik break-light/break-test
+004083	przełącznik break-light/break-test
+004085	monitoring Master/Slave faultpath for SysLamp activation
+004093	Przypadek bezpieczeństwa
+004095	monitorowanie ścieżki błędu typu master/slave w odniesieniu do ograniczeń ilości paliwa (BIT7 ustawiony jest w bajtie stanu)
+0040A5	monitorowanie ścieżki błędu mastera/niewolnika dla pociągu napędowego koordynacyjnego (BIT5 jest ustawiony w bajtie statusu)
+0040B5	monitorowanie ścieżki błędu przewodnika/niewolnika dla pojazdu koordynacyjnego (BIT6 ustawiony jest w bajtie statusu)
+0040C5	monitorowanie ścieżki błędu mastersko-niewolnika w odniesieniu do wymaganego momentu obrotowego zewnętrznego (BIT4 jest ustawiony w bajtie stanu)
+0040D5	Monitoring Master/Slave faultpath for torque limitation (BIT0 is set in status byte)
+0040E0	Generator
+0040E5	monitoring Master/Slave faultpath for torque limitation (BIT1 is set in status byte)
+0040F5	Monitoring Master/Slave faultpath for torque limitation (BIT2 is set in status byte)
+004107	monitoring Master/Slave
+004108	monitoring Master/Slave
+004112	Ścieżka awarii etapu mocy klimatyzacji (nv)
+004113	Ścieżka awarii etapu mocy klimatyzacji (nv)
+004117	monitoring Master/Slave
+004118	monitoring Master/Slave
+004120	DDE-main-relais
+004121	DDE-main-relais
+004125	napięcie napędowe 4
+004126	napięcie napędowe 4
+004130	twist flap
+004135	napięcie napędowe 5
+004136	napięcie napędowe 5
+004141	twist flap
+004145	napięcie napędowe 6
+004146	napięcie napędowe 6
+004152	twist flap
+004153	twist flap
+004155	wyczerpuje thottle
+004156	wyczerpuje thottle
+004157	wyczerpuje thottle
+004158	wyczerpuje thottle
+004165	system filtrów cząstek
+004166	system filtrów cząstek
+004170	pompa dawkowania dodatku (nv)
+004171	pompa dawkowania dodatku (nv)
+004172	pompa dawkowania dodatku (nv)
+004173	pompa dawkowania dodatku (nv)
+004175	system filtrów cząstek
+004176	system filtrów cząstek
+004178	system filtrów cząstek
+004180	aktywator ciśnienia wielokrotnego
+004185	system filtrów cząstek
+004186	system filtrów cząstek
+004188	system filtrów cząstek
+004191	aktywator ciśnienia wielokrotnego
+004195	torque requirement klimatyzacja
+0041A2	aktywator ciśnienia wielokrotnego
+0041A3	aktywator ciśnienia wielokrotnego
+0041A6	message (CBS_RESET, 0x580)
+0041A7	message (CBS_RESET, 0x580)
+0041A8	message (CBS_RESET, 0x580)
+0041B0	Wykorzystujące urządzenia
+0041B5	Ścieżka błędu dla temperatury skrzynki biegów
+0041C0	aktywacja flapów powietrza wyczerpujących
+0041C1	aktywacja flapów powietrza wyczerpujących
+0041C2	aktywacja flapów powietrza wyczerpujących
+0041C3	aktywacja flapów powietrza wyczerpujących
+0041C5	Monitoring Master/Slave faultpath for air system 7
+0041D1	Wykorzystujące urządzenia
+0041E2	Wykorzystujące urządzenia
+0041E3	Wykorzystujące urządzenia
+0041F0	elektryczny fan
+0041F1	elektryczny fan
+0041F2	elektryczny fan
+0041F3	elektryczny fan
+004203	jednostka sterowania żarciem
+004211	Glow plug cylinder 1
+004212	Glow plug cylinder 1
+004213	Glow plug cylinder 1
+004221	Glow plug cylinder 2
+004222	Glow plug cylinder 2
+004223	Glow plug cylinder 2
+004231	Glow plug cylinder 3
+004232	Glow plug cylinder 3
+004233	Glow plug cylinder 3
+004241	Glow plug cylinder 4
+004242	Glow plug cylinder 4
+004243	Glow plug cylinder 4
+004251	Glow plug cylinder 5
+004252	Glow plug cylinder 5
+004253	Glow plug cylinder 5
+004261	Glow plug cylinder 6
+004262	Glow plug cylinder 6
+004263	Glow plug cylinder 6
+004271	Glow plug cylinder 7
+004272	Glow plug cylinder 7
+004273	Glow plug cylinder 7
+004281	Glow plug cylinder 8
+004282	Glow plug cylinder 8
+004283	Glow plug cylinder 8
+004293	wewnętrzne 16
+0042B1	Glow relais (nv)
+0042B2	Glow relais (nv)
+0042B5	Przegląd dystrybucji
+0042C0	Światła wskazujące ciśnienie oleju
+0042C1	Światła wskazujące ciśnienie oleju
+0042C2	Światła wskazujące ciśnienie oleju
+0042C3	Światła wskazujące ciśnienie oleju
+0042D0	Status awarii w fazie zasilania dla MIL (nv)
+0042D1	Status awarii w fazie zasilania dla MIL (nv)
+0042D2	Status awarii w fazie zasilania dla MIL (nv)
+0042D3	Status awarii w fazie zasilania dla MIL (nv)
+0042D5	cylinder do wstrzykiwacza 7
+0042D6	cylinder do wstrzykiwacza 7
+0042D7	cylinder do wstrzykiwacza 7
+0042D8	cylinder do wstrzykiwacza 7
+0042E2	PCV przełącznika regulacji ciśnienia kolejowego
+0042E5	Cylindry do wstrzykiwacza 7_1
+0042E6	Cylindry do wstrzykiwacza 7_1
+0042E7	Cylindry do wstrzykiwacza 7_1
+0042E8	Cylindry do wstrzykiwacza 7_1
+0042F2	Przełączanie prędkości kolejowej
+0042F5	cylinder do wstrzykiwacza 8
+0042F6	cylinder do wstrzykiwacza 8
+0042F7	cylinder do wstrzykiwacza 8
+0042F8	cylinder do wstrzykiwacza 8
+004302	Wyrzuty z zakresu objętości
+004303	Wyrzuty z zakresu objętości
+004305	Cylinder do wstrzykiwacza 8_1
+004306	Cylinder do wstrzykiwacza 8_1
+004307	Cylinder do wstrzykiwacza 8_1
+004308	Cylinder do wstrzykiwacza 8_1
+004310	Wyrzuty z zakresu objętości
+004315	monitoring Master/Slave faultpath for CAN Error
+004316	monitoring Master/Slave faultpath for CAN Error
+004317	monitoring Master/Slave faultpath for CAN Error
+004318	monitoring Master/Slave faultpath for CAN Error
+004321	Wyrzuty z zakresu objętości
+004332	węże do regulacji ciśnienia kolejowego
+004333	węże do regulacji ciśnienia kolejowego
+004340	węże do regulacji ciśnienia kolejowego
+004351	węże do regulacji ciśnienia kolejowego
+004355	monitoring Master/Slave faultpath for ARS error
+004360	Węzeł do regulacji ciśnienia
+004361	Węzeł do regulacji ciśnienia
+004362	Węzeł do regulacji ciśnienia
+004365	monitoring Master/Slave faultpath for air system 0
+004373	Placybilność masy powietrza
+004378	próba zaworu regulacji ciśnienia kolejowego (nv)
+004382	Węzeł sterujący ruchu kolejowego
+004385	monitoring Master/Slave faultpath for air system 1
+004390	wzmocnienie czujnika temperatury powietrza
+004391	wzmocnienie czujnika temperatury powietrza
+004392	wzmocnienie czujnika temperatury powietrza
+004397	Testujące zestawienie węża objętościowego kontroli
+0043A0	Rozpoczynkowy lock relay
+0043A1	Rozpoczynkowy lock relay
+0043A2	Rozpoczynkowy lock relay
+0043A3	Rozpoczynkowy lock relay
+0043A5	monitoring Master/Slave faultpath for air system 2
+0043B0	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B1	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B2	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B3	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B5	Monitoring Master/Slave faultpath for air system 3
+0043C0	Węże z napędową
+0043C5	Monitoring Master/Slave faultpath for air system 4
+0043D1	Węże z napędową
+0043E2	Węże z napędową
+0043E3	Węże z napędową
+0043E5	Monitoring Master/Slave faultpath for DSC error (tork switch off)
+0043F0	elektryczny grzejnik temperatury płynu chłodniczego
+0043F1	elektryczny grzejnik temperatury płynu chłodniczego
+0043F2	elektryczny grzejnik temperatury płynu chłodniczego
+0043F3	elektryczny grzejnik temperatury płynu chłodniczego
+004403	wewnętrzne ECU 17
+004405	Monitoring Master/Slave faultpath for EGS error (torque switch off)
+004410	Cylinder do wstrzykiwacza 1
+004411	Cylinder do wstrzykiwacza 1
+004412	Cylinder do wstrzykiwacza 1
+004413	Cylinder do wstrzykiwacza 1
+004417	monitoring Master/Slave
+00441A	cylinder do wstrzykiwacza 1_1
+00441B	cylinder do wstrzykiwacza 1_1
+00441C	cylinder do wstrzykiwacza 1_1
+00441D	cylinder do wstrzykiwacza 1_1
+004420	cylinder do wstrzykiwacza 2
+004421	cylinder do wstrzykiwacza 2
+004422	cylinder do wstrzykiwacza 2
+004423	cylinder do wstrzykiwacza 2
+004427	monitoring Master/Slave
+004428	monitoring Master/Slave
+00442A	Cylinder do wstrzykiwacza 2_1
+00442B	Cylinder do wstrzykiwacza 2_1
+00442C	Cylinder do wstrzykiwacza 2_1
+00442D	Cylinder do wstrzykiwacza 2_1
+004430	cylinder do wstrzykiwacza 3
+004431	cylinder do wstrzykiwacza 3
+004432	cylinder do wstrzykiwacza 3
+004433	cylinder do wstrzykiwacza 3
+004437	monitoring Master/Slave
+004438	monitoring Master/Slave
+00443A	wstrzykiwacz cylinder 3_1
+00443B	wstrzykiwacz cylinder 3_1
+00443C	wstrzykiwacz cylinder 3_1
+00443D	wstrzykiwacz cylinder 3_1
+004440	cylinder do wstrzykiwacza 4
+004441	cylinder do wstrzykiwacza 4
+004442	cylinder do wstrzykiwacza 4
+004443	cylinder do wstrzykiwacza 4
+00444A	Cylindr 4_1
+00444B	Cylindr 4_1
+00444C	Cylindr 4_1
+00444D	Cylindr 4_1
+004450	cylinder do wstrzykiwacza 5
+004451	cylinder do wstrzykiwacza 5
+004452	cylinder do wstrzykiwacza 5
+004453	cylinder do wstrzykiwacza 5
+004457	message (LENKRADWINKEL, 0xC4)
+004458	message (LENKRADWINKEL, 0xC4)
+00445A	wstrzykiwacz cylinder 5_1
+00445B	wstrzykiwacz cylinder 5_1
+00445C	wstrzykiwacz cylinder 5_1
+00445D	wstrzykiwacz cylinder 5_1
+004460	cylinder do wstrzykiwacza 6
+004461	cylinder do wstrzykiwacza 6
+004462	cylinder do wstrzykiwacza 6
+004463	cylinder do wstrzykiwacza 6
+00446A	Cylinder do wstrzykiwacza 6_1
+00446B	Cylinder do wstrzykiwacza 6_1
+00446C	Cylinder do wstrzykiwacza 6_1
+00446D	Cylinder do wstrzykiwacza 6_1
+004473	wewnętrzne
+004480	wewnętrzne ECU 19
+004491	wewnętrzne ECU 20
+0044A0	injector bank 1
+0044A1	injector bank 1
+0044A2	injector bank 1
+0044A3	injector bank 1
+0044AA	injector bank 1_1
+0044AB	injector bank 1_1
+0044AC	injector bank 1_1
+0044AD	injector bank 1_1
+0044B0	injector bank 2
+0044B1	injector bank 2
+0044B2	injector bank 2
+0044B3	injector bank 2
+0044BA	wstrzykiwacz bank 2_1
+0044BB	wstrzykiwacz bank 2_1
+0044BC	wstrzykiwacz bank 2_1
+0044BD	wstrzykiwacz bank 2_1
+0044C0	liczba wymaganych wstrzyknięć paliwa ograniczona
+0044C1	liczba wymaganych wstrzyknięć paliwa ograniczona
+0044C2	liczba wymaganych wstrzyknięć paliwa ograniczona
+0044D0	Generator
+0044D2	Generator
+0044D3	Generator
+0044E2	Generator
+0044E3	Generator
+0044F0	wiarygodność - ciśnienie regulacyjne (nv)
+004501	rozporządzenie w sprawie recyrkulacji spalin
+004507	rozporządzenie w sprawie recyrkulacji spalin
+004512	Czujnik poziomu ciepła
+004513	Czujnik poziomu ciepła
+004521	regulacja ciśnienia wielokrotnego
+004530	regulacja ciśnienia wielokrotnego
+004541	Czujnik poziomu ciepła
+004550	Aktywator ciśnienia wielokrotnego 2
+004560	wiarygodność objętość ciśnienia kolejowego regulowana
+004570	wiarygodność objętość ciśnienia kolejowego regulowana
+004580	wiarygodność objętość ciśnienia kolejowego regulowana
+004587	Filtry paliwowe
+004590	wiarygodność objętość ciśnienia kolejowego regulowana
+0045A0	wiarygodność objętość ciśnienia kolejowego regulowana
+0045A5	wzmocnienie czujnika temperatury powietrza 2
+0045A6	wzmocnienie czujnika temperatury powietrza 2
+0045A7	wzmocnienie czujnika temperatury powietrza 2
+0045B5	monitoring Master/Slave faultpath for FrmMng_CoEng error (torque switch off)
+0045C0	wiarygodność regulacja objętości ciśnienia kolejowego (nv)
+0045C5	monitoring Master/Slave faultpath for FrmMngPT2 error (torque switch off)
+0045D5	Monitoring Master/Slave faultpath for FrmMngPT3 error (torque switch off)
+0045E3	monitoring Master/Slave
+0045E5	monitoring Master/Slave faultpath for stFrmMng_CoEng error (torque is limited)
+0045F2	monitoring Master/Slave
+0045F3	monitoring Master/Slave
+0045F5	message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F6	message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F7	message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F8	message (DREHMOMENT_ANF_ACC, 0xB7)
+004600	wiarygodność - ciśnienie ruchu kolejowego regulowane
+004610	wiarygodność - ciśnienie ruchu kolejowego regulowane
+004620	wiarygodność - ciśnienie ruchu kolejowego regulowane
+004630	wiarygodność - ciśnienie ruchu kolejowego regulowane
+004640	wiarygodność - ciśnienie ruchu kolejowego regulowane
+004650	wiarygodność - ciśnienie regulacyjne (nv)
+004660	Wpływ zasilania
+004661	Wpływ zasilania
+004670	napięcie napędowe 1
+004671	napięcie napędowe 1
+004680	napięcie napędowe 2
+004681	napięcie napędowe 2
+004690	napięcie napędowe 3
+004691	napięcie napędowe 3
+0046A0	wewnętrzne ECU 1
+0046A1	wewnętrzne ECU 1
+0046A2	wewnętrzne ECU 1
+0046A3	wewnętrzne ECU 1
+0046B0	wewnętrzne ECU 2
+0046B1	wewnętrzne ECU 2
+0046B2	wewnętrzne ECU 2
+0046B3	wewnętrzne ECU 2
+0046C0	wewnętrzne ECU 3
+0046C1	wewnętrzne ECU 3
+0046D0	wewnętrzne ECU 4
+0046D1	wewnętrzne ECU 4
+0046D2	wewnętrzne ECU 4
+0046D3	wewnętrzne ECU 4
+004703	wewnętrzne ECU 7
+004711	wewnętrzne ECU 8
+004712	wewnętrzne ECU 8
+004713	wewnętrzne ECU 8
+004723	wewnętrzne ECU 9
+004730	Wyrządzanie przepływem węglowym
+004731	Wyrządzanie przepływem węglowym
+004732	Wyrządzanie przepływem węglowym
+004740	wewnętrzne ECU 11
+004750	wnętrza 12
+004753	wnętrza 12
+004763	wewnętrzne ECU 13 (nv)
+004772	wewnętrzne
+004773	wewnętrzne
+004780	wewnętrzne ECU 15
+004781	wewnętrzne ECU 15
+004782	wewnętrzne ECU 15
+004783	wewnętrzne ECU 15
+004792	monitoring Master/Slave
+004793	monitoring Master/Slave
+0047F7	message (STAT_SITZBELEGATION_GURT, 0x2FA)
+0047F8	message (STAT_SITZBELEGATION_GURT, 0x2FA)
+004803	torque monitoring ACC
+004810	napęd interwencji ACC
+004830	czujnik temperatury wejściowej powietrza
+004831	czujnik temperatury wejściowej powietrza
+004832	czujnik temperatury wejściowej powietrza
+004841	regulamin o recyrkulacji spalin 2
+004850	regulamin o recyrkulacji spalin 2
+004863	regulacja prędkości jazdy
+004870	Wykluczenie w kilku cylindrach
+004880	Wykluczalny cylinder 1
+004890	Zylindry 2
+0048F2	CAN Bus A
+0048F3	CAN Bus A
+004900	DSC (nv)
+004912	CAN Bus B
+004913	CAN Bus B
+004920	Przesunięcie torku (nv)
+004930	Zylindry do wykluczenia 3
+004940	Zylindry do wykluczenia 4
+004950	Cylindry do wykluczenia 5
+004960	Zylindry do wykluczenia 6
+004975	Zylindry do wykluczenia 7
+004985	Zylindry 8
+004991	message (STAT_KOMBI, 0x1B4)
+004992	message (STAT_KOMBI, 0x1B4)
+004993	message (STAT_KOMBI, 0x1B4)
+0049A2	message (A_TEMP_RELATIVE TIME, 0x310)
+0049A3	message (A_TEMP_RELATIVE TIME, 0x310)
+0049F2	message (WHEEL_SPEED, 0xCE)
+0049F3	message (WHEEL_SPEED, 0xCE)
+004A02	Clamp 15
+004A03	Clamp 15
+004A10	Bit-serial data interface BSD
+004A13	Bit-serial data interface BSD
+004A22	Aktywator ciśnienia wielokrotnego 2
+004A23	Aktywator ciśnienia wielokrotnego 2
+004A30	MFL kierownicę
+004A31	MFL kierownicę
+004A32	MFL kierownicę
+004A33	MFL kierownicę
+004A40	Złama interfejsu EWS
+004A41	Złama interfejsu EWS
+004A42	Złama interfejsu EWS
+004A43	Złama interfejsu EWS
+004A50	EWS EEPROM zmienia nieprawidłowe przechowywanie kodu
+004A51	EWS EEPROM zmienia nieprawidłowe przechowywanie kodu
+004A60	Manipulacja EWS
+004A61	Manipulacja EWS
+004A62	Manipulacja EWS
+004A63	Manipulacja EWS
+004A70	charakterystyczny diagram FMTC_trq2qBas_MAP błędny
+004A80	boost air hose monitoring
+004AB0	elektryczny grzejnik temperatury płynu chłodniczego
+004AB2	elektryczny grzejnik temperatury płynu chłodniczego
+004AC0	elektryczny grzejnik temperatury płynu chłodzącego 2 (nv)
+004AC2	elektryczny grzejnik temperatury płynu chłodzącego 2 (nv)
+004AD0	elektryczny grzejnik temperatury płynu chłodzącego 3 (nv)
+004AD2	elektryczny grzejnik temperatury płynu chłodzącego 3 (nv)
+004AE0	E-box fan
+004AE1	E-box fan
+004AE2	E-box fan
+004AE3	E-box fan
+004AF0	ECU z osłoną temperatury
+004AF1	ECU z osłoną temperatury
+004B00	Temperatura w ECU
+004B10	regulator grubości silnika
+004B11	regulator grubości silnika
+004B20	elektryczny fan
+004B22	elektryczny fan
+004B30	elektryczny fan 2 (nv)
+004B32	elektryczny fan 2 (nv)
+004B40	electric fan 3 (nv)
+004B42	electric fan 3 (nv)
+004B50	Adjustacja objętości
+004B60	Volume drift compensation
+004B71	Pulsacja ZMS
+004B80	wiarygodność regulacja objętości ciśnienia kolejowego (nv)
+004B90	monitorowanie ciśnienia kolejowego przy uruchomieniu silnika
+004BA0	czujnik temperatury wejściowej powietrza
+004BA1	czujnik temperatury wejściowej powietrza
+004BB0	Czujnik masy powietrza napięcia napędowego
+004BB1	Czujnik masy powietrza napięcia napędowego
+004BB5	czujnik masy powietrza
+004BB6	czujnik masy powietrza
+004BB7	czujnik masy powietrza
+004BC0	czujnik masy powietrza
+004BC1	czujnik masy powietrza
+004BC2	czujnik masy powietrza
+004BC5	czujnik temperatury wejściowej powietrza (Referenzsignal fuer luftmassensor)
+004BC6	czujnik temperatury wejściowej powietrza (Referenzsignal fuer luftmassensor)
+004BC7	czujnik temperatury wejściowej powietrza (Referenzsignal fuer luftmassensor)
+004BD2	Torque requirement ARS
+004BD5	łożyska silnika
+004BD6	łożyska silnika
+004BD7	łożyska silnika
+004BD8	łożyska silnika
+004BE2	message (GEARBX_DATA, 0xBA)
+004BE3	message (GEARBX_DATA, 0xBA)
+004BE7	message (GEARBX_DATA2, 0x1A2)
+004BE8	message (GEARBX_DATA2, 0x1A2)
+004BF2	message (HEAT_AC, 0x1B5)
+004BF3	message (HEAT_AC, 0x1B5)
+004BF7	message (MILEAGE_RANGE, 0x330)
+004BF8	message (MILEAGE_RANGE, 0x330)
+004C00	message (OP_CRCTLACC, 0x194)
+004C01	message (OP_CRCTLACC, 0x194)
+004C02	message (OP_CRCTLACC, 0x194)
+004C03	message (OP_CRCTLACC, 0x194)
+004C06	message (STAT_ARS, 0x1AC)
+004C07	message (STAT_ARS, 0x1AC)
+004C08	message (STAT_ARS, 0x1AC)
+004C12	message (STAT_DSC, 0x19E)
+004C13	message (STAT_DSC, 0x19E)
+004C15	message (TERMINAL, 0x130)
+004C16	message (TERMINAL, 0x130)
+004C17	message (TERMINAL, 0x130)
+004C18	message (TERMINAL, 0x130)
+004C20	message (TORQUE_DSC, 0xB6)
+004C21	message (TORQUE_DSC, 0xB6)
+004C22	message (TORQUE_DSC, 0xB6)
+004C23	message (TORQUE_DSC, 0xB6)
+004C27	message (VELOCITY, 0x1A0)
+004C28	message (VELOCITY, 0x1A0)
+004C40	Ogrzewanie filtrowe cząstkowe
+004C41	Ogrzewanie filtrowe cząstkowe
+004C42	Ogrzewanie filtrowe cząstkowe
+004C43	Ogrzewanie filtrowe cząstkowe
+004C71	ścieżka awarii kierowcy składowego zbiornika dodatków
+004C75	Sensor masy powietrza napięcia napędowego 2
+004C76	Sensor masy powietrza napięcia napędowego 2
+004CA2	message (POWERMANAGMENT_BATTERYVOLTAGE, 0x3B4)
+004CA3	message (POWERMANAGMENT_BATTERYVOLTAGE, 0x3B4)
+004CA5	czujnik masy powietrza 2
+004CA6	czujnik masy powietrza 2
+004CB2	message (PWRMNG_LOADV, 0x334)
+004CB3	message (PWRMNG_LOADV, 0x334)
+004CE0	system filtrów cząstek
+004CF3	system filtrów cząstek
+004D00	system filtrów cząstek
+004D01	system filtrów cząstek
+004D03	system filtrów cząstek
+004D13	system filtrów cząstek
+004D23	system filtrów cząstek
+004D40	system filtrów cząstek
+004D73	system filtrów cząstek
+004D81	Aktywator ciśnienia wielokrotnego 2
+004DA3	regulacja ciśnienia wielokrotnego
+004DB0	Wykorzystujące urządzenia:
+004DC1	Wykorzystujące urządzenia:
+004DD2	Wykorzystujące urządzenia:
+004DD3	Wykorzystujące urządzenia:
+004DE0	monitoring Master/Slave prywatnych CAN
+004DE1	monitoring Master/Slave prywatnych CAN
+004DE2	monitoring Master/Slave prywatnych CAN
+004DE3	monitoring Master/Slave prywatnych CAN
+004DF0	message (TORQUE_GEARBX, 0xB5)
+004DF1	message (TORQUE_GEARBX, 0xB5)
+004DF2	message (TORQUE_GEARBX, 0xB5)
+004DF3	message (TORQUE_GEARBX, 0xB5)
+00CD87	CAN Bus A
+00CD8B	CAN Bus B

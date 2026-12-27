@@ -1,0 +1,549 @@
+003E90	Czujnik szyby skrętu, sygnał
+003E91	Czujnik szyby skrętu, sygnał
+003EB0	rpm obliczenie
+003EC0	Camshaft sensor, sygnał
+003EC1	Camshaft sensor, sygnał
+003EC7	Monitoring Master/Slave
+003EE0	(0117) czujnik temperatury płynu chłodzącego, sygnał
+003EE1	(0118) czujnik temperatury płynu chłodzącego, sygnał
+003EE2	czujnik temperatury płynu chłodniczego, sygnał
+003EE3	czujnik temperatury płynu chłodniczego, sygnał
+003EF3	(0115) czujnik temperatury płynu chłodniczego, Wiarygodność
+003F00	(0238) czujnik ciśnienia wzrostu, sygnał
+003F01	(0237) czujnik ciśnienia, sygnał
+003F02	czujnik ciśnienia, sygnał
+003F03	(0236) czujnik ciśnienia wzrostu, sygnał
+003F05	(0701) MIL OFF
+003F10	potencjometr modułu pedałowego przyspiesznika 1, sygnał
+003F11	potencjometr modułu pedałowego przyspiesznika 1, sygnał
+003F13	potencjometr modułu pedałowego przyspiesznika 1, sygnał
+003F15	(0700) MIL On
+003F20	potencjometr modułu pedałowego przyspiesznika 2, sygnał
+003F21	potencjometr modułu pedałowego przyspiesznika 2, sygnał
+003F23	potencjometr modułu pedałowego przyspiesznika 2, sygnał
+003F25	boost air hose monitoring
+003F30	(0193) czujnik linii kolejowej, sygnał
+003F31	(0192) czujnik linii kolejowej, sygnał
+003F35	boost air hose monitoring w czasie ruchu
+003F40	(3000) czujnik startów kolejowych
+003F41	(3001) czujnik startów kolejowych Test offsetowy
+003F48	Zbyt duża ocena przełącznika break-light/break-test
+003F50	(0503) sygnał czujnika prędkości
+003F51	sygnał czujnika prędkości
+003F52	sygnał czujnika prędkości
+003F53	(0501) sygnał czujnika prędkości
+003F57	(1272) kontroler ciśnienia ładowania powietrza
+003F62	(0500) sygnał czujnika prędkości ueber CAN
+003F70	czujnik temperatury wejściowej powietrza, sygnał
+003F71	czujnik temperatury wejściowej powietrza, sygnał
+003F72	czujnik temperatury wejściowej powietrza, sygnał
+003F77	(1273) kontroler ciśnienia ładowania powietrza, sterowanie
+003F80	Sensor temperatury otoczenia, sygnał
+003F81	Sensor temperatury otoczenia, sygnał
+003F82	Sensor temperatury otoczenia, sygnał
+003F90	czujnik ciśnienia oleju, sygnał
+003F91	czujnik ciśnienia oleju, sygnał
+003F97	(1274) Kontroler ciśnienia ładowania powietrza, napięcie napędowe
+003FA0	czujnik temperatury oleju
+003FA1	czujnik temperatury oleju
+003FA2	czujnik temperatury oleju
+003FA3	czujnik temperatury oleju
+003FC0	(1261) Air flow meter
+003FD0	(1262) Air flow meter
+003FE0	(3261) Air flow meter
+003FE1	(3262) Air flow meter
+003FF0	(3263) Air flow meter
+003FF1	(3264) Air flow meter
+004000	czujnik temperatury paliwa, sygnał
+004001	czujnik temperatury paliwa, sygnał
+004010	Odczuwalnik przemieszczania gazu i filtra cząstek, sygnał
+004011	Odczuwalnik przemieszczania gazu i filtra cząstek, sygnał
+004020	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004021	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004030	(0545) Sensor temperatury odpadu przed katalizatorem, sygnał
+004031	(0546) Sensor temperatury odpadu gazowego przed katalizatorem, sygnał
+004032	Sensor temperatury gazu przed katalizatorem, sygnał
+004060	(2229) czujnik ciśnienia środowiska (wdrożony w ECU), sygnał
+004061	(2228) czujnik ciśnienia środowiska (wdrożony w ECU), sygnał
+004062	czujnik ciśnienia środowiska (wdrożony w ECU), sygnał
+004063	(2227) czujnik ciśnienia środowiska (wdrożony w ECU), sygnał
+004072	Przełącznik złącza, sygnał
+004073	Przełącznik złącza, sygnał
+004082	przełącznik break-light/break-test, sygnały
+004083	przełącznik break-light/break-test, sygnały
+004093	przypadek zabezpieczenia
+0040A0	sygnał obciążenia generatora
+0040A1	sygnał obciążenia generatora
+0040B0	Ścieżka błędu 1 dla ciśnienia klimatyzacji (nv)
+0040B1	Ścieżka błędu 1 dla ciśnienia klimatyzacji (nv)
+0040B2	Ścieżka błędu 1 dla ciśnienia klimatyzacji (nv)
+0040B3	Ścieżka błędu 1 dla ciśnienia klimatyzacji (nv)
+0040C0	Ścieżka błędu 2 dla ciśnienia klimatyzacji (nv)
+0040C1	Ścieżka błędu 2 dla ciśnienia klimatyzacji (nv)
+0040D0	Ścieżka awarii analogicznego ciśnienia klimatyzacyjnego (nv)
+0040D1	Ścieżka awarii analogicznego ciśnienia klimatyzacyjnego (nv)
+0040E0	Generator
+00410C	Swirl flap actuator
+004112	Ścieżka awarii etapu mocy klimatyzacji (nv)
+004113	Ścieżka awarii etapu mocy klimatyzacji (nv)
+004120	DDE mai relay
+004121	DDE mai relay
+004130	(1425) wirl flap actuator, sterowanie
+004141	(1426) swirl flap actuator, sterowanie
+004152	(1427) wirl flap actuator, sterowanie
+004153	(1428) skręcanie flap aktuator, sterowanie
+004155	Wykluczalnik, sterowanie
+004156	Wykluczalnik, sterowanie
+004157	Wykluczalnik, sterowanie
+004158	Wykluczalnik, sterowanie
+004160	Relay pre-charge pump, sterowanie
+004161	Relay pre-charge pump, sterowanie
+004162	Relay pre-charge pump, sterowanie
+004163	Relay pre-charge pump, sterowanie
+004165	system filtrów partial
+004166	system filtrów partial
+004175	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004176	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004178	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004180	(1251) kontroler ciśnienia ładowania powietrza, sterowanie
+004185	Sensor temperatury gazu przed kotem, sygnał
+004186	Sensor temperatury gazu przed kotem, sygnał
+004188	Sensor temperatury gazu przed kotem, sygnał
+004191	(1252) Air charge pressure controller, sterowanie
+0041A2	(1253) kontroler ciśnienia powietrza, sterowanie
+0041A3	(1254) Air charge pressure controller, sterowanie
+0041B0	(1212) kontroler wysiłku, sterowanie
+0041C0	Wykładnik klapów powietrznych, sterowanie
+0041C1	Wykładnik klapów powietrznych, sterowanie
+0041C2	Wykładnik klapów powietrznych, sterowanie
+0041C3	Wykładnik klapów powietrznych, sterowanie
+0041D1	(1213) kontroler wyprężania, sterowanie
+0041D5	(2246) Sonda Lambda, napięcie Signal Nernst
+0041D6	(2245) Sonda Lambda, napięcie Signal Nernst
+0041D7	(2243) Sonda Lambda, napięcie Signal Nernst
+0041D8	Sonda Lambda, napięcie Signal Nernst
+0041E2	(1286) kontroler wyczerpujący, sterowanie
+0041E3	(1269) kontroler wyprzedaży, sterowanie
+0041E5	(2239) Sonda Lambda, prąd z napędu sygnałowego
+0041E6	(2238) Sonda Lambda, prąd z napędu sygnałowego
+0041E7	(2237) Sonda Lambda, prąd z napędu sygnałowego
+0041E8	Sonda Lambda, prąd pumpy sygnałowej
+0041F0	elec. fan, sterowanie
+0041F1	elec. fan, sterowanie
+0041F2	elec. fan, sterowanie
+0041F3	elec. fan, sterowanie
+0041F5	(2253) Sonda Lambda, Sygnał wirtualna masa
+0041F6	(2252) Sonda Lambda, Sygnał wirtualnej masy
+0041F7	(2251) Sonda Lambda, Sygnał wirtualna masa
+0041F8	Sonda Lambda, sygnał masy wirtualnej
+004203	jednostka sterowania żarciem
+004205	(0032) Lambda probe, aktywacja ogrzewania
+004206	(0031) Lambda probe, aktywacja ogrzewania
+004207	(0030) Lambda probe, aktywacja ogrzewania
+004208	Lambda próba, aktywacja ogrzewania
+004211	Glow plug cylinder 1, sterowanie
+004212	Glow plug cylinder 1, sterowanie
+004213	Glow plug cylinder 1, sterowanie
+004217	Lambda próba
+004221	Glow plug cylinder 2, sterowanie
+004222	Glow plug cylinder 2, sterowanie
+004223	Glow plug cylinder 2, sterowanie
+004225	(0132) Lambda próba
+004226	(0131) Lambda próba
+004231	Glow plug cylinder 3, sterowanie
+004232	Glow plug cylinder 3, sterowanie
+004233	Glow plug cylinder 3, sterowanie
+004235	wnętrza
+004236	wnętrza
+004241	Glow plug cylinder 4, sterowanie
+004242	Glow plug cylinder 4, sterowanie
+004243	Glow plug cylinder 4, sterowanie
+004245	wewnętrzne ECU 22
+004246	wewnętrzne ECU 22
+004251	Glow plug cylinder 5, sterowanie
+004252	Glow plug cylinder 5, sterowanie
+004253	Glow plug cylinder 5, sterowanie
+004258	wewnętrzne ECU 23
+004261	Glow plug cylinder 6, sterowanie
+004262	Glow plug cylinder 6, sterowanie
+004263	Glow plug cylinder 6, sterowanie
+004267	Lambda próba, identyfikacja końcowa
+004271	Glow plug cylinder 7, sterowanie
+004272	Glow plug cylinder 7, sterowanie
+004273	Glow plug cylinder 7, sterowanie
+004275	Lambda próba, ogrzewanie
+004276	Lambda próba, ogrzewanie
+004281	Glow plug cylinder 8, sterowanie
+004282	Glow plug cylinder 8, sterowanie
+004283	Glow plug cylinder 8, sterowanie
+004287	Lambda próba
+004288	Lambda próba
+004293	wewnętrzne 16
+004296	Lambda próba
+004298	Lambda próba
+0042A0	Glow plug relais (nv)
+0042A1	Glow plug relais (nv)
+0042A2	Glow plug relais (nv)
+0042A3	Glow plug relais (nv)
+0042B1	Glow plug relais (nv)
+0042B2	Glow plug relais (nv)
+0042B5	kontrola prędkości silnika
+0042C0	lampka wskazująca na presję oleju, sterowanie
+0042C1	lampka wskazująca na presję oleju, sterowanie
+0042C2	lampka wskazująca na presję oleju, sterowanie
+0042C3	lampka wskazująca na presję oleju, sterowanie
+0042D0	Status awarii w fazie zasilania dla MIL (nv)
+0042D1	Status awarii w fazie zasilania dla MIL (nv)
+0042D2	Status awarii w fazie zasilania dla MIL (nv)
+0042D3	Status awarii w fazie zasilania dla MIL (nv)
+0042E2	PCV sterowania ciśnieniem w kolejce
+0042F2	Kontrola ciśnienia szlaków zmiennego
+004302	(0001) amount control valve, sterowanie
+004303	(1291) quantity control valve, sterowanie
+004310	(0004) amount control valve, sterowanie
+004321	amount control valve, sterowanie
+004332	Wykorzystanie urządzeń do sterowania
+004333	Wykorzystanie urządzeń do sterowania
+004340	Wykorzystanie urządzeń do sterowania
+004351	(0091) podciśnięcie rurowe, sterowanie
+004360	prądu dla zaworu ciśnienia kolejowego
+004361	prądu dla zaworu ciśnienia kolejowego
+004362	prądu dla zaworu ciśnienia kolejowego
+004378	próba zaworu ciśnieniowego kolejowego (nv)
+004382	próba aktywatora zaworu ciśnienia kolejowego
+004390	(1246) czujnik temperatury wzrostu, sygnał
+004391	(1245) czujnik temperatury wzrostu, sygnał
+004392	czujnik temperatury, sygnał
+004397	Badanie aktywatora zaworu kontroli ilości
+0043A0	Wyrzucanie, sterowanie.
+0043A1	Wyrzucanie, sterowanie.
+0043A2	Wyrzucanie, sterowanie.
+0043A3	Wyrzucanie, sterowanie.
+0043B0	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B1	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B2	Status awarii w fazie zasilania dla światła systemu (nv)
+0043B3	Status awarii w fazie zasilania dla światła systemu (nv)
+0043C0	(2622) napędowy, napęd
+0043D1	(2621) napędowy z napędowym, sterowanie
+0043E2	(2620) aktywator zawodowy, sterowanie
+0043E3	(0638) aktywator zawodowy, sterowanie
+0043F0	Elect. save heater, sterowanie
+0043F1	Elect. save heater, sterowanie
+0043F2	Elect. save heater, sterowanie
+0043F3	Elect. save heater, sterowanie
+004403	wewnętrzne ECU 17
+004410	Wstrzykiwacz cyclinder 1, sterowanie
+004411	Wstrzykiwacz cyclinder 1, sterowanie
+004412	Wstrzykiwacz cyclinder 1, sterowanie
+004413	Wstrzykiwacz cyclinder 1, sterowanie
+00441A	Wstrzykiwacz cyclinder 1, sterowanie
+00441B	Wstrzykiwacz cyclinder 1, sterowanie
+00441C	(0201) Wstrzykiwacz cyclinder 1, sterowanie
+00441D	Wstrzykiwacz cyclinder 1, sterowanie
+004420	Wstrzykiwacz cyclinder 2, sterowanie
+004421	Wstrzykiwacz cyclinder 2, sterowanie
+004422	Wstrzykiwacz cyclinder 2, sterowanie
+004423	Wstrzykiwacz cyclinder 2, sterowanie
+00442A	Wstrzykiwacz cyclinder 2, sterowanie
+00442B	Wstrzykiwacz cyclinder 2, sterowanie
+00442C	(0202) Wstrzykiwacz cyclinder 2, sterowanie
+00442D	Wstrzykiwacz cyclinder 2, sterowanie
+004430	Wstrzykniacz cyclinder 3, sterowanie
+004431	Wstrzykniacz cyclinder 3, sterowanie
+004432	Wstrzykniacz cyclinder 3, sterowanie
+004433	Wstrzykniacz cyclinder 3, sterowanie
+00443A	Wstrzykniacz cyclinder 3, sterowanie
+00443B	Wstrzykniacz cyclinder 3, sterowanie
+00443C	(0203) Wstrzykiwacz cyclinder 3, sterowanie
+00443D	Wstrzykniacz cyclinder 3, sterowanie
+004440	Cyclinder 4, sterowanie
+004441	Cyclinder 4, sterowanie
+004442	Cyclinder 4, sterowanie
+004443	Cyclinder 4, sterowanie
+00444A	Cyclinder 4, sterowanie
+00444B	Cyclinder 4, sterowanie
+00444C	(0204) Wstrzykiwacz cyclinder 4, sterowanie
+00444D	Cyclinder 4, sterowanie
+004450	Cyclinder do wstrzykiwacza 5, sterowanie
+004451	Cyclinder do wstrzykiwacza 5, sterowanie
+004452	Cyclinder do wstrzykiwacza 5, sterowanie
+004453	Cyclinder do wstrzykiwacza 5, sterowanie
+00445A	Cyclinder do wstrzykiwacza 5, sterowanie
+00445B	Cyclinder do wstrzykiwacza 5, sterowanie
+00445C	(0205) Wstrzykiwacz cyclinder 5, sterowanie
+00445D	Cyclinder do wstrzykiwacza 5, sterowanie
+004460	Wstrzykiwacz cyclinder 6, sterowanie
+004461	Wstrzykiwacz cyclinder 6, sterowanie
+004462	Wstrzykiwacz cyclinder 6, sterowanie
+004463	Wstrzykiwacz cyclinder 6, sterowanie
+00446A	Wstrzykiwacz cyclinder 6, sterowanie
+00446B	Wstrzykiwacz cyclinder 6, sterowanie
+00446C	(0206) Wstrzykiwacz cyclinder 6, sterowanie
+00446D	Wstrzykiwacz cyclinder 6, sterowanie
+004473	wewnętrzne
+004480	wewnętrzne ECU 19
+004491	wewnętrzne ECU 20
+0044A0	Wstrzykiwacz bank 1, sterowanie
+0044A1	Wstrzykiwacz bank 1, sterowanie
+0044A2	Wstrzykiwacz bank 1, sterowanie
+0044A3	Wstrzykiwacz bank 1, sterowanie
+0044A5	Zero set adaptacji wstrzykiwacz cyclinder 1
+0044A6	Zero set adaptacji wstrzykiwacz cyclinder 1
+0044A7	Zero set adaptacji wstrzykiwacz cyclinder 1
+0044A8	Zero set adaptacji wstrzykiwacz cyclinder 1
+0044AA	Wstrzykiwacz bank 1, sterowanie
+0044AB	Wstrzykiwacz bank 1, sterowanie
+0044AC	Wstrzykiwacz bank 1, sterowanie
+0044AD	Wstrzykiwacz bank 1, sterowanie
+0044B0	Wstrzykiwacz bank 2, sterowanie
+0044B1	Wstrzykiwacz bank 2, sterowanie
+0044B2	Wstrzykiwacz bank 2, sterowanie
+0044B3	Wstrzykiwacz bank 2, sterowanie
+0044B5	Zero set adaptacji wstrzykiwacz cyclinder 2
+0044B6	Zero set adaptacji wstrzykiwacz cyclinder 2
+0044B7	Zero set adaptacji wstrzykiwacz cyclinder 2
+0044B8	Zero set adaptacji wstrzykiwacz cyclinder 2
+0044BA	Wstrzykiwacz bank 2, sterowanie
+0044BB	Wstrzykiwacz bank 2, sterowanie
+0044BC	Wstrzykiwacz bank 2, sterowanie
+0044BD	Wstrzykiwacz bank 2, sterowanie
+0044C0	liczba wymaganych wstrzyknięć paliwa jest ograniczona
+0044C1	liczba wymaganych wstrzyknięć paliwa jest ograniczona
+0044C2	liczba wymaganych wstrzyknięć paliwa jest ograniczona
+0044C5	Zero set adaptacja cyclinder do wstrzykiwacza 3
+0044C6	Zero set adaptacja cyclinder do wstrzykiwacza 3
+0044C7	Zero set adaptacja cyclinder do wstrzykiwacza 3
+0044C8	Zero set adaptacja cyclinder do wstrzykiwacza 3
+0044D5	Zero set adaptacji wstrzykiwacz cyclinder 4
+0044D6	Zero set adaptacji wstrzykiwacz cyclinder 4
+0044D7	Zero set adaptacji wstrzykiwacz cyclinder 4
+0044D8	Zero set adaptacji wstrzykiwacz cyclinder 4
+0044E5	Zero set adaptacji wstrzykiwacz cyclinder 5
+0044E6	Zero set adaptacji wstrzykiwacz cyclinder 5
+0044E7	Zero set adaptacji wstrzykiwacz cyclinder 5
+0044E8	Zero set adaptacji wstrzykiwacz cyclinder 5
+0044F0	prędkość ruchu kolejowego
+0044F5	Zero set adaptacji wstrzykniacz cyclinder 6
+0044F6	Zero set adaptacji wstrzykniacz cyclinder 6
+0044F7	Zero set adaptacji wstrzykniacz cyclinder 6
+0044F8	Zero set adaptacji wstrzykniacz cyclinder 6
+004501	(0401) regulacja re-circulacji spalin, odchylenie od zasad
+004507	(0402) regulacja re-circulacji spalin, odchylenie od zasad
+004512	Zapewnienie poziomu oleju termicznego, sygnał
+004513	Zapewnienie poziomu oleju termicznego, sygnał
+004521	(1296) kontrolę ładunku powietrza, odchylenie od reguły
+004530	(1297) air charge control, odchylenie od reguły
+004541	thermic oil level ensor
+004560	(3002) Ciśnienie kolejowe
+004570	podłoża ciśnienia kolejowego. ilość kontrolowana
+004580	(3003) Wykorzystanie ciśnienia kolejowego
+004590	podłoża ciśnienia kolejowego. ilość kontrolowana
+0045A0	(3004) Wzrost ciśnienia kolejowego
+0045C0	Wpływ ciśnienia kolejowego. ilość kontrolowana (nv)
+0045E3	Monitoring Master/Slave
+0045F2	Monitoring Master/Slave
+0045F3	Monitoring Master/Slave
+004600	(3005) ciśnienie kolejowe
+004605	system filtrów partial
+004610	prędkość prądu.
+004618	czujnik ciśnienia środowiska (wdrożony w ECU)
+004620	(3006) ciśnienie kolejowe
+004628	system filtrów partial
+004630	prędkość prądu.
+004640	prędkość prądu.
+004645	Wykładnik wydechowy
+004650	prędkość ruchu kolejowego
+004656	wewnętrzne ECU 24
+004660	Wpływ zasilania
+004661	Wpływ zasilania
+004665	system filtrów partial
+004666	system filtrów partial
+004667	system filtrów partial
+004670	(0643) dodatek napięcia 1
+004671	(0642) dodatek napięcia 1
+004677	napędownik zaworu gazowego
+004680	(0653) dodatek napięcia 2
+004681	(0652) dodatek napięcia 2
+004687	napędownik zaworu gazowego
+004690	Wypływ napięcia 3
+004691	Wypływ napięcia 3
+004697	napędownik zaworu gazowego
+0046A0	wewnętrzne ECU 1
+0046A1	wewnętrzne ECU 1
+0046A2	wewnętrzne ECU 1
+0046A3	wewnętrzne ECU 1
+0046A7	Swirl flap actuator
+0046B0	wewnętrzne ECU 2
+0046B1	wewnętrzne ECU 2
+0046B2	wewnętrzne ECU 2
+0046B3	wewnętrzne ECU 2
+0046B7	Swirl flap actuator
+0046C0	wewnętrzne ECU 3
+0046C7	Swirl flap actuator
+0046D0	wewnętrzne ECU 4
+0046D1	wewnętrzne ECU 4
+0046D2	wewnętrzne ECU 4
+0046D3	wewnętrzne ECU 4
+004703	wewnętrzne ECU 7
+004711	wewnętrzne ECU 8
+004712	wewnętrzne ECU 8
+004713	wewnętrzne ECU 8
+004723	wewnętrzne ECU 9
+004730	kontrola prądu z zaworu
+004731	kontrola prądu z zaworu
+004732	kontrola prądu z zaworu
+004740	wewnętrzne ECU 11
+004750	wnętrza 12
+004753	wnętrza 12
+004763	wewnętrzne ECU 13 (nv)
+004772	wewnętrzne
+004773	wewnętrzne
+004780	wewnętrzne ECU 15
+004781	wewnętrzne ECU 15
+004782	wewnętrzne ECU 15
+004783	wewnętrzne ECU 15
+004792	Monitoring Master/Slave
+004793	Monitoring Master/Slave
+0047A0	MFC error path for Misfire cylinder 0 (nv)
+0047B0	MFC error path for Misfire cylinder 1 (nv)
+0047C0	MFC error path for Misfire cylinder 2 (nv)
+0047D0	MFC error path for Misfire cylinder 3 (nv)
+0047E0	MFC error path for Misfire cylinder 4 (nv)
+0047F0	MFC error path for Misfire cylinder 5 (nv)
+004820	(1557) wydajność klimatyzacyjna, sterowanie
+004821	(1556) wydajność klimatyzacyjna, sterowanie
+004822	(1555) Air condition power output, sterowanie
+004823	wydajność mocy klimatyzacyjnej, sterowanie
+004830	czujnik temperatury wejściowej powietrza
+004831	czujnik temperatury wejściowej powietrza
+004832	czujnik temperatury wejściowej powietrza
+004841	(1491) regulacja re-circulacji wyprzedaży 2, odchylenie od zasad
+004850	(1492) regulacja re-circulacji wyprzedaży 2, odstępstwo od zasad
+004857	Swirl flap actuator
+004863	Kontrola rejsów
+004867	Swirl flap actuator
+004870	wykrywanie wycięcia silnika w kilku cylindrach
+004877	Swirl flap actuator
+004880	cylinder wykrywający wycięcie silnika 1
+004887	Swirl flap actuator
+004890	cylinder wykrywający wycięcie silnika 2
+004896	Swirl flap actuator
+0048A2	danych (ASC1)
+0048A3	danych (ASC1)
+0048B2	danych (ASC2)
+0048B3	danych (ASC2)
+0048C2	dane (EGS1)
+0048C3	dane (EGS1)
+0048D2	dane (INSTR2)
+0048D3	dane (INSTR2)
+0048E2	dane (INSTR3)
+0048E3	dane (INSTR3)
+0048F2	(3200) CAN Bus A
+0048F3	(3201) CAN Bus A
+004900	Przesunięcie torku DSC (nv)
+004912	(3200) CAN Bus B
+004913	(3201) CAN Bus B
+004920	Prędkość prędkości
+004930	cylinder wykrywający wycięcie silnika 3
+004940	cylinder wykrywający wycięcie silnika 4
+004950	cylinder wykrywający wycięcie silnika 5
+004960	cylinder wykrywający wycięcie silnika 6
+0049D7	danych (ASC4)
+0049D8	danych (ASC4)
+0049E7	napędownik zaworu gazowego
+0049F7	Swirl flap actuator
+004A02	Clamp 15
+004A03	Clamp 15
+004A10	biteryjne przesyłanie danych BSD
+004A13	biteryjne przesyłanie danych BSD
+004A30	Wielofunkcyjne kierownictwo, sygnał
+004A31	Wielofunkcyjne kierownictwo, sygnał
+004A32	Wielofunkcyjne kierownictwo, sygnał
+004A33	Wielofunkcyjne kierownictwo, sygnał
+004A41	EWS Interface Error
+004A42	EWS Interface Error
+004A43	EWS Interface Error
+004A50	EWS EEPROM zmienia nieprawidłowe przechowywanie kodu
+004A51	EWS EEPROM zmienia nieprawidłowe przechowywanie kodu
+004A60	Manipulacja EWS
+004A61	Manipulacja EWS
+004A62	Manipulacja EWS
+004A63	Manipulacja EWS
+004A70	charakterystyczny diagram FMTC_trq2qBas_MAP błędny
+004A80	boost air hose monitoring
+004A92	danych (ASC3)
+004A93	danych (ASC3)
+004AA2	dane (EGS2)
+004AA3	dane (EGS2)
+004AB0	elect. spędzający ciepło
+004AB2	elect. spędzający ciepło
+004AC0	Elect. spare heater 2 (nv)
+004AC2	Elect. spare heater 2 (nv)
+004AD0	Elect. spare heater 3 (nv)
+004AD2	Elect. spare heater 3 (nv)
+004AD5	Zero set adaptacji wstrzykiwacz cyclinder 1
+004AD6	Zero set adaptacji wstrzykiwacz cyclinder 1
+004AE0	E-box fan, sterowanie
+004AE1	E-box fan, sterowanie
+004AE2	E-box fan, sterowanie
+004AE3	E-box fan, sterowanie
+004AE5	Zero set adaptacji wstrzykiwacz cyclinder 2
+004AE6	Zero set adaptacji wstrzykiwacz cyclinder 2
+004AF0	temperatura jednostki sterowania czujnik, sygnał
+004AF1	temperatura jednostki sterowania czujnik, sygnał
+004AF5	Zero set adaptacja cyclinder do wstrzykiwacza 3
+004AF6	Zero set adaptacja cyclinder do wstrzykiwacza 3
+004B00	temperatura jednostki sterowania
+004B05	Zero set adaptacji wstrzykiwacz cyclinder 4
+004B06	Zero set adaptacji wstrzykiwacz cyclinder 4
+004B10	(1278) równy kontroler
+004B11	(1279) rough controller
+004B15	Zero set adaptacji wstrzykiwacz cyclinder 5
+004B16	Zero set adaptacji wstrzykiwacz cyclinder 5
+004B20	elec. fan
+004B22	elec. fan
+004B25	Zero set adaptacji wstrzykniacz cyclinder 6
+004B26	Zero set adaptacji wstrzykniacz cyclinder 6
+004B30	elec. fan 2 (nv)
+004B32	elec. fan 2 (nv)
+004B40	elec. fan 3 (nv)
+004B42	elec. fan 3 (nv)
+004B50	dostosowanie
+004B60	odszkodowanie za dostosowanie
+004B80	Wpływ ciśnienia kolejowego. ilość kontrolowana (nv)
+004B90	monitorowanie ciśnienia kolejowego przy uruchomieniu silnika
+004BA0	(0113) czujnik temperatury wejściowej powietrza, sygnał
+004BA1	(0112) czujnik temperatury wejściowej powietrza, sygnał
+004BB0	(3269) Miernik przepływu powietrza napięcia napędowego
+004BB1	(3270) Miernik przepływu powietrza napięcia podawania
+004BB5	(3273) przepływ powietrza
+004BB6	(3274) Air flow meter
+004BB7	Przepływ powietrza
+004BC0	(0102) Air flow meter
+004BC1	(0103) przepływ powietrza
+004BC2	(0101) Air flow meter
+004BC5	czujnik temperatury wejściowej powietrza (Referenzsignal fuer air flow meter)
+004BC6	czujnik temperatury wejściowej powietrza (Referenzsignal fuer air flow meter)
+004BC7	czujnik temperatury wejściowej powietrza (Referenzsignal fuer air flow meter)
+004BD2	torque request ARS
+004BD5	silnik, sterowanie
+004BD6	silnik, sterowanie
+004BD7	silnik, sterowanie
+004BD8	silnik, sterowanie
+004C40	Particle filter heating, sterowanie
+004C41	Particle filter heating, sterowanie
+004C42	Particle filter heating, sterowanie
+004C43	Particle filter heating, sterowanie
+004C80	MFC error path for Misfire cylinder 6 (nv)
+004C90	MFC error path for Misfire cylinder 7 (nv)
+004CE0	system filtrów partial
+004CF3	Sensor przepływowy, sygnał
+004D00	Sensor przeciwciśnieniowy
+004D01	Sensor przeciwciśnieniowy
+004D03	Sensor przeciwciśnieniowy
+004D13	system filtrów partial
+004D23	system filtrów partial
+004D40	system filtrów partial
+004D73	system filtrów partial
+00CD87	(3202) CAN Bus A
+00CD8B	(3202) CAN Bus B

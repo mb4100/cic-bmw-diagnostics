@@ -1,0 +1,56 @@
+00612C	Kontroler awarii sprzętu
+00612E	VIN comparison
+00612F	Błędy w danych kodujących
+006130	Błąd boot lub flash MPC
+006131	Flash operation or error NEC
+006133	napięcie silnika
+006134	silnik bieżący
+006135	Nowo zainstalowane SSL lub ponowne zjednoczenie AFS
+006137	Przekaz czujnika pozycji silnika, pozycja, komunikacja
+00613A	Pod napięciem terminale. 30 (< 9 V)
+00613D	electric lock error
+00613F	Production or workshop mode
+006140	Posiadanie możliwości węglowej kierowcy
+006141	Modelowe monitorowanie (sums) steering angle
+006142	Władza ECO
+006143	Serwowalwy
+006144	Samoimmunologiczne monitorowanie
+006145	Diversified computing
+006146	Sterownik nie może przejść do aktywnego trybu
+006147	blokada silnika
+006148	Przesłaniacze nadpłynne 30 (> 17 volt)
+006149	łączny monitoring prędkości pozycyjnej
+00614A	nie inicjowany kąt pozycji silnika
+00614B	system operacyjny
+00CE84	niewykorzystane
+00CE85	niewykorzystane
+00CE86	niewykorzystane
+00CE87	Błąd w komunikacji F-CAN
+00CE88	niewykorzystane
+00CE89	niewykorzystane
+00CE8A	niewykorzystane
+00CE8B	Błąd komunikacji PT-CAN
+00CE8C	Embassy (wheel brake, id = 2B2) of PT-CAN
+00CE8D	Ambasada (status MSA, id = 308) PT-CAN
+00CE8E	Message (status programu interwencyjnego, ID = 326) of PT-CAN
+00CE8F	niewykorzystane
+00CE90	niewykorzystane
+00CE91	Ambasada (sensor DSC, L4, L6W: 0F4,0D8,0E3, L2: 0EC, 0CD, 0D1) F-CAN
+00CE92	Wiadomość (sensor DSC 3, L4, L6W: 0F4, L2: 0EC) F-CAN
+00CE94	Wiadomość (sensor DSC 1, L4, L6W: 0D8, L2: 0CD) F-CAN
+00CE95	Wiadomość (sensor DSC 2, L4, L6W: 0E3, L2: 0D1) F-CAN
+00CE96	Embassy (wheel speeds, id = 0CE) DSC F-CAN
+00CE97	Ambasada (Sensor DSC Status, L4, L6W: 165, L2: 140) F-CAN
+00CE98	Ambasada (interwencje kontroli DSC, L4, L6W: 11E, L2: 128) F-CAN
+00CE99	Embassy (steering wheel angle above, ID = 0C9) of SSL F-CAN
+00CE9A	Embassy (danych związanych, id = 2E4) PT-CAN
+00CE9B	Wiadomość (status DXC clutch, id = BC) of PT-CAN
+00CE9C	Ambasada (DSC status, id = 19E) of DSC PT-CAN
+00CE9D	Połączenie włączone w systemy elektryczne
+00CE9E	Połączenie włączone w systemy elektryczne
+00CE9F	Embassy (motor data, ID = 1D0) DME PT-CAN
+00CEA0	Message (transmission data 1, ID = BA) of EGS PT-CAN
+00CEA1	Message (terminal status, ID = 130) of CAS PT-CAN
+00CEA2	Informacja o zasięgu (status ARS, ID = 1 AC) of ARS PT-CAN
+00CEA3	Ambasada (mileage, ID = 330) of KI PT-CAN
+00FFFF	nieznana wina

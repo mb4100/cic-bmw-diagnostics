@@ -1,0 +1,57 @@
+005208	aktuator wiring
+0052D0	Wyróżnia się to, że
+0052D1	dodanie wprowadzonych encoderów
+0052D2	Wskaźnik:
+0052D4	koder stopniowy, który nie jest wiarygodny
+005398	checksum error programming code
+005399	checksum error EEPROM
+00539A	Funkcja obserwacyjna nie działa
+00539B	test error RAM
+00539D	ECU wewnętrzny błęd
+00539E	Funkcja błędu VTG system
+0053A0	Niezkodzona odpowiednio kwota ECU
+0053FB	brak dostaw
+0053FC	Przekaz napięcia KL30
+0053FD	Wypływ napięcia KL30g
+0053FE	nieoczekiwany reset
+0053FF	Kl15 Plausibility
+005460	motor current measurement Plausibility
+005461	Zarządzanie napędem
+005462	Wypłata aktuatora lub zwiększone wymagania mocy fpr sprzęg
+005463	Break mechanics
+0054C4	defekty kalibracji
+0054C5	pomiar prądu silnika pomiar prądów zwrotnych
+0054C6	Olej obruszający
+0054C7	Model - kodower stopniowy niewykonalny
+0054C8	Klasy odporności w aktuatorze
+0054C9	Czujnik temperatury przy aktuatorze
+0055C0	Deaktywacja wszystkich kół.
+0055C1	Wykorzystany w postaci:
+0055C2	Deaktywacja wszystkich kół. brak wymogu momentu wskaźnika DXC.
+0055C3	VGSG-all-wheel emergency regulation activated. No DXC index moment requirement.
+0055C4	/CAN_MESSAGE_SOLL_MOM_ANF, BB
+0055C5	Posiadający w celu uzyskania odpowiednich informacji może:
+0055C6	Właściwy organ odpowiedzialny za przekazywanie informacji
+0055C7	PRAWIEDZENIE CAN_MESSAGE_GASPITY, 1A0
+0055C8	Właściwy organ publiczny, 130
+0055C9	Właściwe organy i organy są odpowiedzialne za stosowanie przepisów w zakresie ochrony danych.
+0055CA	/CAN_MESSAGE_KILOMETERSTAND, 330
+0055CB	/CAN_MESSAGE_A_TEMP_RELATIVE TIME, 310
+0055CD	Właściwy organ wykonawczy
+0055CE	Właściwe informacje dotyczące wprowadzania do obrotu
+0055CF	Wykorzystanie danych osobowych
+0055D0	Wyniki te obejmują:
+00CF4B	CAN Bus Off
+00CF54	/CAN_TIMEOUT_SOLL_MOM_ANF, BB
+00CF55	Działania w zakresie:
+00CF56	Właściwy organ wykonawczy może być odpowiedzialny za:
+00CF57	WYCZYTAJĄCY, 1A0
+00CF58	Właściwe organy są w stanie wypełnić swoje obowiązki.
+00CF59	Wykorzystując te źródła
+00CF5A	/CAN_TIMEOUT_KILOMETERSTAND, 330
+00CF5B	Właściwie to nie jest to możliwe.
+00CF5D	Właściwy organ ochrony zdrowia
+00CF5E	Właściwe informacje dotyczące wprowadzania do obrotu
+00CF5F	Wykorzystanie danych
+00CF60	C4 WINKEL CAN_TIMEOUT_LENKRADWINKEL
+00FFFF	Nieznana lokalizacja błędu

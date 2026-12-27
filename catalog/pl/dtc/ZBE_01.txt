@@ -1,0 +1,57 @@
+026700	Aktywny sposób oszczędności energii
+02FF67	Aplikacja Diag Master
+801400	Zastępny członek (płoty/rotuje): wykryto nieprawdopodobne działanie
+801401	Klawisze PDC: krótkie po plusie lub trwałe zatwierdzenie
+801402	Przycisk SVC: krótki wstrzyknięcie po dodatku lub trwałej zatwierdzeniu
+801403	Tłuk HDC: krótki po plusie lub trwałej zatwierdzeniu
+801404	Aktywna ochrona gier
+801405	Wykryte pod napięciem
+801406	Wykryto nadmierne napięcie
+801407	Wewnętrzne błędy sterowania sprzętem
+801408	Oprogramowanie do wprowadzenia błędów wewnętrznych
+801410	Kodowanie: Urządzenie podatkowe nie kodowane
+801411	Kodowanie: Kodowanie nie pasuje do pojazdu
+801412	Kodowanie: wystąpiły błędy w kodowaniu
+801413	Kodyzacja: nielegalne podpisywanie danych
+801414	Kodowanie: nieprawdopodobne dane podczas transakcji
+801419	BE-Miko: dodatkowy wniosek
+80141A	BE-Miko: zamknięcie masowe
+80141B	BE-Miko: Sygnał niewinnych
+801422	Błąd wewnętrzny w urzędzie podatkowym
+E2C40B	K-CAN Bus: wykryto wadę
+E2C414	K-CAN: Autobus modułu sterowania wyłączony
+E2CBFF	Diag Master COM
+E2D400	0x202, zmarszczka: Wypadek
+E2D401	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E2D402	Powiadomienie (0x330, odległość km/obszar): Wypadek
+E2D403	Wiadomość (0x12F,Klemeny): Wypadek
+E2D405	Wiadomość (0x289,Wyświetlanie_LDM_1): Wypadek
+E2D406	Wiadomość (0x393,LCD_świetlność_regulacja): Wypadek
+E2EC07	Signal (0x202) ungultig empfangen: [Steuerung_Beleuchtung_Schalter]
+E2EC08	Sygnał (0x330) impfangen ungultig: [Wegstrecke_Kilometer]
+E2EC09	Sygnał (0x12F) nieprawidłowy: [Status_vehicle_state ]
+E2EC0A	Sygnał (0x12F) impfangen ungultig: [Status_Klemme]
+E2EC0B	Sygnał (0x273) ungultig empfangen: [Sender_Konfiguration_Profil_Drehgeber_Front_Infotainment ]
+E2EC0C	Sygnał (0x273) ungultig empfangen: [Option_Konfiguration_Profil_Drehgeber_Front_Infotainment ]
+E2EC0D	Signal (0x273) ungultig empfangen: [Empfanger_Konfiguration_Profil_Drehgeber_Front_Infotainment ]
+E2EC0E	Signal (0x273) ungultig empfangen: [sekwenznummer_Konfiguration_Profil_Drehgeber_Front_Infotainment ]
+E2EC0F	Sygnał (0x273) ungultig empfangen: [Maximal_Anzahl_Raste_Profil_Drehgeber_Front_Infotainment ]
+E2EC11	Sygnał (0x273) ungultig empfangen: [Start_Position_Profil_Drehgeber_Front_Infotainment ]
+E2EC13	Signal (0x273) ungultig empfangen: [Sensorverbund_Konfiguration_Profil_Drehgeber_Front_Infotainment ]
+E2EC15	Sygnał (0x580,ID2 = 152) impfangen ungultig: [Sender_Setzen_Teilnehmer_Bedienelement]
+E2EC16	Sygnał (0x580,ID2 = 152) impfangen ungultig: [Empfanger_Setzen_Teilnehmer_Bedienelement]
+E2EC17	Sygnał (0x580,ID2 = 152) impfangen ungultig:
+E2EC18	Sygnał (0x580,ID2 = 152) impfangen ungultig:
+E2EC19	Sygnał (0x580,ID2 = 152) impfangen ungultig:
+E2EC1A	Sygnał (0x39F) impfangen ungultig: Steuerung_LED_Funktion_Parken
+E2EC1B	Signal (0x393) ungultig empfangen: Ziel_LCD_Leuchtdichte
+E2EC1C	Signal (0x393) ungultig empfangen: Dampfung_LCD_Leuchtdichte
+E2EC1D	Sygnał (0x289) ungaltig empfangen: Anzeige_LDM_1
+E2EC1E	Sygnał (0x580,ID2 = 156) impfangen ungultig: [Sender_Konfiguration_Profil_Drehgeber_Anwender]
+E2EC1F	Sygnał (0x580,ID2 = 156) impfangen ungultig: [Option_Konfiguration_Profil_Drehgeber_Anwender ]
+E2EC20	Sygnał (0x580,ID2 = 156) impfangen ungultig: [Empfanger_Konfiguration_Profil_Drehgeber_Anwender]
+E2EC21	Sygnał (0x580,ID2 = 156) ungaltig empfangen: [Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender ]
+E2EC22	Sygnał (0x580,ID2 = 156) impfangen ungultig: [Start_Position_Profil_Drehgeber_Anwender]
+E2EC23	Sygnał (0x580,ID2 = 156) impfangen ungultig: [Handle_Konfiguration_Profil_Drehgeber_Anwender]
+E2EC24	Sygnał (0x580,ID2 = 152) impfangen ungultig: [Handle_Setzen_Teilnehmer_Bedienelement]
+FFFFFF	nieznane miejsce błędu

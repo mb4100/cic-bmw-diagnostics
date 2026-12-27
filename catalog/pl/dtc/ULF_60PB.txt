@@ -1,0 +1,13 @@
+00A368	Error_Memory_Failure.
+00A36A	Error_Stuck_Cradle_Key.
+00A36B	Error_Bluetooth_Failure.
+00A36C	Error_Bluetooth_Antenna_Fault.
+00A36D	Error_Battey_Voltage_Fault.
+00A36E	Error_FOT_Temperature_Fault.
+00A36F	Error_Failed_Power_On_Self_Test.
+00A370	Error_DSP_Failure.
+00D68E	Chociaż wysyłano "Zgasz" (Execute), światło nie wyłączyło się (Error_Light_Not_Off).
+00D690	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00D691	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00D692	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

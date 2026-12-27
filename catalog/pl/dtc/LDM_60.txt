@@ -1,0 +1,120 @@
+0062CC	0x62CC - Błędy w systemie podatkowym
+0062CD	0x62CD - Błędy w danych kodujących
+0062CE	0x62CE - Niewykorzystanie przepływu
+0062CF	0x62CF - Niewykorzystanie napięcia
+0062D0	0x62D0 - Wyłączenie ocieplenia z hamulcami
+0062D1	0x62D1 - Wyłączenie zabezpieczenia przez główny komputer
+0062D2	0x62D2 - Płaskość pedalu
+0062D3	0x62D3 - V_DSC i V_ANZ nieprawdopodobne
+0062D4	0x62D4 - Wyłączenie przez urządzenie sterowania silnikiem
+0062D5	0x62D5 - Zarządzanie stanem parkowym
+0062D6	0x62D6 - Wyłączenie przez urządzenie sterujące hamulcami
+0062D7	0x62D7 - OBR OFFSET RATY
+0062D8	0x62D8 - Wyłączenie przez komory
+0062D9	0x62D9 - Plausibility Szybkość
+0062DA	0x62DA - Twardy wyłączenie napędu
+0062DB	0x62DB - Twardy wyłączenie hamulca
+0062DC	0x62DC - Niewłaściwe przewody budzenia
+0062DD	0x62DD - Płuszczalność hamowania
+0062DE	0x62DE - Wykręcenie bezpieczeństwa PT-CAN
+0062DF	0x62DF - Niewykonane błędy w uruchomieniu urządzenia
+0062E0	0x62E0 - SRR-R Odwołanie przez obcych czynników
+0062E1	0x62E1 - SRR-L Zatrudnianie przez obcych
+0062E2	0x62E2 - Poziom modułu NVC
+0062E3	0x62E3 - Przygotowanie iBreak Module
+0062E4	0x62E4 - Ciężkie wyłączenie
+0062E6	0x62E6 - Sygnały o stanie pedalu
+0062E7	0x62E7 - Zustand Gierraten sygnał
+0062E8	0x62E8 - Nieprawidłowy lub fałszywy numer jazdy
+0062E9	0x62E9 - Nieudokumentowane błędne odłączenie
+0062EA	0x62EA - Ostrzeganie przyspieszania
+0062EB	0x62EB - Ostrzeganie opóźnienia
+0063AC	0x63AC - Płuszczność KOMBI Sygnał nieprzyjemny
+0063AD	0x63AD - Szacuje się, że w ciągu ostatnich kilku lat
+0063AE	0x63AE - Ciężkie odłączenie przez UR
+0063AF	0x63AF - Odłączenie zabezpieczenia przez UR
+0063B0	0x63B0 - DAF nieprogramowany
+0063B1	0x63B1 - Synchronizacja Slave (HR) błędna
+0063B2	0x63B2 - Niewłaściwe zabezpieczenie startu
+0063B3	0x63B3 - Zmniejszenie prędkości hamowania
+0063CC	0x63CC - Opieki zwrotnej
+0063CD	0x63CD - czasowy błąd EEPROM
+0063CE	0x63CE - Niewłaściwe kalibracje
+0063CF	0x63CF - Głowa, która jest wyłączona z silnika
+0063D0	0x63D0 - Czujnik LRR SG Zustand (Wskazówka)
+0063D1	0x63D1 - SRR prawny czujnik SG błędy
+0063D2	0x63D2 - SRR prawny czujnik błędów czasowych
+0063D3	0x63D3 - SRR Rechts Sensor Dejustage
+0063D4	0x63D4 - SRR Links Sensor SG błędy
+0063D5	0x63D5 - SRR Links Sensor czasowego błędu
+0063D6	0x63D6 - SRR Links Sensor Dejustage
+0063D7	0x63D7 - LRR Dejustage (FUSION)
+0063D8	0x63D8 - Interfejs AHM
+0063D9	0x63D9 - Interfejs ASE / ACSM / MRSZ
+0063DA	0x63DA - Interfejs CAS
+0063DB	0x63DB - Interfejs CCC_GW
+0063DC	0x63DC - Interfejs DDE / DME
+0063DD	0x63DD - Interfejs DSC
+0063DE	0x63DE - Interfejs EGS
+0063DF	0x63DF - Interfejs KOMBI
+0063E0	0x63E0 - LDM Interface
+0063E1	0x63E1 - Interfejs LM
+0063E2	0x63E2 - Interfejs LRR
+0063E3	0x63E3 - Interfejs RLS / LM
+0063E4	0x63E4 - Interfejs SRR-L
+0063E5	0x63E5 - Interfejs SRR-R
+0063E6	0x63E6 - Interfejs SZL / LWS
+0063E7	0x63E7 - Interfejs SZM
+0063E8	0x63E8 - Schnittstelle DSC - Radgeschwindigkeiten Signal ungultig
+0063E9	0x63E9 - Interfejs DSC - Prędkości kolarne
+00D004	0xD004 - Autobus błędy w komunikacji PT-CAN
+00D005	0xD005 - Autobus błędy komunikacyjne S-CAN
+00D00E	0xD00E - GPS 1, ID 34Ah
+00D00F	0xD00F - Wiadomość Nawigacja GPS 2, ID 34Ch
+00D010	0xD010 - Informacja o systemie nawigacji wiadomości, ID 34Eh
+00D011	0xD011 - Wiadomość niezgodność grafki nawigacyjnej, ID 348h
+00D012	0xD012 - Wiadomość Navigation Graph, ID 278h
+00D013	0xD013 - Wiadomość Synchronizacja Navigation Graph, ID 27Ah
+00D014	0xD014 - Wiadomość wyświetlanie danych napędowych, ID 1D2h
+00D015	0xD015 - Wiadomość temperatura zewnętrzna/czas względny, ID 310h
+00D016	0xD016 - Przesłanie do dowództwa, ID 194h
+00D017	0xD017 - Wiadomość Blinken, ID 1F6h
+00D018	0xD018 - Przesłanie obrotowe 1 PT-CAN, ID A8h
+00D019	0xD019 - Przesłanie, bieg 2, ID A9h
+00D01A	0xD01A - Przesłanie obrotowe 3 PT-CAN, ID AAh
+00D01B	0xD01B - Wiadomość w trybie pojazdu, ID 315h
+00D01C	0xD01C - Przesłanie prędkości PT-CAN, ID 1A0h
+00D01D	0xD01D - Wiadomość danych napędowych, ID BAh
+00D01E	0xD01E - Przesłanie Kilometrość/Dolność, ID 330h
+00D01F	0xD01F - Powiadomienie o statusie zatłoczenia, ID 130h
+00D020	0xD020 - Powiadomienie w kącie kierowniczym PT-CAN, ID C4h
+00D021	0xD021 - Wymaganie wysyłania wiadomości o napędzie napędowym, ID BFh
+00D022	0xD022 - Przetruki koła, ID 2B2h
+00D023	0xD023 - Przesłanie prędkości roweru PT-CAN, ID CEh
+00D024	0xD024 - Wielkość napędu 1, ID B4h
+00D025	0xD025 - /Mówienie moment kołowy, napęd 2, ID ACh
+00D026	0xD026 - Większość bramek, ID E1h
+00D027	0xD027 - Wielkość ruchu, ID 374h
+00D028	0xD028 - Przesłanie Zeszytowanie pasów, ID 2F1h
+00D029	0xD029 - Wiadomość Daty przyspieszenia, ID 2B3h
+00D02A	0xD02A - Informacja o statusie załącznika, ID 2E4h
+00D02B	0xD02B - Powiadomienie status DSC PT-CAN, ID 19Eh
+00D02C	0xD02C - Wskazówka ZV i stanu złożenia, ID 2FCh
+00D02D	0xD02D - Przesyłka, obsługa, identyfikacja 2A6h
+00D02E	0xD02E - Wiadomość wymagania prędkości koła, ID D5h
+00D02F	0xD02F - Wiadomość wymaganie momentu docelowego, ID BBh
+00D030	0xD030 - Powiadomienie Status Kombi, ID 1B4h
+00D031	0xD031 - Wiadomość numer jazdy, ID 380h
+00D032	0xD032 - Powiadomienie typu pojazdu, ID 388h
+00D033	0xD033 - Status wiadomości SRR Links, ID 72Ah
+00D034	0xD034 - Status wiadomości SRR prawo, ID 73Ah
+00D035	0xD035 - Wiadomość dane obiektu SRR Links, ID 720h-729h
+00D036	0xD036 - Przesłanie danych obiektu SRR prawo, ID 730h-739h
+00D037	0xD037 - Status wiadomości LRR, ID 760h
+00D038	0xD038 - Przesłanie danych obiektu LRR, ID 740h-75Fh
+00D039	0xD039 - Przesłanie Bezpieczeństwo Dynamiczne LRR, ID 710h
+00D040	0xD040 - Wiadomość danych silnika, ID 1D0h
+00D041	0xD041 - /Przepowiadanie /Stand lampy, ID 21Ah
+00D042	0xD042 - Przesłanie czujnika deszczu - prędkość wiatru, ID 226h
+00D043	0xD043 - Przesłanie światła, ID 314h
+00FFFF	nieznane miejsce błędu

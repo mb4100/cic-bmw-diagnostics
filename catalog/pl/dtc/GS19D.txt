@@ -1,0 +1,100 @@
+004E20	Węzeł elektroniczny do sterowania ciśnieniem 1
+004E21	Węzeł elektroniczny do sterowania ciśnieniem 2
+004E22	Elektroniczne zawory sterowania ciśnieniem 3
+004E23	Elektroniczne zawory sterowania ciśnieniem 4
+004E24	Węzeł elektroniczny do sterowania ciśnieniem 5
+004E25	Elektroniczne zawory sterowania ciśnieniem 6
+004E26	EDS current error w P / R / N
+004E85	Solenoid 2
+004E86	Władza solenoidowa 3
+004E87	Wyrzuty węglowe
+004E8A	Monitoring position valve
+004E90	Węzeł elektroniczny do sterowania ciśnieniem 7 lub węzeł solenoidowy 1
+004EE8	Sensor prędkości turbiny
+004EE9	Sensor prędkości wyjściowej
+004EEB	Prędkość wyjścia - zbyt wysoka
+004EF2	Szybki odcinek
+004EF3	Jednostka sterowania czujnikiem temperatury
+004EFB	Przemyślenia nadtemperatura
+004F53	Konwerter lockup clutch is opened by error
+004F6C	Gotowa skrzynka
+004F6D	Błąd transmisji wchłaniania momentu
+004F6F	wysokie wibracje torsyjne
+004F70	Prędkość silnika
+004F72	Monitoring rozpoczęcia
+004F73	Funkcja monitorowania władcy wzgórza
+004F77	Faulty positive engine intervention
+004F81	A clutch monitorowanie przekształcenia
+004F82	Przeglądanie tłumaczeń clutch B
+004F83	Clutch C
+004F84	Złącze monitorowania przekładu D
+004F85	Przegląd tłumaczeń clutch E
+004F87	Ubersetsueberwachung obwód 1-2
+004F88	Ubersetsueberwachung obwod 2-3
+004F89	Ubersetsueberwachung obwod 3-4
+004F8A	Ubersetsueberwachung obwód 4-5
+004F8B	Ubersetsueberwachung obwód 5-6
+004F8C	Ubersetsueberwachung obwód 6-5
+004F8D	Ubersetsueberwachung obwód 5-4
+004F8E	Ubersetsueberwachung obwód 4-3
+004F8F	Ubersetsueberwachung obwód 3-2
+004F90	Ubersetsueberwachung obwód 2-1
+004F91	Przeglądanie translacji łączenie A-D
+004F92	Przegląd tłumaczeń clutch A-C
+004F93	Przeglądanie translacji łączenie A-B
+004F94	Przegląd tłumaczeń clutch A-E
+004F95	Przegląd tłumaczeń clutch B-E
+004F96	Przeglądanie tłumaczeń clutch C-E
+004F97	Przegląd tłumaczeń clutch B-D
+004F98	obwód monitorowania tłumaczeń 6-4
+004F99	obwód monitorowania tłumaczeń 5-3
+004F9A	obwód monitorowania tłumaczeń 4-2
+004F9B	obwód monitorowania tłumaczeń 3-1
+004F9D	Silnik bez prędkości
+004F9E	WLC funkcja odwołana
+004F9F	Wpis w WLC nie jest możliwy
+004FB0	Kontrola transmisji: błędy wewnętrzne (EPROM / FLASH)
+004FB1	Kontrola przesyłu: błęd wewnętrzny (EEPROM)
+004FB2	Kontrola przesyłania: błędy wewnętrzne
+004FB4	Kontrola przesyłu: błędy wewnętrzne (poziom monitorowania 2, obwód E)
+004FB7	(Wpis EEPROM) błędy wewnętrzne: kontrola przesyłania
+004FB8	Kontrola przesyłu: błędy wewnętrzne (poziom monitorowania 2)
+004FB9	Kontrola przesyłu: błędy wewnętrzne (TPU / QADC)
+004FBA	I pozycja dźwigni napędu napędowego nieprawdopodobna prędkość powyżej progu
+004FBB	I pozycja dźwigni napędu napędowego nieprawdopodobna prędkość poniżej progu
+004FBE	Odresetowanie pod napięciem
+005014	napięcie zasilania
+005015	EDS / MV zasilanie
+005016	Przekaz zasilania czujnika
+00507B	Sensory zamknięcia parkingowe niewiarygodne
+00507D	zaprojektowana zamknięcia parkingowa nieprawidłowa
+005087	Hardware inputs jog funkcja
+005088	Sensory, wybieracze sprzętu
+005089	Linia P / N nie pasuje do pozycji biegów
+0050DC	Sensor pozycji biegów
+0050DD	Aktywacja dwóch funkcji zastępczych z tym samym priorytetem
+00511B	error coding
+005123	Bloky EWS w kontrolce przesyłowej
+0051A6	Sygnał silnika błędu
+0051A8	Sygnał z uszkodzenia sterowania silnikiem: pedał gazowy / przyspiesznika
+0051A9	Cykl stanu sygnału PFC nieważny lub brakujący
+0051AA	Sygnał z GWS jest błędny: Informacje o pozycji
+0051AB	Nieprawidłowy sygnał z GWS: przycisk P
+0051AE	Sygnał z sterowania silnikiem jest nieprawdopodobny.
+0051B0	Sygnał z DSC nieprawdopodobny: sygnał ciśnienia hamulca
+00CF07	Błąd w komunikacji: PT-CAN
+00CF25	Message of SSFA: seat occupancy Związki
+00CF27	Wiadomość SSL: użyj wyboru narzędzi
+00CF29	Przesłanie AHM: Status obserwatorów
+00CF2A	Wiadomość ciągników: tryb pojazdu
+00CF2B	/Wiadomości z LDM: /Proszę pociąg z napędem obrotowym koła
+00CF2E	Informacje o pozycji LIN z jednostki sterującej GWS
+00CF2F	Ambasada (LIN) z GWS: selektor sprzętu elektrycznego
+00CF30	Ambasada (CAN) z GWS: selektor sprzętu elektrycznego
+00CF33	Brakuje ambasady kierownictwa silnika.
+00CF34	Nie ma wiadomości o DSC.
+00CF35	Brak wiadomości z CAS
+00CF37	Embassy of CAS to K-Bus error
+00CF38	Embassy of VDM: Status programu
+00CF39	/Wiadomości o zaginięciu IHKA
+00FFFF	nieznana wina

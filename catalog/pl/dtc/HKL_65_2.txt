@@ -1,0 +1,16 @@
+00A2A8	reset by watchdog
+00A2A9	reset by OpCode error
+00A2AA	reset by clock monitor
+00A2AB	error w eeprom
+00A2AD	włączone
+00A2AE	włączone
+00A2AF	włączone włączenie
+00A2B0	FeTraWe mode active
+00A2B1	uszkodzenie pompy MOSFET
+00A2B2	error at valve-driver
+00A2B3	uszkodzenie czujnika kąta obrotu
+00A2B4	TOEHKK krótkotrwałe do ziemi
+00A2B5	ToEHK krótkotrwałe do ziemi
+00E3C4	Kontrolator, wyłącz bus.
+00E3C5	CAN_Low, awaria fizyczna autobusu
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,49 @@
+020E00	Modu oszczędności energii - aktywny
+02FF0E	Diagnosemaster - Dumpy Application DTC
+482D00	Przerwanie funkcjonowania w przypadku pod napięciem
+482D01	Przerwanie funkcjonowania w przypadku nadpłynności
+482D02	Kodujące - Niekodujące dane podatkowe
+482D03	W internecie urządzenia sterowania - błędy w pamięci RAM/ROM
+482D05	Urządzenie podatkowe wewnętrzne - Niewłaściwa kalibracja/nieobecność
+482D06	Węzeł serwowy - Plus: krótki przewlek do klemme31
+482D07	Węzeł serwowy - plus/minus: krótko zamknięty do zmarszczek30
+482D08	Węzeł serwowy - minus: krótko zamknięty do klemme31
+482D09	Serwo-wentila - plus/minus: Openload
+482D0A	Serwo-wentila - plus/minus: zamknięcie krótkie
+482D0B	Serwo-regulator - prąd niewykonalny w momencie inicjalizacji
+482D0C	Serwo-regulator - Prąd niewykorzystany w pracy
+482D0D	Wyposażenie w obudowę elektryczną - Plus: krótki zamknięcie do wycisku31
+482D0E	Węzeł elektryczny - plus/minus: krótko zamknięty do zakrętów30
+482D0F	Węzeł elektryczny - minus: krótki zamknięcie do klemme31
+482D10	Przewód EVV - plus/minus: Openload
+482D11	Wyposażenie w systemie elektryczny - plus/minus:
+482D12	Wyróżnienia w zakresie energii elektrycznej i energii elektryczna
+482D13	Elektryczne sterowanie elektrycznym - nieprawdopodobne w pracy
+CC840A	FA-CAN: Autobus modułu sterowania wyłączony
+CC8BFF	Diagnostyczny mistrz - Dummy Network DTC
+CC9428	Wiadomość błędna (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - Timeout
+CC942C	Nieprawidłowe przesyłanie: Kombi, Kombi_Basis - Nieważne
+CC9449	Wiadomość błędna (Sustom Servotronic ECO, ID: TAR_I_SVT_ECO) Transmitter: ICM_QL/DME - Timeout
+CC9465	Wiadomość błędna (połączenie servotronic ECO, ID: TAR_I_SVT_ECO) Transmitter: ICM_QL/DME - Alive
+CC9468	Nieprawidłowy przekaźnik: ICM_QL/DME - nieważny
+CC9469	Wyróżnienie w zakresie danych osobowych, które są dostępne w systemie serwotonicznym.
+CC94AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) Transmisory: FEM, JBBF - Timeout
+CC94B2	Nieprawidłowe przesyłanie: FEM
+CC94B3	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: FEM, JBBF - Nie zdefiniowany
+CC94B8	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Timeout
+CC94BE	Większość danych przekazywanych przez jednostkę wysyłającą jest udostępniana.
+CC94BF	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego regulaminu.
+CC94F2	Błąd w przesyłce (kilometrówka/obszar, ID: KILOMETERSTAND) Transmisor: Kombi, Kombi_Basis - Timeout
+CC94F6	Błąd w sygnale (km/obszary, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - nieważne
+CC94F8	Błąd w przesyłaniu (przędy, ID: KLEAMEN) Transmisory: CAS, FEM - Timeout
+CC94FC	Błąd sygnałowy (płyn, ID: KLEAMEN) nadawca: CAS, FEM - nieważny
+CC94FD	Błąd sygnałowy (klemy, ID: KLEMMEN) Transmitter: CAS, FEM - nie zdefiniowany
+CC958C	Błąd w wiadomości (relacyjny czas, ID: RELATIVE TIME) Transmitter: Kombi, Kombi_Basis - Timeout
+CC9590	Błąd w sygnale (czas relatywny, ID: czas relatywny) nadawca: kombi, kombi_base - niezgodne z prawem
+CC9591	Większość danych przekazywanych w systemie komunikacyjnym jest dostępna w systemie transmisyjnym.
+CC9744	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Timeout
+CC99AB	Wypłaty sygnału (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Nieprawidłowy
+CCAC05	Błąd sygnałowy (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+CCAC0D	Wypłaty sygnałowe (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Nie zdefiniowany
+CCAC2A	Błąd sygnałowy (km/obszary, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Nie zdefiniowany
+FFFFFF	nieznane miejsce błędu

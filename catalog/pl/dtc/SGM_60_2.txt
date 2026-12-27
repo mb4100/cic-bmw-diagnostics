@@ -1,0 +1,98 @@
+0093A8	Wojskowy reset UP
+0093A9	COP-Watchdog fałszywy
+0093AA	Połączenie z systemem monitorowania zegara
+0093AB	Nielegalny opcode UP
+0093AC	Zły vin
+0093AD	Wady w czasie systemu
+0093AE	Identyfikacja przedawnienia 01H (STVL E65, TEFA E6x Ciśnienie drzwi)
+0093B0	Identyfikator czasu wyjścia 03H (STVR E65, TEBF E6x Ciśnienie drzwi)
+0093B2	Identyfikator czasu 05H (SBSL Y-Beschl.)
+0093B3	Działalność w zakresie przechowywania danych
+0093B4	Identyfikator czasu 07H (SBSR Y-Beschl.)
+0093B5	Identyfikator czasu wyjścia (SASR Y-zespół E65, rezerwa Y-zspół E6x)
+0093B6	Timeout ID 09H (SFZ Y-Beschl.)
+0093B8	Timeout ID 0BH (SASL E65, SBSL E6x X-Accelaration)
+0093B9	Timeout ID 0CH (SASR E65, SBSR E6x X-Accelaration)
+0093BA	Timeout ID 0DH (SFZ X-Beschl.)
+0093BC	Timeout ID 11H (SBSR B+- Diagnosis High)
+0093BD	Timeout ID 12H (SBSL B+- Diagnosis Low)
+0093BE	Identyfikator Timeout ID 20H (E65 SSFA, E6X SBSL Seat info Driver)
+0093BF	Działalność w zakresie bezpieczeństwa i bezpieczeństwa
+0093C0	Timeout ID 22H (SSH E65 seat info, reserve seat info rear E6x)
+0093C1	Timeout ID 35H (Telegram, Alive) AFS (E6x only)
+0093C2	Timeout ID 39H (DSC tylko E6x)
+0093C3	Timeout ID 43H
+0093C4	Timeout ID 52H (Telegram, Alive) SZM (E6x only)
+0093C5	Identyfikacja czasu upływu 45H (danych z silnika DME tylko E6x)
+0093CC	Servotronic-Nominal current invalid (AFS)
+0093CD	Nieważny prąd ECO-Nominal (AFS)
+0093CE	Nieważny tryb pojazdu (SZM)
+0093CF	Nieprawidłowa prędkość (DSC)
+0093D0	Przyczepka 15 nieprawidłowa
+0093D1	Status silnika nieważny
+0093D2	Error status airbag (SBSR)
+0093D8	Moduł wyłączony: 2 (nc E65, SZL E6x)
+0093D9	Moduł wyłączony: 3 (SZL E65, TEFAT E6x)
+0093DA	Moduł wyłączony: 4 (SASL E65, TEBFT E6x)
+0093DB	Moduł wyłączony: 5 (SASR E65, SBSL E6x)
+0093DC	Moduł wyłączony: 6 (SFZ E65, SBSR E6x)
+0093DD	Moduł wyłączony: 7 (STVL E65, SFZ E6x)
+0093DE	Moduł wyłączony: 8 (SSFA E65, nc E6x)
+0093DF	Moduł wyłączony: 9 (SBSL E65, nc E6x)
+0093E0	Moduł wyłączony: 10 (STVR E65, nc E6x)
+0093E1	Moduł wyłączony: 11 (SSBF E65, nc E6x)
+0093E2	Moduł wyłączony: 12 (SBSR E65, nc E6x)
+0093E3	Moduł wyłączony: 13 (SSH E65, nc E6x)
+0093E4	Pre-Drive-Check_3 : to few telegrams
+0093E5	Pre-Drive-Check_3 : błęd danych w telegramach
+0093E6	Pre-Drive-Check_3: błąd w przesyłce
+0093E8	Modu oszczędzania energii aktywny
+0093E9	Kodowanie niepełne
+0093EA	Kodowanie danych błąd
+0093EB	Algorytm parametry przegląd sumy błędu
+0093EC	EAM-parametry błąd
+0093F4	Brak komunikacji telefonicznej
+0093F5	Napęty systemowe U_ASE N.I.O.
+0093F6	Przełącznik U_ASE-Switch
+0093F7	System supply U_ASE_S n.i.o.
+0093F8	System supply U5_SW n.i.o.
+0093F9	Napędy rezerwowej energii U60 N.I.O.
+0093FA	Wypłata napięcia jest wadliwa
+0093FB	Pojemność rezerwy energii N.O.
+0093FC	Wykryte pod przyczepą napięcia30
+009401	Nieprawidłowy interfejs czujnika przyspieszenia obwodowego (PAS)
+009402	W górnej części czujnika lewy jest wadliwy
+009403	UpFront-Sensor prawy wadliwy
+009404	Parametry z góry niezgodne
+009406	Obecne zapotrzebowanie na aktywne kierownictwo przednie (AFS) do wysokiego
+009407	Error servotronic
+009408	W przypadku błędu w przełączeniu ECO (Electrical Controlled Orifice)
+009409	Ponad zgodnie Pod napięciem Servotronic ECO
+00940F	Pompa paliwa elektryczna wyłączona
+009410	Przypisanie kodujące sprzęt błędny
+009411	Przecinek ostrzegawczego oświetlenia do ziemi
+009412	Przecinek światła ostrzegawczego do batt+
+009413	Światło ostrzegawcze
+009415	Krótki obwod po wyjściu aktuatora Rollover
+009416	Złamać napęd Rollover w lewo
+009417	Krótkie obwodzenie po pozostawieniu aktuatora Plus Rollover
+009418	Krótkie obwodzenie po napędzie do przemieszczania się na ziemi
+009419	Złamać napędowy napędowiec na prawo
+00941A	Krótki obwod po Plus Rollover aktuator prawy
+00941B	Zbyt duży rezystor, napędowy z lewej strony
+00941C	Odporność za duża napędowa napędowo
+00941D	Resistor zbyt mały napędowy z lewej ręki
+00941E	Odpornik za mały napęd napędowy
+00941F	Error High/Low-Side transistor Rollover left
+009420	błędy w przejściu transystorowym z prawej strony
+009421	N.I.O. energia rezerwowa napięcia
+009422	Pojemność Przepływ rezerwy energii N.I.O.
+009423	Error Self Diagnostic logic Rollover
+009424	Brak sygnału SFZ-R
+009425	Szkodliwy ścieżka ubóstwa
+009426	Wystąpienie Rollover
+009427	Przewrócenie: nieprawdopodobna ciężkość awarii
+00942B	nieprawdopodobna ciężar awarii
+00942C	Alarm error SBSx
+00942D	Alarm error SFZ
+00942E	alarm o kradzież

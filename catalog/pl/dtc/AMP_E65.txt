@@ -1,0 +1,10 @@
+00A1A8	DSP defective (error_DSP_function)
+00A1A9	urządzenia wzmacniające moc IC defective (Error_Audio_Amplifier_IC)
+00D6CC	Urządzenie nie zmniejszyło wiadomości monitorującej ani nie potwierdziło. (Error_Monitoring).
+00D6CD	Urządzenie przebudzenia trzy razy nieudane, sieć próbuje się obudzić.
+00D6CE	Chociaż wysyłano "Shutdown" nie było światła.
+00D6CF	Centralny rejestr nie pasuje do konfiguracji docelowej (Error_Registry_New).
+00D6D0	przeprowadzono diagnozę złamania pierścienia (Error_Ring_Diagnose).
+00D6D1	Długie i / lub częste odblokowania (Error_Unlock_Long).
+00D6D2	Urządzenie zostało wyłączone z powodu nadtemperatury (Error_Temp_Shutdown).
+00FFFF	nieznana wina

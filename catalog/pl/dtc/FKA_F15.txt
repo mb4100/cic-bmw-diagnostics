@@ -1,0 +1,74 @@
+027900	Aktywny sposób oszczędności energii
+02FF79	Wykres błędów w zakresie błędów składników tylko do celów testowych
+801000	Moduł PTC: skrót do Plus po lewej stronie
+801002	Moduł PTC: krótki kurs po prawej stronie
+801009	Moduł PTC: krótki wstrzyknięcie po masie na lewo
+80100B	Moduł PTC: krótki węgiel po prawej masie
+80100C	Sygnał PWM, stopnia końcowa od tyłu: krótki wstrzyknięcie po Plus
+80100D	Sygnał PWM, stopnia końcowa od tyłu: krótki zakres po masie lub przerwie
+801010	Wypłynnik temperatury powietrza na lewo, z tyłu: krótki wstrzyknięcie po plusie lub przerwie
+801011	Płytkowiec temperatury powietrza w lewo, z tyłu: krótki zakres według masy
+801012	Wypłynnik temperatury powietrza w prawej części tylnej: krótki wstrzyknięcie po plusie lub przerwie
+801013	Wypłynnik temperatury powietrza w prawej części tylnej: krótki zakres według masy
+801014	Posiadłość w tylnej lewej części: krótki po plusie lub przerwie
+801015	Fuhler stopień w tylnej lewej części: krótki zakres według masy
+801016	Płynnik tylna prawica: krótki po plusie lub przerwie
+801017	Posiadłość w tylnej prawej części: krótko po masie
+801018	Potencjalem warstwa po lewej stronie tylnej: krótki po plusie lub przerwie
+801019	Potencjometr warstwa po lewej stronie: krótki termin według masy
+80101A	Potencjalem warstwa po prawej stronie tylnej: krótki koniec po plusie lub przerwie
+80101B	Potencjalem warstwa po prawej stronie tylnej: krótki zakres według masy
+80101C	Monitor konwerterów DC/DC: krótki wstrzyknięcie po przekroczeniu lub przerwie
+80101E	5 voltów zewnętrznych: napięcie powyżej 8 voltów
+80101F	5 voltów zewnętrznych: napięcie poniżej 2 voltów
+801021	Wewnętrzne błędy w systemie podatkowym
+801022	Wykryte pod napięciem
+801023	Wykryto nadpłynność
+801024	/Przewodnik nie został zakodowany /podczas rozbłysku.
+801025	Dane przesyłane w trakcie transakcji z kodami danych są nieprawdopodobne
+801026	Sygnacja danych w kodowaniu netto jest nieważna
+801027	Urządzenie sterujące nie jest kodowane dla pojazdu, w którym jest zainstalowane
+801028	Błąd w czasie kodującej transakcji danych
+801029	Diski dyskowe: nie wykrywamy wersji sprzętu
+80102A	System ogrzewania / klimatyzacji: zmniejszona wydajność z powodu zmniejszenia konsumenta
+80102F	Moduł PTC z tyłu: brak sterowania ze względu na niską napięcie
+E7445F	BODY-CAN Fizyczne błędy autobusowe
+E74468	Autobusz z modułu sterowania BODY-CAN
+E74BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+E75400	/Mówienie (0x2CA, temperatura zewnętrzna):
+E75401	Przesłanie (0x3F8, Fundusz Kontroli Klimatu): Wypadek
+E75402	0x202, zmarszczek: Wypadek
+E75403	Przesłanie (0x3F9, dane linii napędowej 2): Wypadek
+E75404	Wiadomość (0x330, odległość / zasięg): Wypadek
+E75405	Wiadomość (0x12F, przyczepy): Wypadek
+E75406	Wiadomość (0x393, regulacja jasności LCD): Wypadek
+E75407	Przesłanie (0x3B3, Power Management, Consumer Control): Wypadek
+E75408	Informacja (0x22E, status BFSH): Wyłączenie
+E75409	Przesłanie (0x236, status FASH): Wyłączenie
+E7540A	Przesłanie (0x242, Status Front Klimatyczny): Wypadek
+E7540B	Przesłanie (0x2EA, Status Klimatyczny Rozdział powietrza BF): Wypadek
+E7540C	0x2E6, Status Klimatyka
+E7540D	Sygnał (temperatura na zewnątrz w 0x2CA): niedopuszczalny
+E7540E	Sygnał (Steuerung_Motor_Geblase_Fond w 0x3F8): impfangen ungultig
+E7540F	Sygnał (temperatura_soll_podstawy_FAH w 0x3F8): nieprzyjemny
+E75410	Sygnał (temperatura_Soll_BFH w 0x3F8): nieprzyjemny
+E75411	Sygnał (Steuerung_Beleuchtung_Schalter w 0x202): impfangen ungultig
+E75412	Sygnał (status_propulsion_vehicle w 0x3F9): nieprawidłowo przyjmowany
+E75413	Sygnał (temperatura_motora_prędkości w 0x3F9): nieprawidłowo odbiór
+E75414	Sygnał (Status_Klemme w 0x12F): impfangen ungultig
+E75415	Sygnał (Ziel_LCD_Leuchtdichte w 0x393): niewłaściwy
+E75416	Sygnał (Dampfung_LCD_Leuchtdichte w 0x393): impfangen ungultig
+E75417	Sygnał (Steuerung_Leistung_Verbraucher w 0x3B3): niewykorzystany
+E75418	Sygnał (Status Sitzklima BFH, 0x22E) nieprzeznaczny, nadawca BDC oder SMBFH
+E75419	Sygnał (Status_Sitzheizung_BFH w 0x22E): impfangen ungultig
+E7541A	Sygnał (Status Sitzklima FAH, 0x236) nieprzekraczający, nadawca BDC oder SMFAH
+E7541B	Sygnał (Status_Sitzheizung_FAH w 0x236):
+E7541C	Sygnał (temperatura_Soll_FA w 0x242): nieprzyjemny
+E7541D	Sygnał (temperatura_Soll_BF w 0x242): nieprzyjemny
+E7541E	0x3A0, stan pojazdu: Wypadek
+E7541F	Przesłanie (0x247, Status klimatu Fundusz dystrybucji powietrza):
+E75420	Sygnał (Status_Luftverteilung_Unten_FAH w 0x247): impfangen ungultig
+E75421	Sygnał (Status_Luftverteilung_Unten_BFH w 0x247): impfangen ungultig
+E75422	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+E75423	Sygnał (prędkość_pojazd_głośność w 0x1A1): nieprawidłowo przyjmowany
+FFFFFF	nieznane miejsce błędu

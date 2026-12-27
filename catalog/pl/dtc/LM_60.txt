@@ -1,0 +1,38 @@
+009CA8	wewnętrzny błęd LM
+009CA9	Włączenie z terminalu 30A jest wadliwe
+009CAA	Terminal 30B łącze błędne
+009CAB	Brak terminalu 15.
+009CAC	Wypłynny przełącznik światła hamulcowego
+009CAD	Wady komunikacyjne AHM
+009CAE	Nieprawidłowość kontroli
+009CAF	Nieprawidłowa pozycja przełącznika światła 1
+009CB0	Wykładnik światła 2 jest wadliwy
+009CB1	Dymer pot defektny
+009CB2	VHAC pot defektny
+009CB3	Wypłynny czujnik wysokości przedniego poziomu jazdy
+009CB4	Niewłaściwy z tyłu czujnik wysokości poziomu jazdy
+009CB5	energetyczny modus aktywny
+009CB6	VHAC coil uszkodzony
+009CB7	VHAC driver error
+009CB8	XIRQ (PWM dimming) defekt
+009CB9	błąd krótkotruki 4
+009CBA	błęd krótkotruki 3
+009CBB	błąd obwodu krótkiego 2
+009CBC	błąd krótkotruki 1
+009CBD	Całkowita ochrona akumulatora przed rozładowaniem: oświetlenia boczne
+009CBE	Całkowita ochrona akumulatora przed wyłączeniem: światło zaparkowe
+009CBF	Bateria głęboko rozpuszczona
+009CC0	niespójność: wersja oprogramowania i indeks kodowania
+00E504	Niski poziom CAN, wadę fizyczna
+00E505	Wyrzuty węglowe
+00E506	Zmiana ziemi, zbyt wysoka.
+00E507	Kontrolator, autobus OFF
+00E514	Czas wygaśnięcia kąta kierownictwa Telegram lub nieważny
+00E515	Telegram status-AHM Timeout
+00E516	Telegrama operacyjna w kolumnie kierowniczej
+00E517	Telegram status DSC timeout
+00E518	Telegram status drinving light timeout
+00E519	Żywy sygnał systemu ALC brakuje.
+00E51A	Telegramowy asystent wysokiego promienia Timeout
+00E53E	Termin wysyłania telegramów podczas odbioru
+00FFFF	Nieznana lokalizacja błędu

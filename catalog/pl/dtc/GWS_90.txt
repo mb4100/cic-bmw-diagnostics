@@ -1,0 +1,27 @@
+00A832	Wyłączenie oświetlenia funkcjonalnego
+00A833	Nadwyżka napięcia zasilania
+00A834	Wpływ zasilania jest zbyt niski
+00A835	Sygnał DriveLogic-Taster nieprawdopodobny
+00A836	--
+00A837	Pozycja wyborcze nieprawdopodobne
+00A838	LED sterowanie niewyraźne
+00A839	Urządzenie sterowania: błędy wewnętrzne (czytaj EEPROM)
+00A83A	Urządzenie sterowania: błędy wewnętrzne (pisanie EEPROM)
+00A83B	Sensor Hall: proste błędy
+00A83C	Czujniki Hall: Wielokrotne błędy
+00A83D	Urządzenie sterowania: błędy wewnętrzne (ROM)
+00A83F	Urządzenie sterujące: błędy wewnętrzne (wypadek zewnętrznego obserwatora)
+00A840	Kierownik: błędy w sprzęcie
+00A841	Wyłączenie oświetlenia poszukiwania
+00E087	PT-CAN błędy w komunikacji
+00E094	Brakuje wiadomości z EGS: wyświetlanie danych napędowych PT-CAN
+00E095	Sygnał von der EGS: Anzeige Getriebedaten uber PT-CAN
+00E096	Wiadomość z EGS nie aktualna: wyświetlacz danych napędowych PT-CAN
+00E097	Brakuje wiadomości CAS: przekazywanie danych na PT-CAN
+00E098	Wiadomość CAS błędna: przekazywanie danych na PT-CAN
+00E099	Brakuje wiadomości z instrumentu kombinowanego: LCD PT-CAN
+00E09A	Sygnał vom Kombiinstrument: LCD-Leuchtdichte PT-CAN
+00E09B	Brakuje wiadomości z EGS: wyświetlanie danych napędowych LIN-Bus
+00E09C	Sygnał von der EGS: Anzeige Getriebedaten uber LIN-Bus
+00E09D	Wiadomość z EGS nie aktualna: wyświetlanie danych napędowych LIN-bus
+00FFFF	nieznane miejsce błędu

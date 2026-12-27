@@ -1,0 +1,10 @@
+00A528	Error_Micro/Memory_Failure.
+00A529	Error_IBOC_Tuner_Fault.
+00A52A	Error_DSP_Fault.
+00A52B	Error_Antenna_Fault.
+00A52E	Error_Oasis_Chip_Interrupt_Malfunction.
+00DDCE	Choć wysyłano wyłączanie, światło nie wygasło.
+00DDD0	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00DDD1	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00DDD2	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	Nieznana lokalizacja błędu

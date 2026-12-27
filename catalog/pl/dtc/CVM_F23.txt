@@ -1,0 +1,77 @@
+022400	Aktywny sposób oszczędności energii
+022408	Kodowanie: urządzenie sterowania nie jest kodowane
+022409	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02240A	Kodowanie: podpis danych kodujących nieważne
+02240B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02240C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF24	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805000	Pokrycia, pozycja Zakład dachówkowy/pokrycia ustawiona, VSW 1.1 : przerwanie lub zamknięcie krótkotrwałe
+805001	Verdeck, Pozycja Dachpaket/Verdeck aufgestellt, VSW 1.1 : Signal ungultig
+805002	Pokrywka, pozycja opakowanie / pokrywka złożona, VSW 1.2 : przerwanie lub zamknięcie krótko
+805003	Verdeck, Pozycja Dachpaket/Verdeck abgelegt, VSW 1.2 : Signal ungultig
+805008	Okrycie, zamykanie węgiel zamknięty, VSW 4.1 : przerwanie lub krótkie zamknięcie
+805009	Verdeck, Verriegelung Windlauf verriegelt, VSW 4.1 : Signal ungultig
+80500C	Właszczyzna, zamknięte właszczyznę, VSW 5.1 : przerwanie lub krótkie zamknięcie
+80500D	Verdeck, Verdeckklappe geschlossen, VSW 5.1 : Signal ungultig
+80500E	Okrycie, okrycie/pomoc do ładowania otwarty, VSW 5.2 : przerwanie lub krótkie zamknięcie
+80500F	Verdeck, Verdeckklappe/Beladehilfe offen, VSW 5.2 : Signal ungultig
+805028	Okrycie, złożone zęby napięciowe, VSW 2.2 : przerwanie lub krótkie zamknięcie
+805029	Verdeck, Spannbugel/Finne aufgestellt, VSW 2.2 : Signal ungultig
+805030	Pokrywka, zespół w pozycji składowej, VSW 2.5.: przerwanie lub zamknięcie krótko
+805031	Verdeck, Spannbugel w Ablageposition, VSW 2.5 : Signal ungultig
+805032	Pokrywka, napięcia/finek w miejscu martwym, VSW 2.1 : przerwanie lub krótkie zamknięcie
+805033	Verdeck, Spannbugel im Totpunkt, VSW 2.1 : Signal ungultig
+805036	Pokrywka, węgiel, VSW 4.3 : przerwanie lub zamknięcie krótko
+805037	Verdeck, Inkrementalgeber Windlauf, VSW 4.3 : Signal ungultig
+805038	Pokrywka, wzrost wiatru, VSW 4.3 : nieuczony
+80503F	Nieprzełączone węzły
+805040	Wpływ napędu czujników pozycji podłącza: krótki wstrzymanie
+805041	Wpływ napędu do czujników pozycji podłączonych do skrzyni: krótki
+805042	Wypłaty napięcia do końcowych czujników podłącza: krótki zakres
+805043	Wpływ napędu do czujników końcowych podłącza karoserii: krótki zakres
+805045	Przyczep 30 Wpływ błędny
+805049	Dołączone włączenie: krótki po Plus
+80504A	Przełącznik włączony: przerwanie lub przełączenie do minus
+80504F	Maszy (kietę obsługująca, kontakty SCA, podłoże skrzyni): krótkie po Plus
+805060	Węzeł V1: Przerwa lub zamknięcie krótkoterminowe
+805061	Węzeł V2: Przerwa lub zamknięcie krótkoterminowe
+805062	Węzeł V3: Przerwa lub zamknięcie krótkoterminowe
+805067	Relaj PM1: przerwanie lub krótkie zakończenie
+805068	Relaje PM2: przerwanie lub krótkie zakończenie
+80506F	Silnik zamykający, przepływ wiatrowy: przerwanie lub krótkie załączenie
+805080	Większość błędów pamięci RAM
+805081	Pomyślenie ROM
+805082	Obstrukcja funkcjonowania: automatyka uruchomienia silnika aktywna
+805083	Zatrudnienie funkcjonalności: aktywne odłączenie standardowego konsumenta
+805084	Prędkość w pozycji pośredniej zbyt wysoka
+805085	Obstęp funkcjonalny: zbyt niska temperatura zewnętrzna
+805086	Obstęp funkcjonalny: nieznana pozycja dźwigni okna
+805087	Zaburzenie funkcjonowania: nadwyżka prędkości
+805088	Zabrania funkcjonowania: otwarty ogon tylny
+805089	Obstęp funkcjonalny: nieznana pozycja dachu
+80508A	Obciążenie funkcjonowania: Udzielający identyfikacji opuścił obszar
+80508B	Obciążenie funkcjonowania: nie obniża się podłoga okładki
+80508C	Obstęp funkcjonalny: powtarzający się blok hydrauliczny
+80508D	Obciążenie funkcjonowania: powtarzający się blokadę silnika zamykającego
+80508E	Obstęp funkcjonalny: przeciążenie zabezpieczające
+80508F	Obciążenie funkcjonalności: przepływ czasu uwolnienie SHD/CVM/CTM
+805090	Obstęp funkcjonalny: przejście czasu w odłożeniu i wycofaniu pokrywy
+805091	Obciążenie funkcjonalności: przejście czasu odblokowania
+805092	Przekroczenie czasu otwarcia i zamknięcia przyczepy
+805095	Zaobstrukcja funkcjonowania ze względu na niską napięcie
+805096	Obniżenie funkcjonowania ze względu na nadpłyn
+805098	Wykryto nadpłynność
+805099	Wykryte pod napięciem
+80509B	Obstrukcja funkcjonowania: nadmiernie wysokie przyspieszenie w pozycji pośredniej
+80509C	Obciążenie funkcjonalności: przejście czasu podnoszenia/wyciągania butelu/fiń
+D20468	Moduł sterowania BODY-CAN
+D20BFF	Wykrywanie błędów w sieci tylko do celów testowych
+D21400	Wypadek wiadomość SPECY
+D21401	Wypadek wiadomość klimatyzacja
+D21402	Wyrzuty POWERMGMT_CTR_COS
+D21404	Wyrzut komunikat CTR_FH_SHD_ZENTRALE
+D21405	Wyłączenie wiadomości STAT_ZV_KLAPPEN
+D21406	A_TEMP
+D21407	Przesłanie awarii DT_PT_2
+D21408	Wyłączenie wiadomości o stanie pojazdu
+FFFFFF	nieznane miejsce błędu

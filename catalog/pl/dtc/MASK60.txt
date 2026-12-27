@@ -1,0 +1,5 @@
+00ABC8	0xABC8: Błąd Testuje zapisy MASK
+00ABC9	0xABC9: Wypłata dysku
+00ABCA	0xABCA: Nieprawidłowe włączenie energii do anten
+00ABCB	0xABCB: Włączenie błędne
+00FFFF	nieznane miejsce błędu

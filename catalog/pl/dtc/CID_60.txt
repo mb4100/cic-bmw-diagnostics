@@ -1,0 +1,8 @@
+00A468	Zewnętrzny otwarty obwód
+00A469	Wewnętrzna awaria elektroniczna
+00A46A	Oversetemperature shutoff (nie ma wad)
+00A46B	EEP checksum wrong
+00A46C	Modu oszczędzania energii aktywny
+00E5C4	/Mogą być błędy .
+00E5C7	Można BUS OFF
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,66 @@
+005D4C	węża bezpieczeństwa
+005D4D	direction valve
+005D4E	proporcjonalny przednia osza węża
+005D4F	proporcjonalny zawór rear axle
+005D50	Przypływ czujnika ciśnienia dostaw przednia osi
+005D51	Sensor ciśnienia dostaw w tylnej osi
+005D52	Sensor ustawienia przełącznika zasilania
+005D53	Sensor przyspieszania bocznego
+005D54	nauczyć się czujnika ciśnienia przedniej osi
+005D55	uczenie się czujnika ciśnienia w tylnej osi
+005D56	bezpłatne
+005D57	uczenie się czujnika przyspieszenia bocznego
+005D58	przednia osię czujnika ciśnienia gradientu
+005D59	czujnik ciśnienia gradientu w tylnej osi
+005D5A	spójność LWL
+005D5B	ciśnienie konsystencji przedniej osi
+005D5C	Ciśnienie konsistencji osi tylnej
+005D5D	czujnik przyspieszania bocznego spójności
+005D5E	pomiar spójności prądu Prop-klapa
+005D5F	Węże zmieniające pomiar prądu spójności
+005D60	czujnik poziomu oleju
+005D61	KL30 ARS ECU
+005D62	ECU wewnętrzne
+005D63	Implementing
+005D64	Kodowanie błędu danych
+005D65	status direction valve
+005D66	Prędkość kontrolna
+00D1C7	CAN bus off
+00D1C8	Można bezpłatnie
+00D1C9	Można bezpłatnie
+00D1CA	Można bezpłatnie
+00D1CB	Można bezpłatnie
+00D1CC	Można bezpłatnie
+00D1CD	Można bezpłatnie
+00D1CE	Można bezpłatnie
+00D1CF	Można bezpłatnie
+00D1D0	Można bezpłatnie
+00D1D1	Można bezpłatnie
+00D1D2	Można bezpłatnie
+00D1D3	Można bezpłatnie
+00D1D4	Można bezpłatnie
+00D1D5	Można bezpłatnie
+00D1D6	Można bezpłatnie
+00D1D7	Można bezpłatnie
+00D1D8	Można bezpłatnie
+00D1D9	Można bezpłatnie
+00D1DA	Można bezpłatnie
+00D1DB	Można bezpłatnie
+00D1DC	CAN status confirm engine ARS
+00D1DD	DSC przejścia pojazdu z przyspieszeniem CAN
+00D1DE	DSC
+00D1DF	Pojazd CAN Speed
+00D1E0	MOŻNIE Temperatura zewnętrzna
+00D1E1	Woda chłodząca silnika o temperaturze CAN
+00D1E2	CAN status Clamp 15
+00D1E3	CAN status Clamp 50 ingnition switch pozycja starter
+00D1E4	CAN angle of steering wheel
+00D1E5	CZN silnik-prędkość silnika
+00D1E6	CAN Speed wheel front left or wheel front right
+00D1E7	STATUS EDCK Program Komfort sportowy
+00D1E8	CAN gradient angle of steering wheel
+00D1E9	WIN
+00D1EA	CAN panel EDCK Program Komfort sportowy
+00D1EB	CAN current kilometres
+00D1EC	CAN status ABS
+00D1ED	CAN status DSC

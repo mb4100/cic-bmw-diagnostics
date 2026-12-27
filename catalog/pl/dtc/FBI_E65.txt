@@ -1,0 +1,12 @@
+00A268	JBIT2 błędy linii IBus A268
+00A269	Błąd linii kluczowej SOS A269
+00A26A	Brak linii A26A
+00A26B	TelCommander Line błędy A26B z FBI SW 6.B.0, PU 09/02: Nieaktywowany błąd
+00A26C	JNAV błędy linii IBus A26C
+00A26E	EEPROM błędy A26E
+00A26F	TelCommander klawis A26F
+00E14E	Choć wysyłano wyłączanie, światło nie wygasło.
+00E150	Przeprowadzono diagnostykę złamania pierścienia (error_Ring_diagnose).
+00E151	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00E152	Urządzenie wyłączyło się ze względu na nadmierną temperaturę (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

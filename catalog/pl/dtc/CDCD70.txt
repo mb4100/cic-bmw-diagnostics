@@ -1,0 +1,10 @@
+009D28	Download error mechanics
+009D29	Wyrzut mechanizm błędu
+009D2A	Error mechanics elevator
+009D2B	ERROR Eject
+00D80E	WYCZY:
+00D810	ERROR Diagnoza
+00D811	ERROR Unlock_Long
+00D812	WYKŁADZENIE Temp_Shut_Down
+00D813	ERROR MOST Channel
+00FFFF	Nieznana lokalizacja błędu

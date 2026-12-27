@@ -1,0 +1,21 @@
+0063EC	Nieprawidłowe urządzenia sterowania
+0063ED	Czujnik napędu sterującego (FC 01 / FC 02)
+0063EE	Czujnik napędu sterującego (FC 01 / FC 02)
+0063EF	Częstość ruchu nieuczonych / inicjalizowanych (FC 05)
+0063F0	Z kolei zestawienie 1 (FC 07)
+0063F1	Z kolei, w odniesieniu do pojazdów silnikowych, należy uwzględnić:
+0063F2	Wykorzystanie pozytywności (FC 12)
+0063F3	Wyłączenie ze względu na napięcie zasilania (FC 37)
+0063F4	Redukcja z powodu nadtemperatury (FC 38)
+0063F5	Redukcja z powodu napięcia zasilania (FC 39)
+0063F6	Redukcja z powodu nadmiaru (FC 40)
+0063F8	Niewykorzystany SW (FC 49)
+0063F9	Redukcja wynikająca z rozpoznania szczurów (FC 46)
+0063FA	Gryb w bieżnikach (FC 52)
+0063FB	Odporność sieci na pokładzie (FC 53)
+00D507	Działalność w systemie PT-CAN
+00D514	Informacja z PT-CAN (danych silnika, ID=1d0h) (FC 10)
+00D515	Wiadomość z PT-CAN (powyżej, ID=0c4h) (FC 06)
+00D516	Wiadomość z PT-CAN (status przyczepy, ID=130h) (FC 11)
+00D517	Wiadomość z PT-CAN (prędkość, ID=1a0h) (FC 09)
+00FFFF	nieznane miejsce błędu

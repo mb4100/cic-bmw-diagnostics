@@ -1,0 +1,13 @@
+009FC8	Ad channel 00 -> Data 1 left HM - menu buttons
+009FC9	AD channel 10 -> Data 2 left HM - rotaty knob turn
+009FCA	Kanał AD 01 -> Dane 3 lewe ZM - ogrzewanie/chłodzenie/siedziba aktywna
+009FCB	Ad channel 11 -> Data 4 left HM - rotaty button push
+009FCC	AD channel 02 -> Data 5 left ZM - memory
+009FCD	AD channel 12 -> Data 1 right HM - menu buttons
+009FCE	Ad channel 03 -> Data 2 right HM - rotaty knob turn
+009FCF	AD kanał 13 -> Dane 3 prawo ZM - ogrzewanie/chłodzenie/siedziba aktywna
+009FD0	Ad channel 04 -> Data 4 right HM - rotaty button push
+009FD1	AD channel 14 -> Data 5 right ZM - memory
+00E244	Wykres niedoboru CAN, błęd fizyczny
+00E247	Controller, bus off
+00FFFF	Nieznana lokalizacja błędu

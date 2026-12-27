@@ -1,0 +1,33 @@
+00A928	Wręcz przeciwnie,
+00A929	Power PC Watchdog
+00A92A	Połączenie Imager-ECU przerwane
+00A92B	Kalibracja kamery
+00A92C	Kalibracja poza zasięg
+00A92D	Aktywny sposób oszczędności energii
+00A92E	EEPROM Komunikacja
+00A92F	Przekaz napięcia (przęg 30)
+00A930	Przekazywanie napięcia wewnętrznego (oddział 1 do 3)
+00A931	Aktuator
+00A932	Timeout CAN ID 1A0h (prędkość)
+00A933	Timeot CAN ID C8h
+00A934	Timeout CAN ID C4h
+00A935	Timeout CAN ID 21Ah (stan lampy)
+00A936	Timeout CAN ID 314h
+00A937	Timeout CAN ID 2A6h
+00A938	Timeout CAN ID 226h
+00A939	PPC nie funkcjonuje
+00A93A	Timeout CAN ID 1B4h (status kombo)
+00A93B	Timeout CAN ID 1EEh (stryjer operacyjny)
+00A93D	Timeout CAN ID 130h
+00A941	Timeout CAN ID 330h (km)
+00A942	Timeout CAN ID 1D6h
+00A943	Timeout CAN ID 19Eh (STAT_DSC)
+00A944	Timeout CAN ID 1D0h (motora_1, status motora)
+00A946	Błąd w czekaniu ECU EEPROM
+00A947	Nieprawidłowe sprawdzanie
+00A948	Nieprawidłowo zakodowany ECU
+00A949	Algorytm parametry out of range
+00A94A	błędy CPLD
+00A94B	EKU komunikacji EEPROM
+00E047	Autobus wyłączony, błąd nr 3h
+00FFFF	nieznane miejsce błędu

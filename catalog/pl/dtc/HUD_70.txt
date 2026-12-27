@@ -1,0 +1,37 @@
+00A4E8	Przyciski (jedno/wyłączone)
+00A4EA	Światło LED
+00A4EB	Wpływ sieci pokładowej
+00A4EC	Wykrywacz temperatury LED
+00A4ED	Szybkie odcinkowanie silnika stopniowego
+00A4EF	EEPROM - Obszar błędów kodujących danych dostawcy
+00A4F0	EEPROM - błędy w kodzie danych BMW
+00A4F1	CAN: Wypadek / błąd Telegram Status TLC
+00A4F2	CAN: Wypadek / błąd Telegram Status przyczepy
+00A4F3	CAN: Wypadek / błąd w telegramie
+00A4F4	CAN: Wypadek / błąd prędkość telegramy
+00A4F5	CAN: Wypadek / błąd Telegram Status Kombi
+00A4F6	CAN: Nieprawidłowy / błęd telegram rozpoznawanie znaków drogowych
+00A4F7	CAN: Wypadek / błąd Telegram LCD
+00A4F8	CAN: Wypadek / błąd telegramy Dymning LM
+00A4F9	CAN: Wypadek / błąd Telegram Status Światło
+00A4FA	CAN: Wypadek / błąd Telegram Kilometry / zasięg
+00A4FB	CAN: Wypadek / błąd Telegram sterowanie reklamą CC wiadomość
+00A4FC	CAN: Wypłynność ITO uszkodzona
+00A4FD	CAN: ITO ogrzewanie: Sensor temperatury nie działa
+00A4FE	Wypłynęły czujnik temperatury
+00A4FF	CAN: Wypadek / błąd Telegramy Pokaż dane napędowe
+00A500	CAN: ID 480h: kein Uznanie
+00A501	CAN: Wypadek / błąd w telegramie Ogłaszanie danych silnika
+00A502	CAN: ID 480h: Signal ungultig
+00A503	CAN: Wypadek status telegramu
+00A504	Warping
+00A505	CAN: Żadna odpowiedź na wniosek (580h+3Dh)
+00A506	Aktywny sposób oszczędności energii
+00A507	CAN: Wypadek / błąd Telegram Status M-Drive
+00D844	CAN: Niskie
+00D847	CAN: Bus off lub dual ported RAM
+00D84E	MOST Error_Light_Not_Off
+00D850	MOST Error_Ring_Diagnose
+00D851	MOST Error_Unlock_Long
+00D852	MOST Error_Temp_Shutdown)
+00FFFF	nieznane miejsce błędu

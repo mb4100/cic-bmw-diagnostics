@@ -1,0 +1,14 @@
+00A008	AD channel 11 -> Data 1 left HM - preselect buttons
+00A009	AD channel 02 -> Data 2 left HM - rotate rotaty knob
+00A00A	AD channel 01 -> Data 3 left ZM - ogrzewanie/chłodzenie
+00A00B	Ad channel 12 -> Data 4 left HM - push rotaty knob
+00A00C	AD channel 03 -> Data 5 left HM - memory
+00A00D	AD channel 17 -> Data 1 right HM - preselect buttons
+00A00E	AD channel 07 -> Data 2 right HM - rotate rotaty knob
+00A00F	Kanał AD 10 -> Dane 3 prawo ZM - ogrzewanie/chłodzenie
+00A010	AD channel 16 -> Data 4 right HM - push rotaty knob
+00A011	AD channel 00 -> Data 5 right HM - memory
+00A012	AD channel 05 -> Moduł audio
+00E284	CAN Low, fizyczny błąd autobusu
+00E287	Controller, bus off
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,7 @@
+00ABC8	0xABC8: Błąd Testujący pamięć MASK
+00ABC9	0xABC9: Wypłynęły dysk
+00ABCA	0xABCA: Antenna otwarta lub krótkotrwała
+00ABCB	0xABCB: Nieprawidłowe przesyłanie anten
+00ABCC	0xABCC: Wiadomość błędu TopHiFi
+00ABCD	0xABCD: Niezrównane tunery
+00FFFF	nieznane miejsce błędu

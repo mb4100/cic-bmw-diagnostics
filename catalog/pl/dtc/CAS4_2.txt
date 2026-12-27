@@ -1,0 +1,158 @@
+024000	Aktywny sposób oszczędności energii
+02FF40	Magister diagnostyki: test DTC APPL
+930700	Podpłyn KL30L/KL30E
+930701	Przekręt KL30L/KL30E
+930704	Przekaz CAS4 KL30L: podpłyn
+930706	Przekaz CAS4 KL30E: Podpłyn
+93070A	Wewnętrzne błędy w systemie HW: wymiana SG
+93070B	Wewnętrzny błąd SW: nowe błędy SW
+93070C	Autobus SPI: błędy w komunikacji między głównym i ko-kontrolatorem
+93070D	Wewnętrzne błędy HW: niepowodzenie w badaniach RAM, ROM, watchdog, opcode, rejestru głównego lub współwładnika lub nieprawdopodobne wykrywanie ELV HW
+930710	Przesłanie hamulcowe BLSL/BLSH: Przesłana hamulcowa BLSL w zależności od napięcia baterii lub przesłana hamująca BLSH w zależnej od masy lub przerwy w przewodzie BLSL / BLSH lub niezałączony
+930711	Przesłania hamulcowe BLSL/BLSH: Przesłana hamulcowa BLSL według masy i/lub przesłana BLSH według napięcia baterii
+930712	Przesłanie hamulcowe BLSL/BLSH: zawieszony lub wewnętrzny błąd HW
+930713	BLSL/BLSH: błędy w zabezpieczeniu przeciw sygnałowi CAN
+930714	HW-Eingange: Sygnał wybuchowy
+930719	Sygnał łączenia PN_KUPPL: błędy plawilizacyjne w porównaniu z sygnałem CAN
+93071A	Sygnał łączenia PN_KUPPL: krótki przewód napięcia baterii
+930725	Komfort start A_S_START: masa krótkoterminowa
+930726	Komfort start A_S_START: błędy plawilizacyjne przeciw sygnałowi CAN
+930729	Szybkość sygnału DFA_EMF: masa krótkotrwałej
+93072A	Szybkość sygnału DFA_EMF: krótki przełączenie napięcia baterii lub przerwania przewodu
+93072B	Sygnał prędkości DFA_EMF: Nieprawidłowa wartość częstotliwości
+93072C	Sygnał prędkości DFA_EMF: nieprawdopodobny
+930730	Kierowca KL50L: obciążenie elektryczne
+930732	Nieprawidłowe uruchomienie silnika w trakcie pracy przyczepy: klejnot relajowy
+930733	Nieprawidłowe uruchomienie silnika w trakcie uruchomienia: brak prędkości podczas sterowania
+930734	Nieprawidłowe uruchomienie silnika w trakcie eksploatacji: uszkodzenie układu uruchomienia
+930740	Kierowca KL15WUP: masa krótkoterminowa
+930741	Kierowca KL15WUP: krótkotrwałe napięcie baterii
+930742	Kierowca KL15WUP_RS: masa krótkoterminowa
+930743	Kierowca KL15WUP_RS: krótkotrwałe napięcie baterii
+930745	Kierowca KL30B1: masa krótkoterminowa
+930746	Kierowca KL30B1: krótkotrwałe napięcie baterii
+930749	Kierowca KL30B2: masa krótkotrwałej
+93074A	Kierowca KL30B2: Przesłoneczny napięcie baterii
+93074E	Kierowca KL30B3: masa krótkotrwałej
+93074F	Kierowca KL30B3: Krótkotrwałe napięcie baterii
+930750	Kierowca KL15: masa krótkoterminowa
+930751	Kierowca KL15: krótkotrwałe napięcie baterii
+930753	Kierowca KL15-1: masa krótkoterminowa
+930754	Kierowca KL15-1: krótkotrwałe napięcie baterii
+930757	Kierowca KL15-2: masa krótkoterminowa
+930758	Kierowca KL15-2: krótkotrwałe napięcie baterii
+93075B	Kierowca KL15-3: masa krótkoterminowa
+93075C	Kierowca KL15-3: krótkotrwałe napięcie baterii
+93075F	Kierowca KL15N: masa krótkoterminowa
+930760	Kierowca KL15N: krótkotrwałe napięcie baterii
+930769	Deaktywacja klipa 15: OSFG osiągnięta
+93076A	Deaktywacja przyczepy 15: OSFG osiągnięta, ale zapobiegają wyłączeniu aktywne
+93076B	Deaktywacja przyczepy 30B: osiągnięte OSFG
+93076C	Deaktywacja klawiatury 30B: OSFG osiągnięta, ale zapobiegania wyłączeniu lub legalne konsumencje aktywne
+930770	Przykładowy klucz centralny (CLT): trwałe zatwierdzenie
+930772	Głównika: Wnętrza tylnej płytki
+930773	Klawiszek centralny, tylna klawiatura: trwałe wzmacniacze
+930776	Silinda zamknięcia: zamknięcie ciągłego sygnału
+930777	Silinda zamknięta: otwierać stały sygnał
+930778	FBD: Długotrwałe wzmocnienie
+93077A	ZV polecenie nie zostało skutecznie wykonane przez SG wykonawcę
+930780	Antenna strącająca (SF): krótki, otwarty przewód lub uszkodzony
+930784	Przednie anteny wewnętrzne (IRV): krótki, otwarty przewód lub uszkodzony
+930788	Antenna skrzydła kierowcy (FT): niedostępny, otwarty przewodnik lub uszkodzony
+93078C	Antenna przyczepnej (BFT): krótki, otwarty przewód lub uszkodzony
+930790	Antenna wnętrza tylna (IRH): krótki, otwarty przewód lub uszkodzony
+930794	Antenna (HA): wstrzykiwacz, przewód otwarty lub uszkodzony
+930798	Antenna w bagażniku na lewo (KRLI): nieprzełączona, otwarta lub uszkodzona
+93079C	Antenna prawicowa (KRRE): nieprzełączona, otwarta lub uszkodzona
+9307A0	TAGE Strona drogowa (FT): DATA przewodu krótkotrwałego według masy
+9307A1	TAGE Strona kierowcy (FT): Nie dozwolona wartość prądu na przewodzie węzłowym
+9307A2	TAGE Strona drogowa (FT): placylizacja łącza węglowe w porównaniu z DATA
+9307A3	TAGE Strona jazdy (FT): Długotrwałe potwierdzenie
+9307A7	TAGE tylna strona drogowa (FTH): DATA przewodu krótkotrwałego po masie
+9307A8	TAGE BFT: Nie dopuszczalna wartość prądu na przewodzie węzłowym
+9307A9	TAGE Strona drogowa (BFT): uprawniać do przechowywania DATA w porównaniu z linią DATA
+9307AA	TAGE Strona pasażerska (BFT): Długotrwałe potwierdzenie
+9307AE	TAGE Strona pasażerska (BFT): DATA przewodu krótkotrwałego po masie
+9307AF	TAGE tylna strona (FTH): Nie dozwolona wartość prądu na przewodzie węzłowym
+9307B0	TAGE tylna strona (FTH): placylizacja przewód węglowy w porównaniu z DATA
+9307B1	TAGE tylna strona (FTH): trwałe wzmacnianie
+9307B5	TAGE tylna strona pasażera (BFTH): DATA przewód krótkotrwały w masie
+9307B6	TAGE tylna strona pasażera (BFTH): Nie dozwolona wartość prądu na przewodzie węzłowym
+9307B7	TAGE tylne drzwi pasażerskie (BFTH): placylizacja łącza węglowe w porównaniu z łączą DATA
+9307B8	TAGE tylne drzwi pasażerskie (BFTH): trwałe wzmacnianie
+9307BA	Jeden lub więcej TAGów zamkniętych w celu ochrony gry
+9307C0	Hallsensor SSPA: masa krótkotrwałej
+9307C1	Sensor Hall SSPA: krótkotrwałe napięcie baterii
+9307C2	Klawisze start-stop SST: błędne potwierdzenie (przyciśnięcie przeciągu)
+9307C4	Szencer Hall SSPB: masa krótkotrwałej
+9307C5	Sensor Hall SSPB: Przesłanie baterii
+9307CB	VCC_HALL1 kierowca: masa krótkoterminowa
+9307CC	Sprzęt VCC_HALL1: Przesłanie baterii
+9307CD	VCC_HALL2 sterownik: masa krótkoterminowa
+9307CE	Sprzęt VCC_HALL2: Przesunięcie napięcia baterii
+9307E0	Transpondery: stacja bazowa lub antena
+9307E1	Krypto dane w sztachni
+9307E3	Transpondery: błędy w uczęszczaniu do zamówień
+9307E5	Transpondery: odnaleziono zamknięte szczotki
+9307E6	Szybkość: nieprzekraczająca się do pojazdu.
+930800	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - ciężkie błędy w HW ?C
+930801	Elektryczne zamykanie sterów (ELV): ELV-SG - Shortcut KL31_ELV_VR w stosunku do masy
+930802	Elektryczne sterowanie (ELV): ELV-SG - Status czujnika niezaufany
+930804	Elektryczne zamykanie poprowców (ELV): ELV-SG - błędy H-bruka
+930805	Elektryczne zamykanie poprowodu (ELV): ELV-SG - czujnik błędu HW
+930806	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - nadciśnięcie silnika
+930807	Elektryczne zamykanie wiodłowni (ELV): ELV-SG - ELV
+930808	Elektryczne zamykanie poprowodu (ELV): ELV-SG - błąd EEPROM
+930809	Elektryczne zamykanie wiązki kierowcy (ELV): ELV-SG - błędy w uwierzytelnianiu
+93080A	Elektryczne sterowanie (ELV): ELV-SG - Nie uruchomienie silnika
+93080B	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - ELV-master-request declined (timeout / double request)
+93080C	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-SG - Timeout przy odblokowaniu silnikowej (płynne stery kierownicze)
+93080D	Elektryczne zamykanie sterów (ELV): ELV-SG - Timeout przy zamykanie silnika
+93080E	Elektryczne zamykanie kolumny kierowcy (ELV): ELV-SG - błędne przesłanie wniosku od kierowcy ELV
+930810	Elektryczne sterowanie (ELV): maszt ELV - krótkotręt KL31_ELV_VR przeciw napięciu baterii
+930811	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-master - krótki zakres KL31_ELV_VR w stosunku do masy
+930812	Elektryczne sterowanie (ELV): ELV-master - KL30_ELV do napięcia baterii
+930813	Elektryczne zamykanie sterówki kierownic (ELV): ELV-master - KL30_ELV w stosunku do masy
+930814	Elektryczne sterowanie (ELV): ELV-Master - Timeout w oczekiwaniu na wiadomość o stanie ELV po PowerOn z ELV-SG
+930816	Elektryczne zamykanie sterówki kierowniczej (ELV): ELV-Master - Timeout w przypadku oczekiwania na wiadomość o stanie ELV po wniosku od ELV-Mastera
+930817	Elektryczne zamykanie sterów (ELV): ELV-master - Timeout w przypadku oczekiwania na wiadomość o stanie ELV po wniosku (zamykanie) z ELV-mastera
+930818	Elektryczne zatwieranie sterów (ELV): ELV-master - Timeout w oczekiwaniu na wiadomość o stanie ELV po wyłączeniu żądania od ELV-mastera
+930819	Elektryczne zamykanie wiązki kierowcy (ELV): ELV-Master - błędny windykactor w wiadomości o stanie z ELV-SG
+93081A	Elektryczne sterowanie (ELV): ELV-master - błędny status ELV w wiadomości o stanie z ELV-SG
+93081B	Elektryczne zamykanie sterówki kierowcy (ELV): maszt ELV - Stałe sterowanie lokomotorami ELV (KL31_ELV_VR)
+93081C	Elektryczne zamykanie wiodłowego (ELV): maszt ELV - stałe sterowanie kierownicą Highside ELV (KL30_ELV)
+93081D	Elektryczne zamykanie sterówki kierowniczej (ELV): maszt ELV - Niewykonanie sterowania kierowcą LOWSIDE ELV (KL31_ELV_VR)
+93081E	Elektryczne zamykanie sterówki kierowcy (ELV): maszt ELV - Wypadek sterowania sterownikiem Highside ELV (KL30_ELV)
+93081F	Elektryczne zamykanie kolumny kierowcy (ELV): maszt ELV - logika sterowania Lowside ELV
+930830	K-BUS: fizyczne błędy autobusu
+930831	DME K-bus wiadomość EWS4 brakuje
+930832	K-BUS: błędy w przesyłaniu (fałszywa suma czekowa)
+930836	Elektryczne sterowanie (ELV): maszt ELV - logika sterowania Highside ELV
+930840	Przyjmujący FBD 1: pamięć RAM/ROM/EEPROM
+930841	Przyjmujący FBD 1: niewłaściwy typ: niezgodny z katalogiem częstotliwości lub LIN
+930848	Odbiornik FBD 2: pamięć RAM/ROM/EEPROM
+930849	Przyjmujący FBD 2: niewłaściwy typ: niezgodny z katalogiem częstotliwości lub LIN
+930890	EWS: DME/DDE Sekret Key nieopisywany lub niezablokowany
+9308A0	Telestartowy nadajnik (THS): bateria pod napięciem
+9308A7	Podległe sterowanie zdalnie (FFB): bateria pod napięciem
+9308B0	Id-Generator (IDG): Bateria pod napięciem
+9308E0	Kodowanie: Urządzenie sterowania nie jest kodowane
+9308E1	Kodowanie: wystąpiły błędy podczas transakcji z danymi kodującymi
+9308E2	Kodowanie: podpisywanie danych w sieci jest nieważne
+9308E3	Kodowanie: urządzenie sterowania nie jest kodowane dla pojazdu, w którym jest zainstalowane
+9308E4	Kodowanie: dane przesyłane podczas transakcji kodujących danych są nieprawdopodobne
+D9045F	Autobus Body-CAN
+D90468	Moduł sterowania systemem CAN
+D90BFF	Mistrz diagnostyczny: Test DTC COM
+D90D1E	Lin Bus Error FBD odbiorca 1
+D90D1F	Lin Bus Error FBD odbiorca 2
+D90D20	Lin_X Bus Error Slave 3
+D90D21	Lin_X Bus Error Slave 4
+D91400	DME CAN EWS4: Brak lub nieprawidłowe treści
+D91410	DME CAN wiadomość strona danych napędu: brakuje lub błęd CRC
+D91411	DME CAN-Message Strona napędowa danych: Alive
+D91420	ICM CAN-message Speed Vehicle: Wypadek lub nieprawidłowa zawartość sygnału (V_VEH_COG,ST_V_VEh_NSS, Alive, Qualifier, CRC)
+D91421	ICM CAN-message Prędkość pojazdu: wartości kwalifikacji
+D91422	ICM CAN - Przekaz prędkości pojazdu: żywy
+D91430	Moduł coach door (CDM): nieprawidłowy
+FFFFFF	nieznane miejsce błędu

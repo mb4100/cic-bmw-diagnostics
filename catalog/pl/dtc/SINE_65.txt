@@ -1,0 +1,14 @@
+009338	Informacje: Bateria zapasowa rozładowana
+009339	Informacje: wykryto odwrotną polarność
+009D11	Załamanie obwodu autobusowego
+009D12	Wady w układzie akumulatora
+009D13	Wady w układzie EEprom
+009D14	Wady w układzie ochrony
+009D15	Załamanie obwodu czasowego
+009D16	Załamanie obwodu dźwiękowego
+009D1F	Wady w obwodzie Tilt
+009D44	Alarm: tampering zasilania
+009D45	Alarm: bus to plus or input overvoltage
+009D46	Alarm: autobus do GND
+009D47	Alarm: brak cyklu
+00FFFF	Nieznana lokalizacja błędu

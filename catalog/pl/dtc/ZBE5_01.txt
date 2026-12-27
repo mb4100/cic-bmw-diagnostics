@@ -1,0 +1,46 @@
+026700	Aktywny sposób oszczędności energii
+02FF67	Wpis błędu w zakresie błędów składników tylko do celów testowych
+801400	Wykrycie: niewłaściwa pozycja
+801405	Wykryte pod napięciem
+801406	Wykryto nadmierne napięcie
+801409	Wewnętrzne błędy w polu dotykowym
+801410	Kodowanie: urządzenie sterowania nie jest kodowane
+801411	Kodowanie: Kodowanie nie pasuje do pojazdu
+801412	Kodowanie: wystąpiły błędy w kodowaniu
+801413	Kodyzacja: nielegalne podpisywanie danych
+801414	Kodowanie: nieprawdopodobne dane podczas transakcji
+801422	Błąd wewnętrzny w urzędzie podatkowym
+E2C415	IuK-CAN Fizyczne błędy autobusowe
+E2C41E	Autobusz modułu sterowania IuK-CAN
+E2C45F	BODY-CAN Fizyczne błędy autobusowe
+E2C468	Moduł sterowania BODY-CAN
+E2CBFF	Wykrywanie błędów w sieci tylko do celów testowych
+E2D400	0x202, zmarszczka: Wypadek
+E2D401	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E2D402	Przesłanie (0x330,km wysokośćDolność): Wypadek
+E2D403	Wiadomość (0x12F,Klemeny): Wypadek
+E2D404	Informacja (0x3C, CON_VEH): Wypadek (nie nadaje nadawcy ZGW)
+E2EC07	Sygnał (0x202) impfangen ungultig: Steuerung_Beleuchtung_Schalter
+E2EC08	Sygnał (0x330) impfangen ungultig: Wegstrecke_Kilometer
+E2EC09	Sygnał (0x12F) nieprawidłowy: Status_pojazd_Stato
+E2EC0A	Sygnał (0x12F) impfangen ungultig: Status_Klemme
+E2EC0B	Sygnał (0x273) ungultig empfangen: Sender_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0C	Sygnał (0x273) ungultig empfangen: Opcja_Konfiguracja_Profil_Drehgeber_Front_Infotainment
+E2EC0D	Sygnał (0x273) ungultig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0E	Sygnał (0x273) ungultig empfangen: Handle_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0F	Sygnał (0x273) impfangen ungultig: Maximal_Anzahl_Raste_Profil_Drehgeber_Front_Infotainment
+E2EC11	Sygnał (0x273) ungultig empfangen: Start_Position_Profil_Drehgeber_Front_Infotainment
+E2EC13	Sygnał (0x273) ungultig empfangen: Sensorverbund_Konfiguracja_Profil_Drehgeber_Front_Infotainment
+E2EC15	Sygnał (0x580,ID2 = 152) ungaltig empfangen: Sender_Setzen_Teilnehmer_Bedienelement
+E2EC16	Sygnał (0x580,ID2 = 152) impfangen: Empfanger_Setzen_Teilnehmer_Bedienelement
+E2EC17	Sygnał (0x580,ID2 = 152) unultig empfangen: Teilnehmer_Setzen_Teilnehmer_Bedienelement
+E2EC18	Sygnał (0x580,ID2 = 152) ungaltig empfangen: Sensorverbund_Setzen_Teilnehmer_Bedienelement
+E2EC19	Sygnał (0x580,ID2 = 152) ungaltig empfangen: Sensor_Setzen_Teilnehmer_Bedienelement
+E2EC1E	Sygnał (0x580,ID2 = 156) ungaltig empfangen: Odbiorca_Konfiguracja_Profil_Drehgeber_Anwender
+E2EC1F	Sygnał (0x580,ID2 = 156) impfangen ungultig: Opcja_Konfiguracja_Profil_Drehgeber_Anwender
+E2EC20	Sygnał (0x580,ID2 = 156) ungaltig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
+E2EC21	Sygnał (0x580,ID2 = 156) ungaltig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
+E2EC22	Sygnał (0x580,ID2 = 156) impfangen ungultig: Start_Position_Profil_Drehgeber_Anwender
+E2EC23	Sygnał (0x580,ID2 = 156) impfangen ungultig: Handle_Konfiguration_Profil_Drehgeber_Anwender
+E2EC24	Sygnał (0x580,ID2 = 152) impfangen ungultig: Handle_Setzen_Teilnehmer_Bedienelement
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,7 @@
+00A1A8	Brak komunikacji z koprocesorem (Error_Coprocessor).
+00A1A9	Urządzenie zostało nieprawidłowo zakodowane (Error_Wrong_Coded).
+00A1AA	Modu oszczędzania energii aktywny
+00A1AB	DTCP nie udało się uwierzytelnić
+00D6CE	Chociaż wyłączenie było wysłane światło nie było.
+00D6D2	Urządzenie wyłączyło się z powodu nadmiernej temperatury (Error_Temp_Shutdown).
+00FFFF	nieznana lokalizacja błędu

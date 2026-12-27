@@ -1,0 +1,64 @@
+02A500	Modu oszczędności energii aktywny
+02FFA5	Dumi błędy w aplikacji do testu DM
+480F20	SG wewnętrzny: wykryto pod napięciem
+480F21	SG wewnętrzny: wykryto nadpłynność
+480F22	SG wewnętrzny: czujnik przyspieszenia koła - błędy w badaniu diagnostycznym
+480F23	SG wewnętrzny: czujnik przyspieszenia koła - wartość poniżej progu
+480F24	SG wewnętrzny: czujnik przyspieszenia koła - wartość powyżej progu
+480F25	SG wewnętrzny: czujnik przyspieszenia kół - błędy w stanie
+480F26	SG wewnętrzny: obwod ciężarowy koła ciśnienie - prąd koła jest zbyt wysoki
+480F27	SG wewnętrzny: obwod ciężarowy koła stopnia ciśnienia - rozbicie kolei
+480F28	SG wewnętrzny: obwod ciężarowy koła stopnia ciśnienia - zamknięcie skrętu koła
+480F2A	SG wewnętrzny: obwod ciężarowy koła stopnia ciśnienia - krótki zakończenie według masy
+480F2B	SG wewnętrzny: oprogramowanie podstawowe - online regulatory prądu
+480F2C	SG wewnętrzny: oprogramowanie podstawowe - ROM/SWE parametry regulatory prądu poza zakresem wypełnienia
+480F2D	SG wewnętrzny: oprogramowanie podstawowe - EEEPROM Parametry regulatorów prądu poza obszarem uprawnionym
+480F2E	SG wewnętrzny: oprogramowanie podstawowe - Stromówka zestawiana
+480F2F	SG wewnętrzny: oprogramowanie podstawowe - Wpływowe i prądowe parametry nieprawidłowe
+480F31	SG wewnętrzny: oprogramowanie podstawowe - Regulator prądu nie działa
+480F32	SG wewnętrzny: oprogramowanie podstawowe - Regulator prądu
+480F3D	SG wewnętrzny: wersja CAF nie jest zgodna z SG-SW
+480F3E	SG wewnętrzny: wariant z zamówienia pojazdu nie występujący w podatkowej stacji SW
+480F3F	SG wewnętrzny: OSEK Time nie jest synchroniczny
+480F41	SG wewnętrzny: okrąg ładunku koła Poziom ruchu - nadwyżka prądu kolei
+480F42	SG wewnętrzny: okrąg ładunku koła Poziom ruchu - rozbicie kolei
+480F43	SG wewnętrzny: koło obwodów obciążeniowych
+480F45	SG wewnętrzny: obwod ciężarowy koła stopnia ciągów - krótki zakończenie według masy
+480F46	SG wewnętrzny: oprogramowanie podstawowe - online regulatory prądu
+480F47	SG wewnętrzny: kodowanie - nie kodowane
+480F48	SG wewnętrzny: Kodowanie - niepowodzone przesyłanie
+480F49	SG wewnętrzny: kod - błędy podpisane
+480F4A	SG wewnętrzny: kod - fałszywy numer jazdy
+480F4B	SG wewnętrzny: kodujące - nieprawidłowe dane kodujące
+480F4C	SG wewnętrzny: błędy w polu oznaczania
+480F4D	SG wewnętrzny: błędy w pamięci internetowej
+480F4E	SG wewnętrzny: błędy CPU
+F2441F	FlexRay physical bus error on BUS
+F24420	FlexRay controller error on BUS
+F24BFF	Dumięte błędy sieciowe w testowaniu DM
+F25400	FlexRay błędy wysyłkowe - Prędkość domów
+F25401	FlexRay błędy wysyłkowe - odległość kilometry
+F25403	FlexRay błędy wysyłkowe - Pojazd wysoki
+F25404	FlexRay błędy wysyłkowe - Przyczepy
+F25406	FlexRay błędy wysyłkowe - prędkość pojazdu
+F25407	FlexRay błędy wysyłania - Wymaganie osłabienia pasywny
+F25408	FlexRay błędy w komunikacji - Wymaganie siły węgla
+F25409	FlexRay błędy wysyłkowe - wskaźnik ciśnienia
+F2540A	FlexRay błędy w przesyłaniu - dane z linii napędowej 2
+F2540B	FlexRay błędy w przesyłaniu - temperatura zewnętrzna
+F26C00	FlexRay błędy w sygnale - temperatura zewnętrzna
+F26C06	FlexRay błędy sygnalizacyjne - stan drogi
+F26C0B	FlexRay błędy sygnałowe - prędkość pojazdu
+F26C11	FlexRay błędy sygnałowe - Pojazd wysokości
+F26C12	FlexRay błędy sygnałowe - Status_Drive_vehicle
+F26C13	FlexRay błędy sygnałowe - Status pojazdu
+F26C14	FlexRay błędy sygnałowe - status zwięzów
+F26C15	FlexRay błędy sygnałowe - Status złącza 15N
+F26C21	FlexRay błędy sygnałowe - Udział ciśnienia parowego pasywnie wolny
+F26C22	FlexRay błędy sygnałowe - Udział parowy pasywnie wolny
+F26C23	FlexRay błędy sygnałowe - sterowanie węzłami kołowymi
+F26C24	FlexRay błędy sygnałowe - Funkcja kwalifikacji VDC
+F26C25	FlexRay błędy sygnałowe - Status pojazdu w stanie zatrzymania VDC
+F26C26	FlexRay błędy sygnałowe - Ma być Skyhook Force Steam
+F26C27	FlexRay błędy sygnałowe - odległość kilometry
+FFFFFF	nieznane miejsce błędu

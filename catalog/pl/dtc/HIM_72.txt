@@ -1,0 +1,29 @@
+00AA28	Aktywny sposób oszczędności energii
+00AA29	Przewód budzenia: GM_Hybrid_Accessory_Wakeup uszkodzony
+00AA2A	Przewód budzenia: GM_HighSpeed_Comm_Enable uszkodzony
+00AA2B	Przewód Wakeup: RUN / CRANK uszkodzony
+00AA2C	Przewód budzenia: APM_Wakeup uszkodzony
+00AA2D	Wykluczone złączające się magazyny silnika
+00AA2E	HV chłodzenie pamięci: defekt wentylacji śmigłowej
+00AA2F	Chłodzenie pamięci HV: wadliwe chłodzenie vent_HV (chłodzenie obudowy)
+00AA30	HV chłodzenie pamięci: Vent_Bypass warm (gotowy wymiennik) uszkodzony
+00AA31	Chłodzenie pamięci HV: chłodne (chiller) vent_bypass
+00AA32	Wewnętrzne błędy w sprzęcie
+00AA33	uszkodzenie zewnętrznego czujnika temperatury
+00AA34	Niewłaściwe pedały
+00AA35	błąd w ustaleniu stałej płatności
+00AA36	Błąd 2.Bateria
+00AA37	Błąd 2.Battery: U[batt2] < U[bath2-diag]
+00AA38	Błąd 2.Bateria: Wady zabezpieczenia
+00CB47	Autobusy (PT-CAN)
+00CB4B	Busia błędy komunikacyjne (HL-CAN)
+00CB4F	Busia błędy komunikacji (HS-CAN)
+00CB53	Busia błędy komunikacji (D-CAN)
+00CB54	Powiadomienie (potrzeb klimatyczny hybrydowy, 299h)
+00CB55	CTR_CSOV_HVBTC Timeout (HV-chiller)
+00CB56	CTR_CSOV_AIC (klimat)
+00CB57	CTR_VA_BYPA_WARM (bypass warm)
+00CB58	CTR_VA_BYPA_COLD (bypass cold)
+00CB59	Wiadomość HCP25 (2A5h) Timeout
+00CB5A	Aktywność sieci w przypadku wyłączonych przewodów budzących
+00FFFF	nieznane miejsce błędu

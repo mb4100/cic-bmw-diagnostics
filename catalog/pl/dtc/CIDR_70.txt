@@ -1,0 +1,34 @@
+00A468	Aktywne oszczędności
+00A469	błąd sprzętowy: wadliwy łańcuch LED
+00A46A	błąd sprzętowy: wadliwy zasilanie latarnia
+00A46B	błąd sprzętowy: wadliwy 3, zasilanie 3V
+00A46C	błąd sprzętowy: czujnik światła otoczenia jest uszkodzony
+00A46D	hardware error: przebieg napędowy sieci jest uszkodzony
+00A46E	błąd sprzętowy: awaria TCON
+00A46F	błąd sprzętowy: awaria TFT
+00A471	Włączenie wideo: brakuje V-SYNC
+00A472	połączenie wideo: brakuje blokady LVDS
+00A474	połączenie wideo: liczba rzędów nie działa
+00A475	Wykryto niskie napięcie
+00A476	Wpływ napędowy
+00A477	Wysoka temperatura wykryta na PCB
+00A478	błąd sprzętowy: czujnik temperatury w przypadku wadliwych PCB
+00A479	TCON detected
+00A47A	błąd sprzętowy: uszkodzony czujnik temperatury TCON
+00A47B	temperatura wykryta na oświetlenie tło
+00A47C	b) błędy sprzętowe: czujnik temperatury z powodu nieprawidłowego światła latarnia
+00A47D	Zmniejszenie jasności latarnia
+00A47E	błąd sprzętowy: uszkodzenie wewnętrznego zasilania
+00A47F	Wyłącz światło wsteczne ze względu na temperaturę
+00E5C4	Autobus K-CAN
+00E5C7	Autobus modułu sterowania K-CAN wyłączony
+00E5D6	wiadomość (0x2CE, CRT_Monitor): awaria
+00E5D8	wiadomość (0 x 202, DIMMING): awaria
+00E5DA	wiadomość (0x2C0, LCD_LEUCHTDICHTE): awaria
+00E5DB	Sygnał (0 x 202) CTR_ILUM_SW: ostrożnie
+00E5DC	sygnał (0x2C0) LCD_LUM: ostrożnie
+00E5DD	sygnał (0x2C0) GRAD_LCD_LUM: ostrożnie
+00E5DE	wiadomość (0 x 328, czas względny): awaria
+00E5DF	wiadomość (0 x 330, odległość): awaria
+00E5E0	wiadomość (0 x 130, status terminala): awaria
+00FFFF	nieznane miejsce

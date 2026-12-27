@@ -1,0 +1,710 @@
+000000	000000 błędyNie badane miejsce
+021200	0x021200 Aktywny moduł oszczędności energii
+02FF12	0x02FF12 Wpis błędu: tylko do testowania
+100001	0x100001 Węzeł drogowy, funkcja: krótkotrwałe tłoczenie
+100101	0x100101 Węzeł drogowy, funkcja: trwałe przyciskanie
+100201	0x100201 Właszczyzna, funkcja: ciężka, zbyt powolna
+100A04	0x100A04 Węzeł drogowy, potencjometr 1 i 2: Dwa błędy
+101001	0x101001 Węzeł drogowy, potencjometr 1, elektryczny: krótki przełącznik po Plus
+101002	0x101002 Węzeł drogowy, potencjometr 1, elektryczny: krótki przełącznik w masie
+101201	0x101201 Węzeł drogowy, potencjometr 2, elektryczny: krótki przełącznik po Plus
+101202	0x101202 Węzeł drogowy, potencjometr 2, elektryczny: krótki zakład w zależności od masy
+101401	0x101401 Właszczyzna drogowa, adaptacja: nie spełnione warunki okrajowe
+101402	0x101402 Węzeł drogowy, dostosowanie: nie dostosowuje się do pozycji awaryjnej powietrza
+101408	0x101408 Włapka drogowa, adaptacja: pierwsza opcja, niewykonane pod uderzeniem
+101410	0x101410 łącza drogowa, adaptacja: nie spełniają warunków obszaru, bateria jest zbyt nisko napięta
+101C08	0x101C08 Węzeł drogowy, potencjometr potencjału węzeła drogowego, plazybilność: błędów pomiędzy pozycją 1 a pozycją 2
+101F01	0x101F01 Węglik przepływu drogowego - Absolutny ciśnienie przewodu, porównanie: zbyt wysokie ciśnienie
+101F02	0x101F02 Węglek przepływu drogowego - absolutny ciśnienie rurki, porównanie: zbyt niskie ciśnienie
+102001	0x102001 masa powietrza, plazybilność: zbyt duża masa powietrzna
+102002	0x102002 masa powietrza, plazybilność: zbyt niska masa powietrzna
+102A01	0x102A01 Miernik masy powietrza, sygnał: błędy elektryczne
+102A42	0x102A42 Miernik masy powietrza, obszar pracy: czas trwania zbyt duży
+102A52	0x102A52 Miernik masy powietrza, obszar pracy: zbyt niski czas trwania okresu
+102E10	0x102E10 DME, błędy wewnętrzne, pomiary masy powietrza: przerwanie przewodów
+103001	0x103001 Moduł pedałowy, wskaźnik pedału 1, elektryczny: krótki przejście po Plus
+103002	0x103002 Moduł pedałowy, wskaźnik pedału 1, elektryczny: krótki zakres według masy
+103004	0x103004 Moduł pedałowy, wskaźnik pedału 1, obszar pracy: nadmiar napięcia
+103008	0x103008 Moduł pedałowy, wskaźnik pedału 1, obszar pracy: zbyt niski napięcie
+103101	0x103101 Moduł pedałowy, wskaźnik pedału 2, elektryczny: krótki przejście po Plus
+103102	0x103102 Moduł pedałowy, wskaźnik pedału 2, elektryczny: krótki zakres masy
+103104	0x103104 Moduł pedałowy, wskaźnik pedału 2, obszar pracy: nadmiar napięcia
+103108	0x103108 Moduł pedałowy, wskaźnik pedału 2, obszar pracy: zbyt niski napięcie
+103308	0x103308 Modul pedałowy, pedalowy wskaźnik, plazybilność: błędy pomiędzy pedalowym wskaźnikiem 1 a pedalowym pokaźnikiem 2
+10351C	0x10351C Moduł pedałowy, ocena pedalu: błąd zbiorowy
+104301	0x104301 Sensor absolutnego ciśnienia, przewód odkurzający, plazybilność, przepływ: zbyt wysoki ciśnienie
+104302	0x104302 Sensor absolutnego ciśnienia, kanalizacja, plazybilność, przepływ: zbyt niskie ciśnienie
+104401	0x104401 Sensor absolutnego ciśnienia, przewód odkurzający, elektryczny: krótki po Plus
+104402	0x104402 Czujnik absolutnego ciśnienia, przewód, elektryczny: krótki wstrzyknięcie według masy
+104B01	0x104B01 Sensor absolutnego ciśnienia, przewód: błąd zbiorowy
+105201	0x105201 Sensor przenikający, plazybilność, przepływ: nadmiar presji
+105202	0x105202 Sensor przenikający, plazybilność, przepływ: zbyt niskie ciśnienie
+105A30	0x105A30 czujnik środowiskowy: błąd zbiorowy
+107801	0x107801 Ochrona przed tuningiem: zbyt duża masa powietrza
+107A50	0x107A50 Węzeł drogowy: aktywny
+107A70	0x107A70 DME, błędy wewnętrzne, sterujące węzeł drogowy: krótki zakład
+107A71	0x107A71 DME, błędy wewnętrzne, sterowanie klawiaturą drogową: nadmierna temperatura lub zbyt wysoka prąd
+107A72	0x107A72 DME, błędy wewnętrzne, sterowanie skrzynią: błędy w komunikacji wewnętrznej
+107A73	0x107A73 DME, błędy wewnętrzne, sterowanie węzłem drogowym: przerwanie przewodu
+107A80	0x107A80 Węzeł drogowy, końcowy próba wiązania: wyłączony próba wiążenia, nie zamyka wiązania
+107A81	0x107A81 Węzeł drogowy, końcowe badanie wiersza: nieprawidłowe działanie
+107A90	0x107A90 Węzeł drogowy, próba otwierania wiązki: odcięcie próba, nie otwiera się wiązka
+107A91	0x107A91 Węzeł drogowy, próba otwierania piór: nieprawidłowa
+107AE0	0x107AE0 Właszcza węzeł drogowy, adaptacja: odnawianie, nieuczenie się pod uderzeniem
+108920	0x108920 czujnik temperatury ładowania powietrza: błąd zbiorowy
+108930	0x108930 czujnik temperatury ładowania powietrza: błąd zbiorowy
+108A01	0x108A01 czujnik ładowania temperatury powietrza, elektryczny: krótki przełączenie po Plus
+108A02	0x108A02 czujnik temperatury ładowania powietrza, elektryczny: krótki wstrzyknięcie według masy
+108A10	0x108A10 czujnik temperatury ładowania powietrza, zmiana napięcia: zbyt szybko
+108C01	0x108C01 Temperatura ładowania powietrza, plazybilność: temperatura zbyt wysoka
+108F01	0x108F01 System powietrza wciągu: podejrzenie niepewności między turboladem a wentylacją
+10AA30	0x10AA30 Sensor temperatury ciepła: błąd zbiorowy
+10B101	0x10B101 Sensor zewnętrzny, elektryczny: krótki przełączenie po Plus
+10B102	0x10B102 Sensor zewnętrznego ogrzewania, elektryczny: krótki wstrzyknięcie według masy
+10B104	0x10B104 Sensor zewnętrzny, sygnał: wiadomość CAN nieprawidłowa
+10BA30	0x10BA30 Sensor zewnętrznego temperatury, błęd zbiorowy: elektryczny i plazybilny
+10BA40	0x10BA40 Sensor temperatury zewnętrznej, plazybilność: temperatura zewnętrzna większa niż temperatura modelu
+10BA41	0x10BA41 Sensor temperatury zewnętrznej, plazybilność: temperatura zewnętrzna mniejsza niż temperatura modelu
+10BA52	0x10BA52 czujnik temperatury ładowania powietrza: błąd zbiorowy
+10C001	0x10C001 czujnik temperatury ładowania powietrza, sygnalizacja: zbyt szybko
+110001	0x110001 Odłączenie wtryskowe do cylindrów: zbyt niskie ciśnienie w systemie wysokiego ciśnienia
+110101	0x110101 Cylindr 1, sterujące: strona wysokiego napięcia; krótki wstrzyknięcie według masy
+110102	0x110102 Wstrzykiwacz cylindr 1, sterowanie: strona obniżająca napięcie; krótki wstrzyknięcie po plus
+110103	0x110103 Cylinder 1, sterujące: strona wysokiego napięcia, krótki wstrzyknięcie po plusie i masie
+110104	0x110104 Wyrzutnik 1, sterowanie: strona wysokiego napięcia; krótki wkrótce po Plus
+110105	0x110105 Wstrzykiwacz cylindr 1, sterowanie: strona obniżająca napięcie, krótki przewlek po plusie i masie
+110108	0x110108 Cylinder 1, sterujące: strona obniżająca napięcie; krótki wstrzyknięcie według masy
+110201	0x110201 Injektor cylindr 2, sterowanie: strona wysokiego napięcia; krótki zakład według masy
+110202	0x110202 Cylindr 2, sterujące: strona obniżająca napięcie; krótki wstrzyknięcie po plusie
+110203	0x110203 Cylindr 2, sterowanie: strona wysokiego napięcia, krótki wstrzyknięcie według plusu i masy
+110204	0x110204 Injektor cylindr 2, sterowanie: strona wysokiego napięcia; krótki przewlek po plus
+110205	0x110205 Cylindr 2, sterujące: strona obniżająca napięcie, krótki przewód po plusie i masie
+110208	0x110208 Cylindr 2, sterujące: strona obniżająca napięcie; krótki wstrzyknięcie według masy
+110301	0x110301 Cylindrowy wstrzykiwacz 3, sterowanie: strona wysokiego napięcia; krótki zakład według masy
+110302	0x110302 Cylindrowy wstrzykiwacz 3, sterowanie: strona obniżająca napięcie; krótki przewlek po plus
+110303	0x110303 Cylinder 3 wstrzykiwacz, sterowanie: strona wysokiego napięcia, krótki wstrzyknięcie po plusie i masie
+110304	0x110304 Cylindrowy wstrzykiwacz 3, sterowanie: strona wysokiego napięcia; krótki wstrzyknięcie po Plus
+110305	0x110305 Cylinder 3 wstrzykiwacz, sterowanie: strona obniżająca napięcie, krótki przewlek po plusie i masie
+110308	0x110308 Cylindrowy wstrzykiwacz 3, sterowanie: strona obniżająca napięcie; krótki zakład według masy
+110401	0x110401 Injektor cylindr 4, sterowanie: strona wysokiego napięcia; krótki zakład według masy
+110402	0x110402 Cylinder 4 wstrzykiwacz, sterowanie: strona obniżająca napięcie; krótki wstrzyknięcie po plus
+110403	0x110403 Cylindr 4 wstrzykiwacza, sterowanie: strona wysokiego napięcia, krótki przełącznik po plusie i masie
+110404	0x110404 Wstrzykiwacz cylindr 4, sterowanie: strona wysokiego napięcia; krótki przewlek po plus
+110405	0x110405 Cylinder 4 wstrzykiwacz, sterowanie: strona obniżająca napięcie, krótki przewlek po plusie i masie
+110408	0x110408 Cylinder 4 wstrzykiwacz, sterowanie: strona obniżająca napięcie; krótki zakład według masy
+111030	0x111030 Cylindr 1 wstrzykiwacz, wzrost prądu: zbyt wolny
+111031	0x111031 Cylindr 2, wzrost prądu: zbyt wolny
+111032	0x111032 Cylindr 3 wstrzykiwacz, wzrost prądu: zbyt wolny
+111033	0x111033 Cylindry 4 wstrzykiwacza, wzrost prądu: zbyt wolny
+112101	0x112101 Cylinder 1 wstrzykiwacz, sterowanie: przerwanie przewodu
+112104	0x112104 Cylindr 1, sterujące: krótkotrwałej stronie wysokiego napięcia po stronie niskiej napięcia
+112201	0x112201 Cylindr 2 wstrzykiwacz, sterowanie: przerwanie przewodu
+112204	0x112204 Cylindr 2 wstrzykiwacz, sterowanie: krótkołączna strona wysokiego napięcia po stronę niskiego napięciu
+112301	0x112301 Cylinder 3 wstrzykiwacz, sterowanie: przerwanie przewodu
+112304	0x112304 Cylinder 3 wstrzykiwacz, sterowanie: krótkołączna strona wysokiego napięcia po stronę niskiego napięciu
+112401	0x112401 Cylinder 4 wstrzykiwacz, sterowanie: przerwanie przewodów
+112404	0x112404 Cylindry 4 wtryskiwacza, sterowanie: krótkołączna strona wysokiego napięcia po stronę niskiego napięciu
+113025	0x113025 Szybkość relayów i wstrzykiwaczy, napięcie zasilania
+113026	0x113026 Szybkość relayów i wstrzykiwaczy, napięcie napędowe
+113027	0x113027 Szybkość relayów i wstrzykiwacze, napięcie zasilania
+117120	0x117120 Przystosowanie w niewielkich ilościach, cylinder do wstrzykiwacza 1: wartość przystosowania poza zakresem złotych
+117121	0x117121 Przystosowanie minimalnej ilości, cylindryka do wstrzykiwacza 1: wartość regulacyjna poza zakresem złotych
+117123	0x117123 Przystosowanie minimalnego ilości, wstrzykiwacz cylindr 1, przystosowanie podstawowe: niepowodzone przechylanie kontrolera
+117124	0x117124 Przystosowanie minimalnej ilości, cylindr 1, przystosowanie podstawowe, wiarygodność: czas opóźnienia niewiarygodny w stosunku do wartości default
+117125	0x117125 Przystosowanie minimalnej ilości, wstrzykiwacz cylindr 1, podstawowe dostosowanie, wiarygodność: czas opóźnienia niewiarygodny w stosunku do ostatniej wartości.
+117126	0x117126 Przystosowanie minimalne, wstrzykiwacz cylindry 1, rozpoznawanie sygnału, przystosowanie podstawowe: nieprawidłowy
+117127	0x117127 Przystosowanie minimalnej ilości, wstrzykiwacz cylindr 1, rozpoznawanie sygnału: awaria
+117128	0x117128 Przystosowanie w małych ilościach, cylinder 1, plazybilność: sygnał nie jest plazybilny
+117220	0x117220 Przystosowanie w niewielkich ilościach, cylindryka do wstrzykiwacza 3: wartość przystosowania poza zakresem złotego
+117221	0x117221 Przystosowanie w małych ilościach, cylindryka do wstrzykiwacza 3: wartość regulacyjna poza zakresem złotego
+117223	0x117223 Przystosowanie minimalne, wstrzykiwacz cylindr 3, przystosowanie podstawowe: niepowodzone przechylanie regulatory
+117224	0x117224 Przystosowanie minimalnej ilości, cylindryka do wstrzykiwacza 3, przystosowanie podstawowe, wiarygodność: czas opóźnienia niewiarygodny w stosunku do wartości default
+117225	0x117225 Przystosowanie minimalnej ilości, wstrzykiwacz cylinder 3, podstawowe przystosowanie, wiarygodność: czas opóźnienia niewiarygodny w stosunku do ostatniej wartości nauczonej
+117226	0x117226 Przystosowanie minimalne, wstrzykiwacz cylindrów 3, rozpoznawanie sygnału, przystosowanie podstawowe: nieprawidłowa
+117227	0x117227 Przystosowanie minimalnej ilości, wstrzykiwacz cylindry 3, rozpoznawanie sygnału: nieprawidłowe działanie
+117228	0x117228 Przystosowanie w małych ilościach, cylindr 3, plazybilność: sygnał nie jest plazybilny
+117320	0x117320 Przystosowanie w niewielkich ilościach, cylinder cztery: wartość przystosowania poza zakresem złotych
+117321	0x117321 Przystosowanie do małych ilości, wstrzykiwacz cylindr 4: wartość regulacyjna poza zakresem żółtego
+117323	0x117323 Przystosowanie minimalne, cylindr 4 wstrzykiwacza, przystosowanie podstawowe: niepowodzone przechylanie kontrolera
+117324	0x117324 Przystosowanie minimalnej ilości, cylindr 4 wstrzykiwacza, przystosowanie podstawowe, wiarygodność: czas opóźnienia niewiarygodny w stosunku do wartości domyślnej
+117325	0x117325 Przystosowanie minimalnej ilości, wstrzykiwacz cylinder 4, podstawowe przystosowanie, wiarygodność: czas opóźnienia niewiarygodny w stosunku do ostatniej wartości
+117326	0x117326 Przystosowanie minimalne, wstrzykiwacz cylindr 4, rozpoznawanie sygnału, przystosowanie podstawowe: nieprawidłowy
+117327	0x117327 Przystosowanie minimalnej ilości, wstrzykiwacz cylindry 4, rozpoznawanie sygnału: awaria
+117328	0x117328 Przystosowanie w niewielkich ilościach, wstrzykiwacz cylindr 4, wiarygodność: sygnał nie wiarygodny
+117420	0x117420 Przystosowanie w niewielkich ilościach, cylinder do wstrzykiwacza 2: wartość przystosowania poza zakresem złotych
+117421	0x117421 Przystosowanie w małych ilościach, cylinder do wstrzykiwacza 2: wartość regulacyjna poza zakresem żółtej
+117423	0x117423 Przystosowanie minimalne, cylindr 2, przystosowanie podstawowe: niepowodzone przechylanie regulatory
+117424	0x117424 Przystosowanie minimalnej ilości, cylindryka wstrzykiwacza 2, przystosowanie podstawowe, wiarygodność: czas opóźnienia niewiarygodny w stosunku do wartości default
+117425	0x117425 Przystosowanie minimalnej ilości, wstrzykiwacz cylinder 2, podstawowe przystosowanie, wiarygodność: czas opóźnienia niewiarygodny w porównaniu z ostatnim wynikiem
+117426	0x117426 Przystosowanie minimalnego ilości, cylindr 2, rozpoznawanie sygnału, przystosowanie podstawowe: awaria
+117427	0x117427 Przystosowanie minimalnej ilości, cylindr 2, rozpoznawanie sygnału: awaria
+117428	0x117428 Przystosowanie w małych ilościach, cylindr 2, plazybilność: sygnał nie jest plazybilny
+118001	0x118001 Regulamin mieszania: Mieszaną do tłoczenia
+118002	0x118002 Mieszanie: Mieszane do tłuszczu
+118401	0x118401 Zmieszanie: Mieszane zbyt drobne, duże odstępstwo
+118402	0x118402 Zmieszanie: Mieszane do tłuszczu, duże odstępstwo
+118601	0x118601 Lambdasonde przed katalizatorem, regulacja mieszania: gaz odbywający się po katalizatorze zbyt tłusty
+118602	0x118602 Lambdasonde przed katalizatorem, regulacja mieszania: gaz po katalizatorze
+119001	0x119001 czujnik ciśnienia kolejowego, elektryczny: krótki odcinek po Plus
+119002	0x119002 czujnik prądu, elektryczny: krótki przełącznik według masy
+119404	0x119404 Sensor szlaku, sygnał: festliegend
+11A001	0x11A001 Wysoki nacisk paliwa, plazybilność: zbyt wysoki nacisk
+11A002	0x11A002 Wysokie ciśnienie paliwa, plazybilność: zbyt niskie ciśnienie
+11A401	0x11A401 Wysokie ciśnienie paliwa przy uwalnianiu wstrzyknięcia: zbyt niskie ciśnienie
+11B401	0x11B401 Wysokie ciśnienie paliwa w momencie lub po wydaniu zastrzyku (drugi setek warunków środowiskowych po opóźnieniu): zbyt niskie ciśnienie
+11B501	0x11B501 Wysoki ciśnienie paliwa po uwolnieniu wstrzyknięcia: zbyt niskie ciśnienie
+11C004	0x11C004 Value control valve, sterowanie: przerwanie przewodów
+11C401	0x11C401 Value control valve, sterowanie: krótki wstrzyknięcie po Plus
+11C402	0x11C402 Węzeł sterowania masą, sterowanie: krótki zakład według masy
+11C405	0x11C405 Węzeł sterujący, sterowanie, strona wysokiego napięcia: krótki zakład według plusu i masy
+11C406	0x11C406 Value control valve, sterowanie: krótki przewód od strony wysokiego napięcia do strony niskiego napięciu
+11C407	0x11C407 Value control valve, control, low voltage side: krótki wstrzyknięcie według plus i masa
+11CF30	0x11CF30 Mieszanie: błąd zbiorowy
+120208	0x120208 regulacja ciśnienia ładowania, plazybilność: zbyt wysoki nacisk
+120308	0x120308 regulacja ciśnienia ładowania, plazybilność: zbyt niskie ciśnienie
+120408	0x120408 regulacja ciśnienia ładowania, wyłączenie: budowa ciśnienia zamknięta
+121001	0x121001 czujnik ciśnienia ładowania, elektryczny: krótki wstrzyknięcie do Plus
+121002	0x121002 czujnik ciśnienia ładowania, elektryczny: krótki zakres masy
+121201	0x121201 Sensor prądu ładowania, plazybilność, przepływ: nadmiar presji
+121202	0x121202 czujnik prądu ładowania, plazybilność, przepływ: zbyt niskie ciśnienie
+121521	0x121521 Sensor prasowy: błąd zbiorowy
+121530	0x121530 Ciśnienie ładowania, plazybilność: zbyt wysokie ciśnienie
+121531	0x121531 Ciśnienie ładowania, obszar pracy: zbyt niskie ciśnienie
+121532	0x121532 Ciśnienie ładowania - Ciśnienie otoczenia, porównanie: zbyt wysokie ciśnienie ładunku
+121533	0x121533 Ciśnienie ładowania - Ciśnienie otoczenia, porównanie: zbyt niskie ciśnienie ładunku
+122001	0x122001 Węzeł do przepływu, sterowanie: krótki wstrzyknięcie po Plus
+122002	0x122002 Węzeł powietrzny, sterowanie: krótki zakład według masy
+122004	0x122004 Węzeł do przepływu, sterowanie: przerwanie przewodu
+122108	0x122108 Węzeł powietrzny: zamknięty
+122201	0x122201 Węzeł węgla, mechaniczny: Podejrzewa się, że węgla węgla jest otwarta
+123201	0x123201 Waste gate, sterowanie: podejrzenie błędów w sterowaniu odpadami
+123401	0x123401 Elektryczne odpady, nauki wstrząsające, chłodnicze uruchomienie: awaria
+123411	0x123411 Elektryczny węzeł odpadowy, nauki uderzenia: pozycja uderzenia (węzeł zapasowy otwarty) nie znaleziona
+123412	0x123412 Górka odpadów elektrycznych, odbiór: pozycja uderzenia (górka odpadowa zamknięta) nie znaleziona
+123421	0x123421 Górka odpadu elektrycznego, nauki uderzeniowe: pozycja startowa (górka odpadowa otwarta) nie znaleziona
+123422	0x123422 Elektryczny węzeł odpadowy, nauki uderzenia: pozycja startowa (węzeł zaprzestane) nie znaleziona
+123431	0x123431 Elektryczne odpady, uczenie się uderzenia: pozycja uderzenia (otwarte odpady) poza tolerancją
+123432	0x123432 Elektryczne odpady, uczenie się uderzenia: pozycja uderzenia (opuszczone) poza tolerancją
+123433	0x123433 Wydatki na odpady elektryczne, uczenie się podczas uderzeń: zakres ustawienia poza tolerancją
+123511	0x123511 Węzeł elektryczny do odpadu, węzeł do odpadu: ciężki
+123512	0x123512 Elektryczny węzeł do odpadu, węzełek do odpadu i start na zimno: ciężki
+123513	0x123513 Wypłata elektryczna, czujnik pozycji, napięcie zasilania, plazybilność: nadmiernie niski napięcie
+123516	0x123516 Elektryczne odpady, sterowanie: przerwanie przewodów
+123601	0x123601 Elektryczne odpady, sterowanie: krótki czas
+123602	0x123602 DME, błędy wewnętrzne, wskaźnik odpadu elektrycznego: zbyt wysoka temperatura
+123608	0x123608 DME, błędy wewnętrzne
+123701	0x123701 Elektryczny wstrzykiwacz, czujnik pozycji, elektryczny: krótki po Plus
+123702	0x123702 Górnik elektryczny, czujnik pozycji, elektryczny: krótki wstrzyknięcie według masy
+128101	0x128101 Lambdasonde vor Katalyzator, Systemprufung: Signal festliegend auf Mager
+128301	0x128301 Lambdasonde vor Katalyzator, Systemprufung: Signal festliegend auf Fett
+128901	0x128901 Lambdasonde przed katalizatorem, dynamika: powolna reakcja
+128B01	0x128B01 Lambdasonde przed katalizatorem, uszkodzenie: sonda niewłaściwie montowana w systemie gazowym
+128E01	0x128E01 Lambdasonde przed katalizatorem, elektryczne: przerwanie przewodnictwa
+129001	0x129001 Lambdasonde przed katalizatorem, przewody sygnalizacyjne: krótki wstrzyknięcie do Plus
+129002	0x129002 Lambdasonde przed katalizatorem, przewody sygnalizacyjne: krótki zakres po masie
+129201	0x129201 DME, błędy wewnętrzne: nieprawidłowy regulator dla lambadzondi przed katalizatorem
+129202	0x129202 DME, błędy wewnętrzne: uszkodzony regulator dla lambdasonde przed katalizatorem
+129A20	0x129A20 DME, błędy wewnętrzne: uszkodzony regulator dla lambdasonde przed katalizatorem
+129A21	0x129A21 DME, błędy wewnętrzne: uszkodzony regulator dla lambdasonde przed katalizatorem
+12A101	0x12A101 Lambdasonde nach Katalyzator, Systemprufung: Signal festliegend auf Fett
+12A102	0x12A102 Lambdasonde nach Katalyzator, Systemprufung: Signal festliegend auf Mager
+12A308	0x12A308 Lambdasonde po katalizatorze, dynamika, od tłuszczu do ciała: powolna reakcja
+12A701	0x12A701 Lambdasonde po katalizatorze, elektryczne: krótki po Plus
+12A902	0x12A902 Lambdasonde po katalizatorze, elektryczne: krótki wstrzyknięcie po masie
+12AB04	0x12AB04 Lambdasonde do katalizatora, elektryczne: przerwanie przewodów
+12AD01	0x12AD01 Lambdasonde nach Katalyzator: sygnał festliegend auf Mager
+12AE01	0x12AE01 Lambdasonde nach Katalyzator: sygnał festliegend auf Fett
+12AF20	0x12AF20 Lambdasonde nach Katalysator, im Schub, Mager: Signal festliegend
+12AF21	0x12AF21 Lambdasonde nach Katalysator, im Schub, Fett: Signal festliegend
+12B101	0x12B101 Lambda-sonden ogrzewanie przed katalizatorem, sterowanie: krótki przewód po plus
+12B102	0x12B102 Lambda sonda ogrzewanie przed katalizatorem, sterowanie: krótki zakres masy
+12B104	0x12B104 ogrzewanie przed katalizatorem, sterowanie: przerwanie przewodów
+12B301	0x12B301 Lambdassonda ogrzewanie po katalizatorze, sterowanie: krótki przewód po Plus
+12B302	0x12B302 Lambdassonda ogrzewanie po katalizatorze, sterowanie: krótki zakres po masie
+12B304	0x12B304 ogrzewanie z sondy lambdas po katalizatorze, sterowanie: przerwanie przewodów
+12B505	0x12B505 Lambdassonne ogrzewanie przed katalizatorem, funkcja: element ogrzewania niewłaściwy
+12B701	0x12B701 Lambdas-Sonde heating by catalyst, funkcja: zbyt wysoka odporność wewnętrzna
+12BD52	0x12BD52 Lambdasonde przed katalizatorem, elektryczne: przerwanie linii sygnałowej
+12BD60	0x12BD60 Lambdasonde przed katalizatorem, elektryczne: przerwanie masy wirtualnej
+12BD80	0x12BD80 Lambdasonde przed katalizatorem: błąd zbiorowy
+130001	0x130001 VANOS-magnetyczny zawór wejście, sterowanie: krótki zakres po Plus
+130002	0x130002 VANOS-magnetyczny zawór wejściowy, sterowanie: krótki zakład według masy
+130004	0x130004 VANOS-magnetyczny zawór wejście, sterowanie: przerwanie przewodów
+130104	0x130104 VANOS, wejście: błędy w regulaminie
+130108	0x130108 VANOS, wpis: błęd w regulaminie, pozycja nie osiągnięta
+130201	0x130201 VANOS-magnetyczny zawór wyłączenie, sterowanie: krótki zakres po Plus
+130202	0x130202 VANOS-magnetyczny zawór wyłączenie, sterowanie: krótki zakład według masy
+130204	0x130204 VANOS Magnetyczny zawór Wyjście, sterowanie: przerwanie przewodów
+130304	0x130304 VANOS, wyłączenie: błędy w regulaminie
+130308	0x130308 VANOS, wyłączenie: błędy w regulaminie, pozycja nie osiągnięta
+130E11	0x130E11 Sensor Einlassnockenwellensensens: sygnał jest nieprawdopodobny
+130E20	0x130E20 Płyn wejściowy: przekład kątowy do płyny poza tolerancją
+130F11	0x130F11 Odczuwalnik słoneczny: sygnał niewłaściwy
+130F20	0x130F20 Węglik wyjściowy: przekład kątowy do węgla poza tolerancją
+132101	0x132101 VANOS, wyłączenie: błąd zbiorowy
+132201	0x132201 VANOS, wprowadzenie: błąd zbiorowy
+132301	0x132301 VANOS: błędy zbiorowe
+132408	0x132408 VANOS, wyłączenie: Węże podłogowe nie znajdujące się w pozycji zamknięcia podczas startu
+132508	0x132508 VANOS, wejście: Węża w niezablokowanej pozycji podczas startu
+133010	0x133010 silnik zamienny Valvetronic, sterowanie: nie działa
+133011	0x133011 Valvetronic, napęd zasilania: nieprawidłowy
+133101	0x133101 Valvetronic-Relais, sterowanie: krótkie po Plus
+133102	0x133102 Valvetronic-Relais, sterowanie: krótki wstrzyknięcie według masy
+133104	0x133104 Valvetronic-Relais, sterowanie: przerwanie przewodu
+133201	0x133201 silnik zamienny Valvetronic, sterowanie: skrót do Plus
+133202	0x133202 silnik zamienny Valvetronic, sterowanie: krótki zakres masy
+133206	0x133206 Motor zamienny Valvetronic, sterowanie: Wyłączanie w trakcie jazdy
+133304	0x133304 DME, błędy wewnętrzne, Valvetronic: ochrona części, system wyłączenia
+133710	0x133710 Valvetronic, adaptacja fal ekscentrycznych: osiągnięty w momencie uderzenia
+133B04	0x133B04 System valvetronic: nie ma możliwości zmiany
+133E10	0x133E10 System Valvetronic: wyłączony, zbyt częste błędy w ustawie
+134A02	0x134A02 silnik zamienny Valvetronic: przeciążenie
+134F01	0x134F01 Valvetronic, zakres ustawienia: Ucznienie poza tolerancjami
+134F02	0x134F02 Valvetronic, zasięg ustawienia:
+134F04	0x134F04 Valvetronic, zakres ustawień: podpowiednie badania zakresu błędów
+134F08	0x134F08 Valvetronic, obszar ustawienia: podprzetwarzanie obszarów
+134F10	0x134F10 Valvetronic, zakres ustawienia: Wstrzyknięcie nie wykryte ze względu na warunki środowiskowe
+135302	0x135302 Silnik zamienny Valvetronic: ochrona części, system wyłączenia
+135401	0x135401 DME, błędy wewnętrzne, Valvetronic: stopnia końcowa przeciążona
+135501	0x135501 DME, błędy wewnętrzne, Valvetronic: nadwyżka poziomu zabezpieczenia przed przeciążeniem
+135502	0x135502 silnik zamienny Valvetronic: przekroczono poziom zabezpieczenia przed przeciążeniem
+135608	0x135608 System valvetronic: nie wykryto ruchu
+135704	0x135704 System Valvetronic: nadwyżka poziomu ostrzeżenia
+135705	0x135705 System valvetronic: wyłączony, zbyt często przekraczający poziom ostrzeżenia
+135706	0x135706 Valvetronic System: nauczony pod atakiem
+135808	0x135808 silnik zamienników Valvetronic, czujniki pozycji: przełączenie lub przerwanie przewodów
+135908	0x135908 silnik zamienny Valvetronic, czujniki pozycji: napięcie napędowe nieprawidłowe
+135A08	0x135A08 Valvetronic-Stellmotor, czujnik pozycji: sygnał nieprawdopodobny
+135A10	0x135A10 silnik valvetronic, czujniki pozycji: zakręt ekscentryczny jest błędny
+135B10	0x135B10 silnik zamienny Valvetronic, sterowanie fazą U: przerwanie przewodów
+135B11	0x135B11 Motor zamienny Valvetronic, sterowanie fazą V: przerwanie przewodów
+135B12	0x135B12 silnik zamienny Valvetronic, sterowanie fazą W: przerwanie przewodów
+135C10	0x135C10 silnik zastępczy Valvetronic, czujniki pozycji: wykryto błędy
+135C11	0x135C11 silnik zamienny Valvetronic, czujniki pozycji: sygnały nie do wiedzy
+138101	0x138101 węzeł do gazu, sterowanie: krótki przejście po plus
+138102	0x138102 Węzeł spalania, sterowanie: krótki zakład według masy
+138104	0x138104 węzeł odkurzający, sterowanie: przerwanie przewodów
+138201	0x138201 Głóźnia, górne, napięcie napędowe, diagnostyka własna: nieprawidłowa
+138301	0x138301 Głupkowe wyczucie, górne, diagnoza właściwa: wykryto nadtemperaturę
+138401	0x138401 Głowkowy wyładowanie, górne, diagnoza własna: błędy elektryczne
+138501	0x138501 Głowkowe jałousie, wyżej: niewykryte wstrząsy w dół
+138601	0x138601 Głupkowe wysiłki, górne: niewykryte.
+138701	0x138701 Głowkowe jałousie, górne: uderzenie w górę wykryte przedwczesnie
+138901	0x138901 Kołowa jałozja, w dół, sterowanie: krótki koniec po plus
+138902	0x138902 Głowko-głowko, w dół, sterowanie: krótkie po masie
+138904	0x138904 Głowkowy wyłączenie, w dół, sterowanie: przerwanie przewodów
+138A11	0x138A11 węzeł wyprężony, możliwość wykrycia: czas przechowywania nie jest możliwe do wykrycia
+138A12	0x138A12 węzeł spalania: bez zgłoszenia zwrotu
+140001	0x140001 Sprzęt do spalania, kilku cylindrów: wstrzyknięcie jest wyłączone
+140002	0x140002 Wykładniki spalinowe, kilkucylindrowe: szkodliwe dla gazu po uruchomieniu
+140004	0x140004 Sprzęty do spalania, wielokrotne cylindry: szkodliwe dla emisji
+140010	0x140010 Sprzęt do spalania, kilkucylindrowy: wykryty
+140011	0x140011 Wykładniki spalania: odłączenie wstrzyknięcia
+140101	0x140101 Sprzęt do spalania, cylinder 1: wstrzyknięcie jest wyłączone
+140102	0x140102 Wykładniki spalania, cylinder 1: szkodliwe dla gazu po rozpoczęciu
+140104	0x140104 Sprzęt do spalania, cylinder 1: szkodliwe dla emisji
+140110	0x140110 Wyłączające się do spalania, cylinder 1: wykryte
+140201	0x140201 Sprzęt do spalania, cylinder 2: wstrzyknięcie jest wyłączone
+140202	0x140202 Wykładniki spalania, cylinder 2: powodujące zanieczyszczenie po rozpoczęciu
+140204	0x140204 Sprzęt do spalania, cylinder 2: szkodliwy dla gazu spalin
+140210	0x140210 wyłączające się do spalania, cylinder 2: wykryte
+140301	0x140301 Sprzęt spalania, cylinder 3: wstrzyknięcie jest wyłączone
+140302	0x140302 Sprzęt spalania, cylinder 3: szkodliwe dla odpadu po uruchomieniu
+140304	0x140304 Wykładniki spalania, cylinder 3: szkodliwe dla gazu odpadowego
+140310	0x140310 Wyłączające się do spalania, cylinder 3: wykryte
+140401	0x140401 Sprzęt do spalania, cylinder 4: wstrzyknięcie jest wyłączone
+140402	0x140402 Wykładniki spalania, cylinder 4: szkodliwe dla gazu po uruchomieniu
+140404	0x140404 Wykładniki spalania, cylinder 4: szkodliwe dla emisji
+140410	0x140410 Wyłączające się do spalania, cylinder 4: wykryte
+150102	0x150102 oczyszczanie, cylinder 1: trwałość paliwa zbyt krótka
+150202	0x150202 oczyszczanie, cylinder 2: zbyt krótki czas spalania
+150302	0x150302 oczyszczanie, cylindr 3: zbyt krótki czas spalania
+150402	0x150402 oczyszczanie, cylinder 4: trwałość paliwa zbyt krótka
+150C11	0x150C11 wypełnienie, cylinder 1: czas spalania poza tolerancją
+150C12	0x150C12 wypełnienie, cylinder 2: czas spalania poza tolerancją
+150C13	0x150C13 wypełnienie, cylinder 3: czas spalania poza tolerancją
+150C14	0x150C14 wypełnienie, cylinder 4: czas spalania poza tolerancją
+152001	0x152001 Szybkość relayów i wstrzykiwaczy, napięcie napędowe Szybkie przesyłanie po plus
+152007	0x152007 Szybkie odcinkowanie i wtryski, napięcie napędowe
+152008	0x152008 obwód, napięcie napędowe: wyłączenie lub wyłączenie silnika
+152108	0x152108 Superblokujące cylindryka 1: wyłączenie wstrzykiwań
+152118	0x152118 Superblokujące cylinder 1: stałe odłączenie wtryskowe
+152208	0x152208 Silinda superblokowa 2: wyłączenie wstrzykiwań
+152218	0x152218 Silnikowe zapięcie: stałe odłączenie wtryskowe
+152308	0x152308 Silindry superblokowe 3: wyłączenie wstrzykiwań
+152318	0x152318 Silnikowy zapał: stałe odłączenie wtryskowe
+152408	0x152408 Superblokujące cylinder 4: wyłączenie wstrzykiwań
+152418	0x152418 Silnikowe zapięcie silnika 4: stałe odłączenie wtryskowe
+152D08	0x152D08 Superklapki: wyłączenie wstrzykiwań
+160001	0x160001 czujnik pętli, sygnał: brak
+160020	0x160020 czujnik pętli: zniekształcony sygnał pętli
+160501	0x160501 ogrzewanie i sterylizacja węglowe, sterowanie: krótki przewlek po plus
+160502	0x160502 ogrzewanie i sterylizacja węglowe, sterowanie: krótki zakres masy
+160504	0x160504 ośrodek podgrzewczy, sterowanie: przerwanie przewodów
+160510	0x160510 czujnik pętli, plazybilność: kierunek obrotu nie jest plazybilny
+164020	0x164020 czujnik pływający do wejścia, elektryczny: wstrzymanie po plusie
+164021	0x164021 czujnik pływający, elektryczny: łącznik po masie
+164030	0x164030 czujnik pływający, elektryczny: wstrzymanie po plusie
+164031	0x164031 czujnik pływający w wyniku wygaszenia, elektryczny: łączność w stosunku do masy
+164040	0x164040 Włókno wejściowe: niewłaściwa montaż
+164041	0x164041 Węglik wyjściowy: niewłaściwa montaż
+168001	0x168001 Sensor Klopfsensor 1, sygnał: Motorgerausch uber Grenzwert
+168002	0x168002 Sensor uderzenia 1, sygnał: ruch silnikowy poniżej granicy lub przerwanie przewodów
+168101	0x168101 Sensor Klopfsensor 2, sygnał: Motorgerausch uber Grenzwert
+168102	0x168102 Sensor uderzający 2, sygnał: silnik podgraniczny lub przerwana w przewodzie
+168A20	0x168A20 Wykonanie regulacji: błędy w systemie
+168A30	0x168A30 czujnik uderzenia, elektryczny: wejście sygnałowe A, krótki przełączenie po Plus
+168A31	0x168A31 czujnik uderzający, elektryczny: wejście sygnałowe A, krótki zakres masy
+168A40	0x168A40 czujnik uderzający, elektryczny: wejście sygnałowe B, krótki wstrzyknięcie po plus
+168A41	0x168A41 Sensor uderzający, elektryczny: wejście sygnałowe B, krótki zakres masy
+168A50	0x168A50 Sensor uderzający 2, elektryczny: wejście sygnałowe A, krótki przewód do plus
+168A51	0x168A51 Sensor uderzający 2, elektryczny: włączenie sygnałowe A, krótki zakres masy
+168A60	0x168A60 czujnik uderzający 2, elektryczny: wejście sygnałowe B, krótki przełączenie po Plus
+168A61	0x168A61 Sensor uderzający 2, elektryczny: wejście sygnałowe B, krótki zakres masy
+180001	0x180001 katalizator: stopnia działania poniżej granicy
+191001	0x191001 Węglowy zawór, sterowanie: krótki wstrzyknięcie po Plus
+191002	0x191002 Dystrybucyjny zawór, sterowanie: krótki zakład według masy
+191004	0x191004 Węglowy zawór, sterowanie: przerwanie przewodów
+1A2001	0x1A2001 Elektrowy łącznik, sterowanie: krótki przełączenie po Plus
+1A2002	0x1A2002 Elektrowy przełącznik, sterowanie: krótki zakres masy
+1A2004	0x1A2004 Elektryczne przełączniki, sterowanie: przerwanie przewodów
+1A2601	0x1A2601 Elektryczne szyby zabezpieczające, sterowanie: krótki wstrzyknięcie po Plus
+1A2602	0x1A2602 Elektryczne szyby zabezpieczające, sterowanie: krótki zakres masy
+1A2604	0x1A2604 Elektrowy lukotyk z reletem zabezpieczającym, sterowanie: przerwanie przewodów
+1B0A20	0x1B0A20 Dyskryminacja niewłaściwej drogi: nadmierna prędkość roweru
+1B0A21	0x1B0A21 Dyskryminacja ruchu: brak sygnału biegów
+1B0A40	0x1B0A40 Prędkość pojazdu, plazybilność: prędkość zbyt wysoka
+1B0A60	0x1B0A60 Prędkość pojazdu, plazybilność: minimalna prędkość pod ciężarem nie jest plazybilna
+1B0A61	0x1B0A61 Prędkość pojazdu, placybilność: minimalna prędkość w ruchu nie jest plastyczna
+1B0A62	0x1B0A62 Prędkość pojazdu, placybilność: sygnał prędkości nie jest plastyczny
+1B0A64	0x1B0A64 prędkość pojazdu, czujnik biegów wstecz/lewo, odwrotność sygnału: nie do wiedzy
+1B0A65	0x1B0A65 prędkość pojazdu, czujnik biegów przedniej/lewej strony, sygnał: nie do wiedzy
+1B0A66	0x1B0A66 prędkość pojazdu, czujnik biegów tylnej/prawej części biegu, odchylenie sygnału: niewyraźne
+1B0A67	0x1B0A67 prędkość pojazdu, czujnik biegów przed/prawicowo, sygnał przemieszczania się: niewyraźnie
+1B2001	0x1B2001 EWS zabezpieczenie przed manipulacją: EWS blokuje ruch silnika
+1B2002	0x1B2002 EWS Ochrona przed manipulacjami: nie zaprojektowana wartość początkowa
+1B2008	0x1B2008 EWS Ochrona przed manipulacjami: nieprawdopodobna odpowiedź
+1B2201	0x1B2201 DME, błędy wewnętrzne, dane EWS: brak możliwości pamięci
+1B2202	0x1B2202 DME, błędy wewnętrzne, dane EWS:
+1B2208	0x1B2208 DME, błędy wewnętrzne, dane EWS: błędy w badaniu
+1B2209	0x1B2209 DME, błędy wewnętrzne, dane EWS: błędy w pisaniu Secret Key
+1B2301	0x1B2301 Przesłanie EWS-DME: brakuje
+1B2302	0x1B2302 Wiadomość EWS-DME błędna: błędy w kształcie
+1B2304	0x1B2304 Wiadomość EWS-DME błędna: przejście czasu
+1B5101	0x1B5101 Przyczepka 15_3, przewód z CAS, elektryczny: krótki po Plus
+1B5102	0x1B5102 Przyczep 15_3, przewód z CAS, elektryczny: krótki zakres masy
+1B5202	0x1B5202 Przyczep 15N_1, zasilanie podłączone przez CAS, elektryczne: krótki przewlek po masie
+1B5302	0x1B5302 Przyczepka 15N_2, zasilanie podłączone przez CAS, elektryczne: krótki zakres masy
+1B5402	0x1B5402 Przyczep 15N_3, zasilanie włączone przez CAS, elektryczne: krótki przewód według masy
+1B6008	0x1B6008 Zmiana hamulcowa, wiarygodność: sygnał niewiarygodny
+1BC004	0x1BC004 Sensor zerowy, adaptacja: niewykonane (MSA wyłączony)
+1BC101	0x1BC101 Sensor zerowy, wiarygodność: sygnał niewiarygodny
+1BC115	0x1BC115 czujnik prądu, elektryczny: krótki przełączenie po Plus
+1BC116	0x1BC116 Sensor prędkości, elektryczny: krótki zakres masy
+1BC117	0x1BC117 czujnik prędkości, wiarygodność, pozycja niewiarygodna
+1BC118	0x1BC118 Sensor prędkości, wartości uczenia się: niewygodne lub brak pamięci
+1BC119	0x1BC119 czujnik prędkości: pozycja dźwigni niewłaściwa
+1BC11A	0x1BC11A Sensor prędkości, komunikacja: błędne informacje o stanie
+1BC11B	0x1BC11B Sensor prędkości, plazybilność: temperatura jest zbyt wysoka
+1BC11C	0x1BC11C czujnik prędkości, komunikacja: brak
+1BC11D	0x1BC11D czujnik prędkości, plazybilność: wykrywa się kontakt z zakrętami
+1BC11E	0x1BC11E czujnik prędkości, komunikacja, szybki kanał: usunięty
+1BC11F	0x1BC11F czujnik prędkości, komunikacja, spowolny kanał: zaskoczony
+1BD401	0x1BD401 czujnik biegów z tyłu/lewu, elektryczny: krótki przewód do Plus
+1BD402	0x1BD402 Sensor biegów z tyłu/lewa, elektryczny: krótki zakres masy
+1BD404	0x1BD404 Sensor biegów od tyłu/lewa, elektryczny: przerwanie przewodów
+1BD501	0x1BD501 Sensor biegów przed/lewo, elektryczny: krótki wstrzyknięcie do Plus
+1BD502	0x1BD502 Sensor prędkości obrotu przedniej/lewej, elektryczny: krótki zakres masy
+1BD504	0x1BD504 Sensor prędkości obrotu przed/lewo, elektryczny: przerwanie przewodu
+1BD601	0x1BD601 Sensor biegów z tyłu/prawej strony, elektryczny: krótki przewód do Plus
+1BD602	0x1BD602 Sensor biegów kółkowych od tyłu/prawej, elektryczny: krótki zakres masy
+1BD604	0x1BD604 Sensor biegów od tyłu/prawej, elektryczny: przerwanie przewodów
+1BD701	0x1BD701 Sensor biegów przed/prawicowy, elektryczny: krótki przewód do plus
+1BD702	0x1BD702 Sensor biegów przed/prawicowy, elektryczny: krótki zakres masy
+1BD704	0x1BD704 Sensor biegów przed/prawicowy, elektryczny: przerwanie przewodów
+1C0001	0x1C0001 regulacja ciśnienia silnikowego, placybilność: wahań ciśnienia
+1C0101	0x1C0101 regulacja ciśnienia silnikowego, elastyczność, statyczność: zbyt wysokie ciśnienie
+1C0102	0x1C0102 regulacja ciśnienia silnika, płynność, statyczność: zbyt niski ciśnienie
+1C0201	0x1C0201 Węzeł napędowy silnikowy, sterowanie: krótki wstrzyknięcie po Plus
+1C0202	0x1C0202 Węzeł napędowy silnikowy, sterowanie: krótki zakład według masy
+1C0204	0x1C0204 Węzeł napędowy silnikowy, sterowanie: przerwanie przewodów
+1C0301	0x1C0301 Węzeł napędowy silnikowy: przycisany w pozycji pełnej otwierania (minimalny napięcie starym)
+1C0302	0x1C0302 Węzeł regulacyjny prądu silnikowego: przycisany w pozycji niewymierzonej (maksymalny prężnik starego)
+1C0401	0x1C0401 Sprzęt napędowy silnika: niestabilny
+1C2001	0x1C2001 pompę silnikową: zbyt wysokie ciśnienie
+1C2002	0x1C2002 pompa motoryzacyjna: zbyt niski ciśnienie
+1C3001	0x1C3001 czujnik ciśnienia silnikowego, elektryczny: krótki przełączenie po Plus
+1C3002	0x1C3002 czujnik ciśnienia silnikowego, elektryczny: krótki zakres masy
+1C3101	0x1C3101 czujnik ciśnienia silnikowego, plazybilność: nadmiar ciśnienia przed uruchomieniem silnika
+1C3108	0x1C3108 Sensor ruchu silnikowego, sygnał: festliegend
+1C4002	0x1C4002 poziom silnika: zbyt niski
+1C4110	0x1C4110 czujnik stanu oleju, elektryczny: awaria
+1C4116	0x1C4116 czujnik stanu oleju, elektryczny: poziom awarii
+1C4118	0x1C4118 czujnik stanu oleju, elektryczny: temperatura nie działa
+1C4119	0x1C4119 Sensor temperatury silnikowej, elektryczny: nie działa
+1C4121	0x1C4121 Sensor stanu oleju: brak sygnału
+1C4122	0x1C4122 Sensor stanów starszych: sygnał nieprawdopodobny
+1D2401	0x1D2401 Termostat oznaczalny, sterowanie: krótki wstrzyknięcie po plus
+1D2402	0x1D2402 Termostat oznaczalny, sterowanie: krótki zakres masy
+1D2404	0x1D2404 Termostat oznaczalny, sterowanie: przerwanie przewodu
+1D3001	0x1D3001 łącze, plazybilność: przenośny moment zbyt niski, łącze nieznacznie uszkodzone
+1D3101	0x1D3101 łączenie, plazybilność: przenośny moment zbyt niski, łączenie uszkodzone
+1D3201	0x1D3201 łączenie, plazybilność: przenośna moc jest zbyt niska, łączenie jest bardzo uszkodzone
+1D3211	0x1D3211 Temperatura łączenia: Warning threshold 1 bez uszkodzenia przekroczona
+1D3212	0x1D3212 Temperatura łączenia: przewyższenie warunkowego poziomu 2 bez uszkodzenia
+1D3650	0x1D3650 Wstecz, plazybilność: tłumaczenie nie do wiedzy
+1D3701	0x1D3701 Czas włączenia: dostosowanie
+1D3810	0x1D3810 Przełączniki łączące się: pozycje między sobą nie do wiedzy
+1D3901	0x1D3901 EGS, obserwacja sygnału (prędkość turbiny): nieprawidłowy zawartość sygnału
+1D3A01	0x1D3A01 EGS, monitorowanie sygnału (rzędnik odbicia): nieprawidłowy zawartość sygnału
+1D3B01	0x1D3B01 EGS, obserwacja sygnału (informacja o przejściu): nieprawidłowe zawartość sygnału
+1D3C01	0x1D3C01 EGS, obserwacja sygnału (status przełączenia): nieprawidłowe zawartość sygnału
+1D3F01	0x1D3F01 Temperatura biegów biegów wychodzących: wykryto nadtemperaturę z możliwym uszkodzeniem przewody biegów Biegów biegnących biegów
+1D4001	0x1D4001 Temperatura biegów biegów Wyjście z biegu: wykryto nadtemperaturę z uszkodzeniem biegów.
+1D4101	0x1D4101 Przełączniki: Aktywne
+1E5201	0x1E5201 Ograniczenie prędkości jazdy w pojazdie stałym: prędkość bezprzewodowa zbyt długa
+1E5301	0x1E5301 Ochrona przed manipulacjami: zbyt duża moc silnika
+1E5A20	0x1E5A20 Ograniczenie torów silnikowych: maksymalny tor stale przekraczający
+1F0514	0x1F0514 Valvetronic, napięcie napędowe: krótki wstrzyknięcie według masy
+1F0515	0x1F0515 Valvetronic, napięcie napędowe: przerwanie przewodów
+1F0516	0x1F0516 DME, błędy wewnętrzne, funkcja bezpieczeństwa: AD-wanderer
+1F0517	0x1F0517 DME, błędy wewnętrzne, funkcja bezpieczeństwa: AD-Wandler
+1F0519	0x1F0519 DME, błędy wewnętrzne, funkcja bezpieczeństwa: sygnałowo-wspustnianie modułu pedału jazdy lub wskaźnika pedału
+1F0520	0x1F0520 DME, błędy wewnętrzne, funkcja bezpieczeństwa:
+1F0522	0x1F0522 DME, błędy wewnętrzne, funkcja bezpieczeństwa: ograniczenie ilości wstrzyknięcia poziom 1
+1F0523	0x1F0523 DME, błędy wewnętrzne, funkcja bezpieczeństwa: ograniczenie ilości wstrzyknięcia poziom 2
+1F0528	0x1F0528 DME, błędy wewnętrzne, funkcja zabezpieczająca: kodowanie wariantów
+1F0530	0x1F0530 DME, błędy wewnętrzne: Test ścieżki przejścia przez moduł monitorowania
+1F0904	0x1F0904 DME, błędy wewnętrzne, sterowanie Valvetronic: awaria
+1F1401	0x1F1401 DME, błędy wewnętrzne, monitorowanie MSA: błędne obliczenie
+1F1A50	0x1F1A50 DME, błędy wewnętrzne: niewłaściwe odcinanie EEPROM
+1F1A51	0x1F1A51 DME, błędy wewnętrzne: EEPROM
+1F1A52	0x1F1A52 DME, błędy wewnętrzne: błędne pisanie EEPROM
+1F1A60	0x1F1A60 DME, błędy wewnętrzne: błędy modułu monitorowania
+1F1A70	0x1F1A70 DME, błędy wewnętrzne, monitorowanie
+1F1A71	0x1F1A71 DME, błędy wewnętrzne, monitorowanie
+1F1A80	0x1F1A80 DME, błędy wewnętrzne, wyjście obserwatora: nieprawidłowe działanie
+1F1A81	0x1F1A81 DME, błędy wewnętrzne, wynik obserwacyjny: błędne komunikowanie pytania/odpowiedzi
+1F1A82	0x1F1A82 DME, błędy wewnętrzne, wyjście obserwacyjne: wykrycie nadpłonności
+1F1A90	0x1F1A90 DME, błędy wewnętrzne, monitorowanie 5V
+1F1A91	0x1F1A91 DME, błędy wewnętrzne, monitorowanie 5V
+1F1A92	0x1F1A92 DME, błędy wewnętrzne, monitorowanie 5V
+1F1AA0	0x1F1AA0 DME, błędy wewnętrzne: reset oprogramowania
+1F1AA1	0x1F1AA1 DME, błędy wewnętrzne: reset oprogramowania
+1F1AA2	0x1F1AA2 DME, błędy wewnętrzne: reset programu
+1F2102	0x1F2102 Odłączenie funkcji, podwyżka mocy: nie występuje
+1F2104	0x1F2104 DME, fałszywy zapis danych: CAN Timeout
+1F2108	0x1F2108 DME, fałszywy zapis danych: obserwacja wariantów
+1F2601	0x1F2601 DME, kod: brakuje
+1F2604	0x1F2604 DME, kod: brak lub niewłaściwy numer jazdy
+1F2701	0x1F2701 DME, kodowanie: błędy w pisaniu
+1F2702	0x1F2702 DME, kodowanie: próba podpisów błędna
+1F2704	0x1F2704 DME, kodowanie: dane niemożliwe do uznania
+1F4A01	0x1F4A01 Wykonanie i wstrzyknięcie relayów, sterowanie: krótki przewód po plus
+1F4A02	0x1F4A02 Szybkość i wstrzyknięcie relayów, sterowanie: krótki zakres masy
+1F4A10	0x1F4A10 Szybkość i wstrzyknięcie relayów, sterowanie: przerwanie przewodów
+1F5020	0x1F5020 DME, błędy wewnętrzne, czujnik temperatury wewnętrznej: zbyt wysoka wartość
+1F5021	0x1F5021 DME, błędy wewnętrzne, czujnik temperatury wewnętrznej: zbyt niski
+1F5101	0x1F5101 DME, błędy wewnętrzne, czujnik temperatury wnętrza: nadtemperatura
+1FB001	0x1FB001 Zgłoszenie kontroli i kontroli: bateria OK (w trybie transportu)
+1FB101	0x1FB101 Przegląd kontroli: bateria jest mocno obciążona
+1FB201	0x1FB201 Sprawdź kontrolny: Motor zu heiss!
+1FB301	0x1FB301 Przegląd kontrolny: silnik uberhitzt!
+1FB401	0x1FB401 Check-Control: silnik na gorąco!
+1FB501	0x1FB501 Sprawdzenie-Kontrolowanie-Powiadomienie: Motorolstand! Motorol nachfullen
+1FB601	0x1FB601 Check-Control-Melding: Start-/Stop Automatik wyłączony!
+1FB701	0x1FB701 Check-Control-Melding: Start- /Stop- Automatik wybuchł!
+1FB801	0x1FB801 Przegląd kontrolny: ciężarówka!
+1FB901	0x1FB901 / Check-Control - prędkość!
+1FBC01	0x1FBC01 Sprawdzenie-Kontrolowanie-Powiadomienie: Transportmodus aktiv
+201004	0x201004 Klient CBS: Wydawanie wartości zapasowej
+201010	0x201010 Hardware CAN: uszkodzone
+201020	0x201020 Hardware FlexRay: uszkodzone
+201101	0x201101 DME, zabezpieczenie przed manipulacjami: wykryte manipulowanie programem lub danymi
+20A701	0x20A701 System pogrzebowy silnikowy: prędkość pompy pogrzebowej poza tolerancją
+20A801	0x20A801 System chłodniczy silnika: Wyłączenie pompy chłodniczej z powodu nadtemperatury
+20A802	0x20A802 System motorowy chłodniczy: Wyłączenie pompy chłodniczej z powodu nadpływu
+20A804	0x20A804 System motoryzacyjny chłodzący: Wyłączenie pompy chłodniczej z powodu blokowania
+20A902	0x20A902 System silnika chłodniczego, o zmniejszonej mocy: napięcie napędowe pompy chłodniczej zbyt niskie
+20A904	0x20A904 System motorowy chłodzący, o ograniczonej mocy pracy: pompa chłodnicze przekroczona poziomem temperatury
+20A908	0x20A908 System motoryzacyjny, o ograniczonej mocy pracy: pompę do ogrzewania nad poziomem temperatury 2
+20AB08	0x20AB08 System pogrzebowy silnikowy: brak alarmowego sygnału na pompie do ogrzewania
+20BA20	0x20BA20 Przełącznik, sygnał: sygnał
+210201	0x210201 Generator, elektryczny: nie działa
+210301	0x210301 Generator, plazybilność, elektryczny: obliczony
+210401	0x210401 Generator, temperatura: nadtemperatura
+210601	0x210601 Generator, mechaniczny: nieprawidłowy
+210801	0x210801 Generator: niewłaściwy typ
+210C01	0x210C01 Generator, komunikacja: błąd autobusowy
+211A21	0x211A21 BSD bus: błędy komunikacyjne
+211F01	0x211F01 Generator/Starter Generator: brakuje kodowania
+211F03	0x211F03 Generator / generator startowy: błędne kodowanie lub stan programu
+213301	0x213301 Zarządzanie prądem, nadpłynność: wykryto nadpłynie
+213401	0x213401 Zarządzanie prądem, pod napięciem: wykryto pod napięcie
+213501	0x213501 Zarządzanie zasilą, monitorowanie baterii: niski rozładowanie
+213604	0x213604 zarządzanie energią, nadzór nad tramwajem emerytalnym
+213701	0x213701 Zarządzanie energią elektryczną: bezbateryjne działanie
+213801	0x213801 Bateria, transport: Bateria uszkodzona w transporcie
+213901	0x213901 Redukcja konsumenta: aktywna
+213A01	0x213A01 Bateria, transport, monitorowanie: rozładowanie baterii na transport
+213A20	0x213A20 Gotowe napięcie sieci, obszar pracy: nadmiar napięcia
+213A21	0x213A21 Wpływ sieci na pokładzie, obszar pracy: zbyt niski
+213B08	0x213B08 Zarządzanie energią, identyfikacja stanu baterii: uszkodzenie baterii
+213C08	0x213C08 Zarządzanie energią, identyfikacja stanu baterii: niski rozładowanie
+215001	0x215001 Zaawansowana komunikacja, inteligentny czujnik baterii: nie działa
+215101	0x215101 Inteligentny czujnik baterii, plazybilność: Temperatura nie do wiedzy
+215104	0x215104 Inteligentny czujnik baterii, placybilność: napięcie nie do wiedzy
+215108	0x215108 Inteligentny czujnik akumulatora, plazybilność: prąd nie jest prawdopodobny
+215701	0x215701 Inteligentny czujnik baterii, diagnoza własna: błędy w systemie
+215801	0x215801 Inteligentny czujnik baterii, przewodnik budzący się, elektryczny: krótki przewód w zależności od plusu lub masy
+215901	0x215901 Inteligentny czujnik baterii, kompatybilność: wersja nie jest wiarygodna
+215A01	0x215A01 Inteligentny czujnik baterii, przewód budzący się, elektryczny: przerwanie przewodu
+216002	0x216002 MSA, monitorowanie: przejście czasu
+216104	0x216104 MSA, monitorowanie: opóźnienie rozpoczęcia
+216110	0x216110 Startggregat Starter: liczba przewyższonych startów MSA reflex
+216111	0x216111 Startggregat Rozprzątanie szczelin: liczba przewyższonych startów silnika
+218001	0x218001 jednostka ładowania baterii: błędy wewnętrzne
+218101	0x218101 jednostka ładowania baterii: nieprawidłowe monitorowanie przewodów
+218201	0x218201 Jednostka ładowania baterii: Bateria dodatkowa uszkodzona
+218301	0x218301 Jednostka ładowania baterii: błędy w rozciąganiu lub drzewie kablowej lub dodatkowej baterii
+21A001	0x21A001 Metoda montażu: aktywna
+21A210	0x21A210 Pozycja wsparcia startowego, obserwacja sygnału (status_godność_FSSP): nieważne zawartość sygnału
+21A411	0x21A411 Niewykorzystane pamięci danych, wartość pomiarowa: Adres nieważny
+21A412	0x21A412 Przechowywanie danych nieprawidłowych: parametry aplikacyjne
+21A413	0x21A413 Przechowywanie danych niewykorzystanych: stosowanie zmienione na czas trwania
+21A414	0x21A414 Przechowywanie danych niewykorzystanych, wartość pomiarowa: wskaźnik niezależny
+21A415	0x21A415 Przechowywanie danych niewykorzystanych, wartość pomiarowa: Nieważne do zastosowania
+21A416	0x21A416 Niewykorzystanie pamięci danych: nieprawidłowy dostęp do pamięci
+21A417	0x21A417 zapasy danych z niewypełnienia: osiągnięte maksymalne zmiany sektora
+21A418	0x21A418 Wykrywacz danych, nagłówek: Adres nieważny
+21A419	0x21A419 Przechowywanie danych w niewykorzystanym formie, nagłówek: wskaźnik nielegalny
+21A41A	0x21A41A Przechowywanie danych z wnętrza, nagłówki: nieważne do zastosowania
+230008	0x230008 Komunikacja Koordynator snu: wiadomość nie do odczytu
+231501	0x231501 Wpis błędu w pamięci: wypełnione puffery przesyłowe
+231502	0x231502 Nieprawidłowy zapis pamięci: niepowodzenie wysyłania
+231F04	0x231F04 A- i FA-CAN, przesyłki (transmisje): brak
+233004	0x233004 Usługa (0x5E0, stany diagnostyczne czujnika OBD): brak
+235805	0x235805 Flexray, przesłanie Status dynamiki jazdy, 53.1.4): błędy w sygnale
+CD840A	0xCD840A Autobus FA-CAN: błędy w komunikacji
+CD841F	0xCD841F FlexRay Bus: błędy w komunikacji po FlexRay Wake-up
+CD8420	0xCD8420 FlexRay Bus: błędy komunikacyjne
+CD8486	0xCD8486 Autobus A-CAN: błędy w komunikacji
+CD8801	0xCD8801 FlexRay Controller, start: przekroczony maksymalny czas startu
+CD8B02	0xCD8B02 FlexRay, wiadomość (diagnoza OBD 1, 263.3.4): Badanie żywe
+CD8B04	0xCD8B04 FlexRay, wiadomość (diagnoza OBD 1, 263.3.4): brak
+CD8BFF	0xCD8BFF błędy sieciowe: tylko do testowania
+CD8E10	0xCD8E10 LIN Bus: błędy w komunikacji
+CD8E11	0xCD8E11 LIN, komunikacja (jednostka ładowania baterii dodatkowej): brak
+CD8E12	0xCD8E12 LIN, komunikacja (generatora): brakuje
+CD8F01	0xCD8F01 LIN, komunikacja (inteligentny czujnik baterii): brak
+CD9010	0xCD9010 LIN, komunikacja (pompę motorowo-chłodząca): brak
+CD9203	0xCD9203 LIN, komunikacja (głosówka): brakuje
+CD9402	0xCD9402 FlexRay, wiadomość (powinięcie biegówki, dynamika jazdy skrętów, 58.1.4): testowanie żywe
+CD9404	0xCD9404 FlexRay, wiadomość (powinięcie biegówki, dynamika jazdy skrętów, 58.1.4): brakuje
+CD9408	0xCD9408 FlexRay, wiadomość (powinięcie obrotowe, dynamika przejazdu skrętów, 58.1.4): Kłamna suma próby
+CD9432	0xCD9432 A-CAN, wiadomość (status urządzenia sterującego napędem, 0x39A) w przypadku pod napięciem: brakuje
+CD9435	0xCD9435 A-CAN, wiadomość (danych napędu napędowego, 0x1AF) w przypadku pod napięciem: brakuje
+CD9437	0xCD9437 FlexRay, wiadomość (powinięcie biegów napędowych) łącza napędowego sumy stabilizacji, 43.1.4) w przypadku pod napięciem: błędy komunikacyjne
+CD9502	0xCD9502 FlexRay, wiadomość (powinięcie biegów napędu napędowego sumy stabilizacji, 43.1.4): testowanie żywe
+CD9504	0xCD9504 FlexRay, wiadomość (potrzeb moment biegów napędowych sumy stabilizacji, 43.1.4): brakuje
+CD9508	0xCD9508 FlexRay, wiadomość (potrzeb moment biegów napędowych sumy stabilizacji, 43.1.4): Kłamna suma próby
+CD9602	0xCD9602 FlexRay, wiadomość (potrzeb moment biegów napędowy sumy odzyskiwania, 47.0.2): testowanie żywe
+CD9604	0xCD9604 FlexRay, przesłanie (powinięcie biegówki napędowy sumy odzyskiwania, 47.0.2): brakuje
+CD9608	0xCD9608 FlexRay, wiadomość (powinięcie momentu koła napędowy sumy odzyskiwania, 47.0.2): Kłamna suma próby
+CD9702	0xCD9702 FlexRay, wiadomość (konfiguracja przełącznika dynamiki jazdy, 272.4.8): live test
+CD9704	0xCD9704 FlexRay, wiadomość (konfiguracja przełącznika dynamiki jazdy, 272.4.8): brakuje
+CD9708	0xCD9708 FlexRay, wiadomość (konfiguracja przełącznika dynamiki jazdy, 272.4.8): Kłamna suma dowodu
+CD9710	0xCD9710 FlexRay, wiadomość (konfiguracja przełącznika dynamiki jazdy 2, 272.4.8): brakuje
+CD9902	0xCD9902 FlexRay, wiadomość (prędkość pojazdu, 55.3.4): testowanie na żywo
+CD9904	0xCD9904 FlexRay, wiadomość (prędkość pojazdu, 55.3.4): brak
+CD9908	0xCD9908 FlexRay, wiadomość (prędkość pojazdu, 55.3.4): Kłamna suma próby
+CD9932	0xCD9932 FlexRay, wiadomość (prędkość pojazdu, 56.0.2): testowanie na żywo
+CD9933	0xCD9933 FlexRay, wiadomość (prędkość pojazdu, 56.0.2): brak
+CD9934	0xCD9934 FlexRay, przesłanie (prędkość pojazdu, 56.0.2): Kłamna suma próby
+CD9A02	0xCD9A02 FlexRay, wiadomość (jest sumą prędkości hamulcowej, 43.3.4): testowanie żywe
+CD9A04	0xCD9A04 FlexRay, wiadomość (jest sumą prędkości hamulcowej, 43.3.4): brakuje
+CD9A08	0xCD9A08 FlexRay, wiadomość (jest sumą momentu hamulcowego, 43.3.4): nieprawda suma próby
+CD9B02	0xCD9B02 FlexRay, wiadomość (jest prędkością koła, 46.1.2): testowanie żywe
+CD9B04	0xCD9B04 FlexRay, wiadomość (jest prędkością koła, 46.1.2): brakuje
+CD9B08	0xCD9B08 FlexRay, wiadomość (To jest koło prędkości, 46.1.2): Kłamna suma próby
+CD9D02	0xCD9D02 FlexRay, wiadomość (światłość długoterminowa, 55.0.2): testowanie na żywo
+CD9D04	0xCD9D04 FlexRay, przesłanie (przyjaśnienie długości, 55.0.2): brakuje
+CD9D08	0xCD9D08 FlexRay, przesłanie (światło przyspieszania długości, 55.0.2): Kłamna suma dowodu
+CD9E02	0xCD9E02 FlexRay, wiadomość (światło przekroczeniowe, 55.0.2): testowanie żywe
+CD9E04	0xCD9E04 FlexRay, wiadomość (światło przekroczeniowe, 55.0.2): brak
+CD9E08	0xCD9E08 FlexRay, przesłanie (światło przekroczeniowe, 55.0.2): Kłamna suma dowodu
+CD9F02	0xCD9F02 FlexRay, wiadomość (Status stabilizacji DSC, 47.1.2): testowanie żywe
+CD9F04	0xCD9F04 FlexRay, wiadomość (Status stabilizacji DSC, 47.1.2): brak
+CD9F08	0xCD9F08 FlexRay, wiadomość (Status stabilizacji DSC, 47.1.2): Kłamna suma dowodu
+CDA002	0xCDA002 FlexRay, wiadomość (pożyczalny napęd węglowy wymóg sumy FAS, 33.1.4): testowanie na żywo
+CDA004	0xCDA004 FlexRay, wiadomość (powinięcie torów kołowych sumy linii napędowej FAS, 33.1.4): brakuje
+CDA008	0xCDA008 FlexRay, wiadomość (powinięcie momentu kołowego sumy linii napędowej FAS, 33.1.4): Kłamna suma próby
+CDA102	0xCDA102 FlexRay, przesłanie (zdolność trasy, 56.1.2): testowanie żywe
+CDA104	0xCDA104 FlexRay, wiadomość (zdolność trasy, 56.1.2): brak
+CDA108	0xCDA108 FlexRay, przesłanie (zdolność trasy, 56.1.2): Kłamna suma dowodu
+CDA204	0xCDA204 FlexRay, wiadomość (powiadanie mocy elektrycznej EPS, 234.0.2): brakuje
+CDA302	0xCDA302 FlexRay, wiadomość (status pojazdu w stanie zatrzymania, 263.1.4): testowanie żywe
+CDA304	0xCDA304 FlexRay, wiadomość (status pojazdu w stanie zatrzymania, 263.1.4): brakuje
+CDA308	0xCDA308 FlexRay, wiadomość (status pojazdu w stanie zatrzymania, 263.1.4): Kłamna suma próby
+CDA321	0xCDA321 FlexRay, wiadomość ( jednostki BN2020, 252.0.4 ): błędy w sygnale
+CDA322	0xCDA322 FlexRay, wiadomość (jednostki BN2020, 252.0.4 ): brakuje
+CDA402	0xCDA402 FlexRay, wiadomość (jest skrzydełką przedniej osi, 57.1.2): test żywy
+CDA404	0xCDA404 FlexRay, wiadomość (jest kątem kierowniczym przedniej osi, 57.1.2): brakuje
+CDA408	0xCDA408 FlexRay, przesłanie (jest kątem poprzedzającym osię, 57.1.2): nieprawda suma dowodu
+CDA421	0xCDA421 FlexRay, wiadomość (status czujników torsowych zabezpieczony, 256.3.4): testowanie żywe
+CDA422	0xCDA422 FlexRay, wiadomość (status czujników torsowych zabezpieczony, 256.3.4): brakuje
+CDA423	0xCDA423 FlexRay, wiadomość (Status czujników torsowych zabezpieczony, 256.3.4): Kłamna suma dowodu
+CDA426	0xCDA426 FlexRay, wiadomość (Status dystrybucji długotrwałego biegu przedniej osi tylnej, 19.3.4): brakuje
+CDA428	0xCDA428 FlexRay, wiadomość (Status dystrybucji długotrwałego przedniego osi tylnego, 19.3.4): testowanie żywe
+CDA429	0xCDA429 FlexRay, wiadomość (status dystrybucji długotrwałego przedniego osi tylnego, 19.3.4): Kłamna suma dowodu
+CDA435	0xCDA435 FlexRay, wiadomość (masa/waga pojazdu, 108.1.2): brakuje
+CDA451	0xCDA451 FlexRay, wiadomość (jest moment sterujący kierowcy, 49.0.2): brakuje
+CDA452	0xCDA452 FlexRay, wiadomość (jest siła dębówki, 49.0.2): brakuje
+CDA491	0xCDA491 FlexRay, wiadomość (przekazanie długotrwałego biegu przedniej osi wstecznej, 43.1.4): testowanie żywe
+CDA492	0xCDA492 FlexRay, wiadomość (powszechnie rozkłada się w przedniej osi, 43.1.4):
+CDA493	0xCDA493 FlexRay, wiadomość (przekazanie długotrwałego biegu przedniej osi i tylnej osi, 43.1.4): brakuje
+CDA494	0xCDA494 FlexRay, wiadomość (Są one skoordynowane, 63.1.4): brak
+CDA512	0xCDA512 FA-CAN, wiadomość (status pasa kontaktowego, 0x297): testowanie żywe
+CDA514	0xCDA514 FA-CAN, wiadomość (status pasa kontaktowego, 0x297): brakuje
+CDA518	0xCDA518 FA-CAN, wiadomość (status pasa kontaktowego, 0x297): Kłamna kwota dowodu
+CDA524	0xCDA524 FA-CAN, wiadomość (status pompy elektrycznej paliwa, 0x335): brakuje
+CDA525	0xCDA525 FA-CAN, wiadomość (status pompy elektrycznej paliwa, 0x335): błędy w sygnale
+CDA702	0xCDA702 FA-CAN, wiadomość (status parkowania, 0x2DC): testowanie żywe
+CDA704	0xCDA704 FA-CAN, wiadomość (status parkowego hamulca, 0x2DC): brak
+CDA708	0xCDA708 FA-CAN, wiadomość (Status parkowania, 0x2DC): Kładka próby jest fałszywa
+CDA804	0xCDA804 FA-CAN, wiadomość (czas względny, 0x328): brak
+CDA904	0xCDA904 FA-CAN, wiadomość (status załącznika, 0x2E4): brakuje
+CDAB04	0xCDAB04 FA-CAN, wiadomość (status ruckwarts, 0x3B0): brakuje
+CDAC04	0xCDAC04 FA-CAN, wiadomość (status urządzenia sterowania napędem, 0x39A): brakuje
+CDAD04	0xCDAD04 FA-CAN, wiadomość (kontrola zderzenia, elektryczna pompa paliwa, 0x135): brakuje
+CDAE04	0xCDAE04 FA-CAN, wiadomość (godzina/data, 0x2F8): brak
+CDAF04	0xCDAF04 FA-CAN, wiadomość (ZV i złożenie, 0x2FC): brak
+CDB204	0xCDB204 FA-CAN, wiadomość (temperatura zewnętrzna, 0x2CA): brak
+CDB302	0xCDB302 FA-CAN, wiadomość (danych wyświetlania napędu napędowego, 0x3FD): testowanie żywe
+CDB304	0xCDB304 FA-CAN, wiadomość (dany pokazują napęd napędowy, 0x3FD): brakuje
+CDB308	0xCDB308 FA-CAN, wiadomość (danych pokazujące napęd napędowy, 0x3FD): Kłamna suma próby
+CDB404	0xCDB404 FA-CAN, wiadomość (stan pojazdu, 0x3A0): brakuje
+CDB504	0xCDB504 FA-CAN, wiadomość (kilometrowość/obszar, 0x330): brakuje
+CDB602	0xCDB602 FA-CAN, wiadomość (przęty, 0x12F): testowanie żywe
+CDB604	0xCDB604 FA-CAN, wiadomość (płyty, 0x12F): brakuje
+CDB608	0xCDB608 FA-CAN, wiadomość (płytki, 0x12F): Kłamna suma próby
+CDB804	0xCDB804 FA-CAN, wiadomość (pozycja klimatyzacji, 0x2F9): brakuje
+CDB904	0xCDB904 FA-CAN, wiadomość (diagnoza OBD, 0x396): brakuje
+CDBA04	0xCDBA04 FA-CAN, wiadomość (Global FZM, 0x3A5): brak
+CDBA17	0xCDBA17 FA-CAN, wiadomość (wypuszczalność akumulatorów o wysokiej napięciu, 0x37B): brakuje
+CDBB02	0xCDBB02 A-CAN, wiadomość (powinięcie biegów torsowych 2, 0xA0): testowanie żywe
+CDBB04	0xCDBB04 A-CAN, wiadomość (powinięcie biegów torówkowych 2, 0xA0): brakuje
+CDBB08	0xCDBB08 A-CAN, wiadomość (powinięcie biegów torsowych 2, 0xA0): Kłamna suma próby
+CDBE02	0xCDBE02 A-CAN, wiadomość (Wyświetlanie prędkości silnika Dynamizacja, 0xF8): testowanie żywe
+CDBE04	0xCDBE04 A-CAN, wiadomość (oświetlenie prędkości silnika Dynamizacja, 0xF8): brak
+CDBF04	0xCDBF04 A-CAN, wiadomość (status urządzenia sterowania napędem, 0x39A): brakuje
+CDC004	0xCDC004 A-CAN, wiadomość (diagnoza OBD, 0x396): brakuje
+CDC102	0xCDC102 A-CAN, wiadomość (dane napędu napędowego, 0x1AF): testowanie żywe
+CDC104	0xCDC104 A-CAN, wiadomość (danych napędu napędowego, 0x1AF): brak
+CDC108	0xCDC108 A-CAN, wiadomość (danych napędu napędowego, 0x1AF): Kłamna suma próby
+CDC202	0xCDC202 A-CAN, wiadomość (powinięcie biegu obrotowego przewodu skręcowego, 0xB0): testowanie żywe
+CDC204	0xCDC204 A-CAN, wiadomość (powinięcie biegu obrotowego, 0xB0): brak
+CDC208	0xCDC208 A-CAN, przesłanie (powinięcie biegówkowe, 0xB0): Kłamna suma próby
+CDC304	0xCDC304 A-CAN, wiadomość (status pompy elektrycznej do paliwa, 0x335): brak
+CDC310	0xCDC310 A-CAN, wiadomość (status pompy elektrycznej paliwa, 0x335): błędy w sygnale
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,12 @@
+00A7C8	Wewnętrzne błędy
+00E0C4	Autobus błędy w przewodzie K-CAN
+00E0C7	Autobus błędy komunikacyjne K-CAN
+00E0D4	/Mówienie temperatury zewnętrznej K-CAN, 2CAh
+00E0D5	Przesłanie obsługi K-CAN, 1EEh
+00E0D6	Przesłanie prędkości K-CAN, 1A0h
+00E0D7	Przesłanie K-CAN, 330h
+00E0D8	/Skazany w stanie lampy K-CAN, 21Ah
+00E0D9	/Przewodnik kierownicy K-CAN, 0C4H
+00E0DA	/Sensor deszczowy/prędkość szybka K-CAN, 226h
+00E0DB	Wskazówka Status Gang K-CAN , 304H lub Status Backwatch Gang K_CAN, 3B0H
+00FFFF	nieznane miejsce błędu

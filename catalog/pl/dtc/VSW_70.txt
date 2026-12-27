@@ -1,0 +1,13 @@
+00A908	LVDS-CCC nieprawidłowy
+00A90B	Kamera ASP FBAS i/lub zasilanie
+00A90C	Wykorzystanie kamer ASP
+00A90D	Aktywny sposób oszczędności energii
+00A90E	Kamera z tyłu FBAS
+00A90F	Wewnętrzny błąd SG
+00A910	Video ADC uszkodzony
+00A911	Błąd w sumie kontroli EEPROM
+00A912	Wpływ napędu jest błędny
+00A913	Wymaganie obrazu CCC
+00DB04	Działalność linii
+00DB07	CAN-Bus błędy komunikacyjne
+00FFFF	nieznane miejsce błędu

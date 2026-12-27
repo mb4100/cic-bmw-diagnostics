@@ -1,0 +1,26 @@
+026800	Aktywny sposób oszczędności energii
+02FF68	Aplikacja Diag Master
+801585	Wykryte pod napięciem
+801586	Wykryte nadpłynność
+801590	Kodowanie: Urządzenie podatkowe nie kodowane
+801591	Kodowanie: Kodowanie nie pasuje do pojazdu
+801592	Kodowanie: wystąpiły błędy w kodowaniu
+801593	Kodyzacja: nielegalne podpisywanie danych
+801594	Kodowanie: nieprawdopodobne dane podczas transakcji
+801599	wewnętrzne błędy w systemie podatkowym
+80159A	Wykrzyknąć klawiszek w lewo: przycisnąć klawisze lub zatrzymywać dłużej niż x sekundy
+80159B	Wyciśnij prawą przycisk: przycisnąć przycisk lub zatrzymywać dłużej niż x sekundy
+80159C	Przyciski ON/OFF: przyciski na głośność lub ustawione dłużej niż x sekundy
+80159D	Klawisze MODE: przyciskany lub zatwierdzony dłużej niż x sekundy
+E3040B	Autobus K-CAN
+E30414	Autobus modułu sterowania K-CAN
+E30BFF	Diag Master COM
+E31400	0x202, zmarszczka: Wypadek
+E31401	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E31402	Powiadomienie (0x330, odległość/obszar): Wypadek
+E31403	Wiadomość (0x12F,Klemeny): Wypadek
+E32407	Sygnał (0x202) impfangen ungultig: Steuerung_Beleuchtung_Schalter
+E32408	Sygnał (0x330) impfangen ungultig: Wegstrecke_Kilometer
+E32409	Sygnał (0x12F) nieprawidłowy: Status_pojazd_Stato
+E3240A	Sygnał (0x12F) impfangen ungultig: Status_Klemme
+FFFFFF	nieznane miejsce błędu

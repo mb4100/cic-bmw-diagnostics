@@ -1,0 +1,16 @@
+00639C	Wewnętrzne błędy
+00639D	Błąd wywołany
+00639E	Informacje o podatku niekodowane lub nieprawdopodobne
+00639F	Daempfer wprowadzony na niewłaściwą stronę
+00F304	FlexRay Bus Error (transceiver)
+00F307	Synchronizacja FlexRay (kontrolator)
+00F314	FlexRay przekaz (Zalecenie daempfer prądu VDM)
+00F315	FlexRay Message (Wydział odporności VDM)
+00F316	FlexRay Message (Wzrost poziomu)
+00F317	FlexRay (prędkość torbów)
+00F318	FlexRay (temperatura zewnętrzna/ czas względny)
+00F319	FlexRay (prędkość FlexRay)
+00F31A	FlexRay (FlexRay)
+00F31B	FlexRay Message (zarządzanie siecią)
+00F31C	FlexRay wiadomość (statuje klem)
+00FFFF	nieznane miejsce błędu

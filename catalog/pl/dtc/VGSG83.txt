@@ -1,0 +1,53 @@
+005208	aktywator wiring
+0052D0	Wskaźnik włączony
+0052D1	Inkremental encoder supply
+0052D2	W przypadku, gdy wprowadzone jest dodatkowe informacje, należy podać:
+0052D4	koder stopniowy, który nie jest wiarygodny
+005398	checksum error programming code
+005399	checksum error EEPROM
+00539A	Funkcja obserwacyjna nie działa
+00539B	testing error RAM
+00539D	ECU błędy wewnętrzne
+00539E	Funkcja błędu system VTG hole
+0053A0	Urządzenia dystrybucyjne ECU - Kodyfikacja
+0053FB	ABSENT_SUPPLY
+0053FC	Przekaz napięcia KL30
+0053FE	nieoczekiwane odtwarzanie
+0053FF	Kl15 Plausibility
+005460	mechanizm bieżący
+005461	Zarządzanie napędem napędowym
+005462	Nieprawidłowy aktuator lub zwiększone wymagania mocy fpr sprzęg
+005463	Break mechanics
+0054C4	Pierwsza nieprawidłowa kalibracja
+0054C5	pomiar prądu silnika pomiar prądów zwrotnych
+0054C6	Olej obruszający
+0054C7	Wyróżnienie w przypadku niewypełnienia wymogów
+0054C8	Klasy odporności w aktuatorze
+0055C0	regulator nadzwyczajny
+0055C1	Wykorzystanie węgla
+0055C4	Właściwe organy i organy
+0055C5	Właściwe organy i organy
+0055C6	Właściwy organ ochrony zdrowia
+0055C8	Właściwe organy i organy są w stanie wykorzystać odpowiednie środki.
+0055C9	/CAN_MESSAGE_ASC4
+0055CA	/CAN_MESSAGE_INSTR2
+0055CB	/CAN_MESSAGE_INSTR3
+0055CC	Właściwe organy i organy są w stanie wykorzystać odpowiednie środki.
+0055CD	/CAN_MESSAGE_ASC3
+0055CE	Właściwy organ ochrony zdrowia
+0055CF	Wykorzystanie środków finansowych w celu zapewnienia bezpieczeństwa
+0055D0	Właściwy organ odpowiedzialny za przeprowadzenie działań
+00D607	CAN Bus Off
+00D614	/CAN_TIMEOUT_DSC1
+00D615	Właściwe organy
+00D616	Właściwe organy i organy
+00D618	Właściwe organy i organy
+00D619	/CAN_TIMEOUT_ASC4
+00D61A	/Wypowiedź:
+00D61B	/CAN_TIMEOUT_INSTR3
+00D61C	Właściwe organy
+00D61D	/CAN_TIMEOUT_ASC3
+00D61E	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+00D61F	/CAN_TIMEOUT_EGS2
+00D620	/CAN_TIMEOUT_LWS1
+00FFFF	Nieznana lokalizacja błędu

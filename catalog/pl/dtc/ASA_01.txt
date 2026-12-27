@@ -1,0 +1,43 @@
+021600	Aktywny sposób oszczędności energii
+02FF16	DM Test Application
+480200	Nieprawidłowe urządzenia sterowania
+480201	Przegląd
+480202	Porównanie numerów jazdy
+480203	Podpłyn 15n lub 30 (< 9 V)
+480204	Przesilenie przyczep 15n lub 30 (> 15 V)
+480205	Brak silnika
+480206	Błędy w danych kodujących
+480207	Sensor pozycji silnika
+480208	Napędy silnikowe, prąd silnikowy
+480209	Pozycja silnika
+48020A	Niewykorzystanie blokady
+48020B	Praktyka samodzielnego nadzoru
+48020C	Połączone monitorowanie lokalizacji i obrotu
+48020D	Szenadnik śledzenia
+48020E	Liczenie różnorodności
+48020F	Błąd w błędach flash
+480210	System operacyjny
+480211	Przycisnąć 30
+480212	Odległość rozpoczęcia
+480213	Inicjalizowanie pozycji silnika
+480214	Podpłyn 15n (< 9 V)
+480215	Podpięcie złącza 30 (< 9 V)
+480216	Przesilenie przyczep 15n (> 15 V)
+480217	Przesilenie przyczep 30 (> 15 V)
+480218	Błąd w elmu
+480219	Błędy w oprogramowaniu
+48021A	Wykrycia w celu uzyskania odpowiednich informacji
+48021B	Temperatura stopniowa
+48021C	Błąd w przedziale
+48021D	Błąd końcowy
+48021E	Błąd w przechowywaniu AD
+48021F	Właszczynność odbicia zamykacza < 10V
+CE841F	Flexray fizycznych błędów autobusów
+CE8420	Flexray Controller
+CE8BFF	DM Test Network
+CE9400	Komunikacja
+CE9401	Wiadomość (poziom ICM-QL) błędy
+CE9402	Wiadomość (przekład CAS) błędy
+CE9403	Wiadomość (numer jazdy CAS) błędy
+CE9404	Błąd kątowy ICM
+FFFFFF	nieznane miejsce błędu

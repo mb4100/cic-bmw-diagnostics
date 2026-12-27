@@ -1,0 +1,17 @@
+00A168	Rzecznik portów
+00A169	Defekt sprzętu LCD
+00A16A	Tabela wyjściowa
+00A16B	Aktywny sposób oszczędności energii
+00A16C	FB_Communication_Error
+00A16D	FB_Defect_Error
+00E184	CAN Low
+00E187	Kontrolator CAN
+00E188	Nie otrzymywanie statusu klepów
+00E18C	Urządzenie nie odebrało ani nie potwierdziło wiadomości monitorującej. (Error_Monitoring).
+00E18D	Urządzenie budzące się próbowało 3 razy bezskutecznie budzić sieć.
+00E18E	Choć wysyłano wyłączanie, światło nie wygasło.
+00E18F	Centralny rejestr nie jest zgodny z konfiguracją docelową (Error_Registry_New).
+00E190	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00E191	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00E192	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

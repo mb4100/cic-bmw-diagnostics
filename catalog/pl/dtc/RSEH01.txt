@@ -1,0 +1,46 @@
+022600	Aktywny sposób oszczędności energii
+02FF26	Dummy aplikacja DTC
+B7FC00	Błąd obliczeniowy z komputera nawigacyjnego
+B7FC01	Wykrywanie danych z jednostki głównej: nieprawdopodobne
+B7FC04	Połączenie RSE do nadawcy infrarożnego 1 (po lewej): otwarty przewód
+B7FC05	Połączenie RSE do nadawcy infrarożnego 1 (po lewej stronie): krótkie zakończenie
+B7FC06	Połączenie RSE do nadawcy infrarotnej 2 (prawe): otwarty przewód
+B7FC07	Połączenie RSE do nadawcy infrarożnego 2 (prawe): krótki przejście
+B7FC08	Video Eingang 1: kein Video- oder Sync-Signal vorhanden
+B7FC09	Video Eingang 2: kein Video- oder Sync-Signal vorhanden
+B7FC0A	Wideo Eingang 1: Sygnał ausserhalb Toleranz
+B7FC0B	Wideo Eingang 2: Signal ausserhalb Toleranz
+B7FC0C	Wideo Eingang 3: Signal ausserhalb Toleranz
+B7FC16	DVD dysk sprzętowy błędy
+B7FC18	DVD Media błędy
+B7FC19	ATC test negatywny: dysk DVD uszkodzony
+B7FC1C	Blende: błędy w komunikacji
+B7FC1D	Blend: błędy w sprzęcie
+B7FC1E	Władze lotnicze
+B7FC1F	Wpływy napięcia wewnętrznego
+B7FC20	Wnętrza temperatury
+B7FC23	Pod napięciem zewnętrznym
+B7FC24	Wpływ nadprzedziałów zewnętrznych
+B7FC25	Połączenie Ethernet RSE High do jednostki głównej: Status linku z napędu Ethernet nie ok
+B7FC26	Kodowanie błędów w obszarze pracy
+B7FC27	Kodowanie błędów Master
+B7FC28	Niekodujące wydarzenie
+B7FC29	Zdarzenie kodujące niewłaściwego pojazdu
+B7FC2A	Kodujące zdarzenie Data transfer nie udało się
+B7FC2B	Zdarzenie kodujące błędy podpis
+B7FC2D	Główny płytek hardware błędy
+B7FC2E	Nieprawidłowy system plików flash
+B7FC2F	Błąd oprogramowania (SWE x)
+B7FC30	Połączenie Ethernet RSE High do kom-box: Status linku z napędu Ethernet nie ok
+B7FC31	Video Eingang 3: kein Video- oder Sync-Signal vorhanden
+B7FC32	Połączenie RSE do nadawcy infrarożnego 1 (po lewej stronie): nieznane
+B7FC33	Połączenie RSE do nadawcy infrarotnej 2 (prawe): nieznane
+D2843F	Węzły odbiorcze: nie odebrały wiadomości; wypełniony bufer
+D28440	Włączone systemy monitorowania wywołały reset
+D28442	Podstawowy element nadawcy-przejmujący (FOT): Temperatura przekracza krytyczny progi
+D28444	MOST: Ring nie budzi się
+D28445	Host wywołał reset w przypadku fatalnego błędu z INIC.
+D28BFF	Dummy sieci DTC
+D28C01	Wypadek lewego tylnego ekranu
+D28C02	Wypadek z prawego tylnego ekranu
+FFFFFF	nieznane miejsce błędu

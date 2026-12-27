@@ -1,0 +1,36 @@
+00A688	Błąd w czujniku Hall dla otwartej pokrywki miękkiej
+00A689	Błąd w czujniku Hall dla pokrywy miękkiej górnej dolnej lewej części
+00A68A	Błąd w czujniku Hall dla pokrywy miękkiej górnej dolnej prawej
+00A68B	Błąd w czujniku Hall dla okładki miękkiej górnej zamkniętej w lewo
+00A68C	Błąd w czujniku Hall dla okładki miękkiej, zamkniętej z prawej strony
+00A68D	Błąd w czujniku Hall dla zamkniętego panela szyby przedniej
+00A68E	Błąd w czujniku Hall dla paneli szyby przedniej odblokowanej
+00A68F	Błąd w czujniku Hall na tylnym ekranie w dół
+00A690	główny filar czujnika kąta rotacji
+00A691	czujnik kąta rotacji Finnen
+00A692	Wtyczka czujnika w sali dostaw A
+00A693	Wtyczka czujnika w sali dostaw C
+00A694	Czujnik kąta obrotu podaży
+00A695	klucz operacyjny otwarty
+00A696	operating key close
+00A697	Klucz kabrioletny górny oddział
+00A698	Pompa ciśnienia czujnika temperatury
+00A699	silnik rear window
+00A69A	silnik windshield
+00A69B	Węzeł V1
+00A69C	Węzeł V2
+00A69D	Węzeł V3
+00A69E	Wykorzystanie relu RPS
+00A69F	RPK pompy pistonów
+00A6A0	5. otwarte okno
+00A6A1	Relaj 5. Zamknięcie okna
+00A6A2	wewnętrzny procesorror
+00A6A3	Kody data error
+00A6A4	przekroczona dozwolona prędkość
+00A6A7	Modu oszczędzania energii aktywny
+00D204	K-CAN bus-wire error
+00D205	K-CAN BusOff
+00D206	Timeout Message ATEMP
+00D207	Przyspieszenie Timeout Message
+00D208	Timeout Message Klimat STATUS
+00D209	Timeout Message Kilometry

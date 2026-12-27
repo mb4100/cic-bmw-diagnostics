@@ -1,0 +1,27 @@
+024B00	Aktywny sposób oszczędności energii
+02FF4B	Wpis błędu w zakresie błędów składników tylko do celów testowych
+B7FA80	Kodowanie: urządzenie sterowania nie jest kodowane
+B7FA81	Kodowanie: wystąpiły błędy w kodowaniu
+B7FA82	Kodyzacja: nielegalne podpisywanie danych
+B7FA83	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7FA84	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7FA85	Wykryte pod napięciem
+B7FA86	Wykryte nadpłynność
+B7FA87	Wewnętrzne błędy urządzeń sterowania Hardware
+B7FA88	Właściwe urządzenia sterowania
+B7FA90	Wyjście FBAS 1: krótki termin
+B7FA91	Wyjście FBAS 1: przerwanie lub błędne wylot
+B7FA92	Antenna 1: krótki wstrzymanie
+B7FA93	Antenna 1: niepołączona, wysoka impedencja
+B7FA94	Antenna 2: Krótki zakres
+B7FA95	Antenna 2: niepołączona, wysoka impedencja
+B7FA96	Antenna 3: krótki wstrzyk
+B7FA97	Antenna 3: niepołączona, wysoka impedencja
+B7FAA0	Wynik FBAS 2: krótki termin
+B7FAA1	Wyjście FBAS 2: Przerwanie lub błędne wylot
+DBC43F	MOST: Odbiorca nie odebrał wiadomości
+DBC440	Odresetowanie
+DBC442	Wyłączenie nadtemperatury
+DBC445	MOST: Odresetowanie
+DBCBFF	Wykrywanie błędów w sieci tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

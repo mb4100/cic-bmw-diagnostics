@@ -1,0 +1,288 @@
+000000	0000 błędy, nieokreślone
+0029CC	CDKMD 0x29CC - Wykładniki spalania, wielokrotne cylindry
+0029CD	CDKMD00 0x29CD - Wyłączacze spalania, cylinder 1
+0029CE	CDKMD07 0x29CE - Wyłączniki do spalania, cylindry 2
+0029CF	CDKMD05 0x29CF - Wyłączacze spalania, cylindry 3
+0029D0	CDKMD02 0x29D0 - Sprzęt do spalania, cylinder 4
+0029D1	CDKMD01 0x29D1 - Wyłączacze spalania, cylindry 5
+0029D2	CDKMD04 0x29D2 - Wyłączacze spalania, cylindry 6
+0029D3	CDKMD06 0x29D3 - Wyłączacze spalania, cylindry 7
+0029D4	CDKMD03 0x29D4 - Wyłączacze spalania, cylindry 8
+0029D9	CDKCPFLL 0x29D9 - Wyłączacze spalania przy niskiej wypełnieniu paliwa
+0029DD	CDKSWE 0x29DD - Wykrywanie nieprawidłowej drogi
+0029E5	CDKFRAO 0x29E5 - Mieszaną adaptację, obszar wyższej prędkości
+0029E6	CDKFRAO2 0x29E6 - Mieszaną adaptację 2, obszar wyższej prędkości
+0029E7	CDKRKAT 0x29E7 - Adaptacja mieszanka w biegu wolnym na czas
+0029E8	CDKRKAT2 0x29E8 - Mieszaną adaptację 2 w biegu wolnym na czas
+0029ED	CDKFRAU 0x29ED - Mieszaną adaptację, niższej od przedziału prędkości
+0029EE	CDKFRAU2 0x29EE - Mieszaną adaptację 2, niższy od przedziału prędkości
+0029EF	CDKFMAS 0x29EF - Mieszanie, błędy w sumie
+0029F0	CDKFMAS2 0x29F0 - Mieszanie 2, błędy sumy
+0029F4	CDKKAT 0x29F4 - Konwersja katalizatora
+0029F5	CDKKAT2 0x29F5 - Konwersja katalizatora 2
+0029FA	CDKMDKH 0x29FA - ogrzewanie katalizatorem
+002A12	CDKDMMVE 0x2A12 - DMTL, system sterujący
+002A13	CDKDMPME 0x2A13 - DMTL-pompka diagnostyczna, sterowanie
+002A14	CDKDMTK 0x2A14 - DMTL, wyciek
+002A15	CDKTESG 0x2A15 - DMTL, delikatność
+002A16	CDKDMTKNM 0x2A16 - DMTL, wyciek
+002A17	CDKDMTL 0x2A17 - DMTL, błędy systemowe
+002A18	CDKDHDMTE 0x2A18 - DMTL, ogrzewanie: sterowanie
+002A19	CDKTEVE 0x2A19 - Węglowy zawór, sterowanie
+002A1A	CDKTES 0x2A1A - System odtwarzania paliwa, funkcja
+002A1D	CDKFSTP 0x2A1D - Wypełnienie tankowe, wiarygodność
+002A1E	CDKFSTSI 0x2A1E - Tankfullstand, sygnał
+002A21	CDKFSTS2 0x2A21 - Tankfullstand 2, sygnał
+002A22	CDKFSTP 0x2A22 - Pełność napędu, korelacja
+002A58	CDKVVTE 0x2A58 - Valvetronic, zasilanie napięcia
+002A59	CDKDVFFS 0x2A59 - Valvetronic, czujnik ekscentryczny: przeprowadzenie
+002A5A	CDKDVFFS2 0x2A5A - Valvetronic, czujnik fal ekscentrycznych 2: przechowywanie
+002A5B	CDKDVFRS 0x2A5B - Valvetronic, czujnik fal ekscentrycznych: odniesienie
+002A5C	CDKDVFRS2 0x2A5C - Valvetronic, czujnik fal ekscentrycznych 2: odniesienie
+002A5D	CDKDVPLA 0x2A5D - Valvetronic, czujnik fal ekscentrycznych: wiarygodność
+002A5E	CDKDVPLA2 0x2A5E - Valvetronic, czujnik fal ekscentrycznych 2: wiarygodność
+002A5F	CDKDVUSE 0x2A5F - Valvetronic, czujnik ekscentryczny: zasilanie napięcia
+002A60	CDKDVUSE2 0x2A60 - Valvetronic, czujnik ekscentryczny 2: zasilanie napięcia
+002A61	CDKDVLRN 0x2A61 - Valvetronic, zakres ustawienia
+002A62	CDKDVLRN2 0x2A62 - Valvetronic, obszar ustawiania 2
+002A63	CDKDVSTE 0x2A63 - Valvetronic, silnik zastępczy: monitorowanie ciężkości, kierunek obrotu
+002A64	CDKDVSTE2 0x2A64 - Valvetronic, silnik zastępczy 2: monitorowanie grawitacji, kierunek obrotu
+002A65	CDKDVFSG 0x2A65 - Valvetronic, błędy wewnętrzne
+002A66	CDKDVFSG2 0x2A66 - Valvetronic, błędy wewnętrzne 2
+002A67	CDKDVEST 0x2A67 - Valvetronic, silnik zastępczy: sterowanie
+002A68	CDKDVEST2 0x2A68 - Valvetronic, silnik zastępczy 2: sterowanie
+002A69	CDKDVULV 0x2A69 - Valvetronic, silnik zastępczy: napędowy
+002A6A	CDKDVULV2 0x2A6A - Valvetronic, silnik zastępczy 2: zasilanie napięcia
+002A6B	CDKDVPMN 0x2A6B - Valvetronic, ograniczenie mocy
+002A6C	CDKDVAN 0x2A6C - Valvetronic, pozycja przy ponownym uruchomieniu: wiarygodność
+002A6D	CDKDVOVL 0x2A6D - Valvetronic, ochrona przed przeciążeniami elektrycznymi
+002A6E	CDKDVOVL2 0x2A6E - Valvetronic, ochrona przed nadpływem elektrycznym 2
+002A6F	CDKMINHUB 0x2A6F - Valvetronic, minimalny hub
+002A80	CDKENWSE 0x2A80 - VANOS wejściowy, sterowanie
+002A81	CDKENWSE2 0x2A81 - VANOS wejściowy, sterowanie
+002A83	CDKENWS 0x2A83 - Wjazdna węża
+002A84	CDKENWS2 0x2A84 - Wjazdna wagona 2
+002A85	CDKANWSE 0x2A85 - Wypuszczalny VANOS, sterowanie
+002A86	CDKANWSE2 0x2A86 - Wyrzuty, sterowanie 2
+002A88	PRAWIEDZENIE CDKANWS 0x2A88 - Wyrzucanie
+002A89	CDKANWS2 0x2A89 - Wypuszczalny VANOS 2
+002A8A	CDKENWSAD 0x2A8A - VANOS wejściowy, atak adaptacji
+002A8B	CDKENWSAD2 0x2A8B - VANOS wejściowy, adaptacyjny atak 2
+002A8C	CDKANWSAD 0x2A8C - Wyrzucanie VANOS, adaptacja atak
+002A8D	CDKANWSAD2 0x2A8D - Wypuszczalny VANOS, adaptacyjny atak 2
+002A8E	CDKNWEKW 0x2A8E - Płyn wjazdowy, przeniesienie zębów do płynu skrzyżowego
+002A8F	CDKNWEKW2 0x2A8F - falę wejściową 2, przeniesienie zębów do falę kręgową
+002A90	CDKNWAKW 0x2A90 - Węglowodek, przeniesienie zębów do węglowody
+002A91	CDKNWAKW2 0x2A91 - Węże wypuszczające 2, przepływ zębowy do węży kręgowej
+002B5C	CDKN 0x2B5C - czujnik kurbelwellensens, sygnał
+002B5D	CDKBM 0x2B5D - czujnik pęcherza, plazybilność
+002B62	CDKPH 0x2B62 - czujnik fal płytkowych, wejście
+002B63	CDKPH2 0x2B63 - czujnik fal płytkowych, wyłączenie
+002B64	CDKPH3 0x2B64 - czujnik płynów płynnych 2, wejście
+002B65	CDKPH4 0x2B65 - czujnik fal płytkowych 2, wyłączenie
+002B66	CDKPHM 0x2B66 - czujnik płynności, Master
+002B70	CDKSUE 0x2B70 - Wariabilne urządzenie sterujące, sterowanie
+002B71	CDKDISA 0x2B71 - Zmiana urządzenia sterującego
+002B72	CDKDISAT 0x2B72 - Zmiana urządzenia silnikowego, wolna temperatura
+002B73	CDKDISAPL 0x2B73 - Zmiana urządzenia wyposażonego w powietrze, wiarygodność
+002B80	Płynność węglowa
+002B82	CDKLLRKH 0x2B82 - Bezprzewodowe sterowanie w przypadku ogrzewania katalizatorem
+002B98	CDKNVRMON 0x2B98 - Urządzenie sterowania, błędy wewnętrzne: RAM Backup, wiarygodność
+002B99	CDKNVRBUP 0x2B99 - Urządzenie sterowania, błędy wewnętrzne: RAM Backup
+002B9A	CDKURRAM 0x2B9A - Urządzenie sterowania, błędy wewnętrzne: RAM
+002B9B	CDKURROM 0x2B9B - Urządzenie sterowania, błędy wewnętrzne: ROM
+002B9C	CDKURRST 0x2B9C - Urządzenie sterowania, błędy wewnętrzne: Reset
+002B9D	CDKWDA 0x2B9D - Urządzenie sterowania, błędy wewnętrzne: nadpłynność
+002B9E	CDKFETRWE 0x2B9E - urządzenie sterowania, ograniczenie prędkości aktywowane
+002BA2	CDKKL15AB 0x2BA2 - Przyczep 15 Odłączenie, sterowanie
+002BC0	CDKTUMP 0x2BC0 - czujnik temperatury otoczenia, wiarygodność
+002BC1	CDKTUME 0x2BC1 - czujnik temperatury otoczenia, sygnał
+002C24	CDKLSVV 0x2C24 - sondy lambdas przed katalizatorem, zamienione
+002C31	CDKFTDLA 0x2C31 - Sonda lambdasona przed katalizatorem, regulacja trzęsienia
+002C32	CDKFTDLA2 0x2C32 - Lambdasonde przed katalizatorem 2, regulacja trzęsienia
+002C37	CDKHELSU 0x2C37 - sonda Lambdasonde przed katalizatorem, łączenie ciepła
+002C38	CDKHELSU2 0x2C38 - sonda lambdasona przed katalyzatorem 2, podłączenie grzewcy
+002C39	CDKDYLSU 0x2C39 - sonda Lambdasonde przed katalizatorem, dynamika
+002C3A	CDKDYLSU2 0x2C3A - Lambdasonde przed katalizatorem 2, dynamika
+002C3B	CDKULSU 0x2C3B - sonda lambdasona przed katalizatorem, niezainfekowana
+002C3C	CDKULSU2 0x2C3C - Lambdasonde przed katalyzatorem 2, niezainfekowany
+002C47	CDKLSUKS 0x2C47 - Lambdasonde przed katalizatorem, przewody sondy
+002C48	CDKLSUKS2 0x2C48 - Lambdasonde przed katalyzatorem 2, przewody sondy
+002C49	CDKPLLSU 0x2C49 - sonda lambdasza przed katalizatorem, plausibility
+002C4A	CDKPLLSU2 0x2C4A - Lambdasonde przed katalizatorem 2, plausibility
+002C4B	CDKICLSU 0x2C4B - Urządzenie sterujące, błędy wewnętrzne: konstrukcja sondy lambdas
+002C4C	CDKICLSU2 0x2C4C - Urządzenie sterowania, błędy wewnętrzne: Lambdassonde konstrukcja 2
+002C4D	CDKLSUIP 0x2C4D - sonda lambda przed katalizatorem, przewodnik prądu pompowego
+002C4E	CDKLSUIP2 0x2C4E - Lambdasonde przed katalizatorem 2, przepływ prądu pompowego
+002C4F	CDKLSUIA 0x2C4F - Lambdasonde przed katalizatorem, przewodnik porównywalny
+002C50	CDKLSUIA2 0x2C50 - sonda lambdasona przed katalyzatorem 2, przewodnik porównywalny
+002C51	CDKLSUUN 0x2C51 - sonda lambdasona przed katalizatorem, przewód nerwowy
+002C52	CDKLSUUN2 0x2C52 - Sonda lambdasona przed katalyzatorem 2, przewodnik
+002C53	CDKLSUVM 0x2C53 - Lambdasonde przed katalizatorem, masa wirtualna
+002C54	CDKLSUVM2 0x2C54 - Lambdasonde przed katalizatorem 2, masy wirtualnej
+002C61	CDKLSVE 0x2C61 - Sonda lamadowa przed katalizatorem, usterka elektryczna
+002C62	CDKLSVE2 0x2C62 - Sonda lamadowa przed katalizatorem 2, błędy elektryczne
+002C6D	CDKLASH 0x2C6D - Lambdasonde po katalizatorze, starzenie
+002C6E	CDKLASH2 0x2C6E - Lambdasonde po katalizatorze 2, starzenie
+002C71	CDKLSH 0x2C71 - Lambdasonde po katalizatorze
+002C72	CDKLSH2 0x2C72 - Lambdasonde do katalyzatora 2
+002C84	CDKDYLSH 0x2C84 - Lambdasonde po katalizatorze, dynamika
+002C85	CDKDYLSH2 0x2C85 - Lambdasonde 2 po katalizatorze, dynamika
+002C9C	CDKHSVE 0x2C9C - ogrzewanie sondy lamdowej przed katalizatorem, sterowanie
+002C9D	CDKHSVE2 0x2C9D - ogrzewanie sondy lambdas przed katalyzatorem 2, sterowanie
+002C9E	CDKHSHE 0x2C9E - ogrzewanie sond Lambdas po katalizatorze, sterowanie
+002C9F	CDKHSHE2 0x2C9F - ogrzewanie sondy lambdas po katalizatorze 2, sterowanie
+002CA0	CDKHSV 0x2CA0 - Ogrzewanie z sondą lambda przed katalizatorem
+002CA1	CDKHSV2 0x2CA1 - Ogrzewanie z sondą lambda przed katalizatorem 2
+002CA8	CDKHSH 0x2CA8 - ogrzewanie sondy lambdas po katalizatorze, funkcja
+002CA9	CDKHSH2 0x2CA9 - ogrzewanie sond Lambdas po katalizatorze 2, funkcja
+002CEF	CDKDVEE 0x2CEF - Wykładnik klapów drogowych, sterowanie
+002CF0	CDKDVER 0x2CF0 - Wykładnik zaklepów, zakres reguły
+002CF1	CDKDVEL 0x2CF1 - Szybkość węzłowa, monitorowanie pozycji
+002CF8	CDKDK 0x2CF8 - Potencjometr walcowy
+002CF9	CDKDK1P 0x2CF9 - Potencjometr przepływu dróg 1
+002CFA	CDKDK2P 0x2CFA - Potencjometr przepływu dróg 2
+002CFF	CDKDVEV 0x2CFF - Wykładnik klapów drogowych, wzmacniacz
+002D00	CDKDVEF 0x2D00 - Sztywniarz, próba wiersza, wiersz końcowy
+002D01	CDKDVEFO 0x2D01 - Wykładnik klapów drogowych, próba wiersza otwierająca wiersz
+002D02	CDKDVEN 0x2D02 - Wykładnik podmuchów, punkt awaryjny powietrza
+002D03	CDKDVEUB 0x2D03 - Wykładnik klapów drogowych, wycofanie adaptacja ze względu na warunki środowiskowe
+002D04	CDKDVEU 0x2D04 - Wykładnik klapów drogowych, próba pod uderzeniem
+002D05	CDKDWEU 0x2D05 - Wykładnik klapów drogowych, przerwanie w przypadku odnalezienia UMA
+002D0F	CDKHFME 0x2D0F - Luftmassenmesser, Signal
+002D13	CDKHFMR 0x2D13 - Miernik masy powietrza, racjonalność
+002D14	CDKKHFME 0x2D14 - Miernik masy powietrza, sygnał korekty
+002D1A	CDKFPP 0x2D1A - Moduł pedałowy, wskaźnik pedalu
+002D1B	CDKFP1P 0x2D1B - Modul Fahrpedal, sygnał pedalwertgeber 1
+002D1C	CDKFP2P 0x2D1C - Modul Fahrpedal, sygnał pedalwertgeber 2
+002D28	CDKDDSS 0x2D28 - czujnik druków różnych, Saugrohr: sygnał
+002D29	CDKPDDSS 0x2D29 - czujnik różnicy ciśnienia, przewód wysyłkowy: wiarygodność
+002D32	CDKDPSRPL 0x2D32 - czujnik różnicy ciśnienia, przewód wysyłający: wiarygodność
+002D6E	CDKUFMV 0x2D6E - DME, błędy wewnętrzne: monitorowanie
+002D70	CDKUFSGA 0x2D70 - DME, błędy wewnętrzne: monitorowanie funkcji silnika
+002D71	CDKUFSGB 0x2D71 - DME, błędy wewnętrzne: monitorowanie wejścia
+002D72	CDKUFSGC 0x2D72 - DME, błędy wewnętrzne: monitorowanie sprzętu
+002D75	CDKUFNC 0x2D75 - DME, błędy wewnętrzne: monitorowanie prędkości silnika
+002D76	CDKUFSPSC 0x2D76 - DME, błędy wewnętrzne: Moduł monitorowania pedału jazdy
+002D78	CDKUFMSAC 0x2D78 - Uważanie przepływu powietrza
+002DBF	CDKCACC 0x2DBF - CAN, ACC: błędy w sygnale
+002DCA	CDKCEGS 0x2DCA - Brakuje wiadomości z EGS, Timeout
+002DCB	CDKCSSG 0x2DCB - CAN, SSG: błędy w sygnale
+002DCF	CDKCINS 0x2DCF - CAN, kombinacja instrumentów: błędy w sygnale
+002DD7	CDKCDSC 0x2DD7 - Przesłanie z DSC brakuje, Timeout
+002DD9	CDKCARS 0x2DD9 - CAN, ARS: błędy w sygnale
+002DDA	CDKCCAS 0x2DDA - CAN, CAS: błędy w sygnale
+002DDB	CDKCIHKA 0x2DDB - CAN, IHKA: błędy w sygnale
+002DDC	CDKCSZL 0x2DDC - Brakuje wiadomości z SZL
+002DDD	CDKCVVT 0x2DDD - Brakuje wiadomości z urzędu kontrolnego Valvetronic
+002DDE	CDKDVCAN 0x2DDE - Local-CAN Komunikacja
+002DDF	CDKDVCAN2 0x2DDF - Local-CAN Komunikacja 2
+002DEB	CDKPMBN 0x2DEB - Zarządzanie energią, monitorowanie sieci na pokładzie
+002DEC	CDKPMBAT 0x2DEC - Zarządzanie energią, monitorowanie baterii
+002DED	CDKPMRUHV 0x2DED - Zarządzanie energią, obserwacja pokojowa
+002E24	CDKDZKU0 0x2E24
+002E25	CDKDZKU7 0x2E25 - cylindrę o obiegu okrągłym 2
+002E26	CDKDZKU5 0x2E26 - cylindrę z kołową 3
+002E27	CDKDZKU2 0x2E27 - cylindrę z kolei 4
+002E28	CDKDZKU1 0x2E28 - cylindry z kołowymi obwodami 5
+002E29	CDKDZKU4 0x2E29 - cylindrę z kolei 6
+002E2A	CDKDZKU6 0x2E2A - cylindry z kołowym 7
+002E2B	CDKDZKU3 0x2E2B - cylindrę z kołową 8
+002E30	CDKEV1 0x2E30 - Cylinder 1, sterujące wtryski
+002E31	CDKEV8 0x2E31 - Cylinder 2, sterujące wtryski
+002E32	CDKEV6 0x2E32 - Cylinder 3, sterujące wtryski
+002E33	CDKEV3 0x2E33 - Cylinder 4 wtryskowy, sterowanie
+002E34	CDKEV2 0x2E34 - Cylinder 5, sterowanie wtryskiem
+002E35	CDKEV5 0x2E35 - Cylinder 6, sterole
+002E36	CDKEV7 0x2E36 - wstrzykiwacz cylindry 7, sterowanie
+002E37	CDKEV4 0x2E37 - Cylinder 8, sterujące
+002E68	CDKKS1 0x2E68 - Sygnał czujnika uderzenia 1
+002E69	CDKKS2 0x2E69 - Sygnał czujnika uderzenia 2
+002E6A	CDKKS3 0x2E6A - Sygnał czujnika uderzenia 3
+002E6B	CDKKS4 0x2E6B - Sygnał czujnika uderzenia 4
+002E6E	CDKDZZKUB1 0x2E6E - Oczyszczanie, monitorowanie: czas trwania paliwa
+002E6F	CDKDZZKUB2 0x2E6F - Szybkość 2, monitorowanie: trwałość spalania
+002E72	CDKKRIC 0x2E72 - Urządzenie sterujące, błędy wewnętrzne: konstrukcja czujnika uderzenia
+002E73	CDKKRSPI 0x2E73 - Urządzenie sterujące, błędy wewnętrzne: konstrukcja czujnika uderzenia
+002E7C	CDKBSD 0x2E7C - Bitserielle Datenschnittstelle, Signal
+002E8B	CDKIBSK 0x2E8B - Sensor akumulatorów inteligentnych, sygnał
+002E8C	CDKIBSP 0x2E8C - Inteligentny czujnik baterii, funkcja
+002E8D	CDKIBSA 0x2E8D - Inteligentny czujnik baterii, przewoźnik sygnału
+002E97	CDKGEN 0x2E97 - Generator
+002EA0	CDKQLT 0x2EA0 - czujnik stanu oleju
+002EB8	CDKBSDD0 0x2EB8 - Brakuje wiadomości BSD z inteligentnego czujnika baterii
+002EBA	CDKBSDD2 0x2EBA - Wiadomość BSD z elektrycznej pompy do ogrzewania, brakuje elektroniki
+002EBB	CDKBSDD3 0x2EBB - Wiadomość BSD z elektrycznej pompy, brak silnika
+002EBC	CDKBSDD4 0x2EBC - Brakuje wiadomości BSD z czujnika stanu oleju
+002EBD	CDKBSDD6 0x2EBD - Brakuje wiadomości BSD z generatora
+002EBE	CDKBSDD5 0x2EBE - brakuje wiadomości BSD z generatora 2
+002ECC	CDKGENCOM 0x2ECC - Generator, komunikacja
+002ECD	CDKGENEL 0x2ECD - generator elektryczny
+002ECE	CDKGENELB 0x2ECE - generator, placybilność: elektryczna
+002ECF	CDKGENHT 0x2ECF - generator, nadtemperatura
+002ED0	CDKGENHTB 0x2ED0 - Generator, plazybilność: temperatura
+002ED1	CDKGENME 0x2ED1 - Generator mechaniczny
+002ED2	CDKGENREG 0x2ED2 - generator, nieprawidłowy regulator
+002ED3	CDKGENUPL 0x2ED3 - generator, niewłaściwy typ
+002EE0	CDKTME 0x2EE0 - czujnik temperatury ciepła, sygnał
+002EE1	CDKTMP 0x2EE1 - czujnik temperatury, plazybilność
+002EEA	CDKTKAE 0x2EEA - czujnik temperatury wyjścia z pęcherza, sygnał
+002EEC	CDKTKAR 0x2EEC - Sensor temperatury wyjścia z pęcherza, plazybilność
+002EF4	CDKTHM 0x2EF4 - Termostat oznaczalny, mechanizm
+002EF5	CDKETS 0x2EF5 - Termostat oznaczalny, sterowanie
+002EFE	CDKMLE 0x2EFE - Elektryczne przełączniki, sterowanie
+002F08	CDKTAE 0x2F08 - czujnik temperatury powietrza, sygnał
+002F09	CDKTAR 0x2F09 - czujnik temperatury powietrza wysyłkowego, wiarygodność
+002F0B	CDKTACS 0x2F0B - czujnik temperatury powietrza wysyłkowego, część chłodna: plazybilność (przewidziana)
+002F0D	CDKGLFE 0x2F0D - Głowa, sterujące, (GLF)
+002F10	CDKPKKSFB 0x2F10 - Głowa żaluzja, w dół
+002F11	CDKAKKSFB 0x2F11 - Zachowanie się pod kątem kości, oben
+002F12	CDKKOSE 0x2F12 - Kompresor klimatyczny, sterowanie
+002F17	CDKMTOEL 0x2F17 - Temperatura braku silnika, czasami zbyt wysoka, włączenie EGS
+002F44	CDKWFS 0x2F44 - EWS ochrona przed manipulacją
+002F45	CDKDWA 0x2F45 - Interfejs EWS-DME
+002F46	CDKWCA 0x2F46 - EWS przechowywanie kodu wymiennego
+002F4E	CDKVFZE 0x2F4E - prędkość pojazdu, sygnał
+002F4F	CDKVFZNP 0x2F4F - prędkość pojazdu, wiarygodność
+002F50	CDKVAT 0x2F50 - prędkość pojazdu, wiarygodność
+002F51	CDKVFZNP 0x2F51 - prędkość pojazdu, wiarygodność
+002F59	CDKSTS 0x2F59 - Automatyczny start, sygnał startu
+002F5A	CDKSTA 0x2F5A - Automatyczny uruchomienie
+002F62	CDKBREMS 0x2F62 - Przełącznik hamulcowy
+002F67	CDKKUPPL 0x2F67 - Włącza do skrzyni, sygnał
+002F6C	CDKAKRE 0x2F6C - węzeł spalin, sterowanie
+002F71	CDKELS 0x2F71 - E-box, sterowanie
+002F77	CDKPUR 0x2F77 - czujnik ciśnienia środowiska, wiarygodność
+002F78	CDKPUE 0x2F78 - DME, błędy wewnętrzne: czujnik ciśnienia otoczenia
+002F7B	CDKPOELS 0x2F7B - Odmiana prasowa, wiarygodność
+002F7E	CDKCNCLKL 0x2F7E - Czas wstrzymania silnika, możliwość wprowadzenia
+002F7F	CDKCNCLKH 0x2F7F - Czas wstrzymania silnika, możliwość wprowadzenia
+002F80	CDKCUHR 0x2F80 - Czas wstrzymania silnika, możliwość wprowadzenia
+002F86	CDKCNCLKE 0x2F86 - Motorabstellzeit, Signal
+002F87	CDKCNCLKT 0x2F87 - Czas wstrzymania silnika
+002F88	CDKCNCLKD 0x2F88 - Czas wstrzymania silnika
+002F8A	CDKUB 0x2F8A - napięcie baterii
+002F94	CDKKPE 0x2F94 - Połączenie pomp paliwa, sterowanie
+002F9E	CZDKTOENS 0x2F9E - czujnik o poziomie termicznym
+002FA3	CDKCOD 0x2FA3 - Brak kodowania
+002FC6	CDKFETRWE 0x2FC6 - Aktywny tryb oszczędności energii
+00CD87	CDKCANA 0xCD87 - PT-CAN błędy komunikacyjne
+00CD8B	CDKCANB 0xCD8B - Local-CAN błędy komunikacyjne
+00CD97	CDKXB1 0xCD97 - Wiadomość (pozycja biegów AFS, B1)
+00CD9B	CDKX315 0xCD9B - Przesłanie (modus pojazdu, 315)
+00CDA1	CDKXC4 0xCDA1 - Botschaft (Lenkradwinkel, C4)
+00CDA2	CDKX3B4 0xCDA2 - Wiadomość (Power management Battery voltage, 3B4)
+00CDA3	CDKX334 0xCDA3 - Wiadomość (Powermanagement ładowanie napięcia, 334)
+00CDA7	CDKX3B0 0xCDA7 - Wiadomość (Status ogłoszenia, 3B0)
+00CDAA	CDKX135 0xCDAA - Powiadomienie (Status kryzysu EKP, 135)
+00CDAC	CDKX3B5 0xCDAC - Wiadomość (status zawodu wodnego, 3B5)
+00CDB0	CDKX1D2 0xCDB0 - Wiadomość (Wydanie danych napędowych, 1D2)
+00CDB3	CDKXB9 0xCDB3 - Wiadomość (wykonanie wymogu biegu, B9)
+00CDB7	CDKX5E0 0xCDB7 - Botschaft
+00CDEB	CDKX21A 0xCDEB - Przesłanie (stan lampy, 21A)
+00CDED	CDKXBF 0xCDED - Wiadomość (powinięcie napędu biegów, BF)
+00CDEE	CDKX2F8 0xCDEE - Wiadomość (czas/data, 2F8)
+00CDEF	CDKX2E4 0xCDEF - Informacja (status załącznika, 2E4)
+00CDF9	CDKX201 0xCDF9 - Powiadomienie (status EMF, 201)
+00CDFA	CDKX1A7 0xCDFA - Powiadomienie (pozycja EMF, 1A7)
+00FFFF	nieznane miejsce błędu

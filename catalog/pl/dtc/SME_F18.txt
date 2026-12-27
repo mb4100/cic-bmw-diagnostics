@@ -1,0 +1,319 @@
+020700	Aktywny sposób oszczędności energii
+02FF07	Wpis błędu w zakresie błędów składników tylko do celów testowych
+21F000	Elektryczne urządzenia:
+21F001	Spinaczka baterii: przekroczenie tolerancji poniżej granicy napięcia
+21F002	HVS: Tłumienie komórkowe: wysokie (graniczny poziom błędu)
+21F003	HVS: Węże komórkowe: niskie (graniczny poziom błędów)
+21F004	HVS: Wpływ modułu: wysoki (graniczny poziom błędu)
+21F005	HVS: Wpływ modułu: niskie (graniczny poziom błędu)
+21F006	HVS: Szencerz napięcie: przerwanie przewodów
+21F007	HVS: Sensor napięcia opakowania: masa pojazdu w krótkim czasie
+21F008	HVS: Szencer napięcia zbiorczego: krótki
+21F009	HVS: Szencerz napięcia: wartość poza zakresem złotego (zakres wartości)
+21F00A	HVS: Sensor napięcia opakowania: różnica napięcia na opakowanie <=> Suma napięć modułu zbyt wysokie (rozmiar wartości)
+21F00B	HVS: Sensor napięcie międzyokołowe: przerwanie przewodu
+21F00C	HVS: Sensor napięcia międzyokołowego: masa pojazdu krótko zamknięta
+21F00D	HVS: Czujnik napięcia międzyokołowego: krótki przejście do czujnika napięcia zestawu
+21F00E	HVS: Czujnik napięcia międzyokołowego: wartość poza zakresem wartości (zakres wartości)
+21F00F	HVS: Czujnik napięcia międzyokołowego: wartość wprowadzona
+21F010	HVS: Sensor napięcia międzyokołowego: różnica napięcia pomiędzyokołowego <=> Sumy napięć modułu zbyt wysokie (rozmiar wartości)
+21F011	HVS: DFC_I14229FlashProgmFailr
+21F030	Przegląd prądu: przekroczenie tolerancji górny limit prądu
+21F031	Obserwacja prądu: przekroczenie tolerancji poniżej granicy prądu
+21F032	Przegląd elektryczny: wykrycie nadprzemiany
+21F050	HVS: Przegląd izolacji - wewnętrzne błędy izolacji (ochrona otwarta)
+21F051	Przegląd izolacji - błędy izolacyjne w całym systemie (ochrona zamknięta)
+21F052	HVS: Przegląd izolacji - wewnętrzne ostrzeżenie o izolacji (zabezpieczenie otwarte)
+21F053	Przegląd izolacji - ostrzeżenie o izolacji w całym systemie (ochrona zamknięta)
+21F054	HVS: Praktyka nadzoru izolacji - Odłączona kontrola izolacji
+21F060	HVS: Temperatura opakowania: wysoka (granica błędu)
+21F061	HVS: Temperatura opakowania: niska (granica błędu)
+21F062	HVS: Temperatura modułu: wysoka (granica błędu)
+21F063	HVS: Temperatura modułu: niska (granica błędu)
+21F070	HVS: Główne zasłony: nie można zamykać zabezpieczeń
+21F071	HVS: Główny przełącznik: podłączony
+21F072	HVS: Główny łącznik: pozycja ochrona otwiera się samodzielnie
+21F073	HVS: Główny przełącznik: pozycja zabezpieczenia
+21F074	HVS: Główny przełącznik: pozycja zabezpieczenia krótkoterminowego masy pojazdu
+21F075	HVS: Główny przełącznik: pozycja zabezpieczenia Odporność zbyt wysoka
+21F076	HVS: Stopień końcowy główny przełącznik: poziom zabezpieczenia wartości diagnostycznej poza zakresem (zakres wartości)
+21F077	HVS: Stopień końcowy: główny przełącznik: pozycja ochrona
+21F078	HVS: Koniec stopnia główny przełącznik: pozycja zabezpieczenia
+21F079	HVS: Stopień końcowy główny przełącznik: poziom zabezpieczenia
+21F07A	HVS: Głównego przełącznika końcowego: poziom zabezpieczenia
+21F07B	HVS: Stopień końcowy: główny przełącznik: pozycja ochrona
+21F07C	HVS: Stopień końcowy główny przełącznik: poziom zabezpieczenia
+21F07D	HVS: Główny przełącznik końcowy: poziom ochrony przed nadtemperaturą
+21F080	HVS: Główny przełącznik: neg. Nie można zamknąć zabezpieczeń
+21F081	HVS: Główny przełącznik: neg.
+21F082	HVS: Główny łącznik: neg. Ochrona otwiera się samodzielnie
+21F083	HVS: Główny przełącznik: neg. ochrona
+21F084	HVS: Główny przełącznik: neg. Ochrona
+21F085	HVS: Stopień końcowy: neg. ochrona diagnostyczna poza zakresem (zakres wartości)
+21F086	HVS: Koniec stopnia główny przełącznik: neg. ochrona
+21F087	HVS: Koniec stopnia główny przełącznik: neg. ochrona
+21F088	HVS: Stopień końcowy główny przełącznik: neg. ochrona Hi
+21F089	HVS: Koniec stopnia główny przełącznik: neg. zabezpieczenie
+21F08A	HVS: Stopień końcowy główny przełącznik: neg. ochrona
+21F08B	HVS: Ostatni stopnia główny przełącznik: neg. ochrona
+21F08C	HVS: Ostatnie stopnie głównych przełączników: neg. ochrona nadtemperatury
+21F090	HVS: Główny przełącznik: przed ochroną
+21F092	HVS: Przełącznik główny: przed ochroną nie otwiera się
+21F093	HVS: Przełącznik główny: przed ochroną otwiera się samodzielnie
+21F094	HVS: Główne przełączniki: przed zabezpieczeniem przerwania przewodu
+21F095	HVS: Koniec stopnia głównych przełączników: przed ochroną wartości diagnostycznej poza zakresem (zakres wartości)
+21F096	HVS: Stopień końcowy główny przełącznik: przed ochroną
+21F097	HVS: Koniec stopnia głównych przełączników: pre.
+21F098	HVS: Koniec stopnia główny przełącznik: przed ochroną Hi
+21F099	HVS: Główny przełącznik końcowy: przed ochroną
+21F09A	HVS: Główny przełącznik końcowy: przed ochroną
+21F09B	HVS: Główny przełącznik końcowy: zabezpieczenie przed nadtemperaturą
+21F09C	HVS: Ostatni etap głównych przełączników: przed zabezpieczeniem
+21F0A0	HVS: Główny przełącznik: pre. zabezpieczenie opór do ładowania uszkodzony
+21F0A1	Główny przełącznik: wyłączone pod ciężarem
+21F0A2	HVS: Wyłączenie głównych przełączników po błędzie (CAT5)
+21F0A3	HVS: Działanie głównych przełączników po błędzie (CAT6)
+21F0A4	Wyłączenie głównych przełączników po błędach
+21F0B0	Wskazówka: prąd jest zbyt wysoki
+21F0B1	Wniosek: czas jest za krótki
+21F0B2	Wskazówka: wykryto krótkotrwałe w środkowym okręgu
+21F0B3	Wniosek: Za długo
+21F0C0	HVS: Nie można przełączyć - wprowadzono bit transportu
+21F0C1	Zapobieganie podłączeniu: ochrona przed nadgrzewaniem
+21F0C2	Zapobiega przełączaniu: Maksymalna liczba przebiegłych prób nieprawidłowych.
+21F0C3	Zapobiega podłączeniu: napięcie międzyokołowe poza dopuszczalnym zakresem
+21F0C4	Zabrania się podłączenia: nie spełnione cechy bezpieczeństwa
+21F0C5	HVS: Nie można włączyć - Ochrona odładowania jest aktywna, CSC jest gotowa
+21F0C6	HVS: Zabrania podłączenia - NM nieaktywny
+21F0E0	HVS: Stopień końcowy: pompę nieprzełączoną
+21F0E1	HVS: Stopień końcowy: masa krótkoterminowa
+21F0E2	HVS: Stopień końcowy pompy do ogrzewania: napięcie prądu krótkotrwałego
+21F0E3	HVS: Stopień końcowy: nadtemperatura
+21F0F0	Bateria wysokiego napięcia, krążenie kołowe: zamknięty zawór zapalny
+21F0F1	Bateria wysokiego napięcia, obwodówkowe: otwarte węzełkowe do zatrzymywania ciepła
+21F0F2	HVS: Stopień końcowy: pompę nie podłączoną
+21F0F3	HVS: Stopień końcowy, węgiel lo: masa krótkoterminowa
+21F0F4	HVS: Stopień końcowy: węzeł kupalny Lo: napięcie prądu krótkotrwałego
+21F0F5	HVS: Stopień końcowy: nadtemperatura
+21F0F6	HVS: Stopień końcowy węzła wodnego Hi: napięcie prądu krótkotrwałego
+21F0F7	HVS: Stopień końcowy węzło do kupy Hi: masa krótkoterminowa
+21F100	HVS: Sensor temperatury: nieprzełączone
+21F101	HVS: Sensor temperatury: sprzęt prądu krótkotrwałego
+21F102	HVS: Sensor temperatury środków do czyszczenia: wartość poza zakresem żółtego (zakres wartości)
+21F103	HVS: Sensor temperatury paszczy: wartość wprowadzona
+21F110	HV-Interlock: krótki przejazd do Ubatt
+21F111	HV-Interlock: krótko zamknięte według masy
+21F112	HV Interlock: otwarty przewód
+21F113	HVS: HV-Interlock: kein Signal erzeugt
+21F120	HVS: Bilansowanie komórek: uszkodzone
+21F130	Serwis odłączony: nie jest włączony
+21F131	Service Disconnect: nieprawdopodobna ocena
+21F170	Przegląd awarii (KL 30 C): pod napięciem
+21F171	HVS: Przegląd awarii (KL 30 C): nad napięciem
+21F172	Krash: Wykryto krash I (ACAN, odwracalny)
+21F173	Zastanawianie: Zastanawienie II (ACAN i KL30C, nieodwracalne)
+21F180	Wykryte pod napięciem
+21F181	Wykryto nadpłynność
+21F182	Wykrycie pod napięciem
+21F190	HVS: Przesłanie HW
+21F1A0	HVS: Przesłanie FUSI: HvbRly
+21F1A1	HVS: Wykręcenie FUSI: IAcq
+21F1A2	HVS: Wykręcenie FUSI: IChk
+21F1A3	HVS: Przesłania FUSI: ISnsr
+21F1A4	HVS: FUSI: OpenLine
+21F1A5	HVS: Włączanie FUSI: TAcq
+21F1A6	HVS: FUSI: nadtemperatura
+21F1A7	HVS: FUSI wyłączenie: podtemperatura
+21F1A8	HVS: FUSI: Tplaus
+21F1A9	HVS: Przesłanie FUSI: UAcq
+21F1AA	HVS: Włączanie FUSI: UBatt
+21F1AB	HVS: FUSI: Wpływ komórkowy
+21F1AC	HVS: Przesłanie FUSI: UChk
+21F1AD	HVS: FUSI: Test
+21F1C0	HVS: EEPROM: błędy
+21F1D0	HVS: Zatrudnienia baterii: Niski SOH (graniczny poziom błędu)
+21F1D1	HVS: Zatrudnienie baterii: wysoka samoodładowanie (graniczna dopuszczalność)
+21F301	HVS: DFC_BattSafContIPck_C
+21F302	HVS: DFC_BattSafHtoMcu_C
+21F303	HVS: DFC_BattSafIntlck_C
+21F304	HVS: DFC_BattSafIsoBatt_C
+21F305	HVS: DFC_BattSafIsoRlyStng1_C
+21F306	HVS: DFC_BattSafIsoRlyStng2_C
+21F307	HVS: DFC_BattSafIsoRlyStng3_C
+21F308	HVS: DFC_BattSafShgIPck_C
+21F309	HVS: DFC_BattSafTCellDe_C
+21F30A	HVS: DFC_BattSafUCellDe_C
+21F30B	HVS: DFC_BattSafWehEmgcyOff_C
+21F30C	HVS: DFC_BattTModlTSnsr_C
+21F30D	HVS: DFC_BattUSRCMax_C
+21F30E	HVS: DFC_BattUSRCMin_C
+21F30F	HVS: DFC_BPPLimp_C
+21F310	HVS: DFC_BPPPwrRed_C
+21F311	HVS: DFC_BPPSocDvt_C
+21F312	HVS: DFC_BSDEol_C
+21F313	HVS: DFC_BSDRstnDvt_C
+21F314	HVS: DFC_BusOffPrivCAN_C
+21F315	HVS: DFC_CbnVlvStuckClsd_C
+21F316	HVS: DFC_CbnVlvStuckOpen_C
+21F317	HVS: DFC_CellBalPrmntClsd_C
+21F318	HVS: DFC_CellVltgImbal_C
+21F319	HVS: DFC_ChilVlvStuckClsd_C
+21F31A	HVS: DFC_ChilVlvStuckOpen_C
+21F31B	HVS: DFC_ChrgCpDistbn_C
+21F31C	HVS: DFC_ChrgCpLo_C
+21F31E	HVS: DFC_CoolgVlv_C
+21F31F	HVS: DFC_CooltSysBlkdPtl_C
+21F320	HVS: DFC_CooltSysPrf_C
+21F321	HVS: DFC_CooltTElecFaultMaxInlt_C
+21F322	HVS: DFC_CooltTElecFaultMaxOutl_C
+21F323	HVS: DFC_CooltTElecFaultMinInlt_C
+21F324	HVS: DFC_CooltTElecFaultMinOutl_C
+21F325	HVS: DFC_CooltTempInltImps_C
+21F326	HVS: DFC_CooltTLooseConnInlt_C
+21F329	HVS: DFC_DevLibBattUHi_C
+21F32A	HVS: DFC_DevLibBattULo_C
+21F32C	HVS: DFC_GtmDiag_C
+21F32D	HVS: DFC_HvbDataNoSyncErrComErr_C
+21F32E	HVS: DFC_HvbDataSyncErrComErr_C
+21F32F	HVS: DFC_HvbDynPwrLo_C
+21F330	HVS: DFC_HvbEff_C
+21F331	HVS: DFC_HvbFuseErr_C
+21F332	HVS: DFC_HvbI1CanImps_C
+21F333	HVS: DFC_HvbI1Inac_C
+21F334	HVS: DFC_HvbI1Raty_C
+21F335	HVS: DFC_HvbI2CanImps_C
+21F336	HVS: DFC_HvbI2Inac_C
+21F337	HVS: DFC_HvbI2Raty_C
+21F338	HVS: DFC_HvbIntRHi_C
+21F339	HVS: DFC_HvbIntRHiEol_C
+21F33A	HVS: DFC_HvbPwrPrdcAcry_C
+21F33B	HVS: DFC_HvbRlyPrecDurnRng_C
+21F33C	HVS: DFC_HvbRlyUHldRng_C
+21F33D	HVS: DFC_HvbSc_C
+21F33E	HVS: DFC_HvbSelfDcha_C
+21F33F	HVS: DFC_HvbStrng1RlyNegRHi_C
+21F340	HVS: DFC_HvbStrng1RlyPosRHi_C
+21F341	HVS: DFC_HbThermoMngtPrf_C
+21F342	HVS: DFC_HvbUCellRaty_C
+21F343	HVS: DFC_HvbUCellStuck_C
+21F344	HVS: DFC_HvbUModlStuck_C
+21F349	HVS: DFC_IntlckScOut_C
+21F34A	HVS: DFC_IsoErrExtStrng1_C
+21F34B	HVS: DFC_IsoErrIntStrng1_C
+21F34C	HVS: DFC_MoCComctErrMM_C
+21F34D	HVS: DFC_ModlVltgImbalEol_C
+21F34E	HVS: DFC_MontageMode_C
+21F34F	HVS: DFC_MonUMaxSupply1_C
+21F350	HVS: DFC_MonUMinSupply1_C
+21F354	HVS: DFC_RadrPrf_C
+21F355	HVS: DFC_RadrTempImps_C
+21F356	HVS: DFC_RadrTempSigRng_C
+21F357	HVS: DFC_RadrTempStuck_C
+21F358	HVS: DFC_SSpMon1_C
+21F359	HVS: DFC_SSpMon2_C
+21F35A	HVS: DFC_SSpMon3_C
+21F35B	HVS: DFC_Str1RlyNegPreNoClsd_C
+21F35C	HVS: DFC_Str1RlyPosNegNoClsd_C
+21F35D	HVS: DFC_Str1RlyPosNegOpng_C
+21F35E	HVS: DFC_Str1RlyPosPreNoOpnd_C
+21F35F	HVS: DFC_THiDurgOperMod1_C
+21F360	HVS: DFC_THiDurgOperMod2_C
+21F361	HVS: DFC_THiDurgOperMod3_C
+21F362	HVS: DFC_THiDurgOperMod4_C
+21F363	HVS: DFC_THiDurgOperMod5_C
+21F364	HVS: DFC_THiDurgOperMod6_C
+21F365	HVS: DFC_ThMModlTempSens_C
+21F366	HVS: DFC_TLoDurgOperMod1_C
+21F367	HVS: DFC_TLoDurgOperMod2_C
+21F368	HVS: DFC_TLoDurgOperMod3_C
+21F369	HVS: DFC_TLoDurgOperMod4_C
+21F36A	HVS: DFC_TLoDurgOperMod5_C
+21F36B	HVS: DFC_TLoDurgOperMod6_C
+CAC486	Autobuz modułu sterowania A-CAN
+CACBFF	Wykrywanie błędów w sieci tylko do celów testowych
+CAD400	Brakuje wiadomości (CTR_CR, 0x19B), odbiorca SME, nadawca ACSM
+CAD401	Informacja (CTR_CR, 0x19B) błędna, odbiorca SME, nadawca ACSM
+CAD402	Informacja (CTR_CR, 0x19B) nie aktualna, odbiorca SME, nadawca ACSM
+CAD403	Wiadomość (CTR_CR, 0x19B) Kłamna kwota dowodu, odbiorca SME, nadawca ACSM
+CAD404	Przesłanie (DT_PT_2, 0x3F9) brakuje, odbiorca SME, nadawca DME1
+CAD405	Wiadomość (DT_PT_2, 0x3F9) błędna, odbiorca SME, nadawca DME1
+CAD406	Informacja (DT_PT_2, 0x3F9) nie aktualna, odbiorca SME, nadawca DME1
+CAD407	Wiadomość (DT_PT_2, 0x3F9) Kłamna suma dowodu, odbiorca SME, nadawca DME1
+CAD408	Brak wiadomości (FRC_RD_INFO, 0x3CA), odbiorca SME, nadawca KOMBI
+CAD409	Wiadomość (FRC_RD_INFO, 0x3CA) błędna, odbiorca SME, nadawca KOMBI
+CAD40A	Brakuje wiadomości (STAT_ENG_STA_AUTO, 0x30B), odbiorca SME, nadawca DME1
+CAD40B	Wiadomość (STAT_ENG_STA_AUTO, 0x30B) błędna, odbiorca SME, nadawca DME1
+CAD40C	Przekaz (STAT_ENG_STA_AUTO, 0x30B) nie aktualny, odbiorca SME, nadawca DME1
+CAD40D	Wiadomość (STAT_ENG_STA_AUTO, 0x30B) Kłamna kwota dowodu, odbiorca SME, nadawca DME1
+CAD40E	Brakuje wiadomości (A_TEMP, 0x2CA), odbiorca SME, nadawca KOMBI
+CAD40F	Informacja (A_TEMP, 0x2CA) błędna, odbiorca SME, nadawca KOMBI
+CAD410	Brakuje wiadomości (CHGNG_ST, 0x3E9), odbiorca SME, nadawca EME_AE
+CAD411	Informacja (CHGNG_ST, 0x3E9) błędna, odbiorca SME, nadawca EME_AE
+CAD413	Właściwe przesłanie (FZZSTD, 0x3A0)
+CAD414	Przesłanie (KILOMETERSTAND, 0x330) brakuje, odbiorca SME, nadawca KOMBI
+CAD415	Przesłanie (KILOMETERSTAND, 0x330) błędne, odbiorca SME, nadawca KOMBI
+CAD416	Brakuje wiadomości (KLEMMEN, 0x12F), odbiorca SME, nadawca CAS
+CAD417	Wiadomość (KLEMMEN, 0x12F) błędna, odbiorca SME, nadawca CAS
+CAD418	Wysyłanie (KLEMMEN, 0x12F) nie aktualne, odbiorca SME, nadawca CAS
+CAD419	Wiadomość (KLEMMEN, 0x12F) Kłamna suma dowodu, odbiorca SME, nadawca CAS
+CAD41A	Przesłanie (RELATIVE TIME, 0x328) brakuje, odbiorca SME, nadawca KOMBI
+CAD41B	Przesłanie (RELATIVE TIME, 0x328) błędne, odbiorca SME, nadawca KOMBI
+CAD41C	Brakuje wiadomości (RLS_COOL_HVSTO, 0x37B), odbiorca SME, nadawca IHKA
+CAD41D	Wiadomość (RLS_COOL_HVSTO, 0x37B) błędna, odbiorca SME, nadawca IHKA
+CAD41E	Brakuje wiadomości (SPEC_DCSW_HVSTO, 0x10B), odbiorca SME, nadawca EME_AE
+CAD41F	Wiadomość (SPEC_DCSW_HVSTO, 0x10B) błędna, odbiorca SME, nadawca EME_AE
+CAD420	Informacja (SPEC_DCSW_HVSTO, 0x10B) nie aktualna, odbiorca SME, nadawca EME_AE
+CAD421	Wiadomość (SPEC_DCSW_HVSTO, 0x10B) Kłamna kwota dowodu, odbiorca SME, nadawca EME_AE
+CAD422	Brak wiadomości (SPEC_HVSTO, 0x433) odbiorca SME, nadawca EME_AE
+CAD423	Informacja (SPEC_HVSTO, 0x433) błędna, odbiorca SME, nadawca EME_AE
+CAD424	Brakuje wiadomości (V_VEH, 0x1A1), odbiorca SME, nadawca ICM_QL
+CAD425	Wiadomość (V_VEH, 0x1A1) błędna, odbiorca SME, nadawca ICM_QL
+CAD426	Przekaz (V_VEH, 0x1A1) nie aktualny, odbiorca SME, nadawca ICM_QL
+CAD427	Wiadomość (V_VEH, 0x1A1) Kłamna kwota dowodu, odbiorca SME, nadawca ICM_QL
+CAD428	Brak wiadomości (CTR_CRASH_SWO_EKP, 0x135) odbiorca SME, nadawca ACSM
+CAD429	Informacja (CTR_CRASH_SWO_EKP, 0x135) błędna, odbiorca SME, nadawca ACSM
+CAD42A	Przesłanie (ST_DCDC, 0x429) brakuje, odbiorca SME, nadawca EME_AE
+CAD42B	Informacja (ST_DCDC, 0x429) błędna, odbiorca SME, nadawca EME_AE
+CAD42C	Brak wiadomości (ST_HYB_2, 0x418) odbiorca SME, nadawca DME1
+CAD42D	Wiadomość (ST_HYB_2, 0x418) błędna, odbiorca SME, nadawca DME1
+CAD42E	Brakuje wiadomości (ST_MOT_1, 0x10F), odbiorca SME, nadawca EME_AE
+CAD42F	Wiadomość (ST_MOT_1, 0x10F) błędna, odbiorca SME, nadawca EME_AE
+CAD430	Wiadomość (ST_MOT_1, 0x10F) nie aktualna, odbiorca SME, nadawca EME_AE
+CAD431	Wiadomość (ST_MOT_1, 0x10F) Kłamna kwota dowodu, odbiorca SME, nadawca EME_AE
+CAD432	Sygnał (TEMP_EX, 0x2CA) nieprzekraczający, nadawca KOMBI
+CAD433	Sygnał (FRC_PWR_CHGNG, 0x3E9) nieprzekraczający, nadawca EME_AE
+CAD434	Sygnał (RQ_CHGRDI, 0x3E9) nieprzekraczający, nadawca EME_AE
+CAD435	Sygnał (WISH_UTS_ENC, 0x3E9) nieprzekraczający, nadawca EME_AE
+CAD436	Sygnał (CTR_CLSY_CR, 0x19B) nieprzekraczający, nadawca ACSM
+CAD437	Sygnał (CTR_AUTOM_ECAL_CR, 0x19B) nieprzekraczający, nadawca ACSM
+CAD438	Sygnał (CTR_ITLI_CR, 0x19B) nieprzekraczający, nadawca ACSM
+CAD439	Sygnał (CTR_SWO_EKP_CR, 0x19B) nieprzekraczający, nadawca ACSM
+CAD43A	Sygnał (CTR_HAZW_CR, 0x19B) nieprzekraczający, nadawca ACSM
+CAD43B	Sygnał (CTR_PCSH_MST, 0x19B) nieprzekraczający, nadawca ACSM
+CAD43C	Sygnał (CTR_PHTR_CR, 0x19B) nieprzyjemny, nadawca ACSM
+CAD43D	Sygnał (ST_EXCE_ACLN_THRV, 0x19B) nieprzyjemny, nadawca ACSM
+CAD43E	Sygnał (ST_DRV_VEH, 0x3F9) nieprzekraczający, nadawca DME1
+CAD43F	Sygnał (FRC_AVR_HVSTO_PWR, 0x3CA) nieprzyjemny, nadawca KOMBI
+CAD440	Sygnał (SYNCN_FRC_RD_INFO, 0x3CA) nieprzyzwoity, nadawca KOMBI
+CAD441	Sygnał (MUX_FRC_RD_INFO, 0x3CA) nieprzyjemny, nadawca KOMBI
+CAD442	Sygnał (ST_ENERG_FZM, 0x3A0) nieprzekraczający, nadawca JBBF
+CAD443	Sygnał (ST_ILK_ERRM_FZM, 0x3A0) nieprzekraczający, nadawca JBBF
+CAD444	Sygnał (MILE_KM, 0x330) nieprzewidywalny, nadawca KOMBI
+CAD445	Sygnał (ST_VEH_CON, 0x12F) nieprzekraczający, nadawca CAS
+CAD446	Sygnał (ST_KL, 0x12F) nieprzekraczający, CAS nadawcy
+CAD447	Sygnał (ST_KL_30B, 0x12F) nieprzekraczający, nadawca CAS
+CAD448	Sygnał (RLS_COOL_HVSTO, 0x37B) nieprzekraczający, nadawca IHKA
+CAD449	Sygnał (RQ_PAIC, 0x37B) nieprzekraczający, nadawca IHKA
+CAD44A	Sygnał (RQ_CSOV_HVSTO, 0x37B) nieprzyjemny, nadawca IHKA
+CAD44B	Sygnał (ST_DCHG_LINK_2, 0x10B) nieprzekraczający, nadawca EME_AE
+CAD44C	Sygnał (RQ_DCSW_HVSTO_CLO, 0x10B) nieprzekraczający, nadawca EME_AE
+CAD44D	Sygnał (PRD_COSP_HV_I_PAIC, 0x433) nieprzyjemny, nadawca EME_AE
+CAD44E	Sygnał (CTR_MEASMT_ISL, 0x433) nieprzyjemny, nadawca EME_AE
+CAD44F	Sygnał (ST_HT_HVSTO, 0x433) nieprzyjemny, nadawca EME_AE
+CAD450	Sygnał (SPEC_OPMO_HVSTO, 0x433) nieprzekraczający, nadawca EME_AE
+CAD451	Sygnał (PRD_SIT_COOL_HVSTO, 0x433) nieprzyjemny, nadawca EME_AE
+CAD452	Sygnał (RQ_EMMOD_HYB_HVSTO, 0x433) nieprzyjemny, nadawca EME_AE
+CAD453	Sygnał (SPEC_TYP_ENGSTA, 0x30B) nieprzekraczający, nadawca DME1
+CAD454	Sygnał (V_VEH_COG, 0x1A1) nieprzekraczający, nadawca ICM_QL
+CAD455	Sygnał (QU_V_VEH_COG, 0x1A1) nieprzyjemny, nadawca ICM_QL
+FFFFFF	nieznane miejsce błędu

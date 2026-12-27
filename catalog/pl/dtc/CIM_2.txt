@@ -1,0 +1,35 @@
+005D2C	Napęć baterii (KL30)
+005D2D	ECU wewnętrzne
+005D2F	MLSL+
+005D30	MLSL
+005D31	MLSN+
+005D32	MLSN
+005D35	Sensor wzdłużny
+005D36	Sensor Hall Sklinacja
+005D38	Pozycja danych
+005D39	Błąd EEPROM
+0060BA	DWS-velocity impulse FR
+0060BB	DWS-velocity impulse FL
+0060BC	DWS-velocity impulse BR
+0060BD	DWS-velocity impulse BL
+0062AC	Servotronic 1
+0062AD	Servotronic 2
+00D984	CAN-low, fizyczny błąd autobusu
+00D987	Kontrolator, autobus wyłączony
+00D98A	Timeout one message from Power Modul
+00D98B	Termin jednej wiadomości z CAS
+00D98C	błąd sygnałowy jeden komunikat z CAS
+00D98D	Timeout one message from DSC
+00D98E	błąd sygnału jeden komunikat z DSC
+00D98F	Timeout one message from DME
+00D990	błąd sygnałowy jeden komunikat z DME
+00D991	Timeout one message from EDCK
+00D992	błąd sygnałowy jeden komunikat z EDCK
+00D993	Timeout one message from KOMBI
+00D994	błąd sygnału jeden komunikat z KOMBI
+00D995	Timeout one message from SZL
+00D996	błąd sygnału jeden komunikat z SZL
+00D997	błąd sygnału jeden komunikat z MMI
+00FFFC	Chassis Group
+00FFFE	Grupa ds. komunikacji sieciowej
+00FFFF	Wszystkie grupy

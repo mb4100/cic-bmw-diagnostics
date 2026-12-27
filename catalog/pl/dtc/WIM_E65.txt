@@ -1,0 +1,12 @@
+009E08	Błąd w kontrolerze
+009E09	Brakuje kodów
+009E0B	Pompa lub rury do mycia: krótki obwod lub otwarty obwod lub puste butelkę do mycia
+009E0C	Pompa lub przewód świetlny: SRA otwarty obwód lub krótki obwód do ziemi
+009E0D	Ogrzewanie lub przewód do wycieraczki: otwarty obwód lub krótki obwód do ziemi
+009E0F	Wiper stucky
+009E10	Hallsensor anchor defekt
+009E11	Nieprawidłowość kodowania w trybie montażu
+009E12	Wykładnik odzwierciedlenia (RSK)
+00DA84	K-CAN SYS LOW odpowiednio wysokie błędy drutu (powód skrótów)
+00DA87	K-CAN SYS błędy komunikacyjne (BUSOFF cause)
+00FFFF	Nieznana lokalizacja błędu

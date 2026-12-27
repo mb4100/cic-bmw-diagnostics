@@ -1,0 +1,33 @@
+00610C	Kód błędu 0: dummy
+00610D	Kod błędu 1: CAN
+00610E	Kod błędu 2: Temperatura
+00610F	Kod błędu 3: EEPROM, bez ryzyka
+006110	Kod błędu 4: Podanie w czujniku
+006111	Kod błędu 5: ROM Checksum
+006112	Kod błędu 6: Ignition
+006113	Kodowanie błędu 7: inteligentniejszy watchdog
+006114	Kodowanie błędu 8:
+006115	Kod błędu 9: RAM
+006116	Kod błędu 10: Relay
+006117	Kod błędu 11: napięcie wewnętrzne
+006118	Kód błędu 12: Regulacja serwo silnika
+006119	Kod błędu 13: silnik serwo szybkiego obrotu
+00611A	Kod błędu 14: napęd fazowy servomotor
+00611B	Kód błędu 15: kąt sterowania
+00611C	Kod błędu 16: tork sterujący
+00611D	Kod błędu 17: napięcie napędowe
+00611E	Kod błędu 18: prędkość pojazdu
+00611F	Kód błędu 19: Program
+006120	Kód błędu 20: Wyświetlacz przełącznika sportowego
+006121	Kod błędu 21: prędkość obrotu pojazdu-motora
+006122	Kod błędu 22: EEPROM, wysoki ryzyko
+006123	Kod błędu 23: Moduł regulacji ruchu
+006124	Kod błędu 24: temperatura do wysokiej
+006125	Kod błędu 25: napięcie napędowe do niskiego
+006126	Kod błędu 26: Wydajność (wydajność) do wysokości
+006127	Wypłata 27
+006128	Większość
+006129	Większość
+00612A	Error 30
+00612B	Error 31
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,189 @@
+023000	Modu oszczędności energii - aktywny
+02FF30	Diagnosemaster - Dumpy Application DTC
+482395	Przesunięcie zestawu - zbyt duże szczepienie
+4823C8	Kodowanie - niepowodzona transakcja
+4823C9	Kodujące - błędne podpis
+4823CA	Kodowanie - nieważne dane
+4823CB	Kodujące - Niekodujące dane podatkowe
+4823CC	Kodujące - fałszywe pojazd
+4823D2	Przekazywanie napięcia - Globalne pod napięcie lokalnie wykryte
+4823D3	Przekazywanie napięcia - Globalne nadpłynność wykryte lokalnie
+4823D4	Przekazywanie napięcia - Globalne pod napięcie
+4823D5	Wpływy napędowe - Globalne nad napięcie
+4823DF	Przekazywanie napięcia - Globalne błędy w napięciu
+4823E1	Urządzenie sterowania wewnętrzne - ZFLS - Sprzęt - Wady
+4823E2	Urządzenia podatkowe wewnętrzne - ZFLS - Oprogramowanie - błędy
+4823E3	Wskaźnik wewnętrzny - Wskaźniki wewnętrzne
+4823E4	EPS urządzenie sterujące: niewykorzystane miejsce błędu
+4823E5	Sensor - Rotorlage - Lenkwinkel - Różnica między Rotorwinkel i Lenkwinkel zu hoch
+4823E6	Urządzenie sterujące wewnętrznie - Defekt Powerpack
+4823E7	Funkcja - LLP - EPS
+4823E8	EPS urządzenie sterujące: niewykorzystane miejsce błędu
+4823E9	Sensor - czujniki temperatury - uszkodzenie
+4823EA	Sensor - ruch - kąt sterujący - ostateczny wzrost nie wykształcony
+4823EB	EPS urządzenie sterujące: niewykorzystane miejsce błędu
+4823EC	Sensor - Prędkość obrotowa - Prąd - Wady
+4823ED	Urządzenie podatkowe wewnętrzne - ZFLS - Oprogramowanie - Manipulacja danych aplikacyjnych
+4823EE	Urządzenie sterujące wewnętrznie - ZFLS - Hardware - EEPROM uszkodzony
+4823EF	Wiadomości F10 - Dodatkowy wpis do PDU status asystenta parkingowego
+4823F0	Poziom energetyczny - Wysoka odporność na sieć
+4823F1	Poziom energetyczny - Wypadek rozszerzenia sieci na pokładzie - obsługa na poziomie 12V
+4823F2	Poziom energetyczny - Bateria dodatkowa niskiej obciążenia
+4823F3	Informacje F10 - Dodatek do statusu PDU HCA
+4823F4	Przekazywanie napięcia - Nadpłynność lokalna Wyłączenie wsparcie sterownicze
+4823F5	Informacje F10 - Dodatkowy wpis do PDU Ist-Lekangel - AVL_STEA_FTAX
+4823F6	Informacje F10 - Dodatkowy wpis do PDU prędkości pojazdu - V_VEH
+4823F7	Wiadomości F10 - Dodatkowy wpis do danych PDU Strona napędowa 2 - DT_PT_2
+4823F8	Głowy - Zidentyfikowane szczury
+4823F9	Urządzenie sterujące wewnętrznie - Redukcja nadtemperatury
+4823FA	Urząd podatkowy wewnętrzny - Redukcja obciążenia
+4823FB	Sensor - ruch - kąt sterujący - nieuczony
+4823FC	Przekazywanie napięcia - Lokalne pod napięcie Redukcja wsparcia sterownicze
+4823FD	Przekazywanie napięcia - Lokalne pod napięciem Wyłączenie wsparcie sterownicze
+4823FE	Urządzenie sterujące wewnętrznie - ZFLS - Hardware - EEPROM
+4823FF	Przekazywanie napięcia - Zreset z powodu wpływów zewnętrznych
+D5041F	Będy autobusowe (Flexray) - Będy fizyczne
+D50420	Bomby autobusowe (flexray) - błędy kontrolerów
+D50BFF	Diagnostyczny mistrz - Dummy Network DTC
+D51414	Wiadomości błędne (płyn sieci, ID: U_BN) Transmitter: DME1 - Timeout
+D51415	Wiadomości błędne (płyn sieci, ID: U_BN) Transmitter: DME1 - Alive
+D51428	Wiadomość błędna (temperatura zewnętrzna, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Timeout
+D5142C	Nieprawidłowe przesyłanie: Kombi, Kombi_Basis - Nieważne
+D5144E	Błąd w sygnale (numer pojazdu, ID: numer pojazdu) nadawcy: CAS, FEM - nieważne
+D5144F	Wiadomość błędna (powiadomienie o odległości PDC wstecz, ID: GAP_PDC_RS)
+D51450	Błądów sygnałowych (Blink, ID: Blink) nadawcy: FEM, FRMFA - Nieważne
+D51451	Błąd w wiadomości (Blink, ID: Blink) Transmisory: FEM, FRMFA - Timeout
+D51476	Błąd sygnałowy (kręgu biegów 1, ID: TORQ_CRSH_1) Transmitter: DME1 - Nieprawidłowy
+D51482	Błąd w wiadomości (numer pojazdu, ID: Numer pojazdu) Transmitter: CAS, FEM - Timeout
+D51496	Błąd w wiadomości (status parkingowy, ID: ST_PMA) Transmitter: PMA - Alive
+D5149B	Błąd sygnałowy (muszą być kąty koła przedniej osi asystenta parkingowego, ID: TAR_WSTA_FTAX_PMA)
+D514AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) Transmisory: FEM, JBBF - Timeout
+D514B2	Nieprawidłowe przesyłanie: FEM, JBBF
+D514B3	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: FEM, JBBF - Nie zdefiniowany
+D514B8	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Timeout
+D514B9	Wiadomości błędne (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - sumę kontrolną
+D514BA	Wiadomość (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Alive
+D514BE	Większość danych przekazywanych przez jednostkę wysyłającą jest niezależna od wartości danych przekazywanego przez jednostkę.
+D514BF	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego załącznika.
+D514C2	Wiadomość błędna (poświetlenie pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - Timeout
+D514C4	Wiadomość błędna (poświetlenie pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - Alive
+D514C8	Błąd sygnałowy (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - Nieprawidłowy
+D514D6	Błąd w wiadomości (jest kierowcą, ID: AVL_STEA_DV) nadawca: ICM_QL, SZL_LWS - Timeout
+D514D7	Błąd w wiadomości (jest kierowcą, ID: AVL_STEA_DV) Transmitter: ICM_QL, SZL_LWS - sumę czekową
+D514D8	Błąd w wiadomości (jest kierowcą, ID: AVL_STEA_DV) Transmitter: ICM_QL, SZL_LWS - live
+D514DC	Błąd sygnałowy (jest kierowcą z kąta jazdy, ID: AVL_STEA_DV) nadawca: ICM_QL, SZL_LWS - nieważny
+D514DD	Błąd sygnałowy (jest kierowcą pod kątem jazdy, ID: AVL_STEA_DV) nadawca: ICM_QL, SZL_LWS - nie zdefiniowany
+D514E8	Błąd w wiadomości (jest skrzydła przedniej osi, ID: AVL_STEA_FTAX) nadawca: ICM_QL - Timeout
+D514EA	Wiadomość błędna (jest kątem kierowniczym przedniej osi, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Live
+D514EE	Błąd sygnałowy (jest przednią stroną biegów, ID: AVL_STEA_FTAX) nadawca: ICM_QL - nieprawidłowy
+D514EF	Błąd sygnałowy (jest przednią stroną, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - nie zdefiniowany
+D514F2	Błąd w przesyłce (kilometrowa długość / zasięg, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - Timeout
+D514F6	Błąd w sygnale (km/obszar, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - nieważne
+D514F8	Błąd w przesyłaniu (przeciśnienie, ID: KLEMMEN) Transmitter: CAS, FEM - Timeout
+D514FA	Błąd w przesyłaniu (przyciski, ID: KLEMMEN) Transmitter: CAS, FEM - Alive
+D514FC	Błąd sygnałowy (klemy, ID: KLMEN) nadawca: CAS, FEM - nieważny
+D51508	Nieprawidłowy (status funkcji PDC, ID: ST_FN_PDC)
+D51509	Działalność sygnałowa (status funkcji PDC, ID: ST_FN_PDC)
+D5150A	Wiadomość błędna (konfiguracja przełącznika dynamiki jazdy, ID: SU_SW_DRDY) Transmitter: ICM_QL - Timeout
+D51510	Błąd sygnałowy (konfiguracja przełącznika dynamiki jazdy, ID: SU_SW_DRDY) nadawca: ICM_QL - nieprawidłowy
+D51511	Błąd sygnałowy (konfiguracja przełącznika dynamiki jazdy, ID: SU_SW_DRDY) nadawca: ICM_QL - nie zdefiniowany
+D51513	Większość danych przekazywanych w systemie DME1
+D5151C	Błąd sygnałowy (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Nieprawidłowy
+D5151D	Wyrzuty sygnałowe (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Nie zdefiniowany
+D51528	Wiadomość błędna (masa/waga pojazdu, ID: MASS_VEH) Transmitter: ICM_QL - Timeout
+D5152A	Błąd w wiadomości (masa/waga pojazdu, ID: MASS_VEH) Transmitter: ICM_QL - Alive
+D5152E	Błąd sygnałowy (masa/waga pojazdu, ID: MASS_VEH) Transmitter: ICM_QL - Nieważne
+D5152F	Wyróżnienia w zakresie sygnału (masę/waga pojazdu, ID: MASS_VEH)
+D51538	Wiadomość błędna (zdolność trasy, ID: TLT_RW) Transmitter: ICM_QL - Timeout
+D5153A	Wiadomość błędna (zdolność trasy, ID: TLT_RW) Transmitter: ICM_QL - Alive
+D5153E	Nieprawidłowy - nieprawidłowe
+D5153F	Większość danych przekazywanych przez jednostki przekazujące jest niezgodne z wymogami określonymi w załączniku I do niniejszego rozporządzenia.
+D51542	Wiadomość błędna (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Timeout
+D51544	Wiadomość błędna (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Alive
+D51548	Błąd sygnału (świat pośrodkowy, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Nieprawidłowy
+D51549	Większa liczba błędów sygnałowych (świat pośredniego przyspieszenia, ID: ACLNY_MASSCNTR)
+D51570	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) nadawca: DME1 - Timeout
+D51572	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Live
+D51577	Nieprawidłowe przesyłanie sygnału (prędkość napędu czwartego momentu, ID: WMOM_DRV_4) Transmitter: DME1 - kwalifikacja
+D5157A	Nieprawidłowe przesyłanie sygnału (połączenie czwartego momentu ruchu, identyfikacja: WMOM_DRV_4)
+D5157B	Nieprawidłowe przesyłanie sygnału (prędkość napędu czwartego momentu, ID: WMOM_DRV_4)
+D51586	Wiadomości błędne (prędkość czujnika deszczu, ID: Prędkość deszczu) nadawcy: FEM, JBBF - Timeout
+D5158A	Nieprawidłowe odzwierciedlenie (nieprawidłowy)
+D5158C	Błąd w wiadomości (relacyjny czas, ID: RELATIVE TIME) Transmitter: Kombi, Kombi_Basis - Timeout
+D5158E	Większość danych przekazywanych w systemie PDC - nie jest zgodna z wymogami niniejszego rozporządzenia.
+D51590	Błąd w sygnale (czas relatywny, ID: czas relatywny) nadawca: Kombi, Kombi_Basis - niezgodne z prawem
+D51591	Większość danych przekazywanych w systemie komunikacji jest niezależna od danych przekazujących.
+D515BC	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Timeout
+D515BE	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Alive
+D515C2	Błąd sygnału (status stabilizacji DSC, ID: ST_STAB_DSC) nadawca: DSC_modul - nieważny
+D515C3	Większość danych przekazywanych w systemie DSC jest niezgodna z danymi przekazywanymi w systemie C.
+D51646	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Timeout
+D51648	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Live
+D5164C	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) nadawca: DME1 - Nieważny
+D5164D	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Nie zdefiniowany
+D51672	Błąd sygnału (masę/wagę pojazdu, ID: MASS_VEH) Transmitter: ICM_QL - kwalifikacja
+D516A7	Błąd w wiadomości (odległość wiadomości PDC przede mną, ID: GAP_PDC_FS)
+D516AB	Błąd sygnałowy (odległość PDC w przodu, ID: GAP_PDC_FS) Transmitter: PDC - Nieprawidłowy
+D51744	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Timeout
+D51746	Wiadomość błędna (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Alive
+D517AB	Wiadomość błędna (jest prędkość hamulcowa, ID: AVL_BRTORQ_WHL)
+D517AD	Wiadomość błędna (jest torem hamulcowy, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Alive
+D517AF	Nieprawidłowe przesyłanie sygnału: DSC_Modul - nieważne
+D517B0	Błąd sygnałowy (jest to torem hamulcowy, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - nie zdefiniowany
+D518DC	Wiadomości błędne (status funkcji PDC, ID: ST_FN_PDC)
+D518DE	Wiadomość błędna (status funkcji PDC, ID: ST_FN_PDC) nadawca: PDC - Alive
+D518E1	Większość danych przekazywanych w systemie przenośnym jest udostępniana przez urządzenie, które dostarcza informacje na temat danych przekazujących.
+D518E6	Wiadomość błędna (status asystenta parkingowego, ID: ST_PMA) Transmitter: PMA - Timeout
+D51996	Błąd sygnału (status parkingowy, ID: ST_PMA) Transmitter: PMA - Nieważny
+D519AB	Wypływ sygnału (dane napędu 2, ID: DT_PT_2) Transmitter: DME1 - Nieprawidłowy
+D51A3B	Wiadomość błędna (przewodowanie pojazdu, ID: VEH_ADPT) Transmitter: ICM_QL - Timeout
+D51A3D	Nieprawidłowy - nieprawidłowe
+D51A3E	Większa liczba błędów sygnałowych (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Qualifier
+D51A3F	Błąd sygnałowy (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - kwalifikacja
+D51A53	Błąd sygnałowy (jest przednią stroną kierownicą, ID: AVL_STEA_FTAX) nadawca: ICM_QL - kwalifikacja
+D51A57	Błąd sygnałowy (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
+D51A61	Większość danych przekazywanych przez systemy komunikacyjne jest włączona do danych przekazujących.
+D51A62	Nieprawidłowe przesyłanie sygnału (świat pośrednio przyspieszający, ID: ACLNY_MASSCNTR)
+D51B2C	Wiadomość błędna (pośpieszenie długości, id: ACLNX_MASSCNTR) Transmitter: ICM_QL - Timeout
+D51B2F	Wiadomość błędna (zdolność przyśpieszenia, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Alive
+D51C12	Wiadomość błędna (w przypadku udziału kierowcy, ID: TAR_QTA_STRMOM_DV)
+D51C13	Błąd w wiadomości (w przypadku udziału kierowcy, identyfikacja: TAR_QTA_STRMOM_DV) Transmitter: ICM_QL - sumę czekową
+D51C14	Błąd w wiadomości (w przypadku udziału kierowcy, ID: TAR_QTA_STRMOM_DV) nadawca: ICM_QL - Alive
+D51C18	Błąd w wiadomości (musze być pod kątem przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - Timeout
+D51C1A	Błąd w wiadomości (muszą być pod kątem przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - Alive
+D51C1B	Błąd w wiadomości (Status wytwarzania energii, ID: ST_ENERG_GEN) Transmitter: DME1 - Timeout
+D51C1C	Błąd w wiadomościach (status ruchów, ID: STAT_GANG_RUECKWAERTS) Transmitter: FEM, FRMFA - Timeout
+D51C1F	Błąd w wiadomości (przekazywanie mocy elektrycznej, ID: SPEC_PWR_EL) Transmitter: DME1 - Timeout
+D51C20	Błąd w wiadomości (muszą być momenty kierowcy zastępcze, ID: TAR_STMOM_DV_ACT)
+D51C21	Błąd w wiadomości (muszą być tory kierowcy, ID: TAR_STMOM_DV_ACT) Transmitter: ICM_QL - sumę kontrolną
+D51C22	Błąd w wiadomości (muszą być momenty kierowcy, ID: TAR_STMOM_DV_ACT) Transmitter: ICM_QL - Alive
+D52C05	Błąd sygnałowy (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+D52C0A	Błądów sygnałowych (Blink, ID: Blink) nadawcy: FEM, FRMFA - Nie zdefiniowany
+D52C0D	Wypłaty sygnałowe (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Nie zdefiniowany
+D52C19	Błąd sygnałowy (kręgu biegów 1, ID: TORQ_CRSH_1) Transmitter: DME1 - Nie zdefiniowany
+D52C1B	Większość z nich nie jest w stanie osiągnąć wyników.
+D52C2A	Błąd sygnałowy (km/obszary, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Nie zdefiniowany
+D52C3D	Większa liczba błędów sygnałowych (w przypadku udziału kierowcy, ID: TAR_QTA_STRMOM_DV)
+D52C3E	Większa liczba błędów sygnałowych (właściwy udział kierowcy, ID: TAR_QTA_STRMOM_DV)
+D52C3F	Błąd sygnałowy (muszą być tory kierowcy, id: TAR_STMOM_DV_ACT)
+D52C40	Błąd sygnałowy (muszą być tory kierowcy, ID: TAR_STMOM_DV_ACT) nadawca: ICM_QL - nie zdefiniowany
+D52C41	Błąd sygnałowy (muszą być kąty koła przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - nieważny
+D52C42	Błąd sygnałowy (muszą być kąty koła przedniej osi parkingowej, ID: TAR_WSTA_FTAX_PMA) nadawca: PMA - Nie zdefiniowany
+D52C44	Błąd sygnałowy (status produkcji energii, ID: ST_ENERG_GEN) Transmitter: DME1 - Nieważny
+D52C45	Błąd sygnałowy (status wytwarzania energii, ID: ST_ENERG_GEN) Transmitter: DME1 - Nie zdefiniowany
+D52C49	Błąd sygnałowy (Status Gang Ruckwarts, ID: STAT_GANG_RUECKWAERTS) Transmitter: FEM, FRMFA - Nieważne
+D52C4A	Błąd sygnałowy (status ruchów, ID: STAT_GANG_RUECKWAERTS) Transmitter: FEM, FRMFA - Nie zdefiniowany
+D52C53	Błąd sygnałowy (status parkingowy, ID: ST_PMA) Transmitter: PMA - Nie zdefiniowany
+D52C5C	Nieprawidłowe przesyłanie: DME1 - Nieważne
+D52C5D	Nieprawidłowe przesyłanie sygnału (wydajność elektryczna, ID: SPEC_PWR_EL)
+D52C63	Nieprawidłowe przesyłanie sygnału (adaptacja pojazdu, ID: VEH_ADPT)
+D52C67	Błąd sygnału (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Qualifier
+D52C78	Większa liczba błędów sygnałowych (poziom kierowcy, ID: TAR_QTA_STRMOM_DV)
+D52C79	Nieprawidłowe przesyłanie DME1
+D52C7A	DME1 - Nie zdefiniowany
+D52C83	Błąd sygnałowy (muszą być tory kierowcy, id: TAR_STMOM_DV_ACT)
+D52D01	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - kwalifikacja
+D52D03	Nieprawidłowe przesyłanie sygnału (jest to torem hamulcowy, ID: AVL_BRTORQ_WHL)
+D52D06	Błąd sygnałowy (jest kierowcą z kąta jazdy, ID: AVL_STEA_DV) nadawca: ICM_QL, SZL_LWS - kwalifikacja
+D52D54	Działalność sygnałowa (kręgu biegów 1, ID: TORQ_CRSH_1) Transmitter: DME1 - kwalifikacja
+FFFFFF	nieznane miejsce błędu

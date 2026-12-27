@@ -1,0 +1,16 @@
+00637C	Wewnętrzne błędy
+00637D	Błąd
+00637E	Informacje o podatkach niekodowane lub nieprawdopodobne
+00637F	Daempfer wprowadzony na niewłaściwą stronę
+00F2C4	FlexRay Bus Error (przekaźnik)
+00F2C7	Synchronizacja FlexRay (kontrolator)
+00F2D4	FlexRay przekaz (Zalecenie Daempfer Strom VDM)
+00F2D5	FlexRay Message (Wydział odporności VDM)
+00F2D6	FlexRay Message (Wzrost poziomu)
+00F2D7	FlexRay (prędkość torbów)
+00F2D8	FlexRay (temperatura zewnętrzna/ czas względny)
+00F2D9	FlexRay (prędkość FlexRay)
+00F2DA	FlexRay (FlexRay)
+00F2DB	FlexRay Message (zarządzanie siecią)
+00F2DC	FlexRay wiadomość (statuje klem)
+00FFFF	nieznane miejsce błędu

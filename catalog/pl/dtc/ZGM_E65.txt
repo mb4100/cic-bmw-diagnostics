@@ -1,0 +1,9 @@
+009328	K-CAN bus off
+009329	PT-CAN bus off
+00932A	SI-bus bus off
+00932B	Błąd poziomu SI-bus
+00932C	Za dużo pamięci RAM wymagane
+00932D	Ram sprawdzić błąd
+00932E	Wyłączenie podniesione
+00932F	PT-CAN WAKE-info difference
+00FFFF	Nieznana lokalizacja błędu

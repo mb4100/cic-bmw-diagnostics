@@ -1,0 +1,117 @@
+0093A8	ZK0 / driver airbag 1st stage
+0093A9	ZK1 / belt tightener driver
+0093AA	ZK 2 / belt tightener passenger
+0093AB	ZK3 / pasażerski airbag 1st stage
+0093AC	ZK4 / thorax side airbags front driver's side
+0093AD	ZK5 / thorax side airbag front passenger side
+0093AE	ZK6 / thorax side airbag rear driver's side
+0093AF	ZK7 / thorax side airbag rear passenger side
+0093B0	ZK8 / head airbags, driver's side
+0093B1	ZK9 / head airbags, passenger side
+0093B2	ZK10 / terminal baterii bezpieczeństwa
+0093B3	ZK11 / pasażerski airbag II etap
+0093B4	ZK12 / driver airbag 2nd stage
+0093B5	ZK13 / Anchor-fitting rear driver's side
+0093B6	ZK14 / Anchor-Fitting Rear Passenger Side
+0093B8	ZK15 / driver knee airbag
+0093BA	belt contact driver
+0093BB	belt contact passenger
+0093BC	Belt contact rear driver's side
+0093BD	Belt contact rear passenger side
+0093BE	Przewód odbioru pasażerskiego (POS)
+0093BF	Sensor pozycji siedziska kierowcy SPSF
+0093C0	Sensor pozycji siedzenia w boku pasażera (SPSBF)
+0093C1	SBE passenger
+0093C2	SBE pasażerskie siedzenie
+0093C3	OC3
+0093C4	OC3 - Data memory full
+0093C5	OC3 - System jeszcze nie wydany
+0093C6	Sprzedawca
+0093C7	SLV pasażer
+0093C8	Upfront driver's side
+0093C9	Upfront passenger side
+0093CA	Satelita B-pillar X driver's side
+0093CB	Satelita B-pillar X passenger side
+0093CC	Satelit B-pillar Y driver's side
+0093CD	Satelita B-pillar Y passenger side
+0093CE	Satelita Tuere driver's side
+0093CF	Satelit doł pasażerski
+0093D0	Wpływ zasilania - napięcie pod napięciem
+0093D1	Wpływ napędu - nadpłyn
+0093D2	Lampa paszynowa (POL)
+0093D3	Blok CBD - błąd CRC w pisaniu kodów
+0093D4	Pamięć wiadomości awarii - przechowywana jest przynajmniej jedna telegrama awarii
+0093D5	Pamięć do wiadomości awarii - przechowywane są trzy wiadomości awaryjne
+0093D6	Centralny system podatkowy - SG is not locked
+0093D7	Właściwe informacje dotyczące danych osobowych
+0093D8	OC3 - system nie mógł zostać uwolniony
+0093D9	Z boku kierowcy - nieprawidłowy zakres pomiaru
+0093DA	Z boku kierowcy - dane z czujnika są nieprawdopodobne
+0093DB	Z boku pasażera - niewłaściwy zakres pomiaru
+0093DC	Dane z czujników bocznych pasażerów UPFRONT nie są wiarygodne
+0093DD	Satelit B-pillar X - niewłaściwy zakres pomiaru z boku kierowcy
+0093DE	Satelit B-pillar driver's side X - dane z czujnika są nieprawdopodobne
+0093DF	Strona pasażerska satelity B-filar X - nieprawidłowy zakres pomiaru
+0093E0	Satelita B-pilar X strona pasażera - dane z czujników są nieprawdopodobne
+0093E1	Satelit B-pillar Y - strona kierowcy - nieprawidłowy zakres pomiaru
+0093E2	Satelit B-pilary strona kierowcy Y - dane z czujnika nieprawdopodobne
+0093E3	Strona pasażerska satelity B-filar Y - niewłaściwy zakres pomiaru
+0093E4	Satelita B-filar Y strona pasażera - dane z czujników są nieprawdopodobne
+0093E5	Satellite Tuere driver's side - wrong measuring range
+0093E6	Satelita z boku kierowcy - dane z czujników są nieprawdopodobne
+0093E7	Satellite Tuere passenger side - wrong measuring range
+0093E8	/Satelita pasażerska Tuere - dane z czujników są nieprawdopodobne
+0093EB	TCU wyjście_ (interface telephone - alarm)
+0093EC	Rozmieszczenie EEPROM nie pasuje do wersji oprogramowania
+0093ED	Centralny system podatkowy - Sateliteliten unknown error
+0093EE	Satellite Tuere - zasięg pomiaru czujnika ciśnienia z boku kierowcy z wyjątkiem
+0093F1	Strona pasażerska satelity Tuere - zasięg pomiaru czujnika ciśnienia z wyjątkiem
+0093F7	ZK16 / kolanowy pasażer airbag
+0093F8	ZK17 / kierowca przyczepowy
+0093F9	ZK18 / headrest driver
+0093FA	ZK19 / headrest passenger
+0093FB	Szybkość ?? - brak sygnału prędkości
+0093FC	B + - linia
+0093FD	Linia B
+0093FE	nieprzekładany czujnik - funkcja przejścia
+0093FF	Sprzęt do przepływu
+009400	SBE passenger - Niewłaściwe użytkowanie SBE - Typ
+009401	Kontrolator przemieszczania - nieprawidłowe liczniki żywe
+009402	Kontroler Rollover - błędy wewnętrzne
+009403	Kontrolator Rollover - obwód wyjściowy left
+009404	Kontrolator Rollover - obwód wyjściowy right
+009405	Rollover controllers - pamięć jest pełna
+009406	Kontrolator Rollover - pod napięciem
+009407	Kontrolator Rollover - PDC takes too long
+009408	Podpłynność w PDC
+009409	Kontrolator przemieszczania - Dalsze PDC w normalnej pracy
+00940A	Nadmiar napięcia w PDC
+00940B	Czujnik prędkości żarcia - AD - przekształcający
+00940C	Czujnik prędkości żarcia - element czujnika nie wibruje
+00940D	nieprzyjmuje się telegram z informacjami o jasności - jasność LCD
+009416	Nieprawidłowa wersja HW - HW nie obsługuje wykrywania zajęcia siedzenia kierowcy
+009417	ZK13 / adaptive belt force limiters Driver
+009418	ZK14 / adaptive belt force limiters passenger
+009419	ZK6 / Kierowca napędowego
+00941A	ZK7 / Przepływ prądu pasażera
+00941C	Kodowanie niespójne
+009434	CZS CZS short mat
+009435	CIS CIS z przerwą
+009436	CIS z błędem CIS 3
+009437	CZ mat odczyty CZ nieprawdopodobne
+009438	Wskaźniki CIS nieprawdopodobne ze względu na wilgotność
+009439	CIS z błędem CIS 6
+00943A	Wartości IQ CIS mat CIS ?? poza zakresem pomiaru
+00943B	CIS z błędem CIS 8
+00943C	CIS z wewnętrznym błędem HW
+00943D	CIS z CIS Internal HW error due to moisture
+00943E	CIS z CIS wewnętrzny ECU HW error
+00943F	CIS z błędem pamięci wewnętrznej
+009440	CIS CIS z błędem 13
+009441	CIS CIS z błędem 14
+009442	CIS CIS z błędem 15
+009443	CIS CIS z Vbat niższej / podwyższej napięcia
+00944E	błędy wiarygodności CIS
+00C944	Złamanie linii autobusowej.
+00C947	Błąd komunikacji autobusowej
+00FFFF	nieznana wina

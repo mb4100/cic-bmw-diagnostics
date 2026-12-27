@@ -1,0 +1,11 @@
+00A768	Kamera nadtemperatury
+00A769	Watching Reset (kamera)
+00A788	Heater Camera
+00A789	Właszcza węgiel
+00A78A	Tamper Protection Camera
+00A78B	Sensor IR
+00A78C	Detektyw Pixel
+00A78D	Szutry
+00A78E	HW/SW błędy
+00A78F	Wideo nie działa
+00A790	Kamera nie ustawiona

@@ -1,0 +1,13 @@
+009CE8	błęd RAM
+009CE9	Flash checksum błędu
+009CEA	EEPROM ERROR
+009CEB	Błąd ADC
+009CEC	Wypłynny czujnik ultradźwiękowy
+009CF9	DWA-led defect
+009D00	Błąd komunikacji z sireną
+009D0C	DWA-Bus Fault
+009D20	Aktywny tryb oszczędności energii
+00D944	K-Can fizyczna linia błędu
+00D947	K-Can Bus-Off
+00D97E	Wniosek K-can nie jest odpowiadany.
+00FFFF	nieznana lokalizacja błędu

@@ -1,0 +1,24 @@
+009E28	kod błędu: ECU internal
+009E29	kod błędu: wyświetlacz funkcji
+009E2A	kod błędu: przycisk
+009E2B	kod błędu: Sensor Error RL
+009E2C	kod błędu: Sensor Error RR
+009E2D	kod błędu: Sensor Error RML
+009E2E	kod błędu: Sensor Error RMR
+009E2F	Kod błędu: Sensor Error FL
+009E30	kod błędu: Sensor Error FR
+009E31	kod błędu: Sensor Error FML
+009E32	Kod błędu: Sensor Error FMR
+009E33	kod błędu: linia czujnika RL
+009E34	kod błędu: linia czujnika RR
+009E35	kod błędu: linia czujnika RML
+009E36	kod błędu: linia czujnika RMR
+009E37	kod błędu: linia czujnika FL
+009E38	kod błędu: linia czujnika FR
+009E39	kod błędu: linia czujnika FML
+009E3A	kod błędu: linia czujnika FMR
+009E3B	kod błędu: zasilanie czujnika
+00E204	kod błędu: CAN-Low, fizycznie błąd autobusu
+00E205	kod błędu: CAN-High, fizycznie błąd autobusu
+00E206	kod błędu: CAN-Groundshift, fizycznie błąd autobusu
+00E207	kod błędu: CAN-Controller, bus off

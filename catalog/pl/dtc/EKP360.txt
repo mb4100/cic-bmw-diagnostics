@@ -1,0 +1,28 @@
+006291	Silnik EKP: zbyt wysoka napięcie
+006292	Silnik EKP: zbyt niska napięcie
+006293	Motory EKP: prąd zbyt wysoki
+006294	Motory EKP: moc zbyt niska
+006295	EKP-motor: brakuje mocy
+006296	Motory EKP: brak prędkości
+006297	Motory EKP: prędkość zbyt wysoka
+006298	Motory EKP: prędkość zbyt niska
+006299	Większa strona wzmacniacza mocy: poziom 3
+00629A	Większa strona wzmacniacza mocy: poziom 2
+00629B	Dane kodujące: nie uruchomiony zestaw danych
+00629C	EEPROM: błędy CRC
+00629D	Dane szyfrowania: Nie szyfrowane
+00629E	Błąd zewnętrzny: Wstrzymanie baterii / +
+0062A0	Dane kodujące: EKPM lub DDE/DME wrong
+006510	Moc silnika zbyt niska (faza B)
+006511	Za niskie napięcie silnika (faza C)
+006512	Prędkość silnika (faza B)
+006513	Prąd silnika zbyt wysoki (faza C)
+006514	Prędkość silnika zbyt niska (faza B)
+006515	Prędkość silnika zbyt niska (faza C)
+006516	Brak prądu silnikowego (faza B)
+006517	Brak prądu silnikowego (faza C)
+006518	Dane kodujące DC/EC nie równają się HW
+00651B	Wykluczone
+00CEC7	Błąd zewnętrzny: CAN bus off
+00CED4	Błąd zewnętrzny: brakuje CAN-ID 0xAA (TORQUE_3)
+00FFFF	nieznana lokalizacja błędu

@@ -1,0 +1,36 @@
+027400	Aktywny sposób oszczędności energii
+02FF74	Test DTC Appl dla mistrzów diagnostycznych
+803583	Wady sprzętu: Wady łańcucha LED
+803584	Wady w sprzęcie: uszkodzenie zasilania latarni
+803585	Wady sprzętu: 3,3V wadę napędową
+803586	Wady w sprzęcie: uszkodzony czujnik temperatury dla TFT Display
+803587	Wady w sprzęcie: uszkodzony czujnik temperatury dla oświetlenia w tle
+803588	Wady w sprzęcie: czujnik temperatury dla uszkodzonego głównego PCB
+80358A	Wady sprzętowe: czujnik środowiskowy jest uszkodzony
+80358B	Nieprawidłowy czujnik napięcia akumulatora
+8035B1	Wykryto nadtemperaturę na głównym PCB
+8035B2	Nadtemperatura wykryta na wyświetlaczu TFT
+8035B3	Nadtemperatura wykryta w oświetleniu
+8035B4	PWM redukcja na nadtemperaturę podłoża
+8035CA	Kodowanie: Urządzenie podatkowe nie kodowane
+8035CB	Kodowanie: wystąpiły błędy w kodowaniu
+8035CC	Kodyzacja: nielegalne podpisywanie danych
+8035CD	Kodowanie: Kodowanie nie pasuje do pojazdu
+8035CE	Kodowanie: nieprawdopodobne dane podczas transakcji
+8035D1	Wideo łączność: brak V-SYNC
+8035D2	Wideo połączenie: brakuje LVDS łącza
+8035D5	Większość linii nie jest w porządku
+8035F0	Wykryte pod napięciem
+8035F1	Wykryte nadpłynność
+E6040B	Autobus K-CAN
+E60414	Autobus modułu sterowania K-CAN
+E60BFF	Test DTC Com dla mistrzów diagnostycznych
+E61402	Przesłanie (0x328, czas względny):
+E61415	Przesłanie (0x2CC, CTR_Monitor_Fond): Wypadek
+E61416	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E61418	Przesłanie (0x12F, KLEMME): Wypadek
+E61420	Wiadomość (0x393, LCD_BRIG_CLCTR): Wypadek
+E62C03	Sygnał (0x393) DSTN_LCD_LUM: nieprzyjemny
+E62C04	Sygnał (0x393) DMPNG_LCD_LUM: nieprzyjemny
+E62C05	Sygnał (0x12F) ST_KL: nieprzyjemny
+FFFFFF	nieznane miejsce błędu

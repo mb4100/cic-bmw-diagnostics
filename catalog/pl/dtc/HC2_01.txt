@@ -1,0 +1,108 @@
+020800	Modu oszczędności energii - aktywny
+02FF08	Diagnosemaster - Dumpy Application DTC
+481C80	Kodujące - Niekodujące dane podatkowe
+481C81	Nieprawidłowość funkcjonowania - Mistrz - Ślepotliwość czasowa
+481C82	Nieprawidłowe funkcjonowanie - Mistrz - Nieprawidła kalibracyjna
+481C83	Nieprawidłowość - Niewolnik - Ślepotliwość czasowa
+481C84	Nieprawidłowe funkcjonowanie - SLAVE - Nieprawidła kalibracji
+481C85	Flashy - niezgodna wersja oprogramowania
+481C86	Tempel testowy kodów - niepisanie tytułu mistrza
+481C87	Tempel testowy kodu - błędny
+481C88	Przekaz napięcia pojazdu na poziomie HC2 - Globalne nadpłynność
+481C89	Przekazywanie napięcia pojazdu na poziomie HC2 - Globalne napięcie
+481C8A	Wewnętrzne błędy - Master - błędy procesora RAM 1
+481C8B	Wewnętrzny błąd - Master - błąd procesora ROM 1
+481C8C	Wewnętrzne błędy - Master - błąd EEPROM procesor 1
+481C8D	Wewnętrzne błędy - Master - błędy A/D
+481C8E	Wewnętrzny błąd - Master - błąd procesora RAM 2
+481C8F	Wewnętrzne błędy - Master - błędy zewnętrznego procesora RAM 2
+481C90	Wewnętrzny błąd - Master - błąd procesora ROM 2
+481C91	Wewnętrzne błędy - Master - Procesor błędów elektrycznych 2
+481C92	Wewnętrzne błędy - Master - Nieprawidłowy procesor 2
+481C93	Wewnętrzne błędy - Master - błędy procesora komunikacyjnego
+481C94	Wewnętrzne błędy - Slave - RAM
+481C95	Wewnętrzne błędy - Slave - Error ROM
+481C96	Wewnętrzne błędy - Slave - EEPROM
+481C97	Wewnętrzne błędy - Slave - błędy A/D transformator
+481C98	Wewnętrzne błędy - Slave - błędy zewnętrznej RAM
+481C99	Władze wewnętrzne - Sławy - Władze elektryczne
+481C9A	Wewnętrzne błędy - Slave - Nieprawidłowe działanie
+481C9B	Tempel testowy - niepisaną słowo
+481C9C	Tempel testowy kodujący - niewłaściwy słowo
+481C9D	Nieprawidłowe funkcjonowanie - Dobry - Prędkość pojazdu
+481C9E	Nieprawidłowe funkcjonowanie - Dobry - Prędkość pojazdu
+481C9F	Przekazywanie napięcia HC2 - Nadpłynność lokalna
+481CA0	Przekaz napięcia HC2 - Pod napięciem lokalnym
+481CA1	Nieprawidłowe działanie - komunikacja - przerwana operacja master slave
+481CAF	Wewnętrzne błędy - Master - błędy FlexRay transceiver
+481CB1	Wewnętrzne błędy - Mistrz - Upadek kanału
+481CB2	Wewnętrzne błędy - Niewolnik - Upadek kanału
+CB041F	Będy autobusowe (Flexray) - Będy fizyczne
+CB0420	Bomby autobusowe (flexray) - błędy kontrolerów
+CB0472	BUSS (Private CAN) - BUS OFF
+CB0BFF	Diagnostyczny mistrz - Dummy Network DTC
+CB1428	Wiadomość błędna (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - Timeout
+CB142C	Nieprawidłowe przesyłanie: Kombi, Kombi_Basis - Nieważne
+CB144E	Błąd sygnału (numer jazdy, ID: numer jazdy) nadawcy: CAS, FEM, ICM-QL - nieważne
+CB1482	Błąd w wiadomości (numer jazdy, ID: Numer jazdy) Transmitter: CAS, FEM, ICM-QL - Timeout
+CB14AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) Transmisory: FEM, JBBF - Timeout
+CB14B2	Nieprawidłowe przesyłanie: FEM
+CB14B3	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: FEM, JBBF - Nie zdefiniowany
+CB14B8	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Timeout
+CB14B9	Wiadomości błędne (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - sumę sprawdzoną
+CB14BA	Wiadomość (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Alive
+CB14BE	Większość danych przekazywanych przez jednostkę wysyłającą jest udostępniana.
+CB14BF	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego regulaminu.
+CB14C2	Wiadomość błędna (poświetlenie pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - Timeout
+CB14C3	Wiadomość błędna (powietrzna prędkość pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - sumę sprawdzoną
+CB14C4	Wiadomość błędna (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - Alive
+CB14C8	Błąd sygnałowy (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - Nieprawidłowy
+CB14C9	Błąd sygnałowy (prędkość pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - Nie zdefiniowany
+CB14F2	Błąd w przesyłce (kilometrówka/obszar, ID: KILOMETERSTAND) Transmisor: Kombi, Kombi_Basis - Timeout
+CB14F6	Błąd w sygnale (km/obszary, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - nieważne
+CB14F8	Błąd w przesyłaniu (przędy, ID: KLEAMEN) Transmisory: CAS, FEM - Timeout
+CB14F9	Błąd w przesyłaniu (przeciśnienie, identyfikacja: KLEMMEN) nadawcy: CAS, FEM - kwotę czekową
+CB14FA	Błąd w przesyłaniu (przyciski, ID: KLEAMEN) Transmisor: CAS, FEM - Alive
+CB14FC	Błąd sygnałowy (płyn, ID: KLEAMEN) nadawca: CAS, FEM - nieważny
+CB14FD	Błąd sygnałowy (klemy, ID: KLEMMEN) Transmitter: CAS, FEM - nie zdefiniowany
+CB151C	Nieprawidłowe przesyłanie: ICM_QL
+CB151D	Błąd sygnałowy (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Nie zdefiniowany
+CB1542	Wiadomość błędna (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Timeout
+CB1543	Błąd w przesyłce (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - sumę czekową
+CB1544	Wiadomość błędna (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Alive
+CB1548	Błąd sygnałowy (świat pośrodkowy, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Nieprawidłowy
+CB1549	Większa liczba błędów sygnałowych (świat pośredniego przyspieszenia, ID: ACLNY_MASSCNTR)
+CB158C	Błąd w wiadomości (relacyjny czas, ID: RELATIVE TIME) Transmitter: Kombi, Kombi_Basis - Timeout
+CB1590	Błąd w sygnale (czas relatywny, ID: czas relatywny) nadawca: kombi, kombi_base - niezgodne z prawem
+CB1591	Większość danych przekazywanych w systemie komunikacyjnym jest dostępna w systemie transmisyjnym.
+CB15A0	Wiadomość błędna (status załącznika, ID: STAT_ANHAENGER) Transmitter: AHM - Timeout
+CB15A4	Błąd sygnałowy (status załącznika, ID: STAT_ANHAENGER) Transmitter: AHM - Nieprawidłowy
+CB15A5	Większość danych przekazywanych w systemie jest udostępniana w systemie "Signal error" (status załącznika, ID: STAT_ANHAENGER)
+CB1612	Wiadomość błędna (kontrola czujnika radar reck, ID: CTR_SENS_RADA_REAR) nadawca: ICM_QL - Timeout
+CB1613	Wiadomość błędna (kontrola czujnika radar reck, ID: CTR_SENS_RADA_REAR) Transmitter: ICM_QL - sumę czekową
+CB1614	Wiadomość błędna (kontrola czujnika radar reck, ID: CTR_SENS_RADA_REAR) nadawca: ICM_QL - żywy
+CB1618	Nieprawidłowy przekaźnik: ICM_QL - nieważny
+CB1619	Większość danych przekazywanych przez urządzenie jest niezależna od tego, co zostało przekazane przez urządzenie.
+CB16A0	Błąd w wiadomości (prywatne wiadomość testowa, ID: )
+CB16DC	Wiadomość błędna (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Timeout
+CB16DD	Błąd w wiadomości (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - sumę czekową
+CB16DE	Wiadomość błędna (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Alive
+CB16E1	Błąd sygnałowy (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - nieważne
+CB16E2	Błąd sygnałowy (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+CB1744	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Timeout
+CB1745	Błąd w wiadomości (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Summa przechowywana
+CB1746	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Alive
+CB19AB	Wypłaty sygnału (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Nieprawidłowy
+CB1A3E	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 niniejszego artykułu.
+CB1A3F	Błąd sygnałowy (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - kwalifikacja
+CB1A57	Błąd sygnałowy (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
+CB1A62	Większa liczba błędów sygnałowych (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Qualifier
+CB1B2C	Wiadomość błędna (poświetlenie długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Timeout
+CB1B2E	Błąd w wiadomości (ścislenie długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - sumę czekową
+CB1B2F	Wiadomość błędna (poświetlenie długoterminowe, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Alive
+CB2C05	Błąd sygnałowy (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+CB2C0D	Wypłaty sygnałowe (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Nie zdefiniowany
+CB2C1A	Błąd sygnału (numer jazdy, ID: numer jazdy) nadawca: CAS, FEM - niewypowiedziany
+CB2C2A	Błąd sygnałowy (km/obszary, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Nie zdefiniowany
+CB2C60	Błąd sygnału (status wyświetlacz dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Qualifier
+FFFFFF	nieznane miejsce błędu

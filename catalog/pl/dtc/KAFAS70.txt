@@ -1,0 +1,50 @@
+00A928	Kamera pomiaru prądu poza obszarem
+00A929	Kamera pomiaru napięcia poza obszarem
+00A92B	Wskazówka podatkowa: błędy wewnętrzne
+00A92C	Kamera EEPROM błędy komunikacyjne
+00A92D	Kamera: niekalibrowana
+00A92F	Aktywator zniszczony
+00A931	Zmiana wrażliwości aparatu
+00A932	CAM: SPC fałszywy
+00A933	ECU: WIN_INCORRECT
+00A934	Wykonanie błędów w przeglądzie
+00A936	Szybkość zębów:
+00A937	Kamera: kąt żądnej poza obszarem
+00A938	Kamera: zakręt poza obszarem
+00A939	Kamera: kąt obrotowy poza obszarem
+00A93A	Górnik: napięcia wewnętrzne poza zasięgiem
+00A93B	Kamera: Wady zdjęcia
+00A93C	LVDS błędy komunikacyjne
+00A93D	Kamera EEPROM błędy w przeglądzie
+00A93E	Aktywny sposób oszczędności energii
+00E047	PT-CAN BUS OFF
+00E054	Wiadomości błędne (130h, status przyczepy)
+00E055	Wiadomości błędne
+00E056	Wiadomości błędne, prędkość)
+00E057	"B4h, status komby")
+00E058	1D6h, klawisze audio/telefon)
+00E059	Wiadomości błędne (piękno kierownicze)
+00E05A	Wiadomości błędne
+00E05B	Błąd w wiadomościach (C8h, kąt kierownicy powyżej)
+00E05C	Wiadomości błędne (21Ah, stan lampy)
+00E05D	226h, czujnik deszczowy)
+00E05E	Wiadomości błędne (252h, status wyświetlacza)
+00E05F	Wiadomości błędne ((278h, wykres nawigacji)
+00E060	Wiadomości błędne ((27Ah, synchronisation navigation graph)
+00E061	Wiadomości błędne ((2A6h, obsługa przejściowa)
+00E062	Wiadomości błędne ((2E4h, status przywiązujący)
+00E063	Wiadomości błędne ((2F8h, godzina / data)
+00E064	Error w wiadomościach 310h, temperatura zewnętrzna / czas względny)
+00E065	Wiadomości błędne (314h, status świetlny)
+00E066	Wiadomości błędne 330h, odległość kilometry / zasięg)
+00E067	347h, status koordynacja wibracja kierownica)
+00E068	Wiadomości błędne (348h, przeglądarka nawigacyjna)
+00E069	Wiadomości błędne
+00E06A	Wiadomości błędne (nawigacja)
+00E06B	380h, numer jazdy)
+00E06C	Wiadomości błędne ((36Ah, status asystenta światła dalekiego)
+00E06D	Wiadomości błędne ((3B0h, status Gang Rueckwaerts)
+00E06E	Wiadomości błędne, szybkość grafu nawigacji)
+00E06F	Wiadomości błędne ((3F7h, graf nawigacji ścieżka jazdy)
+00E070	Wiadomości błędne ((2F7h, jednostki)
+00FFFF	nieznane miejsce błędu

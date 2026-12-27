@@ -1,0 +1,52 @@
+021500	Aktywny sposób oszczędności energii
+02FF15	Wykres błędów w zakresie błędów składników tylko do celów testowych
+21E600	Przerwa ładowania - Siła rozdzielenia kablu ładowania
+21E601	Przerwanie ładowania - Brak komunikacji
+21E602	KLE - Niebezpieczeństwo w nagłych wypadkach
+21E603	Wykryto błędy w sygnale pilota
+21E604	Wykryte błędy w zakresie bliskości
+21E605	Aktywny tryb montażu
+21E606	KLE błędy w sprzęcie wykryte
+21E607	KLE - Moduł ładowania Timeout 1
+21E608	KLE - Moduł ładowania Timeout 2
+21E609	KLE - Moduł ładowania Timeout 3
+21E60A	KLE - Błąd numer seryjny modułu ładowania 1
+21E60B	KLE - Błąd numer seryjny modułu ładowania 2
+21E60C	KLE - Błąd numer seryjny modułu ładowania 3
+21E60E	KLE - Prywatne CAN
+21E60F	KLE - Władze ładownicze błędów wewnętrznych komunikacji
+21E610	KLE - Moduły ładowania błędów wewnętrznych
+21E611	KLE - System kontroli modułu ładowania Timeout
+21E612	KLE - Moduł ładowania 1 uszkodzony
+21E613	KLE - Moduł ładowania 2 jest uszkodzony
+21E614	KLE - Moduł ładowania 3 jest uszkodzony
+21E615	KLE - DC nadpłynność
+21E616	AC nadpłynność
+21E617	KLE - DC pod napięciem
+21E618	Wpływ prądu AC
+21E619	KLE - Przerwanie ładowania - przekroczenie temperatury
+21E61A	KLE - Przerwanie ładowania - spadek temperatury
+21E61B	KLE - DC ograniczenie prądu
+21E61D	Przyczep 30 Pod napięciem
+21E61E	KLE - Przewód budzący do ładunku (TCU Wakeup): krótki przewód w stosunku do masy
+21E61F	KLE - Przewód budzący do ładowania (TCU Wakeup): krótki przewód przeciw napięciu zasilania
+21E620	KLE - TCU błędy wewnętrzne
+21E621	TCU - Niewykluczone błędy
+21E622	KLE - Pilot Hardware błędy wewnętrzne
+21E623	Proksimity: krótki zakres w stosunku do masy
+21E624	Proksimity: krótki przewód w stosunku do napięcia zasilania
+21E625	Przeglądanie przyczep 30C: KL30C przewód nie jest wiarygodny do wiadomości CAS status przyczepy
+21E626	KLE - Błąd aktywnego rozładowania
+21E627	KLE - COM "Wychowanie"
+21E628	KLE - Sygnał COM
+21E629	KLE - KL15 Wakeup przez CAS/JBBF nie zostanie przesłane
+CE4486	Moduł sterowania A-CAN BUS OFF
+CE4BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+CE5400	A-CAN Timeout
+CE5401	Błąd grupy wiadomości 1 Brakuje wiadomości, odbiorca KLE (A-CAN), nadawca eDME (A- CAN)
+CE5402	Błąd grupy wiadomości 1 Wiadomość nie aktualna, odbiorca KLE (A-CAN), nadawca eDME (A- CAN)
+CE5403	Błąd grupy wiadomości 2 Brak wiadomości, odbiorca KLE (A-CAN), nadawca AE (A- CAN)
+CE5404	Błąd grupy wiadomości 2 Nieobecna wiadomość, odbiorca KLE (A-CAN), nadawca AE (A- CAN)
+CE5405	3 Brak wiadomości, odbiorca KLE (A-CAN), nadawca SME (A- CAN)
+CE5406	Błąd w grupie wiadomości 3 Nie aktualna wiadomość, odbiorca KLE (A-CAN), nadawca SME (A- CAN)
+FFFFFF	nieznane miejsce błędu

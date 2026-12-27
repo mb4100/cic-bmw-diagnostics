@@ -1,0 +1,32 @@
+000236	Aktywny sposób oszczędności energii
+00A369	błędy w pamięci flash
+00A36A	Błąd w kodzie PCIC
+00A36B	DRM Chip błędy
+00A36C	USB Chip błędy
+00A36D	Błąd w pliku Ethernet
+00A36E	FPGA błędy
+00A36F	BlueCore Chip błędy
+00A371	KISU: Deinstalacja po wielokrotnym resetowaniu
+00A8EC	Zresetowanie sprzętu
+00A8ED	Mikrofon 1: krótko po plusie
+00A8EE	Mikrofon 1: krótki wstrzyknięcie po masie
+00A8EF	Mikrofon 1: Przerwa
+00A8F3	Antenna Bluetooth: Przesłonięcie do Plus
+00A8F4	Antenna Bluetooth: przerwa
+00A8F5	Połączenie AUX po prawej stronie: krótki połączenie do Plus
+00A8F6	Połączenie AUX po prawej stronie: Krótkie połączenie według masy
+00A8F7	Połączenie AUX po lewej stronie: Krótkie połączenie do Plus
+00A8F8	Połączenie AUX po lewej stronie: Krótki przewód według masy
+00A8F9	Zresetowanie oprogramowania: włączenie monitorowania wywołało reset
+00A8FA	Nadpłynność
+00A8FB	nieprawidłowy adres Bluetooth
+00A900	Podłączenie USB: wyłączone z powodu przeciążenia
+00A901	Przystosowanie do urządzenia przenoszącego się do systemu przenoszenia włącza: wyłączone z powodu nadmiaru.
+00ACC8	KISU: Wyeliminowany system pamięci lub plików
+00ACC9	KISU: Niespójny status systemu
+00ACD7	Niespecyfikowany błąd systemu lub niekonsekwentny stan systemu
+00D68E	Chociaż wyłączono, światło nie wygasło.
+00D690	MOST: Złamanie pierścienia
+00D691	Długie i/lub trwałe otwory
+00D692	Podstawowy element nadawcy-przejmujący (FOT): temperatura przekracza krytyczny progi
+00FFFF	nieznane miejsce błędu

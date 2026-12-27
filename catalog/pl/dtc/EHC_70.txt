@@ -1,0 +1,28 @@
+005F8E	Sensory wskazujące linki
+005F8F	Sensor hinten rechts
+005F90	ECU zasilanie napięcia
+005F92	Szensowanie napięcia z tyłu w lewo
+005F93	Szensownicze napędy z tyłu w prawo
+005F94	Wylot magnetyczny z tyłu w lewo
+005F95	Węzeł magnetyczny z tyłu w prawo
+005F96	Wylotowanie
+005F97	Szybkość
+005F98	Czas regularny jednostronne podniesienie wstecz w lewo
+005F99	Czas regularny jednostronne podniesienie wstecz prawej
+005F9A	Podnoszenie czasu regularnego
+005F9B	Zmniejszenie czasu regularnego
+005F9C	Aktywność czujnika w tylnej lewej części
+005F9D	Aktywność czujnika w tylnej prawej części
+005FB0	Wskazówki dotyczące błędów wewnętrznych
+005FB1	Błąd w przechowywaniu EEProms
+005FB2	Błąd w pamięci flash
+005FB3	Większość błędów w pamięci RAM
+005FB4	Aktywny sposób oszczędności energii
+005FB5	Aktywne zakłócenie
+00D704	K-CAN transceiver LOW
+00D707	K-CAN Controller BUS Wyłączony
+00D710	K-CAN wiadomość STAT_ZV_KLAPPEN,2FCh)
+00D711	K-CAN wiadomość
+00D712	K-CAN wiadomość SPREDZENIE,1A0h)
+00D713	K-CAN wiadomość
+00FFFF	nieznane miejsce błędu

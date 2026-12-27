@@ -1,0 +1,22 @@
+026700	Aktywny sposób oszczędności energii
+02FF67	Wpis błędu w zakresie błędów składników tylko do celów testowych
+801400	Wykrycie: niewłaściwa pozycja
+801401	Kodowanie: wystąpiły błędy w kodowaniu
+801402	Kodyzacja: nielegalne podpisywanie danych
+801403	Kodowanie: Kodowanie nie pasuje do pojazdu
+801404	Kodowanie: nieprawdopodobne dane podczas transakcji
+801405	Wykryte pod napięciem
+801406	Wykryto nadmierne napięcie
+801407	Błąd wewnętrzny w urzędzie podatkowym
+801408	Kodowanie: urządzenie sterowania nie jest kodowane
+801409	Brak rozłączenia
+80140A	Flash nie działa
+80140B	Nie udało się przeczytać flash
+80140C	Nie udało się sprawdzić flash
+801411	Właściwie to jest to, że nie ma żadnego rodzaju wątpliwości.
+E2C40B	K-CAN
+E2C414	Autobus modułu sterowania K-CAN
+E2C41E	Autobusz modułu sterowania IuK-CAN
+E2C468	Moduł sterowania BODY-CAN
+E2CBFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,99 @@
+0095A8	Wojskowy reset UP
+0095A9	Połączenie z systemem monitorowania czasu
+0095AA	Nielegalny opcode UP
+0095AB	nieprawidłowy numer ciała
+0095AC	Wady w czasie systemu
+0095AD	Identyfikator Timeout ID 01H (STVL)
+0095AE	Identyfikator czasu wyjścia 02H
+0095AF	Identyfikator czasu 03H (STVR)
+0095B0	Timeout ID 04H
+0095B1	Identyfikator Timeout ID 05H (SBSL)
+0095B2	Działalność w zakresie:
+0095B3	Identyfikator czasu 07H (SBSR)
+0095B4	Działalność z tytułu czasu wyjścia
+0095B5	Timeout ID 09H (SFZ)
+0095B6	Timeout ID 0AH (SIM)
+0095B7	Timeout ID 0BH (SASL)
+0095B8	Działalność w zakresie:
+0095B9	Timeout ID 0DH (SFZ)
+0095BA	Identyfikator Timeout
+0095BB	Timeout ID 0FH
+0095BC	Działania w zakresie:
+0095BD	Działanie w ramach programu "Działania na rzecz Użytkowników"
+0095BE	Timeout ID 22H (SSH)
+0095BF	Timeout ID 71H (SIM)
+0095C0	Kodowanie danych błąd
+0095C1	Stack overflow
+0095C2	Pre-Drive-Check_3 : to few telegrams
+0095C3	Pre-Drive-Check_3 : błęd danych w telegramach
+0095C4	Pre-Drive-Check_3: błąd przenoszenia
+0095C5	nieprawdopodobna ciężkość awarii
+0095C6	Wykres krótkotrwałości lub przerwy obwodu detonacyjnego H/L-Side-Switch1
+0095C7	Okres detonacji krótkotrwałej1 do ziemi
+0095C8	Okres detonacji krótkociągnięta1 do Plus
+0095C9	Resistor detonation pill detonation circuit1 to few
+0095CA	Resistor detonation pill detonation circuit1 to big
+0095CB	Okres detonacji pigułek do detonacji opornych1 nie mierzony
+0095CC	Okres detonacji przerwania1
+0095CD	Obwod tensowy do detonacji1 N.O.
+0095CE	Okres detonacyjny z możliwością wybuchu1 niepowołany
+0095CF	Kodowanie/konfiguracja detonacja circuit1 dysonant
+0095D0	Przerwanie obwód wyładowy obwód detonacyjny1
+0095D1	Obwod oddziaływania H/L-Side-Switch2
+0095D2	Krótkowy obwód detonacyjny2 do ziemi
+0095D3	Krótkociągnięcie obwodu detonacyjnego2 do Plus
+0095D4	Resistor detonation pill detonation circuit2 to few
+0095D5	Resistor detonation pill detonation circuit2 to big
+0095D6	Okres detonacji pigułek do detonacji opornych2 nie mierzony
+0095D7	Okres wybuchu przerwania2
+0095D8	Obwodów eksploatacji napięcia2 niezależne
+0095D9	Capacity detonacji obwód detonacyjny2 niepowołany
+0095DA	Kodujące/konfiguracyjne detonacja circuit2 dysonant
+0095DB	Przerwanie obwód wyładowy obwód detonacyjny2
+0095DC	Okres wybuchu H/L-Side-Switch3
+0095DD	Krótkociągnięcie obwodu detonacyjnego3 do ziemi
+0095DE	Krótkociągnięty obwód detonacyjny3 do Plus
+0095DF	Resistor detonation pill detonation circuit3 to few
+0095E0	Pill detonation circuit3 to big
+0095E1	Okres detonacji pigułek do detonacji opornych3 nie mierzony
+0095E2	Okres wybuchu przerwania3
+0095E3	Obwod tensowy detonacyjny3 niepołączony
+0095E4	Częstość detonacyjna obwód detonacyjny3
+0095E5	Kodowanie/konfiguracja detonacja circuit3 dysonant
+0095E6	Przerwanie obwód wyładowy obwód detonacyjny3
+0095E7	Wykorkowanie lub przerwanie obwodu detonacyjnego H/L-Side-Switch4
+0095E8	Krótkowy obwód detonacyjny4 do ziemi
+0095E9	Krótkociągnięty obwód detonacyjny4 do Plus
+0095EA	Resistor detonation pill detonation circuit4 to few
+0095EB	Resistor detonation pill detonation circuit4 to big
+0095EC	Okres detonacji pigułek do detonacji opornych4 nie mierzony
+0095ED	Okres wybuchu przerwania4
+0095EE	Obwod tensiowy do detonacji4 niepołączony
+0095EF	Częstość detonacyjna obwód detonacyjny4 niepołączony
+0095F0	Kodowanie/konfiguracja detonacja circuit4 dysonant
+0095F1	Przerwanie obwód wyładowy obwód detonacyjny4
+0095F2	Error w trasach alarmu
+0095F3	Sensor przyspieszania błędu:Offset do dużej (w kierunku x)
+0095F4	Sensor przyspieszenia:Self check value to big (x-direction)
+0095F5	błędy Sensor przyspieszenia:Self check value to few (x-direction)
+0095F6	Sensor przyspieszania błędu:Offset do dużej (w kierunku y)
+0095F7	Sensor przyspieszenia:Selfcheck wartość do duży (w kierunku)
+0095F8	Błąd Sensor przyspieszenia:Self check value to few (y-direction)
+0095F9	Błąd stanu Sensor przyspieszania (w kierunku Y)
+0095FA	Algorytm parametry niespójne
+0095FB	EAM parametry niespójne
+0095FC	Aktywowana detonacja
+0095FD	COP-Watchdog błędny
+009609	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego1
+00960A	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+00960B	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+00960C	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+00960D	Przecinek krótki lub przerwa obwód detonacyjny przyłącza obszaru niskiego3
+00960E	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego3
+00960F	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego w dół4
+009610	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego4
+009611	Komunikacja z detonacją - IC zaburzona
+009612	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+009613	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009614	Modu oszczędzania energii aktywny
+009615	Kodowanie niepełne

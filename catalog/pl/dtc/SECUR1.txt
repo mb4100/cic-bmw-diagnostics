@@ -1,0 +1,37 @@
+00A208	Zabezpieczenie 30BB1 / przełom
+00A209	Strona zabezpieczająca 30SB1 / przełom
+00A20A	Sensor prądu
+00A20B	Kontrola relayów o wysokim prądzie 86TR
+00A20C	Czujnik gazu podrażniającego węzeł do świeżego powietrza po lewej stronie
+00A20D	Czujnik gazu podrażniającego węzeł do świeżego powietrza w prawo
+00A20E	Sensor gazu podrażniającego w pobliżu powietrza silnikowego
+00A20F	Prężenie butelki
+00A210	Przyciski powietrzne
+00A211	Magnetventil Powietrze
+00A212	Jednostkowy pokój silnikowy
+00A213	Jednostka drutu w dół po prawej
+00A214	Jednostka drutu w dół po lewej
+00A215	Przyciski zapalnicze
+00A216	Bottle przeciwpożarowe z lewej strony
+00A217	Bottel przeciwpożarowy po prawej
+00A218	Kontrola pompy hydropompowej 86HP
+00A221	Wykładnik węglowy
+00A222	Przejazd pasażerski z podłączeniem magnetycznym
+00A223	Magnety z tyłu
+00A224	Węzeł magnetyczny tylny pasażer
+00A226	Nadgrzewanie pompy hydropompowej
+00A227	Mód produkcji/obudowy
+00A228	Przełącznik końcowy
+00A229	Magnetventil nie Fahrertur
+00A22A	Magnetventil Nie Beifahrertur
+00A22B	Magnetventil Nie Fahrertur hinten
+00A22C	Magnetventil Nie wskazuje
+00A22D	Gotownicze ogrzewanie płytkowe
+00A22E	Płyta przednia pole ogrzewania w lewo
+00A22F	Płyta przednia ogrzewanie po prawej stronie
+00A230	Diski boczne pole ogrzewania w lewo
+00A231	Płytkowanie po prawej stronie
+00A232	Przyciski zabezpieczające przód
+00A233	Wypływ awaryjny
+00A238	Przyczepka baterii
+00FFFF	nieznane miejsce błędu

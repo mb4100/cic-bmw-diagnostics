@@ -1,0 +1,1662 @@
+002E3B	EWS zabezpieczenie przed manipulacją
+002E3C	EWS zabezpieczenie przed manipulacją
+002E3D	Interfejs EWS-DDE
+002E3F	Interfejs EWS-DDE
+002E40	Interfejs EWS-DDE
+002E41	Interfejs EWS-DDE
+002E42	DDE wewnętrznie (danych EOG)
+002E43	DDE wewnętrznie (danych EOG)
+002E44	DDE wewnętrznie (danych EOG)
+002E45	DDE wewnętrznie (danych EOG)
+002E46	Wiadomość EWS-DDE błędna
+002E47	Wiadomość EWS-DDE błędna
+0032ED	Ochrona przed manipulacją SWT
+0032EE	Ochrona przed manipulacją SWT
+0032EF	Ochrona przed manipulacją SWT
+003E81	Informacja CC (ID 278)
+003E82	Informacja CC (ID 220)
+003E83	Informacja CC (ID 397)
+003E84	Informacja CC (ID 450)
+003E85	Informacja CC (ID 27)
+003E86	Informacja CC (ID 229)
+003E87	Informacja CC (ID 25)
+003E88	Informacja CC (ID 212)
+003E89	Informacja CC (ID 39)
+003E8A	Informacja CC (ID 257)
+003E90	Sensor kurbelwell, sygnał
+003E91	Sensor kurbelwell, sygnał
+003EAA	CPC (połączone regulacje ciśnienia/kwalifikacji)
+003EBA	CPC (połączone regulacje ciśnienia/kwalifikacji)
+003EC0	Sensor Nockenwell, sygnał
+003EC1	Sensor Nockenwell, sygnał
+003ECA	CPC (połączone regulacje ciśnienia/kwalifikacji)
+003EE0	Sensor ciepła, sygnał
+003EE1	Sensor ciepła, sygnał
+003EE2	Sensor ciepła, sygnał
+003EF0	Sensor temperatury ciepła, możliwość uzyskania informacji
+003F00	Sensor dźwigni, sygnał
+003F01	Sensor dźwigni, sygnał
+003F03	Sensor dźwigni, sygnał
+003F10	Czujnik modułu Fahrpedal 1, sygnał
+003F11	Czujnik modułu Fahrpedal 1, sygnał
+003F20	Sensor Fahrpedalmodul 2, sygnał
+003F21	Sensor Fahrpedalmodul 2, sygnał
+003F25	Przeglądanie przewodów ładowania
+003F30	Sensor węgla, sygnał
+003F31	Sensor węgla, sygnał
+003F35	Przegląd przewodów ładowania powietrza na bieżąco
+003F40	Test offsetowy czujnika prądu
+003F41	Test offsetowy czujnika prądu
+003F50	Sygnał prędkości
+003F53	Sygnał prędkości
+003F62	Sygnał prędkości jazdy nad CAN
+003F70	Sensor temperatury powietrza, sygnał
+003F71	Sensor temperatury powietrza, sygnał
+003F80	Sensor zewnętrzny, sygnał
+003F81	Sensor zewnętrzny, sygnał
+003F90	Oldrucksensor, sygnał
+003F91	Oldrucksensor, sygnał
+003FF0	Mierniki masy powietrza
+003FF1	Mierniki masy powietrza
+004000	Sensor temperatury paliwa, sygnał
+004001	Sensor temperatury paliwa, sygnał
+004010	Odczuwalnik odgasów i filtru cząstek, sygnał
+004011	Odczuwalnik odgasów i filtru cząstek, sygnał
+004020	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004021	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004060	Sensor ciśnienia środowiska (instalatowany w urządzeniu sterowania), sygnał
+004061	Sensor ciśnienia środowiska (instalatowany w urządzeniu sterowania), sygnał
+004073	Wykluczalnik, sygnał
+004083	Światło hamulcowe/wyłącznik hamulcowy, sygnały
+004093	Informacja - przypadek bezpieczeństwa
+0040A4	Pozycja wysyłającego gazu, długotrwałe działanie
+0040B4	Pozycja wysyłającego gazu, krótkotrwałej eksploatacji
+0040D4	Sprzedawcy spłuków, regulacja pozycji
+0040E0	Generator
+0040E9	Sprzedawcy spłuków, regulacja pozycji
+004120	DDE główne tramwaje
+004121	DDE główne tramwaje
+00412E	/Przepowiedź (STAT_ZV_KLAPPEN, 0x2FC)
+00412F	/Przepowiedź (STAT_ZV_KLAPPEN, 0x2FC)
+004130	Szybkość, poziom
+004134	Sensor zerowy, sygnał
+004139	Sensor zerowy, sygnał
+00413E	Sensor zerowy, sygnał
+00413F	Sensor zerowy, sygnał
+004141	Szybkość, poziom
+004152	Szybkość, poziom
+004153	Szybkość, poziom
+004160	Wykorzystanie pomp przedprzewodowych, sterowanie
+004161	Wykorzystanie pomp przedprzewodowych, sterowanie
+004162	Wykorzystanie pomp przedprzewodowych, sterowanie
+004165	System filtrów cząstkowych
+004166	System filtrów cząstkowych
+00416F	Pozycja zerowa, zrównanie
+004175	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004176	Sensor temperatury gazu przed filtrami cząstek, sygnał
+004180	Printery ładownicze, sterowanie
+004185	Sensor temperatury gazu przed kotem, sygnał
+004186	Sensor temperatury gazu przed kotem, sygnał
+004187	DFC_Layer_SPA_HS
+004191	Printery ładownicze, sterowanie
+0041A2	Printery ładownicze, sterowanie
+0041A3	Printery ładownicze, sterowanie
+0041B0	Sprzedawcy, kierownictwo
+0041D1	Sprzedawcy, kierownictwo
+0041D7	Lambdasonde, sygnał Nernst napięcia
+0041E2	Sprzedawcy, kierownictwo
+0041E3	Sprzedawcy, kierownictwo
+0041E7	Lambdasonde, Sygnał Pumpstrom
+0041ED	DDE-kontrola wewnętrzna (autentyfikacja cykliczna)
+0041F0	Elektryczne luftery, sterowanie
+0041F1	Elektryczne luftery, sterowanie
+0041F2	Elektryczne luftery, sterowanie
+0041F3	Elektryczne luftery, sterowanie
+0041F7	Lambdasonde, Signal virtuelle Masse
+0041FA	DFC_HegnAbrtSlfDiagB1S2
+0041FB	DFC_HegnAbrtSlfDiagB1S1
+0041FC	Sensor temperatury gazowej w zależności od dodatku AGR, zakres
+0041FD	DDE-kontrola wewnętrzna (autentyfikacja cykliczna)
+0041FE	Sensor temperatury gazowej w zależności od dodatku AGR, zakres
+0041FF	Czujnik ciepła przed kulkami AGR, obszar
+004200	Czujnik ciepła przed kulkami AGR, obszar
+004201	Sensor ciepła przed piłkami AGR, możliwość wprowadzenia
+004202	Przeglądanie ilości wstrzyknięć (FMO), dyskretne
+004205	Lambdasonde, sterowanie ogrzewaniem
+004206	Lambdasonde, sterowanie ogrzewaniem
+004207	Lambdasonde, sterowanie ogrzewaniem
+004208	Lambdasonde, sterowanie ogrzewaniem
+00420A	Przeglądanie ilości wstrzyknięć (FMO), dyskretne
+00420C	DDE urządzenie sterujące wewnętrznie (rMaxStackConsAppl)
+00420D	DDE-kontrola wewnętrzna (rMaxStackCons)
+004210	DDE-Przewodnictwo wewnętrzne (AccPedSailMOErr)
+004215	DFC_HegnUshtB1S2
+004216	DFC_HegnUshtB1S1
+004217	Światła
+004218	DFC_HegnSnsrSigRdnB1S2
+00421A	DFC_HegnSnsrSigRdnB1S1
+00421C	Szencer NOx według DeNOx-Kat, placybilność Lambda
+00421D	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+004220	Szencer NOx według DeNOx-Kat, placybilność Lambda
+004225	Światła
+004226	Światła
+004227	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+004228	Szencer NOx według DeNOx-Kat, placybilność Lambda
+00422B	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+00422C	Szencer NOx według DeNOx-Kat, placybilność Lambda
+00422D	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+00422E	Szencer NOx według DeNOx-Kat, placybilność Lambda
+00422F	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+004230	Szencer NOx według DeNOx-Kat, placybilność Lambda
+004235	DDE urządzenie sterujące wewnętrznie (kalibracja LSU)
+004236	DDE urządzenie sterujące wewnętrznie (kalibracja LSU)
+004237	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+004238	Senzor NOx według DeNOx-Kat, plazybilność NOx
+00423B	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+00423C	Senzor NOx według DeNOx-Kat, plazybilność NOx
+00423D	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+004240	Senzor NOx według DeNOx-Kat, plazybilność NOx
+004245	DDE wewnętrznie (odporność referencyjna LSU)
+004246	DDE wewnętrznie (odporność referencyjna LSU)
+004247	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+004248	Senzor NOx według DeNOx-Kat, plazybilność NOx
+00424B	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+00424C	DFC_HegnNoxDynChkLowB1S1
+004250	DFC_HegnNoxDynChkHighB1S1
+004255	Sensor NOx nach DeNOx-Kat, sygnał NOx
+004256	Sensor NOx vor DeNOx-Kat, sygnał NOx
+004257	DFC_HegnHtrRdnB1S2
+004258	DDE wewnętrzna jednostka kontrolna (LSU SPI)
+00425A	DFC_HegnHtrRdnB1S1
+00425B	DFC_HegnHtrAvlB1S2
+00425C	DFC_HegnHtrAvlB1S1
+00425D	Moduł pedałowy, plazybilność
+00425E	NOx-Sensor nach DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+00425F	Sensor NOx vor DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+004260	Senzor NOx nach DeNOx-Kat, Bereich lineares
+004264	Wykorzystanie węglowodorów NOx
+004265	Senzor NOx nach DeNOx-Kat, Bereich lineares
+004266	Wykorzystanie węglowodorów NOx
+004267	Lambdasonde, identyfikacja końcowa
+004268	NOx-Sensor nach DeNOx-Kat, Bereich binares Lambda
+004269	Senzor NOx vor DeNOx-Kat, Bereich binares Lambda
+00426B	NOx-Sensor nach DeNOx-Kat, Bereich binares Lambda
+00426C	Senzor NOx vor DeNOx-Kat, Bereich binares Lambda
+00426D	NOx-Sensor nach DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+00426F	Sensor NOx vor DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+004270	Sensor NOx nach DeNOx-Kat, Bereich NOx
+004274	Sensor NOx vor DeNOx-Kat, obszary NOx
+004275	Lambdasonde, ogrzewanie
+004276	Lambdasonde, ogrzewanie
+004277	Sensor NOx nach DeNOx-Kat, Bereich NOx
+004278	Sensor NOx vor DeNOx-Kat, obszary NOx
+004279	Starożytny system prasowy
+00427B	FPC, zgłoszenie rozpoznawcze
+00427C	FPC, zgłoszenie rozpoznawcze
+00427D	FPC, zgłoszenie rozpoznawcze
+00427F	FPC, zgłoszenie rozpoznawcze
+004280	FPC, zgłoszenie rozpoznawcze
+004284	FPC, zgłoszenie rozpoznawcze
+004285	FPC, zgłoszenie rozpoznawcze
+004286	FPC, zgłoszenie rozpoznawcze
+004289	FPC, zgłoszenie rozpoznawcze
+00428A	Senzor NOx według kategorii DeNOx, napięcie napędowe
+00428B	Główne wymagania w zakresie regulacji ciśnienia obciążenia
+00428C	Szencer NOx przed DeNOx-katem, napięcie zasilanie
+00428D	Kat-heizen, plausibilność
+00428F	Kat-heizen, plausibilność
+004290	Senzor NOx według DeNOx Kat, wiarygodność
+004291	Sensor NOx przed DeNOx Katem, wiarygodność
+004292	Wykorzystanie dodatkowego czyszczącego pompu, sterowanie
+004293	DDE urządzenie sterujące wewnętrznie (recovery locked)
+004294	Wykorzystanie dodatkowego czyszczącego pompu, sterowanie
+004295	Wykorzystanie dodatkowego czyszczącego pompu, sterowanie
+004297	Wykorzystanie dodatkowego czyszczącego pompu, sterowanie
+004299	Przełącznik węża do obwodów przechowywania na niską temperaturę AGR, plausibility
+00429A	Główne wymagania w zakresie regulacji ciśnienia obciążenia
+00429B	Działanie z żaglami, funkcja
+00429C	Lambdasonde po kotach, wiarygodność
+00429D	Lambdasonde, wiarygodność
+00429F	Jednostka pompowania środka redukcyjnego, plawizja
+0042A4	Sensor temperatury gazu przed katem SCR, sygnał
+0042A5	Sensor temperatury gazu przed katem SCR, sygnał
+0042A8	Sensor temperatury gazowej przed SCR-katem, wiarygodność
+0042A9	Przemysł prasowy (VNT), wiarygodność
+0042AB	Przemysł prasowy (VNT), wiarygodność
+0042AC	Wymaganie pozycji
+0042AD	Wymaganie pozycji
+0042AF	Printery ładowania, możliwość uzyskania informacji
+0042B0	Printery ładowania, możliwość uzyskania informacji
+0042B3	Printery ładownicze, regulacja pozycji
+0042B4	Printery ładownicze, regulacja pozycji
+0042B5	Przegląd płatności
+0042B6	Sensor temperatury gazu przed filtrami cząstek, sygnał
+0042B7	Sensor temperatury gazu przed filtrami cząstek, sygnał
+0042B8	Sensor temperatury gazu przed filtrami cząstek, plazybilność
+0042B9	Sensor cząsteczek, wiarygodność
+0042BB	Sensor cząsteczek, wiarygodność
+0042BC	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042BD	Sensor cząsteczek, wiarygodność
+0042BF	xDFC_PPDsSnsrSWIdNPL, Części
+0042C4	Botschaft (EGSPM_Sig, 0x250, Sensor-CAN)
+0042C5	Sensor cząsteczek, wiarygodność
+0042C6	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042C8	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042C9	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042CF	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042D4	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042D9	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042DD	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042DF	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042E0	Botschaft (EGSPM_Diag, 0x249, Sensor-CAN)
+0042E1	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego
+0042E2	Przełączanie regulacji ciśnienia kolejowego PCV
+0042E3	System filtrów cząstkowych, plazybilność z czujnikiem cząstków
+0042F0	Botschaft (EGSPM_SIG, 0x250, Sensor-CAN)
+0042F1	Botschaft (EGSPM_DIAG, 0x249, Sensor-CAN)
+0042F2	Przełączanie regulacji prądu
+0042F3	Zmniejszające środki Wentila dawkowa, wiarygodność
+0042F9	Zmniejszające środki Wentila dawkowa, wiarygodność
+0042FC	System DeNOx, efektywność (aktywne podglądanie w pełnym stanie)
+0042FD	Termostat lodówkowy, plawizja
+0042FE	Wykorzystanie płynności węzłowych
+0042FF	Wykluczalny system, funkcja
+004300	Wykorzystanie węgla
+004301	Wykluczalny system, funkcja
+004304	DDE-kontrola wewnętrzna (rMaxUsrStackCons)
+004309	DDE wewnętrznie (rMaxCSACons)
+00430E	/Przepowiadanie (FAHRZEUGTYP, 0x388)
+004310	Wykorzystanie węgla
+004311	Ilość wstrzyknięcia paliwa, wiarygodność
+004312	Ilość wstrzyknięcia paliwa, wiarygodność
+004313	Przepisy dotyczące prędkości przepływu gazu, odchylenie od zasad
+004314	Przepływ gazowy, odchylenie od regulaminu
+004319	Dosię środków zmniejszających, adaptacja na dłuższy czas
+00431D	Dosię środków zmniejszających, adaptacja na dłuższy czas
+004320	Wykorzystanie węgla
+004322	Wykrywacz NOx przed DeNOx-katem, plazybilność Nox
+004323	Wykrywacz NOx przed DeNOx-katem, plazybilność Nox
+004324	Wykrywacz powietrza
+004329	Wykrywacz powietrza
+00432A	Środowiskowy czujnik ciśnienia (wbudowany w urządzeniu sterującym), obszar
+00432B	Środowiskowy czujnik ciśnienia (wbudowany w urządzeniu sterującym), obszar
+00432C	Starożytny system prasowy
+00432D	Sensor oddziaływania, wiarygodność
+00432E	Sensor oddziaływania, wiarygodność
+00432F	Wykrywacz powietrza
+004330	Szybkość, temperatura i temperatury
+004331	Sensor oddziaływania, wiarygodność
+004334	Wykrywacz powietrza
+004339	Przeciwkość prądu, odchylenie od reguły statyczne
+00433A	Sensor prądu ładowania, obszar
+00433B	Sensor prądu ładowania, obszar
+00433C	Przeciwkość prądu, odchylenie od reguły statyczne
+00433D	Starożytny zawór regulacyjny, wiarygodność
+00433E	Starożytny zawór regulacyjny, wiarygodność
+00433F	Starożytny zawór regulacyjny, wiarygodność
+004340	Szybkość, temperatura i temperatury
+004341	Informacja CC (ID 212)
+004342	Informacja CC (ID 427)
+004343	Starość ruchu, odchylenie od reguły dynamiczne
+004344	Wykładnik, system sterowania
+004346	Regulacja pompy olejowej, możliwość wprowadzenia
+004347	Regulacja pompy olejowej, możliwość wprowadzenia
+004348	Botschaft (ST_RESO_SCRA, 0x8A, Sensor-CAN)
+004349	Wykładnik, system sterowania
+00434A	Czujnik temperatury, obszar
+00434B	Czujnik temperatury, obszar
+00434C	Botschaft (ST_RESO_SCRA, 0x8A, Sensor-CAN)
+00434D	Botschaft (ST_FFLV_SCRA, 0x40B, Sensor-CAN)
+00434E	Wykładnik, system sterowania
+00434F	Wykładnik, system sterowania
+004350	Szybkość, temperatura i temperatury
+004352	Botschaft (ST_FFLV_SCRA, 0x40B, Sensor-CAN)
+004353	Botschaft (DIAG_OBD_SCR, 0x3EE, Sensor-CAN)
+004354	Botschaft (DIAG_OBD_SCR, 0x3EE, Sensor-CAN)
+004356	Dodatkowe opłaty spalania, wiarygodność
+004357	Lambdasonde, funkcja
+004358	Lambdasonde, funkcja
+004359	Przeglądanie ilości wstrzyknięć (FMO), funkcja
+00435A	Czujnik temperatury paliwa, zakres
+00435B	Czujnik temperatury paliwa, zakres
+00435C	Sensor ładunku nach Niederdruck-Verdichter, sygnał
+00435D	Sensor ładunku nach Niederdruck-Verdichter, sygnał
+00435E	Sensor ładunku nach Niederdruck-Verdichter, sygnał
+004360	Prędkość prądu dla zaworu ruchowego (SRCmin)
+004361	Wykorzystanie energii elektrycznej w przypadku silnikowych urządzeń
+004363	Sensor prądu ładowania po skompresorze niskociśnieniowym, obszar
+004364	Sensor prądu ładowania po skompresorze niskociśnieniowym, obszar
+004366	Prężenie ładowania po sprężeniu, odchylenie od reguły
+004367	Prężenie ładowania po sprężeniu, odchylenie od reguły
+00436A	Czujnik temperatury ładowania powietrza, obszar
+00436B	Czujnik temperatury ładowania powietrza, obszar
+004371	Senzor NOx według DeNOx Kat, wiarygodność
+004372	Sensor NOx przed DeNOx Katem, wiarygodność
+004375	Płynne, nieprzekraczające 100 mm
+004376	Wykorzystanie substancji chemicznych
+004377	Wykorzystanie substancji chemicznych
+00437A	Wykorzystanie zerowej ilości, funkcja
+00437B	Sensor temperatury gazowej w oparciu o dodatkowe kulki AGR, sygnał
+00437C	Sensor temperatury gazowej w oparciu o dodatkowe kulki AGR, sygnał
+00437D	Przeglądanie biegu obrotowego DCC
+004380	Pompa dodatkowa do opalania na niską temperaturę AGR, sterowanie
+004381	Wykorzystanie wody w postaci sztucznych
+004383	Przełącznik węgla, obwodów krążących na poziomie niskiej temperatury AGR, sterowanie
+004384	Sensor ciepła przed kulkami AGR, sygnał
+004386	Sensor ciepła przed kulkami AGR, sygnał
+004387	Pompa dodatkowa do opalania na niską temperaturę AGR, sterowanie
+004388	Pompa dodatkowa do opalania na niską temperaturę AGR, sterowanie
+004389	Pompa dodatkowa do opalania na niską temperaturę AGR, sterowanie
+00438E	Wykorzystanie wody w postaci sztucznych
+004390	Czujnik temperatury ładowania, sygnał
+004391	Czujnik temperatury ładowania, sygnał
+004393	Wykorzystanie wody w postaci sztucznych
+004394	Wykorzystanie wody w postaci sztucznych
+004395	Przełącznik węgla, obwodów krążących na poziomie niskiej temperatury AGR, sterowanie
+004396	Przełącznik węgla, obwodów krążących na poziomie niskiej temperatury AGR, sterowanie
+004398	Przełącznik węgla, obwodów krążących na poziomie niskiej temperatury AGR, sterowanie
+004399	Sensor kurbelwell, sygnał
+00439B	Cylinder 4 czujnik ciśnienia ruchu paliwego, wpis zbiorowy
+00439D	Cylinder 2 czujnik ciśnienia ruchu paliwego, wpis zbiorowy
+00439E	Cylinder 6 czujnik ciśnienia ruchu paliwego, wpis zbiorowy
+00439F	Sensor zerowy, wiarygodność
+0043A0	Wyróżnienie od startu do CAS, sterowanie
+0043A1	Wyróżnienie od startu do CAS, sterowanie
+0043A2	Wyróżnienie od startu do CAS, sterowanie
+0043A3	Wyróżnienie od startu do CAS, sterowanie
+0043A6	Cylinder 3 czujnik ciśnienia ruchu paliwego, wpis zbiorowy
+0043A7	Cylinder 5 czujnik ciśnienia ruchu paliwego, wpis zbiorowy
+0043A8	Cylinder 1 czujnik ciśnienia ruchu paliwego, wpis zbiorowy
+0043A9	Czujniki ciśnienia ruchu paliwego, wpis zbiorowy
+0043AA	Wykorzystanie płynności węzłowych
+0043AB	Cylinder 4 czujnik ciśnienia w przestrzeni paliwowej, przegląd na górnym miejscu martwym
+0043AC	Cylinder 2 czujnik ciśnienia w przestrzeni paliwowej, przegląd na górnym miejscu martwym
+0043AE	Cylinder 6 czujnik ciśnienia w przestrzeni paliwowej, przegląd na górnym miejscu martwym
+0043AF	Cylinder 3 czujnik ciśnienia w przestrzeni paliwowej, przegląd na górnym miejscu martwym
+0043B6	Cylinder 5 czujnik ciśnienia w przestrzeni paliwowej, badanie górnego punktu martwego
+0043B7	Cylinder 1 czujnik ciśnienia w przestrzeni paliwowej, badanie górnego punktu martwego
+0043B8	Cylinder 4 czujnik ciśnienia w przestrzeni paliwowej, badanie wrażliwości
+0043BA	Cylinder 2 czujnik ciśnienia ruchu paliwego, badanie wrażliwości
+0043BB	Cylinder 6 czujnik ciśnienia w przestrzeni paliwowej, badanie wrażliwości
+0043BC	Cylinder 3 czujnik ciśnienia ruchu paliwego, badanie wrażliwości
+0043BF	Cylinder 5 czujnik ciśnienia w przestrzeni paliwowej, badanie wrażliwości
+0043C0	Szybkość, poziom i wysokość
+0043C1	Cylinder 1 czujnik ciśnienia ruchu paliwego, sprawdzenie wrażliwości
+0043C2	Cylinder 4 czujnik ciśnienia w przestrzeni paliwowej, plazybilność
+0043C3	Cylinder 2 czujnik ciśnienia w przestrzeni paliwowej, placybilność
+0043C6	Cylinder 6, czujnik ciśnienia w przestrzeni paliwowej, wiarygodność
+0043C7	Cylinder 3 czujnik ciśnienia w przestrzeni paliwowej, wiarygodność
+0043C8	Cylindry 5 czujnika ciśnienia w przestrzeni paliwowej, wiarygodność
+0043CA	Cylinder 1 czujnik ciśnienia w przestrzeni paliwowej, wiarygodność
+0043CB	Cylinder 4, obszary
+0043CD	Cylinder 2, obszary czujnika ciśnienia ruchu paliwego
+0043CF	Cylinder 6, obszary
+0043D0	Cylinder 3, obszary
+0043D1	Szybkość, poziom i wysokość
+0043D2	Cylindry 5, obszary
+0043D3	Cylinder 1, obszary
+0043D4	Cylinder 4, obszary
+0043D6	Cylinder 2, obszary czujnika ciśnienia ruchu paliwego
+0043D7	Cylinder 6, obszary
+0043D8	Cylinder 3, obszary
+0043D9	Cylindry 5, obszary
+0043DE	Cylinder 1, obszary
+0043E0	Czujnik ciągów brenowych Zylinder 4, sygnał
+0043E1	Czujnik przyciągania Brennraumdrucks Zylinder 2, Sygnał
+0043E2	Szybkość, poziom i wysokość
+0043E3	Szybkość, poziom i wysokość
+0043E4	Czujnik ciągów brenowych Zylinder 6, sygnał
+0043E6	Czujnik przyciągania brennera Zylinder 3, sygnał
+0043E7	Czujnik ciągów brenowych Zylinder 5, sygnał
+0043E8	Czujnik ciągów z silnikiem 1, sygnał
+0043E9	Czujnik ciągów brenowych Zylinder 4, sygnał
+0043EC	Czujnik przyciągania Brennraumdrucks Zylinder 2, Sygnał
+0043EE	Czujnik ciągów brenowych Zylinder 6, sygnał
+0043F0	Elektryczne ogrzewanie, sterowanie
+0043F1	Elektryczne ogrzewanie, sterowanie
+0043F2	Elektryczne ogrzewanie, sterowanie
+0043F3	Elektryczne ogrzewanie, sterowanie
+0043F4	Czujnik przyciągania brennera Zylinder 3, sygnał
+0043F6	Czujnik ciągów brenowych Zylinder 5, sygnał
+0043F7	Czujnik ciągów z silnikiem 1, sygnał
+0043F8	Prężenie siłowe, odbiór sygnałów
+0043F9	Cylinder 4 czujnik ciśnienia ruchu paliwego, badania histeryzmu
+0043FA	Cylinder 2 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu
+0043FB	Cylinder 6 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu
+0043FC	Cylinder 3 czujnik ciśnienia ruchu paliwego, badanie histeryzmu
+0043FD	Światła
+0043FE	Cylinder 5 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu
+004400	Cylinder 1 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu
+004401	Cylinder 4 czujnik ciśnienia w przestrzeni paliwa, sprawdzenie przerwania
+004402	Cylinder 2 czujnik ciśnienia ruchu paliwego, sprawdzenie odwołania
+004403	DDE urządzenie sterujące wewnętrznie (recovery suppressed)
+004404	Cylinder 6 czujnik ciśnienia w przestrzeni paliwowej, sprawdzenie odwołania
+004406	Cylinder 3 czujnik ciśnienia w przestrzeni paliwowej, sprawdzenie odwołania
+004407	Cylinder 5 czujnik ciśnienia w przestrzeni paliwowej
+004408	Cylinder 1 czujnik ciśnienia ruchu paliwego, sprawdzenie odwołania
+004409	Wykorzystanie płynności węzłowych
+00440A	Światła
+00440B	Światła
+00440C	Wykorzystanie płynności węzłowych
+00440D	Wykorzystanie płynności węzłowych
+004413	Injektor cylindr 1, sterowanie
+004415	Sensor temperatury gazu odbywającego się według dodatkowych glomerów AGR, plausibilność
+004416	Zestaw magazynowania paliwa, cylinder 4, odchylenie od reguły
+004418	System magazynowania spalania, cylinder 2, odchylenie od reguły
+00441C	Injektor cylindr 1, sterowanie
+004423	Wyrzutnik cylinder 2, sterowanie
+004425	Zestaw magazynowania paliwa, cylinder 6, odchylenie od reguły
+004426	System magazynowania spalania cylinder 3, odchylenie od reguły
+00442C	Wyrzutnik cylinder 2, sterowanie
+004433	Injektor 3 cylindrów, sterowanie
+004435	Zestaw składowania paliwa, cylinder 5, odchylenie od reguły
+004436	System magazynowania paliwa, cylinder 1, odchylenie od regulaminu
+00443C	Injektor 3 cylindrów, sterowanie
+004443	Injektor 4 cylindrów, sterowanie
+004445	Wiadomość (DREHMOMENT_ANF_AFS, 0xB9)
+004446	Wiadomość (DREHMOMENT_ANF_AFS, 0xB9)
+004447	Wiadomość (DREHMOMENT_ANF_AFS, 0xB9)
+004448	Wiadomość (DREHMOMENT_ANF_AFS, 0xB9)
+00444C	Injektor 4 cylindrów, sterowanie
+004453	Wyrzutnik cylindr 5, sterowanie
+004455	Zestaw magazynowania paliwa, cylinder 4, odchylenie od reguły
+004456	System magazynowania spalania, cylinder 2, odchylenie od reguły
+004457	/Mówienie (LENKRADWINKEL, 0xC4)
+004458	/Mówienie (LENKRADWINKEL, 0xC4)
+00445C	Wyrzutnik cylindr 5, sterowanie
+004463	Wstrzykiwacz cylindrów 6, sterowanie
+00446C	Wstrzykiwacz cylindrów 6, sterowanie
+004470	Zestaw magazynowania paliwa, cylinder 6, odchylenie od reguły
+004471	System magazynowania spalania cylinder 3, odchylenie od reguły
+004472	Zestaw składowania paliwa, cylinder 5, odchylenie od reguły
+004473	DDE urządzenie sterujące wewnętrznie (recovery visible)
+004476	System magazynowania paliwa, cylinder 1, odchylenie od regulaminu
+004477	Inteligentny czujnik baterii
+00447A	Światła
+00447B	Światła
+00447C	Jednostka pompowania środków redukcyjnych
+004481	Zmniejszające środek przełącznikowy, sterowanie
+004482	Ograniczenie, sterowanie
+004483	Test offsetowy czujnika prądu
+004486	Test offsetowy czujnika prądu
+00448A	Światła
+00448B	Światła
+00448C	Aktywny tryb montażu
+00448D	Sprzęt napędowy, zgłoszenie stanu
+004490	Bezpieczeństwo silników, koncepcja bezpieczeństwa
+004492	Wykorzystanie urządzeń do przechowywania silników
+004493	Wykorzystanie urządzeń i urządzeń do użytkowania
+004494	Inteligentny klaster generatora startowego (Layer_ISGCOMP)
+004499	Przewody biegów automatyczne (Layer_GRBX_RP_OT_DMG)
+00449A	Printer ładowy, czujnik pozycji lub przewodnik stanu
+00449B	Printer ładowy, czujnik pozycji lub przewodnik stanu
+0044B9	Przewody biegów automatyczne (Layer_GRBX_RP_OT)
+0044BE	Przekazanie (EEDIENING_HDC, 0x31A)
+0044BF	Przekazanie (EEDIENING_HDC, 0x31A)
+0044C0	Liczba wymaganych zastrzyków ograniczona
+0044C1	Liczba wymaganych zastrzyków ograniczona
+0044C2	Liczba wymaganych zastrzyków ograniczona
+0044C3	Liczba wymaganych zastrzyków ograniczona
+0044C4	Szybkość węglowa
+0044C9	Szybkość węglowa
+0044CA	Wypływowy węglowe, plausibility
+0044CB	Wypływowy węglowe, plausibility
+0044CC	Printery ładunkowe
+0044CD	Szybkość, poziom
+0044CE	Szybkość, poziom i wysokość
+0044CF	System filtrów cząstkowych
+0044D1	Przepływ gazowy, odchylenie od regulaminu
+0044DA	Przepisy dotyczące prędkości przepływu gazu, odchylenie od zasad
+0044DB	Przepływ gazowy, odchylenie od regulaminu
+0044DC	Printery ładunkowe
+0044DD	Przepisy dotyczące prędkości przepływu gazu, odchylenie od zasad
+0044E0	Wykrywacze drogowe
+0044E1	Wykrywacze drogowe
+0044EA	Wykrywacze drogowe
+0044EB	Wykrywacze drogowe
+0044EC	Printery ładownicze, sterowanie
+0044ED	Wykrywacze drogowe
+0044F1	Wykładniki z zakładów drogowych
+0044F2	Wykładniki z zakładów drogowych
+0044F3	Wykładniki z zakładów drogowych
+0044FA	Wykładniki z zakładów drogowych
+0044FB	Płuszczność druku kolejowego, zapis zbiorowy
+0044FC	Printery ładunkowe
+0044FD	Płuszczność druku kolejowego, zapis zbiorowy
+004500	Płuszczność prądu kolejowego
+004501	Przepływ gazowy, odchylenie od regulaminu
+004502	Płuszczność prądu kolejowego
+004503	/Przepowiedź (STAT_SOLL_MOM_UMSETZING, 0xBC)
+004505	/Przepowiedź (STAT_SOLL_MOM_UMSETZING, 0xBC)
+004507	Przepływ gazowy, odchylenie od regulaminu
+004508	Pompa dodatkowa, plazybilność
+00450C	Starość, wiarygodność
+00450D	Starość, wiarygodność
+004511	DDE programowanie, wiarygodność
+00451C	Temperatura łączenia, komunikat CC (Layer_CLUTCH_TEMP2)
+00451D	Temperatura łączenia, komunikat CC (Layer_CLUTCH_TEMP1)
+00451E	Elektryczne lampki, pomiar spadku napięcia
+00451F	Elektryczny przełącznik 2. stopnia, sterowanie
+004520	Urządzenie podatkowe, zgłoszenie diagnozowe
+004521	Przeciwkość obciążenia, odchylenie od zasad
+004522	Urządzenie podatkowe, zgłoszenie diagnozowe
+004523	VSU Stabilizator napięcia do wspierania sieci pokładowej, sterowanie
+00452A	Informacja - System filtrów cząstek
+00452B	VSU Stabilizator napięcia do wspierania sieci pokładowej, sterowanie
+00452C	VSU Stabilizator napięcia do wspierania sieci pokładowej, sterowanie
+00452D	VSU Stabilizator napięcia do wspierania sieci pokładowej, sterowanie
+00452E	Przesunięcie biegów, wiarygodność
+00452F	Sensor termiczny o poziomie optymalnym, możliwość wykrycia
+004530	Przeciwkość obciążenia, odchylenie od zasad
+004531	Sensor termiczny, sygnał
+004532	Sensor termiczny, sygnał
+004533	Sensor termiczny o poziomie optymalnym, możliwość wykrycia
+00453E	Informacja (ST_GSG_LIN, 0x18, LIN)
+00453F	Informacja (VRS_AUWP_LIN, 0x3A, LIN)
+004540	Wiadomość (ST_AUWP_LIN, 0x38, LIN)
+004542	Wiadomość (ST_GEN_LIN, 0x15, LIN)
+004543	Wiadomość (IDENT_GEN_LIN, 0x12, LIN)
+00454E	Generator, komunikat diagnostyczny
+00454F	Elektryczny przełącznik poziom 1, sterowanie
+004551	Wstrzymanie czasu
+004552	Wykorzystanie urządzeń do przechowywania silników
+004553	Zastąpienie z tyłu, wiarygodność
+004556	Wiadomość (IDENT_GEN_LIN, 0x12, LIN)
+004560	Wykorzystanie prędkości prądu
+004563	Wykorzystanie prędkości prądu
+004565	Lin Bus, komunikacja
+004566	Wiadomość (ANZEIGE_ACC_DCC, 0x193)
+00456C	Przełącznik do przepływu, sterowanie
+00456D	Przełącznik do przepływu, sterowanie
+00456E	Przełącznik do przepływu, sterowanie
+00456F	Przełącznik do przepływu, sterowanie
+004570	Wykorzystanie prędkości prądu
+004571	Wiadomość (ANZEIGE_ACC_DCC, 0x193)
+004572	Wiadomość (ANZEIGE_ACC_DCC, 0x193)
+004573	Wiadomość (ANZEIGE_ACC_DCC, 0x193)
+004577	Informacja (CTR_CRASH_SWO_EKP, 0x135)
+004578	Informacja (CTR_CRASH_SWO_EKP, 0x135)
+00457A	Temperatura odpływu przed kotem, plawizja
+00457B	Wiadomość (ST_GEN_LIN, 0x15, LIN)
+00457D	Temperatura odpływu przed kotem, plawizja
+00457E	Szacuje się, że nie ma żadnych źródeł energii.
+00457F	Szacuje się, że nie ma żadnych źródeł energii.
+004580	Wykorzystanie prędkości prądu
+004581	Ogrzewanie, sterowanie
+004582	Ogrzewanie, sterowanie
+004583	Botschaft (CALId-CVN von NOx-Sensor nach DeNOx-Kat, 0x35B, Sensor-CAN)
+004585	Botschaft (CALId-CVN von NOx-Sensor vor DeNOx-Kat, 0x362, Sensor-CAN)
+004586	DDE-kontrola wewnętrzna (AccMonAccPedErr)
+004588	Przesłanie (STAT_DS_VRFD_BN2000, 0x1E1)
+00458A	Temperatura gazu przed kotem podczas regeneracji, plausibilność
+00458B	Przesłanie (STAT_DS_VRFD_BN2000, 0x1E1)
+00458C	Przesłanie (STAT_DS_VRFD_BN2000, 0x1E1)
+00458D	Przesłanie (STAT_DS_VRFD_BN2000, 0x1E1)
+00458E	Wykorzystanie urządzeń do przechowywania silników
+00458F	Wykorzystanie urządzeń do przechowywania silników
+004590	Wykorzystanie prędkości prądu
+004591	Wykorzystywanie mechanizmów ruchu, funkcja
+004592	Wykładnik ruchu cylindry 4
+004593	Wykładnik ruchu cylindrów 2
+004595	Wykładnik ruchu cylindrów 6
+004596	Wykładnik ruchu cylindry 3
+00459A	Temperatura odpadu przed filtrami cząstek, plausibilność
+00459B	Wykładnik ruchu cylindrów 5
+00459C	Wykładnik ruchu cylindrów 1
+00459D	Temperatura odpadu przed filtrami cząstek, plausibilność
+0045A0	Wykorzystanie prędkości prądu
+0045A1	Urządzenie do sterowania glutą, aktywny sposób produkcji
+0045A2	Sensor temperatury szuflady pod niskim ciśnieniem, sygnał
+0045A3	Sensor temperatury szuflady pod niskim ciśnieniem, sygnał
+0045A8	Sensor temperatury szuflady pod niskim ciśnieniem, sygnał
+0045AA	Temperatura odpadu przed filtrem cząstek podczas regeneracji, plazybilność
+0045B1	Sensor temperatury kupna pod niskim ciśnieniem węgla ładowania powietrza, plazybilność
+0045B2	Sensor temperatury szuflady pod niskim ciśnieniem, obszary
+0045B6	Sensor temperatury szuflady pod niskim ciśnieniem, obszary
+0045B7	Gęstość przepływu, dynamika
+0045B8	Gęstość przepływu, dynamika
+0045BC	Wykład spłuczający, dynamika
+0045BD	Wykład spłuczający, dynamika
+0045C1	Po wstrzyknięciu, plawizja
+0045C2	Senzor NOx według DeNOx Kat, wiarygodność
+0045C3	Sensor NOx przed DeNOx Katem, wiarygodność
+0045C6	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045C7	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045C8	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045D1	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045D2	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045D3	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045D6	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045D7	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045D8	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045E1	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045E2	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045E6	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045E7	Szencer NOx według DeNOx-Kat, placybilność Lambda
+0045E8	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+0045F1	Moduł opracowywania środków redukcyjnych Heating, control
+004600	Płynność prasowej prasowo-prasowo-regulowana
+004601	Moduł opracowywania środków redukcyjnych Heating, control
+004602	Ogrzewanie, sterowanie
+004603	Ogrzewanie, sterowanie
+004604	Wykorzystanie środków redukcyjnych
+004607	Miernik masy powietrza, kompensowanie przepływu
+004608	Miernik masy powietrza, kompensowanie przepływu
+004609	Ogrzewanie środka redukcyjnego, wiarygodność
+00460E	Temperatura zbiornika aktywnej środka zmniejszającego, wiarygodność
+004610	Płynność prasowej prasowo-prasowo-regulowana
+004611	Wpływ napędowy miernik masy powietrza
+004612	Wykonanie regulacji, wiarygodność
+004613	Wykonanie regulacji, wiarygodność
+004618	Sensor ciśnienia środowiskowego (instalacja w urządzeniu sterowania)
+004620	Płynność prasowej prasowo-prasowo-regulowana
+004621	Wykonanie regulacji, wiarygodność
+004622	Lin Bus, komunikacja
+004628	System filtrów cząstkowych
+00462A	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+00462B	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+004630	Płynność prasowej prasowo-prasowo-regulowana
+004631	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+004633	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+004634	System filtrów cząstkowych
+004635	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+004636	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+004638	Informacja (STATUS Konsumenta, 0x580-0x5FF)
+004639	System filtrów cząstkowych
+00463E	Środki redukcyjne, czujnik ciśnienia, wiarygodność
+004640	Płynność prasowej prasowo-prasowo-regulowana
+004642	Pompa dodatkowego czynnika czyszczącego, zgłoszenie o wycofaniu
+004644	Wiadomość (ZAŻYTAJENIE_ANF_EMF, 0xAE)
+004649	Wiadomość (ZAŻYTAJENIE_ANF_EMF, 0xAE)
+00464A	Wykładnik węgla, regulacja pozycji
+00464B	Wykładnik węgla, regulacja pozycji
+00464C	Informacja (VRS_AUWP_LIN, 0x3A, LIN)
+00464D	Wiadomość (ST_AUWP_LIN, 0x38, LIN)
+00464E	Wiadomość (ZAŻYTAJENIE_ANF_EMF, 0xAE)
+00464F	Wiadomość (ZAŻYTAJENIE_ANF_EMF, 0xAE)
+004654	DDE-kontrola wewnętrzna (MoCSOPPSIniTimeOut)
+004656	DDE wewnętrzna jednostka kontrolna (LSU SPI)
+004659	DDE wewnętrzny urzędnik kontrolny (MoCSOPOSTimeOut)
+00465B	Wiadomość (GETRIEBEDATEN_4, 0x10A)
+00465C	Wiadomość (GETRIEBEDATEN_4, 0x10A)
+00465D	Wiadomość (GETRIEBEDATEN_4, 0x10A)
+00465E	DDE wewnętrzny organ zarządzający (MoCSOPErrSPI)
+00465F	DDE-kontrola wewnętrzna (MoCSOPErrRespTime)
+004660	Wpływ zasilania
+004661	Wpływ zasilania
+004662	Wiadomość (GETRIEBEDATEN_4, 0x10A)
+004663	Wykładnik bieżniczkowy, kompresor prądu
+004664	DDE wewnętrznie (MoCSOPErrMMRespByte)
+004665	System filtrów cząstkowych
+004666	System filtrów cząstkowych
+004667	System filtrów cząstkowych
+004668	Prężarnik ładowania Prężarniki wysokiego ciśnienia 2 (VNT 2)
+004669	DDE-kontrola wewnętrzna (IVHFreeInjPlcErr)
+00466C	Prężnik ładowania Prężnik wysokiego ciśnienia 2 (VNT 2), sterowanie
+00466D	Prężarnik ładowania Prężarniki wysokiego ciśnienia 2 (VNT 2)
+004670	Napędy pokarmowe 1
+004672	Prężnik ładunkowy Prężnik wysokiego ciśnienia 2 (VNT 2), przewodnik stanu
+004673	Prężnik ładunkowy Prężnik wysokiego ciśnienia 2 (VNT 2), przewodnik stanu
+004674	Przegląd ilości wstrzyknięć (FMO)
+004675	Prężarnik ładowania Prężarniki wysokiego ciśnienia 2 (VNT 2)
+004676	Prężnik ładowania Prężnik wysokiego ciśnienia 2 (VNT 2), sterowanie
+004677	Wykładniki z zakładów drogowych
+004678	Działalność w celu wykrycia stanu baterii (Layer_BZETE)
+004679	Przegląd ilości wstrzyknięć (FMO)
+00467C	Inteligentny czujnik baterii (Layer_IBSNPL)
+00467D	Błędy głupie 2
+004680	Napędy pokarmowe 2
+004682	Inteligentne klastry generatorów startowych
+004683	Inteligentny czujnik baterii (Layer_IBSWUSC)
+004684	Wykrywacz drogowy, regulacja pozycji
+004685	Inteligentny czujnik baterii (Layer_IBSWUOP)
+004686	Generator (Layer_ISGGENBUS)
+004687	Wykładniki z zakładów drogowych
+004688	Generator (Layer_ISGGENEL)
+004689	Wykrywacz drogowy, regulacja pozycji
+00468C	Generator (Layer_ISGGENHT)
+00468D	Generator (Layer_ISGGENELB)
+004690	Napędy pokarmowe 3
+004692	Generator (Layer_ISGGENUP)
+004693	Generator (Layer_ISGGENSUL)
+004695	Generator (Layer_ISGGENME)
+004696	Generator startowy w pasie (Layer_ISGSGRBUS)
+004697	Wykładniki z zakładów drogowych
+004698	Generator startowy w pasie (Layer_ISGSGRELB)
+00469A	Generator startowy w pasie (Layer_ISGSGREL)
+00469B	Generacja startowa w pasie (Layer_ISGSGRME)
+00469C	Generator startowy w pasie (Layer_ISGSGRHT)
+0046A4	Senzor NOx według DeNOx-Kat, plazybilność NOx
+0046A5	Generacja startowa w pasie (Layer_ISGSGRMSAHWL)
+0046A6	Generacja startowa w pasie (Layer_ISGSGRMSAPD)
+0046A7	Wykrywacze drogowe
+0046A8	Szybki generator w pasie (Layer_ISGSGRMSATD)
+0046A9	Senzor NOx według DeNOx-Kat, plazybilność NOx
+0046AA	Pozycja zestawu klapów, długotrwałe przepływ
+0046AB	Generacja startowa w pasie (Layer_ISGSGRUP)
+0046AC	Generacja startowa w pasie (Layer_ISGSGRSUL)
+0046AD	Szybki generator w pasie (Layer_ISGSGRSENS)
+0046AE	Senzor NOx według DeNOx-Kat, plazybilność NOx
+0046AF	Zmniejszające środek przełącznikowy, sterowanie
+0046B4	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+0046B5	Wykorzystanie urządzeń do przechowywania silników
+0046B6	Węzeł powietrzny o wysokim ciśnieniu 2, sterowanie
+0046B7	Wykrywacze drogowe
+0046B8	Węzeł powietrzny o wysokim ciśnieniu 2, sterowanie
+0046B9	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+0046BA	Pozycja zestawu skrzyni, krótkotrwałe przepływ
+0046BB	Wykładnik bieżniczkowy, kompresor prądu
+0046BC	Węzeł powietrzny o wysokim ciśnieniu 2, sterowanie
+0046BD	Węzeł powietrzny o wysokim ciśnieniu 2, sterowanie
+0046BE	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+0046BF	Zmniejszające środek przełącznikowy, sterowanie
+0046C0	DDE-kontrola wewnętrzna (MoCComErrCnt)
+0046C1	DDE wewnętrzny organ kontroli (MoCComSPI)
+0046C3	Wykładnik bieżniczkowy, kompresor prądu
+0046C4	Ogrzewanie, sterowanie
+0046C5	Wykładnik bieżniczkowy, kompresor prądu
+0046C6	Prężnik ładowania Prężnik wysokiego ciśnienia 2 (VNT 2), sterowanie
+0046C7	Wykrywacze drogowe
+0046C8	Prężnik ładowania Prężnik wysokiego ciśnienia 2 (VNT 2), sterowanie
+0046C9	Ogrzewanie, sterowanie
+0046CE	Ogrzewanie, sterowanie
+0046CF	Zmniejszające środek przełącznikowy, sterowanie
+0046D4	Reduktionsmittel-Aktivtank Heizungsdiagnose, sygnał
+0046D5	Przewód do przepływu kompresora, sterowanie
+0046D6	Przewód do przepływu kompresora, sterowanie
+0046D7	Przewód do przepływu kompresora, sterowanie
+0046D8	Przewód do przepływu kompresora, sterowanie
+0046D9	Reduktionsmittel-Aktivtank Heizungsdiagnose, sygnał
+0046DE	Reduktionsmittel-Druckleitung Diagnoza ogrzewania, sygnał
+0046DF	Reduktionsmittel-Druckleitung Diagnoza ogrzewania, sygnał
+0046E1	DFC_INVALID
+0046E2	Prężnik ładowania Prężnik wysokiego ciśnienia 2 (VNT 2), sterowanie
+0046E4	Ogrzewanie, sterowanie
+0046E5	Węzeł Wastegate, sterowanie
+0046E6	Po wstrzyknięciu ilość 1, wiarygodność
+0046E7	Ilość po wstrzyknięciu 2, wiarygodność
+0046E8	System DeNOx, efektywność
+0046E9	Ogrzewanie, sterowanie
+0046EB	Jednostka pompowania środków redukcyjnych
+0046EE	Ogrzewanie, sterowanie
+0046F2	System DeNOx, funkcja
+0046F3	Wykorzystanie środków zmniejszających pasywny zbiornik
+0046F4	Szybkość, temperatura, sygnał
+0046F6	Węzeł Wastegate, sterowanie
+0046F9	Szybkość, temperatura, sygnał
+0046FE	xDFC_UTnkTSig
+004702	Inteligentny czujnik baterii (Layer_IBSU)
+004704	Reduktionsmittel Drucksensor, sygnał
+004706	Inteligentny czujnik baterii (Layer_IBST)
+004707	Węzeł Wastegate, sterowanie
+004708	Węzeł Wastegate, sterowanie
+004709	Reduktionsmittel Drucksensor, sygnał
+00470B	Inteligentny czujnik baterii (Layer_IBSSYS)
+00470C	Inteligentny czujnik baterii (Layer_IBSI)
+00470E	xDFC_SigUPmpP
+004711	DDE Internal Control Board (MoCSOPMM)
+004712	DDE-kontrola wewnętrzna (MoCSOPUpLi)
+004713	DDE wewnętrznie (MoCSOPLoLi)
+004714	Sensor temperatury gazu przed katem SCR, sygnał
+004716	Błędy głupie 1
+004719	Sensor temperatury gazu przed katem SCR, sygnał
+00471C	Inteligentny czujnik baterii (Layer_IBSELIN)
+004722	Zarządzanie mocą (Layer_AEPVERBRED)
+004724	Szencer NOx według DeNOx-Kat, placybilność Lambda
+004729	Szencer NOx według DeNOx-Kat, placybilność Lambda
+00472C	Strona elektryczna (Layer_AEPUSPG)
+00472D	Strona elektryczna (Layer_AEPUESPG)
+00472E	Sensor NOx nach DeNOx-Kat, Bereich NOx
+00472F	Sensor NOx nach DeNOx-Kat, Bereich NOx
+004730	Kwota regulacji zaworu
+004731	Kwota regulacji zaworu
+004733	Zarządzanie energią, monitorowanie baterii (Layer_AEPTIEFENTL)
+004737	Zarządzanie energią, monitorowanie przestrzeni odpoczynkowej (Layer_AEPRUHVERL)
+004738	Zarządzanie mocą (Layer_AEPBNS)
+004740	DDE-Internal (MoFOvR)
+004741	Wykorzystanie pomp przedprzewodowych, sterowanie
+004742	Lambdasonde, wiarygodność
+004743	Lambdasonde po kotach, wiarygodność
+004744	NOx-Sensor nach DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+004746	System DeNOx, scenariusz ostrzeżenia i wyłączenia
+004748	System DeNOx, scenariusz ostrzeżenia i wyłączenia
+004749	NOx-Sensor nach DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+00474C	System DeNOx, scenariusz ostrzeżenia i wyłączenia
+00474D	Ładownice powietrzne, możliwość uzyskania informacji
+00474E	Senzor NOx według DeNOx Kat, wiarygodność
+00474F	Sensor NOx przed DeNOx Katem, wiarygodność
+004751	Pozycja printeru ładowania, krótkotrwałej eksploatacji
+004752	Printery ładownicze, regulacja pozycji
+004754	Sensor NOx vor DeNOx-Kat, obszary NOx
+004755	Printery ładownicze, regulacja pozycji
+004756	Printery ładowania, możliwość uzyskania informacji
+004758	Pozycja printeru ładowania, długotrwałe przepływ
+004759	Sensor NOx vor DeNOx-Kat, obszary NOx
+00475C	DDE-kontrola wewnętrzna (TECUSPIErr)
+00475D	Sensor zerowania, plazybilność (Layer_NGPLAUS)
+00475E	Sensor NOx vor DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+00475F	Sensor NOx vor DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung
+004760	Ograniczenie poziomu (Layer_MOELNIV)
+004764	Wykorzystanie węglowodorów NOx
+004769	Wykorzystanie węglowodorów NOx
+00476E	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+00476F	Dysponujący czujnikiem NOx przed DeNOx-katem, plazybilność Lambda
+004774	Pozycja wysyłającego gazu wyciskowego, długotrwałe przepływ
+004779	Pozycja przewoźnika prądu węglowego, krótkotrwałe napędzenie
+00477E	Senzor NOx vor DeNOx-Kat, Bereich binares Lambda
+00477F	Senzor NOx vor DeNOx-Kat, Bereich binares Lambda
+004780	DDE wewnętrzny urządzenie sterowania (MoCADCTst)
+004784	Niederdruck Abgasruckfuhrsteller Sensor pozycji, sygnał
+004789	Niederdruck Abgasruckfuhrsteller Sensor pozycji, sygnał
+00478E	Szybkość węglowa
+00478F	Szybkość węglowa
+004794	Wykładnik prądu wyprężonego, sterowanie
+004799	Wykładnik prądu wyprężonego, sterowanie
+00479E	Wykładnik prądu wyprężonego, sterowanie
+00479F	Szybkość węglowa
+0047A4	Wykładnik prądu wyprężonego węgla wyjście 2 (DC-), sterowanie
+0047A9	Wykładnik prądu wyprężonego, sterowanie
+0047AE	Wykładnik prądu wyprężonego, sterowanie
+0047AF	Wykładnik prądu wyprężonego, sterowanie
+0047B4	Wykładnik prądu wyprężonego, sterowanie
+0047B9	Wykładnik prądu wyprężonego węgla wyjście 1 (DC+), sterowanie
+0047BE	Wykładnik prądu wyprężonego węgla wyjście 2 (DC-), sterowanie
+0047BF	Wykładnik prądu wyprężonego węgla wyjście 1 (DC+), sterowanie
+0047C4	Wykładnik prądu węglowego
+0047C9	Wykładnik prądu węglowego
+0047CE	Wykładnik prądu wyprężonego, sterowanie
+0047CF	Wykładnik prądu wyprężonego, sterowanie
+0047E4	Wykorzystanie środków redukcyjnych, pompa przewodnia, sterowanie
+0047E9	Wykorzystanie środków redukcyjnych, pompa przewodnia, sterowanie
+0047EE	Wykorzystanie środków redukcyjnych, pompa przewodnia, sterowanie
+0047EF	Wykorzystanie środków redukcyjnych, pompa przewodnia, sterowanie
+0047F4	Zmniejszające się środki Wentila dozu, sterowanie
+0047F9	Zmniejszające się środki Wentila dozu, sterowanie
+0047FE	Zmniejszające się środki Wentila dozu, sterowanie
+0047FF	Zmniejszające się środki Wentila dozu, sterowanie
+004804	Środki redukcyjne: podniesienie ciśnienia, plausibilność
+004809	Środki redukcyjne, obniżenie ciśnienia, wiarygodność
+00480A	System filtrów cząstkowych
+00480B	Sygnał torów TD, sterowanie
+00480C	Printery ładownicze, sterowanie
+00480D	Printery ładownicze, sterowanie
+00480F	Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN)
+004811	Printery ładownicze, sterowanie
+004812	Printer ładowania wyjście 2 (DC-), sterowanie
+004813	Prężnik ładowania wyjście 1 (DC-), sterowanie
+004814	DDE urządzenie sterujące wewnętrznie (R2S2_MscComm1)
+004815	Printer prasowy, wyjście 2 (DC+), sterowanie
+004817	Prężnik ładowania wyjście 1 (DC+), sterowanie
+004818	Printery ładownicze, sterowanie
+004819	DDE urządzenie sterujące wewnętrznie (R2S2_MscComm2)
+00481A	System filtrów cząstkowych
+00481B	Printery ładownicze, sterowanie
+00481C	Printery ładownicze, sterowanie
+00481D	Printer ładowy (VNT), przewodnik stanu
+00481F	Botschaft (NOx-Sensor vor DeNOx-Kat, 0x135, Sensor-CAN)
+004820	Wynik usług klimatycznych, kontrola
+004821	Wynik usług klimatycznych, kontrola
+004822	Wynik usług klimatycznych, kontrola
+004823	Wynik usług klimatycznych, kontrola
+004824	/Przepowiedź (ANF_RADMOM_PT, 0xBF)
+004825	Printer ładowy (VNT), przewodnik stanu
+004827	Printery ładowania (VNT)
+004828	Wykonawcy printerów ładowania (VNT), sterowanie
+004829	/Przepowiedź (ANF_RADMOM_PT, 0xBF)
+00482A	Aktywny sposób oszczędności energii
+00482B	Aktywny sposób oszczędności energii
+00482C	Aktywny sposób oszczędności energii
+00482D	Printery ładowania (VNT)
+00482E	/Przepowiedź (ANF_RADMOM_PT, 0xBF)
+00482F	/Przepowiedź (ANF_RADMOM_PT, 0xBF)
+004830	Wykrywacz temperatury powietrza
+004831	Wykrywacz temperatury powietrza
+004833	Printery ładowania (VNT)
+004834	Wiadomość (DREHMOMENT_ANF_DKG, 0xB8)
+004835	Printer ładowy, przewodnik stanu
+004837	Printer ładowy, przewodnik stanu
+004838	Printery ładunkowe
+004839	Wiadomość (DREHMOMENT_ANF_DKG, 0xB8)
+00483A	Printery ładownicze, sterowanie
+00483B	Printery ładunkowe
+00483C	Printery ładunkowe
+00483D	Wykładniki z zakładów drogowych
+00483E	Wiadomość (DREHMOMENT_ANF_DKG, 0xB8)
+00483F	Wiadomość (DREHMOMENT_ANF_DKG, 0xB8)
+004840	Printery ładunkowe
+004842	Printery ładownicze, sterowanie
+004843	Printery ładunkowe
+004844	Wiadomość (GETRIEBEDATEN_3, 0x3B1)
+004845	Printery ładunkowe
+004847	DDE wewnętrzna jednostka kontrolna (MonUMinSupply2)
+004848	DDE wewnętrzny urządzenie sterowania (MonUMaxSupply2)
+004849	Wiadomość (GETRIEBEDATEN_3, 0x3B1)
+00484B	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+00484C	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+00484D	Wykrywacze drogowe
+00484E	Wiadomość (GETRIEBEDATEN_3, 0x3B1)
+00484F	Wiadomość (GETRIEBEDATEN_3, 0x3B1)
+004851	Gęsowy, wyprężony, wiarygodny
+004852	Sensor klimatyczny, sygnał
+004853	Sensor klimatyczny, sygnał
+004854	Wykorzystywane w silnikach
+004855	Elektryczne lampki 2, sterowanie
+004858	Elektryczne lampki 2, sterowanie
+00485A	Wykładnik AGR-Kuhler bypassklap, sterowanie
+00485B	Wykładnik AGR-Kuhler bypassklap, sterowanie
+00485C	Wykładnik AGR-Kuhler bypassklap, sterowanie
+00485D	Wykładnik AGR-Kuhler bypassklap, sterowanie
+004860	Elektryczne lampki 2, sterowanie
+004861	Elektryczne lampki 2, sterowanie
+004862	System powietrzny, przepływ masy z powietrza do AGR
+004865	System powietrzny, przepływ masy z powietrza do AGR
+004868	System powietrzny, przepływ masy z powietrza do AGR
+00486A	System powietrzny, przepływ masy z powietrza do AGR
+00486B	Sensor NOx przed DeNOx Katem, wiarygodność
+00486C	Senzor NOx według DeNOx Kat, wiarygodność
+004871	Sensor NOx przed DeNOx Katem, wiarygodność
+004872	Senzor NOx według DeNOx Kat, wiarygodność
+004873	Wypłynęcie z prądu gazowego, wiarygodność
+00487E	Wypływowy węglowe, plausibility
+004894	Sygnał torów TD, sterowanie
+004899	Sygnał torów TD, sterowanie
+00489E	Sygnał torów TD, sterowanie
+0048A0	Pozycja printeru ładowania (VNT), krótkotrwałej eksploatacji
+0048A1	Wymaganie pozycji
+0048A5	Przekaz (VEH_MOD, 0x315)
+0048A6	Przekaz (VEH_MOD, 0x315)
+0048A7	Przekaz (VEH_MOD, 0x315)
+0048A8	Przekaz (VEH_MOD, 0x315)
+0048A9	Sensor ciśnienia kolejowego, wiarygodność
+0048B0	Wymaganie pozycji
+0048B1	Przemysł prasowy (VNT), wiarygodność
+0048B4	Sensor ciśnienia hamowania, wiarygodność
+0048B8	Pozycja printeru ładowania (VNT), długoterminowy napęd
+0048BA	Wykonawcy printerów ładowania (VNT), sterowanie
+0048BB	Wykonawcy printerów ładowania (VNT), sterowanie
+0048BD	Wykonawcy printerów ładowania (VNT), sterowanie
+0048BF	Szybkość węglowa
+0048C0	Prężnik ładowania (VNT) wyjście 2 (DC-), sterowanie
+0048C1	Prężnik ładowania (VNT) wyjście 1 (DC-), sterowanie
+0048C8	Prężnik ładowania (VNT) wyjście 2 (DC+), sterowanie
+0048CC	Wypływ 1 (DC+), sterowanie
+0048CD	Wykonawcy printerów ładowania (VNT), sterowanie
+0048D0	Sensor odcisku gazu przed turbiną, możliwość wprowadzenia
+0048D1	Sensor odcisku gazu przed turbiną, możliwość wprowadzenia
+0048D8	Wykonawcy printerów ładowania (VNT), sterowanie
+0048DC	Sensor ciśnienia ładowania, wiarygodność
+0048DD	Sensor ciśnienia ładowania, wiarygodność
+0048E0	Środowiskowy czujnik ciśnienia (włączony do urządzenia sterującego), wiarygodność
+0048E1	Środowiskowy czujnik ciśnienia (włączony do urządzenia sterującego), wiarygodność
+0048E4	DDE Internal Control Panel (MoCADCNTP)
+0048E8	Wykonawcy printerów ładowania (VNT), sterowanie
+0048EC	Czujniki ciśnienia, wiarygodność
+0048ED	Wykrywacz temperatury powietrza, wiarygodność
+0048EF	Sensory NOx, tryb żądania
+0048F1	Printery ładowania (VNT)
+0048F2	DDE urządzenie sterujące wewnętrznie (strona napędowa CAN-bus)
+0048F5	Wykonawcy printerów ładowania (VNT), sterowanie
+0048F6	Printery ładowania (VNT)
+0048F8	Printery ładowania (VNT)
+0048FA	Printery ładowania (VNT)
+0048FB	Prężnik ładowania (VNT), czujnik pozycji lub przewodnik stanu
+0048FC	Prężnik ładowania (VNT), czujnik pozycji lub przewodnik stanu
+0048FE	Wykrywacz temperatury powietrza, wiarygodność
+004901	Printery ładowania (VNT)
+004902	Printery ładowania (VNT)
+004903	Wykonawcy printerów ładowania (VNT), sterowanie
+004905	Mód regulacji ciśnienia kolejowego, wiarygodność
+004906	Prędkość czujnika przewodu, plawicyjność
+004908	Środki redukcyjne zasilania
+004909	Odwrócenie rekompensaty za przepływ
+00490A	Sensor stanu oleju, plawizja
+00490C	Senzor Olzustand, sygnał
+00490D	Sensor stanu oleju, plawizja
+004910	CAN-Bus B
+004911	Senzor Olzustand, sygnał
+004914	DDE wewnętrzna Rada Kontrola (MoFDCS)
+004915	Sensor stanu oleju, plawizja
+004916	Senzor Olzustand, sygnał
+004917	Wstrzykiwacze bank 1, przełączniki ładowania
+004918	Sensor temperatury, możliwość uzyskania informacji
+00491A	Sensor temperatury, sygnał
+00491B	Sensor poziomowy, plawizja
+00491D	Sensor poziomowy, plawizja
+00491F	Wstrzykiwacz cylindrów 6, sterowanie
+004921	Sensor oświatowy, sygnał
+004922	Wykorzystany jest w oparciu o urządzenia, które zapewniają bezpieczeństwo i bezpieczeństwo.
+004923	Sensor NOx przed DeNOx Katem, wiarygodność
+004924	Wyrzutnik cylindr 5, sterowanie
+004926	Sensor NOx według DeNOx Kat, plazybilność ogrzewania
+004927	Senzor NOx według DeNOx-Kat, plazybilność NOx
+004928	Senzor NOx według DeNOx-Kat, plazybilność NOx
+004929	Injektor 4 cylindrów, sterowanie
+00492C	Szacuje się, że w odniesieniu do urządzeń o charakterystycznym charakterze ograniczalnym nie ma żadnych ograniczeń.
+00492D	Szybkość, temperatura, sygnał
+00492E	Injektor 3 cylindrów, sterowanie
+00492F	Wyrzutnik cylinder 2, sterowanie
+004931	Jednostka pompowania środków redukcyjnych
+004934	Injektor cylindr 1, sterowanie
+00493B	Wiadomość (TEN-ID2=8 Powermanagement Konsument stały, 0x580-0x5FF)
+00493F	Sensor napędowy, sygnał
+004941	DDE-Spotrzeb Internal (MoCSOPErrNoChk)
+004944	Sensor napędowy, sygnał
+004945	Wiadomość (WY-ID2=19 wymóg MSA funkcja, 0x580-0x5FF)
+004946	Informacja (WY-ID2=21 wymóg poziom elektryczności, 0x580-0x5FF)
+004949	Urządzenie podatkowe, zgłoszenie diagnozowe
+00494A	Urządzenie podatkowe, zgłoszenie diagnozowe
+004951	Dosię środków zmniejszających, uwolnienie
+004952	Zmniejszające środki regulacja ciśnienia, wiarygodność
+004953	Zmniejszające środki pompę do przepływu
+004954	DDE urządzenie sterujące wewnętrznie (IVPSplyDCDCOff_0)
+004955	Senzor NOx według DeNOx-Kat, plazybilność NOx
+004956	Senzor NOx według DeNOx-Kat, plazybilność NOx
+004958	Reduktionsmittel-Aktivtank Forderbecher Heizungsdiagnose, Signal
+004959	DDE urządzenie sterujące wewnętrznie (IVPSplyDCDCOff_1)
+00495C	Reduktionsmittel-Aktivtank Forderbecher Heizungsdiagnose, Signal
+00495D	Ograniczenie, sterowanie
+004961	Ograniczenie, sterowanie
+004962	Ograniczenie, sterowanie
+004963	Ogrzewanie zbiorników przewozowych
+004965	Ogrzewanie zbiorników przewozowych
+004966	Ogrzewanie zbiorników przewozowych
+004968	Ogrzewanie drukowane przez środki redukcyjne
+00496B	Senzor NOx według DeNOx-Kat, plazybilność NOx
+00496C	Senzor NOx według DeNOx-Kat, plazybilność NOx
+00496D	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+004976	Szenadnik NOx przed DeNOx-katem, wiarygodność NOx
+004977	Ogrzewanie zbiorników przewozowych
+004979	Wyróżnienie do CAS, sterowanie
+00497B	Wiadomość (OBDSensDiag, 0x580-0x5FF ID2=140)
+00497C	Sensor ciśnienia ładowania, wiarygodność
+00497D	Sensor odcisku gazu przed turbiną, możliwość wprowadzenia
+00497E	Wskazówka (STAT_GANG_RUECKWAERTS, 0x3B0)
+00497F	Wskazówka (STAT_GANG_RUECKWAERTS, 0x3B0)
+004986	Sensor temperatury gazu przed katalizatorem, sygnał
+004987	Sensor temperatury gazu przed katalizatorem, sygnał
+004988	Sensor temperatury gazu przed kotem, plazybilność
+00498B	Sensor temperatury gazowej w zakresie wysokiego ciśnienia
+00498C	Sensor temperatury gazowej w zakresie wysokiego ciśnienia
+004990	Sensor odcisku gazu przed turbiną, możliwość wprowadzenia
+004991	Przesłanie (STAT_KOMBI, 0x1B4)
+004992	Przesłanie (STAT_KOMBI, 0x1B4)
+004993	Przesłanie (STAT_KOMBI, 0x1B4)
+004995	Prędkość czujnika przewodu, plawicyjność
+004996	Prędkość czujnika przewodu, sygnał
+004998	Prędkość czujnika przewodu, sygnał
+00499B	Lambdasonde do Kat
+00499C	Światła
+0049A2	Wiadomość (A_TEMP_RELATIVZEIT, 0x310)
+0049A3	Wiadomość (A_TEMP_RELATIVZEIT, 0x310)
+0049A5	Lin Bus, komunikacja
+0049A6	Lin Bus, komunikacja
+0049AB	łącze, plazybilność (Layer_CLTPRTS3)
+0049B7	Przekaz (STAT_EKP, 0x335)
+0049B8	Przekaz (STAT_EKP, 0x335)
+0049BE	Wykładnik, wiarygodność
+0049C9	DDE wewnętrzny urządzenie sterujące (MoCROMErrXPg)
+0049CD	Czujnik pełnego zasięgu paliwa 2, sygnał
+0049D0	Czujnik pełnego zasięgu paliwa 2, sygnał
+0049D1	Czujnik pełnego stanu paliwa 1, sygnał
+0049D4	Szybkość, temperatura i temperatury
+0049D5	Czujnik pełnego stanu paliwa 1, sygnał
+0049D9	Prężenie odpadu gazowego na turbinę, plausibility
+0049DC	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych
+0049DD	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych
+0049E1	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych
+0049E2	Ogrzewanie drukowane przez środki redukcyjne
+0049E4	Szybkość, prąd napędowy, napięcie lub masę wirtualną
+0049E5	Ogrzewanie drukowane przez środki redukcyjne
+0049E6	Wykrywacz paliwowy 2, obszary
+0049E7	Wykładniki z zakładów drogowych
+0049E8	Wykrywacz paliwowy 2, obszary
+0049EB	Szencer pełnego zasięgu paliwa 1, obszary
+0049EC	Szencer pełnego zasięgu paliwa 1, obszary
+0049ED	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych
+0049EF	Szybkość, prąd napędowy, napięcie lub masę wirtualną
+0049F0	CAN-Bus C
+0049F1	Sensor-CAN-Bus
+0049F2	Wiadomość (SPREDZENIE_RAD, 0xCE)
+0049F3	Wiadomość (SPREDZENIE_RAD, 0xCE)
+0049F5	DDE wewnętrznie (LSU według Kat SPI)
+0049F6	Lambdasonde po kotach, wykrywanie obok końca
+0049F7	Wykrywacze drogowe
+0049F9	DDE wewnętrznie (MonUMinSupply1)
+0049FC	DDE wewnętrznie (LSU w zależności od odporności referencyjnej)
+0049FD	DDE wewnętrznie (LSU w zależności od odporności referencyjnej)
+0049FE	DDE wewnętrzny system sterowania (MonUMaxSupply1)
+0049FF	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A00	Lambdasonde do kota, kompensacja ciśnienia
+004A01	Lambdasonde do kota, kompensacja ciśnienia
+004A02	Przewodnik budzący
+004A03	Przewodnik budzący
+004A04	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A09	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A0B	Lambdasonde do Kat
+004A0C	Lambdasonde do Kat
+004A0D	Lambdasonde do Kat
+004A0E	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A0F	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A10	Interfejs danych bit-serial BSD
+004A11	Lambdasonde do Kat
+004A12	Lambdasonde do Kat
+004A14	Wykładnik z silnikiem 6, sterowanie
+004A19	Wykładnik z silnikiem 6, sterowanie
+004A1B	Lambdasonde do Kat
+004A1C	DDE urządzenie sterujące wewnętrznie (LSU według kalibracji kat)
+004A1D	DDE urządzenie sterujące wewnętrznie (LSU według kalibracji kat)
+004A1E	Wykładnik z silnikiem 6, sterowanie
+004A1F	Urządzenie do opodatkowania wartości
+004A21	Lambdasonde do Kat
+004A24	Wykładnik silnikowy 5, sterowanie
+004A29	Wykładnik silnikowy 5, sterowanie
+004A2A	Lambda-sondy po kotach, sygnałowej prądu pompowej, napięciu nerwowym lub masie wirtualnej
+004A2B	Lambda-sondy po kotach, sygnałowej prądu pompowej, napięciu nerwowym lub masie wirtualnej
+004A2D	DDE wewnętrznie (LSU według Kat SPI)
+004A2E	Wykładnik silnikowy 5, sterowanie
+004A2F	Urządzenie do opodatkowania wartości
+004A34	Głowy cylinder 4, sterowanie
+004A39	Głowy cylinder 4, sterowanie
+004A3B	Lambdasonde do Kat
+004A3C	Lambdasonde do Kat
+004A3D	Lambdasonde nach Kat, Signal virtuelle Masse
+004A3E	Głowy cylinder 4, sterowanie
+004A3F	Urządzenie do opodatkowania wartości
+004A44	Głowy cylinder 3, sterowanie
+004A49	Głowy cylinder 3, sterowanie
+004A4B	Lambdasonde nach Kat, Signal Pumpstrom
+004A4C	Lambdasonde do Kat, sygnał Nernst napięcia
+004A4D	Lambdasonde do kota, ogrzewanie
+004A4E	Głowy cylinder 3, sterowanie
+004A4F	Urządzenie do opodatkowania wartości
+004A52	Lambdasonde do kota, ogrzewanie
+004A53	Lambdasonde do kota, sterowanie ogrzewaniem
+004A54	Głowy cylinder 2, sterowanie
+004A59	Głowy cylinder 2, sterowanie
+004A5B	Lambdasonde do kota, sterowanie ogrzewaniem
+004A5C	Lambdasonde do kota, sterowanie ogrzewaniem
+004A5D	Lambdasonde do kota, sterowanie ogrzewaniem
+004A5E	Głowy cylinder 2, sterowanie
+004A5F	Urządzenie do opodatkowania wartości
+004A64	Gluzna, cylinder 1, sterowanie
+004A69	Gluzna, cylinder 1, sterowanie
+004A6B	Lambdasonde do Kat
+004A6D	DDE-kontrola wewnętrzna (IVPSplyStopDCDC_1)
+004A6E	Gluzna, cylinder 1, sterowanie
+004A6F	Urządzenie do opodatkowania wartości
+004A70	Właściwe zastosowanie kodu PhyMod_trq2qBasX_MAP
+004A71	DDE-kontrola wewnętrzna (IVPSplyStopDCDC_0)
+004A72	Ograniczenie prędkości w stanie stanącym się pojazdem
+004A74	Informacja (ST_GSG_LIN, 0x18, LIN)
+004A79	Wiadomość (ERR_ST_GSG_LIN, 0x17, LIN)
+004A7D	Przeglądanie biegu obrotowego DCC
+004A7E	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A7F	Urządzenie podatkowe, zgłoszenie diagnozowe
+004A89	Przesłanie (GETRIEBEDATEN, 0xBA)
+004A8E	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 1, regulacja czasu rozładowania)
+004A8F	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 2, regulacja czasu rozładowania)
+004A91	Wykluczanie, plazybilność (Layer_CLTPRTS2)
+004A94	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 3, regulacja czasu rozładowania)
+004A95	Wykluczanie, plazybilność (Layer_CLTPRTS1)
+004A99	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 4, regulacja czasu rozładowania)
+004A9C	Generator
+004A9E	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 5, regulacja czasu rozładowania)
+004A9F	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylinder 6, regulacja czasu rozładowania)
+004AA4	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 1, regulacja napięcia)
+004AA6	DDE Internal Control Board (MoFVSS)
+004AA7	Wiadomość (STAT_ANHAENGER, 0x2E4)
+004AA8	Wiadomość (STAT_ANHAENGER, 0x2E4)
+004AA9	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 2, regulacja napięcia)
+004AAA	Sensor temperatury gazu 6, wiarygodność
+004AAB	Sensor temperatury gazu 5, wiarygodność
+004AAD	Sensor temperatury gazowej przed SCR-katem, wiarygodność
+004AAE	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 3, regulacja napięcia)
+004AAF	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 4, regulacja napięcia)
+004AB1	Sensory temperatury gazowej, wiarygodność
+004AB2	Elektryczne grzejniki
+004AB3	Sensor temperatury gazu 6, wiarygodność
+004AB4	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 5, regulacja napięcia)
+004AB5	Sensor temperatury gazu 5, wiarygodność
+004AB6	Sensor temperatury gazowej 4, wiarygodność
+004AB7	Wiadomość (WORCE_DATUM, 0x2F8)
+004AB8	Wiadomość (WORCE_DATUM, 0x2F8)
+004AB9	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindrów 6, regulacja napięcia)
+004ABA	Sensor temperatury gazowej przed SCR-katem, wiarygodność
+004ABB	Sensor temperatury gazu przed filtrami cząstek, plazybilność
+004ABC	Szencer o stanie oleju
+004ABD	Sensor temperatury gazu przed kotem, plazybilność
+004ABE	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 1, napęd sterujący)
+004ABF	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 2, napięcie sterujące)
+004AC1	xDFC_EnhSRCMinT6ExhTMon
+004AC2	Elektryczne ogrzewanie 2 (nv)
+004AC3	xDFC_EnhSRCMinT5ExhTMon
+004AC4	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindry 3, napędy sterujące)
+004AC5	Szencer o stanie oleju
+004AC9	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 4, napięcie sterujące)
+004ACA	xDFC_EnhSRCMinT4ExhTMon
+004ACB	xDFC_EnhSRCMaxT6ExhTMon
+004ACD	xDFC_EnhSRCMaxT5ExhTMon
+004ACE	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindrów 5, napędy sterujące)
+004ACF	DDE urządzenie sterujące wewnętrznie (wstrzykiwacz cylindr 6, napędy sterujące)
+004AD1	xDFC_EnhSRCMaxT4ExhTMon
+004AD2	Elektryczne ogrzewanie 3 (nv)
+004AD4	DDE-kontrola wewnętrzna (MoCSOPHwNoRdy)
+004AD5	Wykorzystanie zestawu wstrzykiwacza 1
+004AD6	Wykorzystanie zestawu wstrzykiwacza 1
+004ADA	Szybkość, temperatura i temperatury
+004ADB	Wykorzystanie węgla
+004ADC	NOx Katę do przechowywania, możliwość wprowadzenia
+004ADE	Wykładnik, wiarygodność
+004AE0	E-box ventilator, sterowanie
+004AE1	E-box ventilator, sterowanie
+004AE2	E-box ventilator, sterowanie
+004AE3	E-box ventilator, sterowanie
+004AE4	Szybkość, poziom
+004AE5	Wykorzystanie do zastosowań w przypadku silnikowych
+004AE6	Wykorzystanie do zastosowań w przypadku silnikowych
+004AE9	DDE - wewnętrzny organ nadzorczy (EEP)
+004AEB	NOx Katę do przechowywania, możliwość wprowadzenia
+004AEC	xDFC_NSCNOxStkRM
+004AED	xDFC_NSCNOxSlipMax
+004AEE	DDE - wewnętrzny organ nadzorczy (EEP)
+004AEF	Przesłanie (GETRIEBEDATEN, 0xBA)
+004AF2	xDFC_NSCNOxDyn
+004AF4	Wykładnik drogowy wyjściowy 1 (DC-), sterowanie
+004AF5	Wykorzystanie do zastosowania węża do wstrzykiwacza
+004AF6	Wykorzystanie do zastosowania węża do wstrzykiwacza
+004AF9	Wykładnik węglowy wyjściowy 2 (DC-), sterowanie
+004AFA	Sensor ciśnienia hamowania, sygnał
+004AFB	Sensor ciśnienia hamowania, sygnał
+004AFE	Szybkość, poziom
+004AFF	Szybkość, poziom
+004B00	Temperatura urządzenia sterującego
+004B04	Szybkość, poziom
+004B05	Wyrobka do wstrzykiwacza 4
+004B06	Wyrobka do wstrzykiwacza 4
+004B09	Szybkość, poziom
+004B0E	Wykładnik węzłowy wyjściowy 1 (DC+), sterowanie
+004B0F	Wykładnik węglowy wyjściowy 2 (DC+), sterowanie
+004B12	Przesłanie (SPREDENCE, 0x1A0)
+004B13	Przesłanie (SPREDENCE, 0x1A0)
+004B14	Szybkość, poziom
+004B15	Wykorzystanie zestawu wstrzykiwacza
+004B16	Wykorzystanie zestawu wstrzykiwacza
+004B19	Sprzedawcy, kierownictwo
+004B1A	Ogrzewanie filtrowe paliwa, sterowanie
+004B1B	Ogrzewanie filtrowe paliwa, sterowanie
+004B1C	Ogrzewanie filtrowe paliwa, sterowanie
+004B1D	Ogrzewanie filtrowe paliwa, sterowanie
+004B1E	Sprzedawcy, kierownictwo
+004B1F	Sprzedawcy, kierownictwo
+004B22	Elektryczne lampki
+004B24	Wykładnik prądu do gazu wyjściowego 1 (DC+), sterowanie
+004B25	Wykorzystanie do zastosowania węgla do przenoszenia
+004B26	Wykorzystanie do zastosowania węgla do przenoszenia
+004B29	Wykładnik prądu wylotowego wyjścia 2 (DC-), sterowanie
+004B2C	Wiadomość (EEDIENING_MSA, 0x195)
+004B2D	Wiadomość (EEDIENING_MSA, 0x195)
+004B2E	Wykładnik prądu do gazu wyjściowego 1 (DC+), sterowanie
+004B2F	Wykładnik prądu wylotowego wyjścia 2 (DC-), sterowanie
+004B31	Zmniejszające środki pompę do przepływu
+004B32	Elektryczne lampki
+004B39	Sprzedawcy, kierownictwo
+004B3A	Sensor NOx nach DeNOx-Kat, liniary sygnałowe Lambda
+004B3B	Sensor NOx nach DeNOx-Kat, liniary sygnałowe Lambda
+004B3E	Sprzedawcy, kierownictwo
+004B3F	Sprzedawcy, kierownictwo
+004B41	Senzor NOx nach DeNOx-Kat, sygnały binarne Lambda
+004B42	Elektryczne lampki
+004B43	Senzor NOx nach DeNOx-Kat, sygnały binarne Lambda
+004B4A	Wiadomość (DREHMOMENT_ANF_STE, 0xB1)
+004B4B	Wiadomość (DREHMOMENT_ANF_STE, 0xB1)
+004B4C	Wiadomość (DREHMOMENT_ANF_STE, 0xB1)
+004B4D	Wiadomość (DREHMOMENT_ANF_STE, 0xB1)
+004B50	DDE - wewnętrzny organ zarządzający (niezgodny)
+004B51	Ograniczenie lub rozgrzewanie, kontrolę
+004B52	Ograniczenie lub rozgrzewanie, kontrolę
+004B53	Ograniczenie lub rozgrzewanie, kontrolę
+004B60	DDE-kontrola wewnętrzna (kompensacja za brak przepływu)
+004B61	Ograniczenie lub rozgrzewanie, kontrolę
+004B62	Wykorzystanie środków zmniejszających pasywny zbiornik czujnik stacjonarny, plausibilność
+004B63	Zmniejszające środki aktywności
+004B64	Motorol, krytyczny olmas
+004B69	Motorol, krytyczny olmas
+004B6A	Sensor NOx przed DeNOx Katem, wiarygodność
+004B6B	Sensor temperatury gazu przed DeNOx-katem, plazybilność
+004B6C	Ogrzewanie i sterujące urządzenia
+004B6E	Motorol, stan
+004B70	Ogrzewanie i sterujące urządzenia
+004B72	Ogrzewanie i sterujące urządzenia
+004B73	Ogrzewanie i sterujące urządzenia
+004B74	Motorol, krytyczny ulwiskot
+004B79	Motorol, krytyczny ulwiskot
+004B7C	Wpływ zasilania
+004B7D	Wpływ zasilania
+004B7E	Sensor przyciągania gazu do turbiny, sygnał
+004B7F	Sensor przyciągania gazu do turbiny, sygnał
+004B81	Przepisy dotyczące prędkości przepływu gazu, odchylenie od zasad
+004B82	Przepisy dotyczące prędkości przepływu gazu, odchylenie od zasad
+004B83	Wiadomość (NIGHT TANKING, 0x311)
+004B8C	Wykluczalny system, funkcja
+004B8D	Wyrządzanie przepływem gazu pod niskim ciśnieniem
+004B90	Przeglądanie ciśnienia kolejowego przy uruchomieniu silnika
+004B91	Katalyzator oksydacyjny, wiarygodność
+004B92	Sensor temperatury spalania gazu, w oparciu o niskociśnienie węzła spalania gazów spalania, plausibility
+004B93	System filtrów cząstkowych
+004B94	Wstrzykiwacze Bank 1, sterowanie
+004B99	Wstrzykiwacze Bank 2, sterowanie
+004B9C	System filtrów cząsteczkowych, możliwość uzyskania informacji
+004B9D	Injektor 4 cylindry, ekwiwalent ilości
+004BA0	Sensor temperatury powietrza, sygnał
+004BA1	Sensor temperatury powietrza, sygnał
+004BA2	Cylinder 2 wstrzykiwacz, równoważony z ilością wstrzykacza
+004BA3	Cylinder 6 wstrzykiwacz, równowaga ilości wstrzyki
+004BA4	Injektory, pomiar napięcia
+004BA5	Cylinder 3 wstrzykiwacz, równoważony z ilością wstrzykacza
+004BA6	Cylinder 5 wstrzykiwacz, równowaga ilości wstrzyki
+004BA8	Cylinder 1 wstrzykiwacz, zestawienie ilości wstrzyki
+004BA9	Injektory, pomiar napięcia
+004BAB	Reduktionsmittel-Aktivtank Sensor pełnowartościowy, sygnał
+004BAC	Reduktionsmittel-Aktivtank Sensor pełnowartościowy, sygnał
+004BAD	Wykorzystanie środków redukcyjnych
+004BAE	Injektor cylindr 1, sterowanie
+004BAF	Wyrzutnik cylinder 2, sterowanie
+004BB2	Wykrywacz NOx przed DeNOx-katem, plazybilność Nox
+004BB3	Wykrywacz NOx przed DeNOx-katem, plazybilność Nox
+004BB4	Injektor 3 cylindrów, sterowanie
+004BB9	Injektor 4 cylindrów, sterowanie
+004BBA	System filtrów cząstkowych
+004BBC	Senzor NOx według DeNOx-Kat, plazybilność Nox
+004BBD	Senzor NOx według DeNOx-Kat, plazybilność Nox
+004BBE	Wyrzutnik cylindr 5, sterowanie
+004BBF	Wstrzykiwacz cylindrów 6, sterowanie
+004BC0	Mierniki masy powietrza
+004BC1	Mierniki masy powietrza
+004BC2	Mierniki masy powietrza
+004BC3	Regulatory temperatury odpadu, plawicybilność
+004BC4	Injektor cylindr 1, sterowanie
+004BC5	Wykrywacz temperatury powietrza (sygnał odniesienia do pomiarów masy powietrza)
+004BC6	Wykrywacz temperatury powietrza (sygnał odniesienia do pomiarów masy powietrza)
+004BC8	Regulatory temperatury odpadu, plawicybilność
+004BC9	Wyrzutnik cylinder 2, sterowanie
+004BCA	Test kompresyjny diagnostyczny
+004BCB	Reduktionsmittel-Passivtank Fullstandsensor, sygnał
+004BCC	Reduktionsmittel-Passivtank Fullstandsensor, sygnał
+004BCD	Wykorzystanie środków zmniejszających pasywny zbiornik czujnik stacjonarny, plausibilność
+004BCE	Injektor 3 cylindrów, sterowanie
+004BCF	Injektor 4 cylindrów, sterowanie
+004BD3	Środki ograniczające, możliwość wprowadzenia wniosków
+004BD4	Wyrzutnik cylindr 5, sterowanie
+004BD5	Wykorzystanie silników, sterowanie
+004BD6	Wykorzystanie silników, sterowanie
+004BD7	Wykorzystanie silników, sterowanie
+004BD8	Wykorzystanie silników, sterowanie
+004BD9	Wstrzykiwacz cylindrów 6, sterowanie
+004BDA	Wykorzystanie prędkości paliwa (Layer_NDR1)
+004BDB	Wykorzystanie prędkości paliwa (Layer_NDR1)
+004BDC	Wykorzystanie prędkości paliwa (Layer_NDR1)
+004BDD	Wykorzystanie prędkości paliwa (Layer_NDR1)
+004BDE	DDE - wewnętrzny organ nadzorczy (EEP)
+004BDF	Wiadomość (CODIERING_PM, 0x395)
+004BE2	Przesłanie (GETRIEBEDATEN, 0xBA)
+004BE3	Przesłanie (GETRIEBEDATEN, 0xBA)
+004BE4	Wykrywanie płatności przewrotowej
+004BE5	Wiadomość (GETRIEBEDATEN_2, 0x1A2)
+004BE6	Wiadomość (GETRIEBEDATEN_2, 0x1A2)
+004BE7	Wiadomość (GETRIEBEDATEN_2, 0x1A2)
+004BE8	Wiadomość (GETRIEBEDATEN_2, 0x1A2)
+004BEB	Wykorzystanie prędkości paliwa (NDR2)
+004BED	Wykorzystanie prędkości paliwa (NDR2)
+004BEE	xDFC_EnhSRCMaxT3ExhTMon
+004BF0	Sensor NOx nach DeNOx-Kat, sygnał NOx
+004BF1	Senzor NOx według kategorii DeNOx, napięcie napędowe
+004BF2	/Sprzedaż/ (WAERMESTROM_KLIMA, 0x1B5)
+004BF3	/Sprzedaż/ (WAERMESTROM_KLIMA, 0x1B5)
+004BF4	Sensor odczucia różnic gazowych Filter cząstkowy, sygnał
+004BF5	Sensor NOx vor DeNOx-Kat, sygnał NOx
+004BF6	Szencer NOx przed DeNOx-katem, napięcie zasilanie
+004BF7	Przekaz (KILOMETERSTAND, 0x330)
+004BF8	Przekaz (KILOMETERSTAND, 0x330)
+004BF9	Sensor odczucia różnic gazowych Filter cząstkowy, sygnał
+004BFC	xDFC_ExhFlpLPSRCMin
+004BFD	xDFC_ExhFlpLPSRCMax
+004BFE	xDFC_EnhSRCMinT3ExhTMon
+004C00	Wiadomość (EEDIENING_TEMPOMAT, 0x194)
+004C01	Wiadomość (EEDIENING_TEMPOMAT, 0x194)
+004C02	Wiadomość (EEDIENING_TEMPOMAT, 0x194)
+004C03	Wiadomość (EEDIENING_TEMPOMAT, 0x194)
+004C04	Sensor temperatury gazu przed kotem, plazybilność
+004C06	/Wydanie (STAT_ARS, 0x1AC)
+004C07	/Wydanie (STAT_ARS, 0x1AC)
+004C08	/Wydanie (STAT_ARS, 0x1AC)
+004C09	Sensor temperatury gazu przed filtrami cząstek, plazybilność
+004C0B	xDFC_ExhFlpLPSCG
+004C0C	xDFC_ExhFlpLPSCB
+004C0D	xDFC_ExhFlpLPOL
+004C0E	Sensor temperatury gazowej przed SCR-katem, wiarygodność
+004C0F	DDE urządzenie sterujące wewnętrznie (IVDiaChp_0)
+004C10	xDFC_ExhFlpLPGovDvtMin
+004C11	xDFC_ExhFlpLPGovDvtMax
+004C12	Przesłanie (STAT_DSC, 0x19E)
+004C13	Przesłanie (STAT_DSC, 0x19E)
+004C15	Przesłanie (STATUS KLEMMEN, 0x130)
+004C16	Przesłanie (STATUS KLEMMEN, 0x130)
+004C17	Przesłanie (STATUS KLEMMEN, 0x130)
+004C18	Przesłanie (STATUS KLEMMEN, 0x130)
+004C1B	Sensor zewnętrzny, obszar
+004C1C	Sensor zewnętrzny, obszar
+004C1D	Szencer pozycyjny, obszar
+004C20	Wiadomość (DREHMOMENT_ANF_DSC, 0xB6)
+004C21	Wiadomość (DREHMOMENT_ANF_DSC, 0xB6)
+004C22	Wiadomość (DREHMOMENT_ANF_DSC, 0xB6)
+004C23	Wiadomość (DREHMOMENT_ANF_DSC, 0xB6)
+004C25	Szencer pozycyjny, obszar
+004C26	Szencer pozycyjny, obszar
+004C27	Przesłanie (SPREDENCE, 0x1A0)
+004C28	Przesłanie (SPREDENCE, 0x1A0)
+004C2A	Wstrzykiwacze, sterowanie
+004C2B	Szencer pozycyjny, obszar
+004C2C	Masometry powietrza, obszary
+004C2D	Masometry powietrza, obszary
+004C3C	/SOLL_MOM_ANF 0xBB
+004C3D	/SOLL_MOM_ANF 0xBB
+004C4D	Jednostka pompowania środka redukcyjnego, sterowanie
+004C4E	Przeciwkość węglowa
+004C4F	Przeciwkość węglowa
+004C50	Sensor temperatury spalania gazu, w oparciu o niskociśnienie węzła spalania gazów spalania, plausibility
+004C51	Sensor temperatury spalania gazu, węglowodporny, plazybilność
+004C52	Sensor temperatury ładowania powietrza, możliwość uzyskania informacji
+004C59	Wstrzykiwacze bank 2, przełączniki ładowania
+004C5B	Sensor zewnętrznego temperatury, możliwość uznania
+004C5E	System filtrów cząstkowych
+004C63	System filtrów cząstkowych
+004C6B	Regulatory temperatury gazu, odchylenie od reguły
+004C6C	Regulatory temperatury gazu, odchylenie od reguły
+004C6D	Regulatory temperatury gazu, odchylenie od reguły
+004C70	Regulatory temperatury gazu, odchylenie od reguły
+004C72	Ogrzewanie drukowane przez środki redukcyjne
+004C77	Przekaz (powiadomienie o rozpoznaniu drukarki, 0xXX)
+004C78	Przekaz (powiadomienie o rozpoznaniu drukarki, 0xXX)
+004C7B	Zmniejszające się środki Wentila dozu, sterowanie
+004C7C	Zmniejszające się środki Wentila dozu, sterowanie
+004C7D	Sensory temperatury, plazybilność
+004C81	Ciśnienie gazu przed turbiną, plazybilność
+004C82	Przesłanie (OBDSensDiag, 0xXX)
+004C83	Ciśnienie gazu przed turbiną, plazybilność
+004C87	Płynne, nieprzekraczające 100 mm
+004C88	Gęsowy, wyprężony, wiarygodny
+004C89	Termostat lodówkowy, plawizja
+004C8B	Ciśnienie gazu przed turbiną, plazybilność
+004C8C	Ciśnienie gazu przed turbiną, plazybilność
+004C8D	xDFC_ASModPIndVolDvtMinLP
+004C8F	DDE wewnętrznie (CY320)
+004C91	xDFC_ASModPIndVolDvtMin
+004C92	xDFC_ASModPIndVolDvtMaxLP
+004C93	xDFC_ASModPIndVolDvtMax
+004C94	AGR-Kuhler Bypassklappe Sensor pozycji, sygnał
+004C97	Wiadomość (ST_DVRG identyfikacja kierowcy, 0x2F1)
+004C98	Wiadomość (ST_DVRG identyfikacja kierowcy, 0x2F1)
+004C99	AGR-Kuhler Bypassklappe Sensor pozycji, sygnał
+004C9B	Wiadomość (ST_DVRG identyfikacja kierowcy, 0x2F1)
+004C9C	Wiadomość (ST_DVRG identyfikacja kierowcy, 0x2F1)
+004C9E	Wypływowy węglowe, plausibility
+004C9F	Wypływowy węglowe, plausibility
+004CA0	Stary przełącznik prasowy, wiarygodność
+004CA1	Ochrona silników
+004CA4	Wypływowy węglowe, plausibility
+004CA7	Sensor temperatury paliwa, placybilność
+004CA8	Czujnik przenikający, test offsetowy
+004CA9	Sensor pozycji, sygnał
+004CAE	Sensor pozycji, sygnał
+004CAF	DDE Internal Tax Board (EngICO)
+004CB0	Informacja (Status_claming requirement, 0x365)
+004CB1	Informacja (Status_claming requirement, 0x365)
+004CB4	Wyróżnienie do CAS, sterowanie
+004CB7	Przełączniki z zakupem, możliwość wprowadzenia
+004CB8	Wiadomość (ANZEIGE_GETRIEBE, 0x1D2)
+004CB9	Wyróżnienie do CAS, sterowanie
+004CBE	Wyróżnienie do CAS, sterowanie
+004CD7	DDE-kontrola wewnętrzna (MoFVehAccET)
+004CD8	DDE-kontrola wewnętrzna (MoFVehAccErrDiff)
+004CD9	Elektryczne lampki
+004CE0	System filtrów cząstkowych
+004CE1	Wykrywanie zawieszenia cylindr 1
+004CE2	Cylindry do rozpoznania zawieszenia 5
+004CE3	Wykrywanie zawieszenia cylindry 3
+004CE4	Prężenie kolejowe, plausibilita
+004CE6	Wykrywanie zawieszenia cylinder 6
+004CE7	Wykrywanie zawieszenia cylinder 2
+004CE8	Wykrywanie zawieszenia cylindry 4
+004CE9	Cylinder 1 wstrzykiwacz, zestawienie ilości wstrzyki
+004CEE	Cylinder 2 wstrzykiwacz, równoważony z ilością wstrzykacza
+004CEF	Cylinder 3 wstrzykiwacz, równoważony z ilością wstrzykacza
+004CF0	Wykrywanie zawieszenia w kilku cylindrach
+004CF1	Sensor temperatury ciepła, możliwość uzyskania informacji
+004CF2	Sensor temperatury ciepła, możliwość uzyskania informacji
+004CF3	Sensor odbioru, sygnał
+004CF4	Injektor 4 cylindry, ekwiwalent ilości
+004CF6	Sensor temperatury paliwa, placybilność
+004CF9	Cylinder 5 wstrzykiwacz, równowaga ilości wstrzyki
+004CFE	Cylinder 6 wstrzykiwacz, równowaga ilości wstrzyki
+004D00	Sensor odbioru, sygnał
+004D01	Sensor przeciwciśnieniowy
+004D02	Zmniejszające środki regulacja ciśnienia, wiarygodność
+004D03	Sensor przeciwciśnieniowy
+004D08	System DeNOx, scenariusz ostrzeżenia i wyłączenia
+004D10	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych, wiarygodność
+004D11	Dosię środków zmniejszających, adaptacja na dłuższy czas
+004D12	Dosię środków zmniejszających, adaptacja na dłuższy czas
+004D13	System filtrów cząstkowych
+004D16	System DeNOx, efektywność
+004D17	System DeNOx, efektywność
+004D18	System DeNOx, efektywność
+004D20	Zmniejszające środki, przełącznik, placybilność
+004D21	Wykrywacz aktywnej czołgi redukcyjnej, obszary
+004D22	Wykrywacz aktywnej czołgi redukcyjnej, obszary
+004D2A	Wniosek (STATUS_EMF, 0x201)
+004D2B	Wniosek (STATUS_EMF, 0x201)
+004D2C	Wniosek (STATUS_EMF, 0x201)
+004D2D	Wniosek (STATUS_EMF, 0x201)
+004D32	Szacuje się, że w odniesieniu do urządzeń o charakterystycznym charakterze ograniczalnym nie ma żadnych ograniczeń.
+004D33	Szacuje się, że w odniesieniu do urządzeń o charakterystycznym charakterze ograniczalnym nie ma żadnych ograniczeń.
+004D35	Zmniejszające środki Wentila dawkowa, wiarygodność
+004D36	Środki redukcyjne, czujnik ciśnienia, wiarygodność
+004D37	Środki redukcyjne, czujnik ciśnienia, wiarygodność
+004D3A	/Przepowiedź (STELLANF_EMF, 0x1A7)
+004D3B	/Przepowiedź (STELLANF_EMF, 0x1A7)
+004D3C	/Przepowiedź (STELLANF_EMF, 0x1A7)
+004D3D	/Przepowiedź (STELLANF_EMF, 0x1A7)
+004D40	System filtrów cząstkowych
+004D41	Jednostka pompowania środka redukcyjnego, sterowanie
+004D42	Jednostka pompowania środka redukcyjnego, sterowanie
+004D43	Jednostka pompowania środka redukcyjnego, sterowanie
+004D44	Sonden Lambdas, wiarygodność
+004D4A	System filtrów cząstkowych
+004D4C	Lambdasonde, skompensowanie ciśnienia
+004D4D	Lambdasonde, skompensowanie ciśnienia
+004D51	Środki redukcyjne Sensor ciśnienia, obszar
+004D52	Środki redukcyjne Sensor ciśnienia, obszar
+004D57	Wykorzystanie środków redukcyjnych
+004D58	Wykorzystanie środków redukcyjnych
+004D5C	Sensor temperatury gazu przed katem SCR, obszar
+004D5D	Sensor temperatury gazu przed katem SCR, obszar
+004D5F	DDE wewnętrzny (MoCADCVltgRatio)
+004D62	Gęsowy, wyprężony, wiarygodny
+004D64	DDE-kontrola wewnętrzna (MoCSOPTimeOut)
+004D66	Płynne, nieprzekraczające 100 mm
+004D69	Funkcjonalne monitorowanie urządzeń sterowania, moduł pedałowy
+004D6C	Sensor temperatury gazu przed filtrami cząstkowymi, obszar
+004D6D	Sensor temperatury gazu przed filtrami cząstkowymi, obszar
+004D6E	DDE - Rada Skarbowa wewnętrzna (MoFESpd)
+004D6F	DDE-kontrola wewnętrzna (MoFInjDatPhi)
+004D70	Wykładnik węgla, wiarygodność
+004D71	Sensor temperatury gazu przed katalizatorem, obszar
+004D72	Sensor temperatury gazu przed katalizatorem, obszar
+004D76	Sensor temperatury ładowania powietrza, możliwość uzyskania informacji
+004D80	Sensor temperatury spalania gazu, węglowodporny, plazybilność
+004D82	Sensor temperatury spalania gazu, do przechowywania gazu w gęstości niskiej, sygnał
+004D83	Sensor temperatury spalania gazu, do przechowywania gazu w gęstości niskiej, sygnał
+004D84	Sensor ciśnienia różnicy gazu, filtry cząsteczkowe, wiarygodność
+004D86	Zmniejszające środki
+004D87	Sensor temperatury spalania gazu do gęsowodu, sygnał
+004D88	Sensor temperatury spalania gazu do gęsowodu, sygnał
+004D8C	Sensor temperatury urządzenia sterującego, zakres
+004D8D	Sensor temperatury urządzenia sterującego, zakres
+004D8F	Sensor temperatury gazu przed filtrami cząstek, plazybilność
+004D90	Sensor temperatury spalania gazowego w gęstości, obszar
+004D91	Sensor temperatury spalania gazowego w gęstości, obszar
+004D95	Sensor zewnętrznego temperatury, możliwość uznania
+004D96	Sensor odcisku gazu przed turbiną, obszar
+004D97	Sensor odcisku gazu przed turbiną, obszar
+004D99	System filtrów cząstkowych
+004D9C	Sensor przeciwciśnienia gazu przed filtrami cząstkowymi, obszar
+004D9D	Sensor przeciwciśnienia gazu przed filtrami cząstkowymi, obszar
+004DA0	Sensor ciśnienia różnicy gazu, filtry cząsteczkowe, wiarygodność
+004DA1	Wykrywacz AGR-Kuhler bypassowy, czujnik pozycji, obszar
+004DA2	Wykrywacz AGR-Kuhler bypassowy, czujnik pozycji, obszar
+004DA7	Wykładnik prądu wyprężonego, sterowanie
+004DA9	System filtrów cząsteczkowych, możliwość uzyskania informacji
+004DAC	Szybkość, poziom i wysokość
+004DAD	Szybkość, poziom i wysokość
+004DAE	System filtrów cząsteczkowych, możliwość uzyskania informacji
+004DAF	System filtrów cząstkowych
+004DB1	Wykonawcy printerów ładowania (VNT), sterowanie
+004DB2	Wykonawcy printerów ładowania (VNT), sterowanie
+004DB3	Wykonawcy printerów ładowania (VNT), sterowanie
+004DB4	EWS zabezpieczenie przed manipulacją
+004DB5	Wykonawcy printerów ładowania (VNT), sterowanie
+004DB6	Wykładnik węzłowy wyjściowy 2 (DC), sterowanie
+004DB7	Wykładnik węzłowy wyjściowy 1 (DC-), sterowanie
+004DBC	Wykładnik węzłowy wyjściowy 2 (DC+), sterowanie
+004DBD	Wykładnik węzłowy wyjściowy 1 (DC+), sterowanie
+004DBF	EWS zabezpieczenie przed manipulacją
+004DC0	Szybkość, poziom i wysokość
+004DC2	Szybkość, poziom i wysokość
+004DC3	Szybkość, poziom i wysokość
+004DC5	Szybkość, poziom i wysokość
+004DDC	Wiadomość (ANZEIGE_GETRIEBE, 0x1D2)
+004DDD	Wiadomość (ANZEIGE_GETRIEBE, 0x1D2)
+004DE4	Wiadomość EWS-DDE błędna
+004DEC	Prędkość bezkręgowa, wiarygodność
+004DED	Prędkość bezkręgowa, wiarygodność
+004DEE	Wiadomość EWS-DDE błędna
+004DF0	/Przepowiedź (DREHMOMENT_ANF_EGS, 0xB5)
+004DF1	/Przepowiedź (DREHMOMENT_ANF_EGS, 0xB5)
+004DF2	/Przepowiedź (DREHMOMENT_ANF_EGS, 0xB5)
+004DF3	/Przepowiedź (DREHMOMENT_ANF_EGS, 0xB5)
+004DF7	DDE wewnętrzny urządzenie sterujące (CoVMErrL2)
+004DF9	Drosselklappensteller Sensor pozycji, sygnał
+004DFB	Czas ustawienia silnika
+004DFC	Wiadomość (SSM_Reply, 0xE8)
+004DFD	Wiadomość (SSM_Reply, 0xE8)
+004DFE	Drosselklappensteller Sensor pozycji, sygnał
+004DFF	Wykrywacz drogowy, regulacja pozycji
+004E04	Wykrywacz drogowy, regulacja pozycji
+004E09	Wykładnik, wiarygodność
+004E0E	Pozycja zestawu podmuchów, długotrwałe przepływ
+004E0F	Wykładnik, wiarygodność
+004E14	Pozycja zestawu podmuchów, krótkotrwałe przepływ
+004E19	Sensor pozycji, sygnał
+004E1E	Sensor pozycji, sygnał
+004E1F	Elektryczne grzejniki 4 (nv)
+00CD87	Prędkość napędu CAN-bus

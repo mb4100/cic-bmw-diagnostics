@@ -1,0 +1,44 @@
+00A048	Nie ma dodatkowej pamięci.
+00A04A	Certyfikat korzeniowy w przeglądarce jest nieważny
+00A04B	Żądanego poziomu bezpieczeństwa nie jest dostępny w bramce WAP
+00A04C	Pole OU załadowanego certyfikatu WAP jest nieważne
+00A04D	Obecna sieć nie jest obsługiwana
+00A04E	Wydatki z zakresu elektroenergetyki poza specyfikacją
+00A04F	Bez sygnału prędkości podczas wykrywania ruchu GPS
+00A050	Too big tacho data
+00A051	Sygnał Rueckwertsgang wbrew GPS
+00A052	Wielkie lub częste skoki pozycyjne (obsolete)
+00A053	Wartości oscylatorów poza wielkością specyfikacji
+00A054	Otwórz połączenie anten GPS
+00A055	Krótkie obwody łącza anten GPS
+00A056	Nie ma połączenia z GPS DSP
+00A057	Zegar w czasie rzeczywistym niezgodny z czasem GPS
+00A058	Grytowy błąd samodzielnego testu
+00A059	Gyro AD converter błęd samotestowy
+00A05A	Gyro jest stale 3.3 V
+00A05B	Grygenic gyro error
+00A05C	Niewypełniony błąd Gyro
+00A05D	Niewypełniony błąd prędkościowy
+00A05E	Nieznane miękkie wydarzenie
+00A05F	Nielegalne przerwy sprzętu
+00A060	HIP: RAM error during self- test
+00A061	HIP: checksum error test ROM
+00A062	Brak połączenia UART z modułem HIP
+00A063	HIP: wewnętrzny błąd oprogramowania
+00A064	HIP: Błąd w uwalnianiu semoforu
+00A065	HIP: Nie udało się usunąć kolejki wiadomości
+00A066	HIP: Nie udało się usunąć zadania
+00A067	HIP: Error suspending a task
+00A6E8	HIP: Error Resume a task
+00A6E9	HIP: Nie udało się stworzyć semforu
+00A6EA	HIP: Błąd łączenia do komórki IO
+00A6EB	HIP: Nie udało się stworzyć zadania
+00A6EC	HIP: przypisanie pamięci błędu
+00A6ED	HIP: a message queue is full
+00A6EE	HIP: Error opening the serial port
+00A6EF	HIP: COCOM event, no recovery
+00A6F0	HIP: błąd w bibliotece nawigacyjnej
+00A6F1	HIP: Port seryjny nie można znaleźć
+00A6F2	HIP: Nie udało się uzyskać dostępu do portów seryjnych
+00A6F3	Data kodująca CRC error
+00FFFF	nieznana wina

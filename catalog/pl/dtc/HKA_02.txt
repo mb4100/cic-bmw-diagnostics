@@ -1,0 +1,76 @@
+027B00	Aktywny sposób oszczędności energii
+02FF7B	Aplikacja funkcji debugowania
+801880	Linkowy motor dystrybutora powietrza: błędy w inicjacji
+801881	Linkowy silnik dystrybutor powietrza: wewnętrzne błędy silnika
+801882	Linkowy silnik dystrybutora powietrza: blokada
+801883	Motor dystrybutorów powietrza po prawej stronie: błędy w inicjacji
+801884	Węzło powietrza na prawej stronie: wewnętrzne błędy silnika
+801885	Motor dystrybutora powietrza w prawo: blokowanie
+801886	Silnik węzeł mieszany po lewej stronie: błędy inicjalizacyjne
+801887	Silnik węzeł mieszany po lewej stronie: wewnętrzne błędy silnika
+801888	Silnik przewód powietrza do lewej strony: blokowanie
+801889	Silnik przełącznik powietrza na prawo: błędy inicjalizacyjne
+80188A	Silnik przełącznik powietrza w środku: błędy wewnętrzne silnika
+80188B	Silnik przewód powietrza mieszanego w prawo środkowe: blokowanie
+80188C	Sprzęt do przechowywania temperatury pary: krótki po przekroczeniu lub przerwie
+80188D	Wyrzuty z wyprzedaży:
+80188E	Wypuszczalny czujnik temperatury na lewo: krótki wstrzyknięcie po plusie lub przerwie
+80188F	Wypuszczalny czujnik temperatury na lewo: krótki wstrzyknięcie do minus
+801890	Wykorzystacz temperatury wybuchu po prawej stronie: krótki wstrzyknięcie po plusie lub przerwie
+801891	Po prawej stronie: krótki wstrzyknięcie do minus
+801892	Z tyłu zaworu: krótki przełącznik po przekroczeniu lub przerwie
+801893	Zawieszenie tylne: krótkie zamknięcie według masy
+801894	Stopień przepływu: uszkodzone diody wolnowy
+801895	Stopień zablokowania silnika
+801896	Stopień końcowy: krótki zakończenie w okręgu obciążenia
+801897	Stopień przepływu: nadtemperatura na płytce
+801898	Poziom wypełniania: podpłynność/przekładność
+801899	Stopień przepływu: przerwanie w okręgu obciążenia
+80189A	Stopień zapalenia: nadpłynność silnika zapalnego
+80189B	Lin-bus: krótki przejście w stosunku do masy
+80189C	Nadtemperatura w obszarze LIN
+80189D	LIN: nie udało się zwrócić na adres
+80189E	nie można komunikować się przez ACF_LIN
+80189F	Błąd wewnętrzny w urzędzie podatkowym
+8018A0	Wykryte pod napięciem
+8018A1	Wykryte nadpłynność
+8018A2	Przednie odcięcie: krótkie zamknięcie po przekroczeniu lub przerwie
+8018A3	Przednie odcięcie: krótko zamknięte według masy
+8018A4	/Przewodnik nie został zakodowany /po przełomowaniu.
+8018A5	Kodowanie: błędy w transakcji
+8018A6	Kodowanie: niewłaściwy pojazd
+8018A7	Kodowanie: błędy podpisane
+8018A8	Kodowanie: fałszywe / nieprawidłowe dane
+8018A9	System ogrzewania / klimatyzacji: zmniejszona wydajność ze względu na zmniejszenie konsumenta
+E7C40B	K-CAN Bus: wykryto wadę
+E7C414	K-CAN: Autobus modułu sterowania wyłączony
+E7CBFF	Debug funkcji sieci
+E7CC1E	ACF-LIN: silnik nie odpowiada, błęd autobusowy 1
+E7CC1F	ACF-LIN: silnik powietrza po prawej stronie nie odpowiada, bus Error Slave 2
+E7CC20	ACF-LIN: silnik włącza powietrze, klapa lewej nie odpowiada, bus Error Slave 3
+E7CC21	ACF-LIN: silnik węgiel mieszany Głupka po prawej stronie nie odpowiada, bus Error Slave 4
+E7CC22	ACF-LIN: "Błaska nie odpowiada, bus Error Slave 5".
+E7CC23	ACF-LIN: LIN nie odpowiada
+E7D400	Sygnał (Status_AC_Fond w 0x23E):
+E7D401	Wiadomość (0x12F, przyczepy): Wypadek
+E7D402	Przesłanie (0x3B3, Power Management, Consumer Control): Wypadek
+E7D403	Przesłanie (0x246, Status Klimat Front Komunikacja): Wypadek
+E7D404	Przesłanie (0x23E, Status Climate Fund): Wypadek
+E7D405	Przesłanie (0x242, Status Front klimatyczny): Wypadek
+E7D406	Sygnał (Status_Klemme w 0x12F): impfangen ungultig
+E7D407	Sygnał (Steuerung_Leistung_Verbraucher w 0x3B3): impfangen ungultig
+E7D408	Powiadomienie (0x330, odległość / zasięg): Wypadek
+E7D409	Sygnał (temperatura_motora_napędu w 0x3F9): nieprzyjemny
+E7D40A	Wiadomość (0x3F9, dane linii napędowej 2): Wypadek
+E7D40B	Sygnał (temperatura na zewnątrz w 0x2CA): nieprzyjemny
+E7D40C	/Mówienie (0x2CA, temperatura zewnętrzna): Wypadek
+E7D40D	Sygnał (Steuerung_Kalteabsperrventil_Front in Botschaft 0x246): ungultig empfangen
+E7D40E	Sygnał (Steuerung_Kalteabsperrventil_Fond w Botschaft 0x246): ungultig empfangen
+E7D40F	Wiadomość (0x393, regulacja jasności LCD): Wypadek
+E7D410	Sygnał (Ziel_LCD_Leuchtdichte w 0x393): impfangen ungultig
+E7D411	Sygnał (Dampfung_LCD_Leuchtdichte w 0x393): impfangen ungultig
+E7D412	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E7D413	Sygnał (status_propulsion_vehicle w 0x3F9): nieprawidłowo przyjmowany
+E7D414	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+E7D415	Sygnał (prędkość_pojazd_głośność w 0x1A1): nieprawidłowo przyjmowany
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,7 @@
+00A1A8	Wewnętrzny kontroler błędu
+00A1AF	Nieprawidłowe kodowanie
+00A1B0	Wstrzymanie termiczne
+00A1B1	Aktywny tryb oszczędności energii
+00D6C4	Fizyczny błąd CAN-bus
+00D6C7	CAN-bus-off
+00FFFF	nieznana lokalizacja błędu

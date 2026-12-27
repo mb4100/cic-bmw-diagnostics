@@ -1,0 +1,61 @@
+00930E	Wykonane
+00930F	Wykonane
+009310	Wykonane
+009311	Wykorzystanie
+009312	Aktywny moduł oszczędności energii.
+009313	TEMPERATURFUHLER_LCD
+009315	GWSZ_FEHLER_CAS_ODER_KOMBI
+009316	GWSZ_FEHLER_EEPROM_KOMBI
+009317	EEPROM: CHECKSUM ERROR CODING DATA BMW
+009318	VMC_COMMUNICATION_ERROR
+009319	Właściwości
+00931A	WYCZYTAJĄCY łącza
+00931B	Wykorzystanie wody
+00931C	Wykrycie i ogrzewanie
+00931D	Wykorzystanie, przekształcenie lub obniżenie
+00931E	EEPROM: /Wyliczenie wpisów /
+009327	ZGM_ALIVE_ERROR
+00A3A8	/Przewodnik /
+00A3A9	CAN_ID_1EE_ERROR_wypadek_przesłania_LSS
+00A3AA	CAN_ID_1D2_ERROR_Upadek_przesłania_data obsługi
+00A3AB	CAN_ID_190_ERROR_Upadek_przesłania_przekaz_ACC
+00A3AC	CAN_ID_1A6_ERROR_Upadek_przesłania_rozmiar drogi
+00A3AD	CAN_ID_1D0_ERROR_Upadek_powiadomienie_danych silnika
+00A3AE	CAN_ID_0AA_ERROR_Upadek_przesłania_przesłań_tłumienie3
+00A3AF	CAN_ID_200_ERROR_Wypłaty_przesłania_prawidłowy_poziom
+00A3B0	CAN_ID_202_ERROR_wypadek_przesłania_zmarszczanie
+00A3B1	CAN_ID_1F6_ERROR_wypadek_przesłanie_błyski
+00A3B2	CAN_ID_130_ERROR_wypadek_przesłanie_stanowisko klawiszy
+00A3B3	/CAN_ID_0BE_ERROR_FALSE_Message_ARS_SSY_Alive_Zaehler
+00A3B4	CAN_ID_21A_ERROR_wyłączenie_przesłanie_stan światła
+00A3B5	CAN_ID_3B4_ERROR_wypadek_przesłanie_management mocy
+00A3B6	CAN_ID_394_ERROR_Upadek_przesłania_RDA_Pytanie_Dato archiwum
+00A3B7	CAN_ID_2E4_ERROR_Upadek_przesłania_Status_Proponent
+00A3B8	CAN_ID_326_ERROR_Upadek_przesłania_Status_Przezłożenie programu
+00A3B9	/CAN_ID_19E_ERROR_Upadek_przesłania_Status_DSC
+00A3BA	/CAN_ID_0AE_ERROR_Upadek_przesłania_Alive_EMF
+00A3BB	CAN_ID_2FC_ERROR_Upadek_przesłania_ZV_Stand węża
+00A3BC	NO_ANSWER_TO_REQUEST (580h+60h)
+00A3BD	CAN_ID_0C0_ERROR_Upadek_przesłania_Alive_ZGM
+00A3BE	Wyróżnienie
+00A3BF	CIM_ALIVE_ERROR
+00A3C0	Wyróżnienie
+00A3C1	LSZ_ALIVE_ERROR
+00A3C2	Powiermodał - żywy.
+00A3C3	RDC_ALIVE_ERROR
+00A3C4	/Wszystko jest w porządku.
+00A3C5	/SEKURITY2_ALIVE_ERROR
+00A3C6	WISCHERMODUL_ALIVE_ERROR
+00A3C7	Wykorzystujące szczepy
+00A548	CAN_ID_1A0_ERROR_wypadek_przesłania_przekaz_prędkość
+00A54A	Część przejazdów
+00A54C	CAN_ID_2FF_ERROR_wypadek_przesłanie_CleanEnergy
+00E104	/Mogą być błędy .
+00E105	Może być bardzo błędne
+00E106	GROUND SHIFT ERROR
+00E107	Można BUS OFF
+00E10C	Odbiorca nie odebrał wiadomości (error_NAK)
+00E10E	Mimo, że wysyłano wyłączenie, światło nie wygasło.
+00E110	Przeprowadzono diagnostykę złamania pierścienia (error_Ring_diagnose).
+00E111	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00FFFF	nieznane miejsce błędu

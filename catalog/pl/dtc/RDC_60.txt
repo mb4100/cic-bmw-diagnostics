@@ -1,0 +1,17 @@
+00604C	Aktywny tryb taśmowy
+00604D	Błąd podatkowy
+00604E	Błąd w systemie RDC
+00604F	Błąd w kanale przesyłowym VL
+006050	Wiadomość włączona
+006051	Błąd kanału przesyłowego HL
+006052	Błąd w kanale przesyłowym HR
+006053	Błąd w kanale przesyłowym Ant
+006054	Wady czujnika VL
+006055	Wady czujnika VR
+006056	Nieprawidłowy czujnik rad HL
+006057	Błąd czujnika Radsensor HR
+006059	Nie zdefiniowany czujnik
+00D104	Błąd CAN łączna obsługa
+00D107	Błąd CAN Bus Off
+00D13E	Błąd CAN Telegram Timeout podczas przyjmowania
+00FFFF	nieznane miejsce błędu

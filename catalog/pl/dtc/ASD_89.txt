@@ -1,0 +1,20 @@
+00AD48	Modu energetycznego aktywnego
+00AD49	Brak wewnętrznego urządzenia sterowania Hardware
+00AD4A	Wykryto napięcie pod napięciem
+00AD4B	Wykryte nadpłynność
+00AD4C	RAD ON linia: krótki obwod do pozytywnego lub otwartego obwodu
+00AD4D	Linia RAD ON: skrót do ziemi
+00AD4E	Urządzenie sterowania: wykrywanie nadtemperatury
+00AD4F	b. włączenie do urządzenia, w którym urządzenie słuchawkowe jest użyte do wykonywania błędu
+00AD50	błędy kanału głośnika z przodu na prawo (otwarty obwód lub krótki obwód do ziemi lub pozytywny)
+00AD51	Wypłynny kanał głośnika w lewo tylnej części (otwarty obwód lub krótki obwód do ziemi lub pozytywny)
+00AD52	błędy kanału głośnika z prawej tyłu (otwarty obwód lub krótki obwód do ziemi lub pozytywny)
+00AD53	Kodowanie: jednostka sterowania nie jest kodowana
+00AD54	Nieważne kodywanie do wyrównywania
+00AD55	Oprogramowanie błędowe jednostki sterowania wewnętrznego
+00D8C4	Błąd komunikacji CAN
+00D8C7	Ciała może sterować modułem Autobus OFF
+00D8EC	Ambasada (dane motoryczne, 1D0h): awaria lub nieważny sygnał
+00D8ED	Wiadomość (tork 1, A8h): awaria lub nieważny sygnał
+00D8FC	Ambasada (tork 3, AAh): awaria lub nieważny sygnał
+00FFFF	nieznana wina

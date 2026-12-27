@@ -1,0 +1,129 @@
+0093A8	Kierowca sprzętu lotniczego 1. stopnia
+0093A9	Kierowcy pasów pasażerskich
+0093AA	Paszporty pasażerów
+0093AB	Airbag pasażera 1. stopnia
+0093AC	Siedziba z przodu na lewo
+0093AD	Siedziarz przednio w prawo
+0093AE	Włosy na lewo
+0093AF	Głowa na prawo
+0093B2	Przyczepka baterii bezpieczeństwa
+0093B3	Airbag pasażera 2. poziom
+0093B4	Kierowca sprzętu lotniczego 2. stopnia
+0093BA	Kierowcy pasów
+0093BB	Pasażerowie z pasażerem
+0093BE	Przełącznik Passenger Airbag Off (POS)
+0093BF	Czujnik pozycji kierowcy
+0093C0	Sensor pozycji siedzącej pasażera
+0093C1	SBE - Przejazdnik
+0093C2	SBE - Szybkie maty pasażerskie - błędy wewnętrzne
+0093C3	ODS - Wykorzystywane w sztuce
+0093C4	ODS - Metoda przechowywania danych pełna
+0093C5	ODS - Szybkie maty dla pasażerów - System jeszcze nie udostępniony
+0093C8	W górę po lewej stronie
+0093C9	Wzrost prawny
+0093CA	MRSA B- Saul X Links
+0093CB	MRSA B- Saul X Prawo
+0093CC	MRSA B- Saule Y Links
+0093CD	MRSA B- Saul Y praw
+0093CE	MRSA Tur Links
+0093CF	MRSA Tur prawą
+0093D0	Przekaz napięcia - Pod napięciem
+0093D1	Przekaz napięcia - nad napięciem
+0093D2	Przewodnik pasażerski
+0093D3	CBD -Block - CRC błędy w pisaniu danych kodujących
+0093D4	pamięć do prądu w czasie awarii - przechowywana jest co najmniej jedna prąda w czasie awary
+0093D5	Część pamięci wysyłkowej - trzy wysyłka wysyłków wysyłanych
+0093D6	Główny system podatkowy - SG nie jest zamknięty
+0093D7	Główną wartość podatkową - błęd wewnętrzny
+0093D8	ODS - Szybki maty pasażerskie - System nie mógł zostać zwolniony
+0093D9	Upfront Links - fałszywy zakres pomiaru / fałszywa identyfikacja
+0093DA	Źródła łączności - dane z czujników nie są wiarygodne
+0093DB	UPFRONT Prawa - nieprawidłowy zakres pomiaru / fałszywy identyfikator
+0093DC	Upfront Rechts - Dane z czujników nie są wiarygodne
+0093DD	MRSA B- Saul X Links - fałszywy zakres pomiaru / fałszywa identyfikacja
+0093DE	MRSA B-Saule X Links - dane z czujników nie są wiarygodne
+0093DF	MRSA B- Saule X Prawa - fałszywy zakres pomiaru / fałszywa identyfikacja
+0093E0	MRSA B- Saule X Rechts - Dane z czujników nie są wiarygodne
+0093E1	MRSA B- Saule Y Links - fałszywy zakres pomiaru / fałszywa identyfikacja
+0093E2	MRSA B-Saule Y Links - Dane czujników nie są wiarygodne
+0093E3	MRSA B- Saule Y Prawa - fałszywy zakres pomiaru / fałszywa identyfikacja
+0093E4	MRSA B- Saule Y Rechts - Dane z czujników nie są wiarygodne
+0093E5	MRSA Tur Links - fałszywy zakres pomiaru / fałszywa identyfikacja
+0093E6	MRSA Tur Links - Dane z czujników nie są wiarygodne
+0093E7	MRSA Tur prawe - nieprawidłowy zakres pomiaru / fałszywy identyfikator
+0093E8	MRSA Tur Rechts - Dane z czujników nie są wiarygodne
+0093EB	Wynik TCU
+0093EC	EEPROM nie pasuje do wersji SW
+0093ED	System sterujący centralny/satelita - Nieznane błędy
+0093EE	MRSA Tur Links - czujnik ciśnienia poza zasięgiem pomiaru
+0093EF	MRSA Tur Links - Absolutny ciśnienie poza zasięgiem pomiaru
+0093F0	MRSA Tur Links - Różnica absolutnego ciśnienia poza zasięgiem pomiaru
+0093F1	MRSA Tur prawe - czujnik ciśnienia poza zasięgiem pomiaru
+0093F2	MRSA Tur prawe - Absolutny ciśnienie poza zasięgiem pomiaru
+0093F3	MRSA Tur praw - Różnica absolutnego ciśnienia poza zasięgiem pomiaru
+0093FB	Funkcja SBR - brak sygnału prędkości
+0093FE	Funkcja Roll over Sensor nie włączona
+009400	SBE - Nieprawidłowe użytkowanie matki pasażera - niewłaściwy typ
+009408	Wpływ zasilania - Pod napięciem w czasie PDC
+00940A	Wpływ zasilania - nadpłynność podczas PDC
+00940D	LCD_gęstość światła - nie otrzymuje telegramów o świetlności
+009412	Kierowcy z odkurzaczem kolanowym
+009413	Przewódź kolanowa
+009419	Kierowcy napędowe
+00941A	Wstrzymanie strumieni pasażerów
+00941C	Niespójne dane kodujące
+009420	SBE- Pasażerowie z kości siedzących - nie są zgodni z kodem (niewłaściwy współczynnik budowy)
+009423	Adapcyjne ograniczacze siły paszowej po lewej stronie
+009424	Adapcyjne ograniczające siłę pasmową w prawo
+009425	System ochrony stóp przed lewem
+009426	System ochrony stóp przed prawicem
+009427	System ochrony stóp w tylnej lewo
+009428	System ochrony stóp w tylnej prawej części
+009429	FGS_SB czujnik zabezpieczający chodźców Timeout prędkość pojazdu w czasie alarmu
+00942A	FGS_SB Sensor ochrony chodników Timeout dane dynamiczne Normalne
+00942B	FGS_SB Sensor ochrony chodników Timeout dynamiczne dane Alert
+00942C	FGS_SB czujnik zabezpieczający chodźców Timeout dane statyczne
+00942D	FGS_SB Sensor zabezpieczający chodźców Timeout Temperatura
+00942E	FGS_SB czujnik zabezpieczający chodźców offset drift
+00942F	FGS_SB Sensor ochrony chodników
+009430	FGS_SB Sensor dla chodników - Nieprawidłowy zakres pomiaru / brak lub błędny ID
+009431	FGS_SB Sensor Fussgangerschutz Sensorband - dane z czujnika są nieprawdopodobne
+009432	FGS_SB Sensor ochrony chodników
+009433	FGS_SB Sensor PAS4 Init2 dane nieprawidłowe
+009434	CIS - Kupiony matyk pasażera
+009435	CIS - Szybki koło pasażera
+009436	CIS - Miejsce pasażera - niezaznaczony kod błędu
+009437	CIS - Maty siedzące dla pasażerów
+009438	CIS - Maty do siedzenia pasażerów
+009439	CIS - Maty siedzące pasażerów Wydziałowy przewód jest uszkodzony
+00943A	CIS - Nie można / nie udało się kalibrować matę pasażera
+00943B	CIS - Szybkie maty pasażera I/O wartości poza zasięgiem pomiaru
+00943C	CIS - Szybkie maty dla pasażerów, zasilanie czujników
+00943D	CIS - Szybkie maty pasażerskie
+00943E	CIS - Szybki maty pasażerskie błędy wewnętrzne
+00943F	CIS - Kodyzacja kości pasażera
+009440	CIS - Metoda w odniesieniu do pasażerów - nieprawdopodobne wartości
+009441	CIS - Miejsce pasażera - niezaznaczony kod błędu
+009442	CIS - Miejsce pasażera - niezaznaczony kod błędu
+009443	CIS - Miejsce pasażera - niezaznaczony kod błędu
+009444	Diagnoza przewodnictwa akumulatora
+009445	Diagnoza przewodów akumulatorowych krótkość w stosunku do masy
+009446	Diagnozowanie przewodów akumulatorowych z wysoką wartością w czasie PDC
+009447	Diagnoza przewodów baterii w czasie PDC
+009448	Diagnoza przewodu akumulatora Przerwanie przewodu podczas PDC
+009449	Diagnozowanie przewodów akumulatorowych o nieprawdopodobnej wartości powyżej progu
+00944A	Diagnoza przewodów baterii z niewyraźną wartością poniżej progu
+00944B	Diagnoza przewodów baterii Przerwanie B+ przewodów
+00944C	Przystosowywane skrzyniane do lewej strony
+00944D	Adapcyjna skrzynia skrzydełkowa w prawo
+00944E	CIS - Wykorzystywane w sztuce
+00944F	System ochrony stóp: zapisywane wiadomości o awarii
+009452	FGS_SB czujnik zabezpieczenia chodników Offset zwalczanie błędne
+009453	FGS_SS Bezpieczeństwo dla chodników Sensor Safing - Niewłaściwy zakres pomiaru/niewłaściwy lub błędny identyfikator
+009454	FGS_SS Sensor zabezpieczający Fussgangerschutz - dane z czujnika są nieprawdopodobne
+009455	Sensor zabezpieczający FGS
+009456	FGS_SB Sensor zabezpieczający stopienie brakuje
+00C944	K-CAN błędy w przewodzie - Całkowicie
+00C947	K-CAN błędy w komunikacji
+00C94B	F-CAN błędy w komunikacji
+00FFFF	nieznane miejsce błędu

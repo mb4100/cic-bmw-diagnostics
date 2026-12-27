@@ -1,0 +1,79 @@
+009C48	Gotowy silnik powietrza po lewej
+009C49	Gotowy silnik powietrza na prawo
+009C4A	Silnik powietrza
+009C4B	Silnik rozchłodniający
+009C4C	Po prawej stronie silnika podnóża (fond)
+009C4D	Po prawej stronie silnika podnóża (fond)
+009C4E	Chłodny powietrze na lewo
+009C4F	Chłodny powietrze w prawo
+009C50	Powietrzenie funduszowe na lewo
+009C51	Poziom funduszy w prawo
+009C52	Rzecznik 1
+009C53	Rzecznik 2
+009C54	Rzecznik 3
+009C55	Silnik świeżego powietrza
+009C56	Sensor wchłaniania
+009C57	Stopień końcowy
+009C58	Wnętrza temperatury
+009C59	Stromsense w sprawie KMV
+009C5A	Stromsense f. dodatkowe WP
+009C5B	Monitor, zasilanie czujnika ciśnienia
+009C5C	Elektryczne źródło AUC
+009C5D	Wykorzystanie energii elektrycznej w zakresie zasilania kierowców
+009C5E	Kod dysku
+009C5F	Temperatura warstwy na lewo
+009C60	Temperatura warstwy w prawo
+009C61	Rzeczność 5
+009C62	Wykorzystywane w oparciu o urządzenia
+009C63	Czujnik ciśnienia
+009C64	Czujnik AUC
+009C65	Temperaturowy wymiennik ciepła w lewo
+009C66	Temperatura wymiany ciepła w prawo
+009C67	Poti temperatura w lewo
+009C68	Poti temperatury w prawo
+009C69	Poci gbleze po lewej stronie
+009C6A	Poti Geblaese po prawej
+009C6B	Monitor AUC zasilania/ogrzewania
+009C6C	Reserwo 4
+009C6D	Monitorowanie Heckrollo
+009C6E	Czujnik słoneczny w lewo
+009C6F	/Sensor słoneczny w prawo
+009C70	Różnica 6
+009C71	Wysoki sprzęt monitorowania
+009C72	Pozytywne pokrycie funduszy
+009C73	Pozycja funduszy w prawo
+009C74	Pozytywne pęcherze do lewej strony
+009C75	Poci fundgebleese w prawo
+009C76	Pompa dodatkowej wody
+009C77	Kompresorów chłodniczych
+009C78	Ogrzewanie węglowe
+009C79	Węzeł wodny w lewo
+009C7A	Węzeł wodny w prawo
+009C7B	Wnętrza węglowa
+009C7C	KMV zablokowanie
+009C7D	Heckrollo
+009C7E	Przechowywanie silników
+009C7F	Przechowywanie silników
+009C80	Rezerwa kierowcy 3
+009C81	KCAN: Węglowodporny silnik (DME1)
+009C82	SH/SK AUS w zależności od zasięgu lub dużej prędkości
+009C83	Kwota czekowa EEPROM
+009C84	KCAN: Kilometry (KOMBI)
+009C85	KCAN: Status zatłoczenia (CAS)
+009C86	Wypalone płytki tylne
+009C87	Wyrządy dodatkowe
+009C88	KCAN: Relacyjny czas (kombi)
+009C90	KCAN: Ruch silnika (DME1)
+009C92	KCAN: Temperatura zewnętrzna (kombi)
+009C93	KCAN: Prędkość pojazdu (DSC)
+009C94	KCAN: Temperatura średnia węgla (DME1)
+009C95	KCAN: Prędkość silnika (DME1)
+009C96	KCAN: Dyming (LSZ)
+009C97	KCAN: Powermanagement Bateria napięcia (PM)
+009C98	KCAN: Stan/grzejnik (SH/ZH)
+009CA7	Aktywny sposób oszczędności energii
+00E704	Niskie poziomy CAN, fizyczne błędy autobusowe
+00E705	błędy w zarządzaniu siecią
+00E706	MUX4 błędy autobusowe
+00E707	Kontrolator, wyłącz bus.
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,9 @@
+00A468	Błąd w sygnale wideo
+00A469	Wewnętrzna awaria elektroniczna
+00A46A	Przekręcanie temperatury (nie jest wadą)
+00A46B	Wykryte nadpłynność
+00A46C	Aktywny tryb oszczędności energii
+00A46D	Nieprawidłowa funkcjonowanie CID przy ponownym ustawieniu jednostki głównej
+00E5C4	K-CAN
+00E5C7	Wady K-CAN, wady autobusowe
+00FFFF	nieznana lokalizacja błędu

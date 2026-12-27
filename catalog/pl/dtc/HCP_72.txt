@@ -1,0 +1,456 @@
+010219	HCP: Prędkość silnika spalinowego w krótkim czasie wyższa niż dopuszczalna.
+010506	HCP: System sterujący bez prędkości.
+010507	HCP: System ruchu bezprzewodowego.
+010562	HCP: Bateria zniszczona
+010563	HCP: Bateria nadpłynność wykryta
+01061A	HCP: Powiadomienie o odwołaniu momentów ze strony Rady ds. Podatkowych (SBA) przez CAN Bus HCP nieprawdopodobne
+01061B	HCP: Nieprawdopodobność żądania jazdy z momentem obliczonym wewnętrznie HCP.
+0107A3	HCP: Przesunięcie: łącze C1 w bezstopniowym systemie przenoszenia nieuprawnione zamknięte w stanie pracy EVT2
+0107A5	HCP: Przesunięcie. łącznik C2 w bezstopniowym systemie przenoszenia nieuprawnione zamknięte w rodzaju operacyjnym EVT1
+0107A7	HCP: Przesunięcie. łącze C3 w bezstopniowym systemie przenoszenia nieuprawnione zamknięte w stanie pracy EVT2
+0107A9	HCP: Przesunięcie. łącznik C4 w bezstopniowym systemie przenoszenia nieuprawnione zamknięte w pracy typu EVT2
+010A02	HIM: PEB, czujnik temperatury, wyjście z środka biegła, krótki zakres masy
+010A03	HIM: PEB, czujnik temperatury, wyjście z środka biegów, krótki przejście po Plus
+010A0C	BPCM: Wysokiej napięcia interlock loop, krótki przełącznik po masie lub przerwie przewodów
+010A0D	BPCM: Wysokiej napięcia interlock loop, krótki po Plus
+010A1B	MCPB: PEB wewnętrzne błędy sterowania sprzętem procesorowym.
+010A1C	MCPA: PEB wewnętrzne błędy sterowania sprzętem procesorowym.
+010A1F	BPCM: Sprzęt sterujący wewnętrzne błędy w sprzęcie (mikroprocesor)
+010A2A	MCPB: Sensor temperatury wewnętrzny przekładnika elektryczny 1 Przerwanie przewodów lub podtemperatura
+010A2B	MCPB: Sygnał czujnik temperatury wewnętrzna przenośnika elektryczny 1 nieprzewidywalny/ poza dopuszczalnym zakresem
+010A2C	MCPB: Czujnik temperatury wewnętrzny przekładnika elektryczny 1 krótki przełączenie według masy lub nadtemperatury.
+010A2F	MCPB: Wnętrza przekładnika 1 błędy nadgrzewcze
+010A30	MCPA: Czujnik temperatury wewnętrzny przekładnika elektryczny 2 Przerwanie przewodów lub podtemperatura
+010A31	MCPA: Sygnał czujnik temperatury wewnętrzna elektryczna maszyna biegówka 2 nie do odbierania/ poza dopuszczalnym zasięgiem
+010A32	MCPA: Czujnik temperatury wewnętrzny przekładnik elektryczny 2 Przesłanie krótkie według masy lub nadtemperatury.
+010A35	MCPA: Wnętrza przekładnika elektryczny 2 błędy nadgrzewcze
+010A3F	MCPB: Wnętrze przekładów elektrycznych 1 Utrata/ Zatrudnienie Rozwiązania sygnału pozycyjnego.
+010A40	MCPB: Przekaźnik wewnętrzny elektryczny 1 rozpuszczalnik Przekazanie tolerancji
+010A44	MCPB: Przekaźnik wewnętrzny elektryczny 1 Prędkość obrotu rozpisu.
+010A45	MCPA: Wnętrza włącza elektrycznego 2 Utrata/ odbicie
+010A46	MCPA: Wnętrze przekładnika elektryczny 2 rozdzielcze Przepływ tolerancji sygnał pozycji
+010A4A	MCPA: Wnętrza przekładnika 2 Prędkość odwrócenia rozdzielcza.
+010A7D	HCP: Niskim stanem ładowania.
+010A7E	HCP: Bateria wysokiej napięcia nadtemperatura wykryta
+010A80	BPCM: Bateria wysokiego napięcia uszkodzona, odporność wewnętrzna nad progą
+010A93	MCPA: PEB wewnętrznego krążenia koła błędy przepływ kołowy
+010A95	BPCM: Bateria wysokiego napięcia zabezpieczenie uszkodzone
+010A9C	BPCM:Sensor temperatury 1, wartość nie do wykrycia
+010A9D	BPCM:Sensor temperatury 1, wartość poniżej wartości docelowej
+010A9E	BPCM:Sensor temperatury 1, wartość nad docelową
+010AA6	BPCM: Błąd w monitorowaniu izolacji
+010ABB	BPCM: Mieszanie napięcia wewnętrznego, wartość niewykonalna
+010ABC	BPCM: pomiar napięcia wewnętrznego, wartość poniżej wartości docelowej
+010ABD	BPCM: Mierzenie napięcia wewnętrznego, wartość nad docelową
+010AC0	BPCM: Wewnętrzne pomiary prądu, wartość nie do wiedzy
+010AC1	BPCM: Mieszanie wewnętrzne, wartość poniżej docelowej wartości
+010AC2	BPCM: wewnętrzne pomiar prądu, wartość nad docelową
+010AC6	BPCM:Sensor temperatury 2, wartość nie do odczytu
+010AC7	BPCM:Sensor temperatury 2, wartość poniżej docelowej wartości
+010AC8	BPCM:Sensor temperatury 2, wartość nad docelową
+010ACB	BPCM: czujnik temperatury 3, wartość nie do wykrycia
+010ACC	BPCM:Sensor temperatury 3, wartość poniżej docelowej wartości
+010ACD	BPCM:Sensor temperatury 3, wartość nad docelową
+010ADC	BPCM: Bateria wysokiego napięcia Pluspol ochrona, 12-V sterownik, przełączenie krótkie po 12-V zasilanie
+010AE0	BPCM: Bateria wysokiego napięcia Minuspol ochrona, 12-V sterownik, przełączenie po 12-V zasilanie
+010AE7	BPCM: Bateria wysokiego napięcia zabezpieczająca przed obciążeniem, 12-V sterownik, krótki przewód po 12-V zasiłku
+010AE9	BPCM:Sensor temperatury 4, wartość niewyraźna
+010AEA	BPCM:Sensor temperatury 4, wartość poniżej docelowej wartości
+010AEB	BPCM:Sensor temperatury 4, wartość nad docelową
+010AEE	MCPA: PEB wewnętrzny Inverter Phase U Transistor mocy Temperatura obszaru
+010AEF	MCPA: PEB wewnętrzny Inverter Phase U przewódź mocy czujnik temperatury krótki wstrzyknięcie po masie
+010AF0	MCPA: PEB wewnętrzny Inverter Stacja U przewodnik prądu czujnik temperatury krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodu
+010AF3	MCPB: PEB wewnętrzny Inverter Phase U Transistor mocy Temperatura obszaru
+010AF4	MCPB: PEB wewnętrzny Inverter Phase U przewódź mocy czujnik temperatury krótki wstrzyknięcie po masie
+010AF5	MCPB: PEB wewnętrzny Inverter Stacja U przewodnik prądu czujnik temperatury krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodu
+010AFA	BPCM: Bateria wysokiego napięcia, pod napięciem
+010AFB	BPCM: Bateria wysokiego napięcia, nadpłynność
+010B0A	EMPI: Przekaz napięcia (14 V) Spina zbyt niska.
+010B0B	EMPI: Przekaz napięcia (14V) Nadmiar napięcia.
+010B0D	EMPI: PEB błędy wewnętrznych urządzeń sterujących Inverter hardware lub logiczne sterownika uszkodzone.
+010B15	BPCM: pomiar zewnętrznego napięcia, wartość niewypowiedziana
+010B16	BPCM: Mieszanie napięcia zewnętrznego, wartość poniżej wartości docelowej
+010B17	BPCM: Mieszanie napięcia zewnętrznego, wartość nad docelową
+010B3C	BPCM: Bateria wysokiego napięcia blok 1, wartość napięcia nie do wiedzy
+010B3D	BPCM: Bateria wysokiego napięcia bloku 1, pod wartościami docelowymi
+010B3E	BPCM: Bateria wysokiego napięcia blok 1, wartość napięcia nad docelową
+010B41	BPCM: Bateria wysokiego napięcia blok 2, wartość napięcia nie do wiedzy
+010B42	BPCM: Bateria wysokiego napięcia blok 2, wartości napięcia poniżej wartości docelowej
+010B43	BPCM: Bateria wysokiego napięcia blok 2, wartość napięcia nad docelową
+010B46	BPCM: Bateria wysokiego napięcia blok 3, wartość napięcia nie do wiedzy
+010B47	BPCM: Bateria wysokiego napięcia blok 3, pod wartościami docelowymi
+010B48	BPCM: Bateria wysokiego napięcia blok 3, wartość napięcia nad docelową
+010B4B	BPCM: Bateria wysokiego napięcia blok czwarty, wartość napięcia nie do wiedzy
+010B4C	BPCM: Bateria wysokiego napięcia blok czwarty, wartości napięcia poniżej wartości docelowej
+010B4D	BPCM: Bateria wysokiego napięcia blok cztery, wartość napięcia nad docelową
+010B50	BPCM: Bateria wysokiego napięcia blok 5, wartość napięcia nie do wiedzy
+010B51	BPCM: Bateria wysokiego napięcia bloku 5, pod docelową wartością napięcia
+010B52	BPCM: Bateria wysokiego napięcia bloku 5, wartość napięcia nad docelową
+010B55	BPCM: Bateria wysokiego napięcia blok 6, wartość napięcia nie do wiedzy
+010B56	BPCM: Bateria wysokiego napięcia blok 6, pod wartościami docelowymi
+010B57	BPCM: Bateria wysokiego napięcia blok 6, wartość napięcia nad docelową
+010B5A	BPCM: Bateria wysokiego napięcia blok 7, wartość napięcia nie do wiedzy
+010B5B	BPCM: Bateria wysokiego napięcia bloku 7, pod wartościami docelowymi
+010B5C	BPCM: Bateria wysokiego napięcia bloku 7, wartość napięcia nad docelową
+010B5F	BPCM: Bateria wysokiego napięcia blok 8, wartość napięcia nie do wiedzy
+010B60	BPCM: Bateria wysokiego napięcia bloku 8, pod wartościami docelowymi
+010B61	BPCM: Bateria wysokiego napięcia bloku 8, wartość napięcia nad docelową
+010B64	BPCM: Bateria wysokiego napięcia blok 9, wartości napięcia nie do wiedzy
+010B65	BPCM: Bateria wysokiego napięcia bloku 9, pod wartościami docelowymi
+010B66	BPCM: Bateria wysokiego napięcia blok 9, wartość napięcia nad docelową
+010B69	BPCM: Bateria wysokiego napięcia blok 10, wartość napięcia nie do wiedzy
+010B6A	BPCM: Bateria wysokiej napięcia bloku 10, pod wartościami docelowymi
+010B6B	BPCM: Bateria wysokiego napięcia bloku 10, wartość napięcia nad docelową
+010B6E	BPCM: Bateria wysokiego napięcia blok 11, nie do wiedzy
+010B6F	BPCM: Bateria wysokiego napięcia bloku 11, pod docelową wartością napięcia
+010B70	BPCM: Bateria wysokiego napięcia blok 11, wartość napięcia nad docelową
+010B73	BPCM: Bateria wysokiej napięcia blok 12, nie do wiedzy
+010B74	BPCM: Bateria wysokiego napięcia blok 12, pod wartościami docelowymi
+010B75	BPCM: Bateria wysokiej napięcia blok 12, wartość napięcia nad docelową
+010B78	BPCM: Bateria wysokiego napięcia blok 13, nie do wiedzy
+010B79	BPCM: Bateria wysokiego napięcia bloku 13, pod docelową wartością napięcia
+010B7A	BPCM: Bateria wysokiego napięcia bloku 13, wartość napięcia nad docelową
+010B7D	BPCM: Bateria wysokiego napięcia blok 14, wartość napięcia nie do wiedzy
+010B7E	BPCM: Bateria wysokiego napięcia bloku 14, pod wartościami docelowymi
+010B7F	BPCM: Bateria wysokiego napięcia blok 14, wartość napięcia nad docelową
+010B82	BPCM: Bateria wysokiego napięcia blok 15, wartość napięcia nie do wiedzy
+010B83	BPCM: Bateria wysokiego napięcia blok 15, pod wartościami docelowymi
+010B84	BPCM: Bateria wysokiego napięcia blok 15, wartość napięcia nad docelową
+010B87	BPCM: Bateria wysokiego napięcia blok 16, wartość napięcia nie do wiedzy
+010B88	BPCM: Bateria wysokiego napięcia blok 16, pod wartościami docelowymi
+010B89	BPCM: Bateria wysokiego napięcia blok 16, wartości napięcia nad docelową
+010B8C	BPCM: Bateria wysokiej napięcia blok 17, nie do wiedzy
+010B8D	BPCM: Bateria wysokiego napięcia bloku 17, pod docelową wartością napięcia
+010B8E	BPCM: Bateria wysokiego napięcia blok 17, wartość napięcia nad docelową
+010B91	BPCM: Bateria wysokiego napięcia blok 18, wartość napięcia nie do wiedzy
+010B92	BPCM: Bateria wysokiego napięcia blok 18, pod wartościami docelowymi
+010B93	BPCM: Bateria wysokiego napięcia blok 18, wartość napięcia nad docelową
+010B96	BPCM: Bateria wysokiego napięcia blok 19, wartości napięcia nie do wiedzy
+010B97	BPCM: Bateria wysokiego napięcia blok 19, pod wartościami docelowymi
+010B98	BPCM: Bateria wysokiego napięcia blok 19, wartość napięcia nad docelową
+010B9B	BPCM: Bateria wysokiej napięcia blok 20, wartości napięcia nie do wiedzy
+010B9C	BPCM: Bateria wysokiego napięcia blok 20, pod wartościami docelowymi
+010B9D	BPCM: Bateria wysokiego napięcia blok 20, wartość napięcia nad docelową
+010BA0	BPCM: Bateria wysokiego napięcia blok 21, wartość napięcia nie do wiedzy
+010BA1	BPCM: Bateria wysokiego napięcia blok 21, pod docelową wartością napięcia
+010BA2	BPCM: Bateria wysokiego napięcia blok 21, wartość napięcia nad docelową
+010BA5	BPCM: Bateria wysokiego napięcia blok 22 komórki, wartość napięcia nie do wiedzy
+010BA6	BPCM: Bateria wysokiego napięcia blok 22, wartości napięcia poniżej wartości docelowej
+010BA7	BPCM: Bateria wysokiej napięcia blok 22, wartość napięcia nad docelową
+010BAA	BPCM: Bateria wysokiego napięcia blok 23 komórki, wartości napięcia nie do wiedzy
+010BAB	BPCM: Bateria wysokiego napięcia blok 23, wartości napięcia poniżej wartości docelowej
+010BAC	BPCM: Bateria wysokiego napięcia blok 23, wartości napięcia nad docelową
+010BAF	BPCM: Bateria wysokiego napięcia blok 24 komórki, wartość napięcia nie do wiedzy
+010BB0	BPCM: Bateria wysokiego napięcia blok 24, pod wartościami docelowymi
+010BB1	BPCM: Bateria wysokiego napięcia blok 24, wartość napięcia nad docelową
+010BB4	BPCM: Bateria wysokiego napięcia blok 25, wartość napięcia nie do wiedzy
+010BB5	BPCM: Bateria wysokiego napięcia blok 25, wartości napięcia poniżej wartości docelowej
+010BB6	BPCM: Bateria wysokiego napięcia blok 25, wartość napięcia nad docelową
+010BB9	BPCM: Bateria wysokiego napięcia blok 26, wartość napięcia nie do wiedzy
+010BBA	BPCM: Bateria wysokiego napięcia blok 26, pod docelową wartością napięcia
+010BBB	BPCM: Bateria wysokiego napięcia blok 26, wartość napięcia nad docelową
+010BBD	BPCM: Bateria wysokiego napięcia, odchylenie napięcia między blokami komórek powyżej wartości docelowej
+010BD2	MCPA: PEB wewnętrzny Inverter fase V przewódź mocy Temperatura obszaru
+010BD3	MCPA: PEB wewnętrzny Inverter fase V przewódź mocy czujnik temperatury krótki zakres po masie
+010BD4	MCPA: PEB wewnętrzny Inverter Phase V przewódź prądu czujnik temperatury krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodów
+010BD7	MCPB: PEB wewnętrzny Inverter fase V przewódź mocy Temperatura obszaru
+010BD8	MCPB: PEB wewnętrzny Inverter fase V przewódź mocy czujnik temperatury krótki zakres po masie
+010BD9	MCPB: PEB wewnętrzny Inverter Phase V przewódź prądu czujnik temperatury krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodów
+010BDC	MCPA: PEB wewnętrzny Inverter fase W przewódź mocy Temperatura obszaru
+010BDD	MCPA: PEB wewnętrzny Inverter Phase W przewódź mocy czujnik temperatury krótki zakład według masy
+010BDE	MCPA: PEB wewnętrzny inwersyjny faza W przewódź mocy czujnik temperatury krótki przełączenie po przełączeniu lub przerwaniu przewodów
+010BE1	MCPB: PEB wewnętrzny Inverter fase W przewódź mocy Temperatura obszaru
+010BE2	MCPB: PEB wewnętrzny Inverter Phase W przewódź mocy czujnik temperatury krótki zakład według masy
+010BE3	MCPB: PEB wewnętrzny inwersyjny faza W przewódź mocy czujnik temperatury krótki przełączenie po przełączeniu lub przerwaniu przewodów
+010BE6	MCPB: PEB wewnętrzny Inverter Phase U Sensor prądu nie dopuszczalne odchylenie podstawowe
+010BE7	MCPB: PEB wewnętrzny odwrócony faza U czujnik prądu krótki przełączenie po masie.
+010BE8	MCPB: PEB wewnętrzny Inwerstowy faza U czujnik prądu krótki przełączenie po przekroczeniu lub przerwaniu przewodu.
+010BEA	MCPB: PEB wewnętrzny odwrotny faza V czujnik prądu nie dopuszczalne odchylenie podstawowe
+010BEB	MCPB: PEB wewnętrzny odwrotny czujnik prądu faza V
+010BEC	MCPB: PEB wewnętrzny inwerster fase V czujnik prądu krótki przełączenie po przekroczeniu lub przerwaniu przewodu.
+010BEE	MCPB: PEB wewnętrzny Inverter Phase W Sensor prądu nie dopuszczalne odchylenie podstawowe
+010BEF	MCPB: PEB wewnętrzny Inverter Phase W Sensor prądu krótki zakres po masie
+010BF0	MCPB: PEB wewnętrzny Inverter Stage W Sensor prądu krótki przełączenie po przekroczeniu lub przerwanie przewodu.
+010BF2	MCPA: PEB wewnętrzny Inverter Phase U Sensor prądu nie dopuszczalne odchylenie podstawowe
+010BF3	MCPA: PEB wewnętrzny odwrócony faza U czujnik prądu krótki przełączenie po masie.
+010BF4	MCPA: PEB wewnętrzny Inwerstowy faza U czujnik prądu krótki przełączenie po przekroczeniu lub przerwaniu przewodu.
+010BF6	MCPA: PEB wewnętrzny odwrotny faza V czujnik prądu nie dopuszczalne odchylenie podstawowe
+010BF7	MCPA: PEB wewnętrzny odwrotny czujnik prądu faza V
+010BF8	MCPA: PEB wewnętrzny inwerster fase V czujnik prądu krótki przełączenie po przekroczeniu lub przerwaniu przewodu.
+010BFA	MCPA: PEB wewnętrzny Inverter Phase W Sensor prądu nie dopuszczalne odchylenie podstawowe
+010BFB	MCPA: PEB wewnętrzny Inverter Phase W Sensor prądu krótki zakres po masie
+010BFC	MCPA: PEB wewnętrzny Inverter Stage W Sensor prądu krótki przełączenie po przekroczeniu lub przerwanie przewodu.
+010BFD	MCPB: Przekaz wewnętrzny urządzenia elektrycznego 1 przewody wysokiego napięcia zasilanie czujnika prądu błędy korelacji.
+010BFE	MCPA: Wnętrza włącza elektryczna 2 przewody wysokiego napięcia łączność czujnika korrelacji błędów.
+010BFF	MCPB: Przekazywanie prądu elektrycznego wewnętrznego 1 Przewody wysokiego napięcia Przekazywania prądu silnika elektrycznego asymetryczne.
+010C01	MCPB: Przekaz elektryczny wewnętrzny 1 Przewody wysokiego napięcia Przekaz prądu elektrycznego silnika Fazowe urządzenie błędne lub przewody zamienione.
+010C02	MCPA: Wnętrze przekładów elektrycznych 2 Przewody wysokiego napięcia Przekazywanie prądów silników elektrycznych asymetryczne błędy w przewodzie, błędy izolacyjne, błędem wewnętrznym pomiaru
+010C04	MCPA: Przekaz wewnętrzny maszyny elektrycznej 2 przewody wysokiego napięcia Przekaz elektromotorów Przewody fazowe błędne lub przewody zamienione.
+010C05	MCPB: Przekaz wewnętrzny elektryczny 1 przewody wysokiego napięcia Przekaz elektrycznego silnika Przekaz prądu Przekaz włączenia.
+010C08	MCPA: Wnętrza przekładów elektrycznych 2 przewody wysokiego napięcia Przekazywanie prądu elektrycznego
+010C0B	MCPB: Włączenie urządzeń elektrycznych
+010C0E	MCPA: Nieprawidłowe włączenie wewnętrznego inwertera PEB, uszkodzenie elektryczności napędowej, wyłączenie urządzeń elektrycznych
+010C11	MCPB: PEB wewnętrzny inwersyjny etap U przewódźnik mocy nadtemperaturą
+010C12	MCPB: PEB wewnętrzny Inwerstowy procesor prądu fazy V nadtemperatura
+010C13	MCPB: PEB wewnętrzna Inwersta faza W przewodnik prądu nadtemperaturą
+010C14	MCPA: PEB wewnętrzny inwersyjny etap U przewódźnik mocy nadtemperaturą
+010C15	MCPA: PEB wewnętrzny Inwerstowy procesor prądu fazy V nadtemperatura
+010C16	MCPA: PEB wewnętrzna Inwersta faza W przewodnik prądu nadtemperaturą
+010C17	MCPB: Wnętrza przekładnika elektryczny 1 Rozpuszczalnik podstawowe wartości nieuczone
+010C18	MCPA: Wnętrza przekładnika elektryczna 2 Rozpuszczalnik podstawowe wartości nieuczone
+010C1E	EMPI: PEB wewnętrznego urządzenia sterowania błędy obszaru przebiegu czujnika wartości czujnika temperatury.
+010C1F	EMPI: PEB wewnętrznego urządzenia sterowania błędy obszaru podwyższenie czujnika wartości czujnika temperatury.
+010C26	EMPI: Prąd przepływa przez pompę hybrydową ołów. Prąd (mierzony w urządzeniach sterowania) wyższy niż pływ.
+010C2A	EMPI: Silnik hybrydowy pompy olejowej zablokowany
+010C2F	HCP: Prędkość silnika spalinowego czujnika pętli i nad silnikiem A
+010C30	HCP: Wciążność baterii wysokiej napięcia.
+010C31	MCPB: PEB wewnętrznego krążenia koła błędy przepływ kołowy
+010C43	BPCM: Wpływ środka ciepła, czujnik temperatury środka ciepa, wartość niewyraźna
+010C44	BPCM: Wpływ środowiska wołowego, czujnik temperatury środowiskawowego, wartość poniżej wartości docelowej
+010C45	BPCM: Wpływ środka ciepła, czujnik temperatury środka ciepa, wartość nad docelową
+010C4C	BPCM: Pompę do lodówki napędy zasilania, napięcia pod napięciem
+010C4D	BPCM: Pompę lodówkową napędowa zasilania, nadpłynność
+010C4E	MCPB: Przesłania wewnętrzne elektryczna maszyna 1 rozpuszczalnik nie nauczyła się podstawowych wartości
+010C4F	MCPA: Włączenie maszyn elektrycznych 2 niewykonały się podstawowe wartości rozpisu
+010C52	MCPB: Przekaźnik wewnętrzny elektryczny 1 rozdzielnik ścieżka A
+010C53	MCPB: Przekaźnik wewnętrzny elektryczny 1 Rezolwer ścieżka A Przerwa przewodu lub krótki przełączenie po Plus
+010C57	MCPA: Wnętrza przekładnika elektryczna 2 rozdzielcze ścieżka A
+010C58	MCPA: Wnętrza przekładnika elektryczna 2 rozpisu ścieżka A Przerwanie przewodów lub krótki przewód po Plus
+010C5C	MCPB: Wnętrza przekładnika elektryczna 1 rozpływ B
+010C5D	MCPB: Przesunięcie przewodu lub krótki przełączenie po Plus
+010C61	MCPA: Wnętrza przekładnika elektryczna 2 rozdzielcze ścieżka B Krótki przewód po masie
+010C62	MCPA: Wnętrza przekładnika elektryczna 2 rozpikujący ścieżka B Przerwanie przewodów lub krótki przełączenie po Plus
+010C76	BPCM: zbyt wolne aktywne rozładowanie
+010C77	BPCM: Nie udało się uruchomić sieci wysokiego napięcia, przeładowanie się zbyt szybko
+010C78	HCP: Nie udało się uruchomić sieci wysokiego napięcia po zamknięciu zabezpieczenia, obciążenie wstępne jest zbyt wolne
+01139F	HCP: Szybkość sygnału maszyna elektryczna A: wykryto zwrotny silnik spalania
+0115A9	Modu oszczędności energii - Modu transportu
+011828	HCP: Elektroniczne obudowy kontroli ciśnienia: nieprawidłowe lub niewykonalne w aktualnym stanie eksploatacji
+011829	HCP: Kontrola łączenia: wartości docelowe niewłaściwe lub nieprawdopodobne w obecnym stanie eksploatacyjnym
+011A00	HCP: Sygnał spalania silnika aktualnie zarządza się wymaganiami.
+011A01	BPCM: System sterowania wewnętrznymi błędami sprzętu (EEPROM)
+011A02	HCP: Włączenie PEB nieprawidłowe. Kontakt baterii otwarty.
+011A03	HCP: Włączenie włącza PEB błędne. wykryte krótko po masie.
+011A04	HCP: łącze PEB nieprawidłowe. wykryto krótko po napięciu zasilania.
+011A05	BPCM: System sterowania wewnętrznymi błędami sprzętu (RAM)
+011A06	BPCM: Urządzenie sterowania wewnętrznymi błędami sprzętu (ROM)
+011A07	BPCM: Sensor prądu, napięcie zasilające poza obszarem docelowym
+011A08	BPCM: Bateria wysokiej napięcia Ochrona, kontakty klejące
+011A09	HCP: Wyłączenie wysokiego napięcia za pomocą pyrofusów (integrowane w SBK)
+011A0A	HCP: Sygnał wejściowy znajduje się poza zasięgiem napięcia
+011A0B	BPCM: Bateria wysokiego napięcia, sumy poszczególnych napięć czujników nie do wiedzy
+011A0C	BPCM: Urządzenie sterujące, napędy zasilania
+011A0D	BPCM: Urządzenie sterowania, napędy zasilania
+011A0E	MCPB: Błąd w weryfikacji wewnętrznego urządzenia elektrycznego 1. Dane kalibracyjne dla czujników wysokiego napięcia nieważne
+011A0F	MCPA: Błąd w weryfikacji wewnętrznego urządzenia elektrycznego 2. Dane kalibracyjne dla czujników wysokiego napięcia niezależne
+011A10	MCPB: Wskaźnik czujnika temperatury nie do uznania
+011A11	MCPA: Wskaźnik czujnika temperatury nie do uznania
+011A12	BPCM: Ochrona, napięcie napędowe
+011A13	BPCM: Ochrona, napięcie zasilania
+011A19	BPCM: Bateria wysokiej napięcia, kilka czujników temperatur nie działa
+011A20	BPCM: Nie udało się uruchomić sieci wysokiego napięcia, obciążenie wstępne jest zbyt wolne
+011A21	HCP: Wysokiego napięcia sieć sterująca niepotrzebnie otwarcie wykryta.
+011A25	MCPB: PEB wewnętrzne błędy odwrotnie przepływ nad przełącznikiem.
+011A26	MCPA: Nieprawidłowe włączenie wewnętrznego inwertera PEB, przepływ na przełączniku, wyłączanie maszyny elektryczne
+011A2A	MCPA: PEB wewnętrzne napięcie logiczne (5V) przyczynę nadmiaru w sieci (strona nisko napięcia)
+011A2B	MCPA: PEB wewnętrzne napięcie logiczne (5V) do niskiej przyczyny w sieci pokładowej (strona nisko napięcia)
+011A2C	MCPB: PEB wewnętrzne napięcie logiczne (5V) przyczynę nadmiaru w sieci (strona nisko napięcia)
+011A2D	MCPB: PEB wewnętrzne napięcie logiczne (5V) do niskiej przyczyny w sieci pokładowej (strona nisko napięcia)
+011A30	BPCM: Przewód przebudowy 1, krótki po masie
+011A31	BPCM: Przewód przebudowy 1, krótki po plus
+011A32	BPCM: Przewód budzący 2, krótki po plus
+011A33	MCPA: PEB wewnętrzne zasilanie napięcia (15V) przyczyną nadmiaru PEB wewnątrz
+011A34	MCPA: PEB wewnętrzne zasilanie napięcia (15V) do niskiej przyczyny PEB wewnątrz
+011A35	MCPB: PEB wewnętrzne zasilanie napięcia (15V) przyczyną nadmiaru PEB wewnątrz
+011A36	MCPB: PEB wewnętrzne zasilanie napięcia (15V) do niskiej przyczyny PEB wewnątrz
+011A37	MCPA: PEB wewnętrzne sterowanie nadprzedziałem biegu obrotowego niewiarygodne
+011A38	MCPB: PEB wewnętrzne sterowanie nadprzedziałem biegu obrotowego niewiarygodne
+011A40	HCP: HCP błędy wewnętrznych urządzeń sterowania
+011A41	HCP: Nieprawidłowy przegląd RAM wewnętrznego sterownika HCP
+011A42	HCP: Głupy wewnętrzne urządzeń sterowania HCP EEPROM Głupki w pisaniu
+011A43	HCP: HCP wewnętrzne błędy urządzenia sterującego procesor sprzęt: błędne zewnętrzne komputery monitorujące
+011A44	HCP: HCP wewnętrzne urządzenia sterowania błędem procesor hardware.
+011A45	HCP: HCP wewnętrzne błędy urządzenia sterowania nie został zaprogramowany
+011A46	HCP: HCP wewnętrzne błędy urządzenia sterowania EEPROM błędy odczytu
+011A47	HCP: HCP wewnętrzne błędy urządzenia sterowania procesor problem wydajności
+011A48	HCP: HCP błędy wewnętrznych urządzeń sterowania RAM błędy redundancji danych
+011A4F	MCPB: PEB wewnętrzne sterowanie błędy oprogramowania lub urządzenia sterowania nieprogramowane.
+011A50	MCPB: PEB wewnętrzne sterowanie RAM błędy pamięci
+011A51	MCPB: PEB wewnętrzne sterowanie ROM błędy pamięci czytelnej
+011A52	MCPA: PEB wewnętrzne sterowanie błędy oprogramowania lub urządzenia sterowania nieprogramowane.
+011A53	MCPA: PEB wewnętrzne sterowanie RAM błędy pamięci
+011A54	MCPA: PEB wewnętrzne sterowanie ROM błędy pamięci czytelnej
+011A55	EMPI: PEB wewnętrznego urządzenia sterowania błędem nadtemperatury hybrydowe sterowanie pompą olejową.
+011A5A	BPCM: Bateria wysokiego napięcia, monitorowanie przewodu, awaria
+011A69	EMPI: W przypadku baterii wysokiego napięcia, w przypadku baterie wysokiego napędu.
+011A6A	EMPI: Nadwyżka napięcia z baterii o wysokiej mocy.
+011A6B	EMPI: Wysoki napięcie czujnika fazy U błędów ogólnych.
+011A6C	EMPI: Wysoki napięcie czujnika fazy V ogólnych błędów.
+011A6D	EMPI: Wysoki napięcie czujnika fazy W błędów ogólnych.
+011A6E	EMPI: Nadprędkość pompy olejowej hybrydowej.
+011A6F	EMPI: Brak izolacji Utrata izolacji Przewód elektryczny lub utrata izolacyjna pompa ołów hybrydowych
+011A70	EMPI: PEB wewnętrznego urządzenia sterowania błędy obszaru przekroczenie czujnika wartość czujnika prądu.
+011A71	EMPI: PEB wewnętrznego urządzenia sterowania błędy obszaru przekroczenie czujnika wartości czujnika prądu.
+011A74	EMPI: PEB wewnętrznego urządzenia sterowania błędy obszaru przekroczenie czujnika wartości czujnika napięcia.
+011A75	EMPI: PEB wewnętrznego urządzenia sterowania błędy obszaru podprzedziału czujnik wartości czujnika napięcia.
+011ABE	BPCM: Nad temperaturą, przekroczeniem 2. progu
+011AC6	MCPA: Utrata sygnału prędkości czujnika pętli w silniku spalania (sygnał wykorzystywany przez funkcję komfortu zachowanie startowania)
+011AC7	MCPA: Unplausibility Sygnał prędkości skręcenia czujnika w silniku spalania (sygnał wywołany funkcją komfortu zachowanie startowania)
+011ADC	MCPB: PEB wewnętrzne sterowanie EEPROM błędy
+011ADD	MCPA: PEB wewnętrzne sterowanie EEPROM błędy
+011ADE	MCPA: PEB wewnętrzne sterowanie napędem (14V) Spannie zbyt niskie. Przyczyna w sieci.
+011ADF	MCPA: PEB wewnętrzne sterowanie napędowe (14V) Nadmiar napięcia. Przyczyna w sieci.
+011AE0	MCPB: PEB wewnętrzne sterowanie napędem (14V) Spannie zbyt niskie. Przyczyna w sieci.
+011AE1	MCPB: PEB wewnętrzne sterowanie napędowe (14V) Nadmiar napięcia. Przyczyna w sieci.
+011AE5	BPCM: Schutzsteuerung, sygnał von HCP niespodziewany
+011AE7	BPCM: Bateria wysokiej napięcia, odporność wewnętrzna na izolację poniżej 2. progu
+011AE8	MCPB: PEB wewnętrzne sterowanie wewnętrzną elektryczną maszynę z napędem 1 Sensor napięcia wysokiego napięcia
+011AE9	MCPB: PEB wewnętrzne sterowanie wewnętrzną maszynę elektryczną 1 Sensor wysokiego napięcia Przesłanie po przekroczeniu lub przerwaniu przewodu
+011AEA	MCPA: PEB wewnętrzne sterowanie wewnętrzną maszynę elektryczną z napędem 2 Sensor napięcia wysokiego napięcia
+011AEB	MCPA: PEB wewnętrzne sterowanie podłączoną wewnętrzną maszynę elektryczną 2 Sensor wysokiego napięcia Przesłanie po przekroczeniu lub przerwaniu przewodu
+011AEC	MCPB: PEB wewnętrzne sterowanie mechanizmem elektrycznym włączony wewnętrznie 1 Sensory napięcia wysokiego napięcia
+011AED	MCPA: PEB wewnętrzne sterowanie mechanizmem elektrycznym wewnętrznym 2 Sensory napięcia wysokiego napięcia błędy w przewodzie.
+011AEE	MCPB: PEB wewnętrzne sterowanie napędową wewnętrzną maszynę elektryczną 1 podwyższenie obszaru
+011AEF	MCPA: PEB wewnętrzne sterowanie napędową wewnętrzną maszynę elektryczną 2 obszary podwyższenie napięcia wysokiego napięcia z baterii wysokiego napędu
+011AF0	MCPB: PEB wewnętrzne sterowanie przewodnikiem wewnętrznej elektrycznej 1 Zasilanie przewodów wysokiego napięcia błędy Odporność do izolacji jest zbyt niska
+011AF1	MCPB: PEB wewnętrzne sterowanie wnętrza elektryczna 1 Zasilanie przewodów wysokiego napięcia ostrzeżenie
+011AF2	MCPA: PEB wewnętrzne sterowanie przewodnikiem wewnętrznej maszyny elektrycznej 2 Wypłaty przewodów wysokiego napięcia błędy Odporność do izolacji jest zbyt niska
+011AF3	MCPA: PEB wewnętrzne sterowanie przewodnik wewnętrzny elektryczny 2 zasilanie przewodów wysokiego napięcia ostrzeżenie
+011AF4	MCPB: PEB wewnętrzne sterowanie mechanizmem elektrycznym włączającym się wewnętrznie 1 monitorowanie izolacji krótko zamknięte według masy
+011AF5	MCPB: PEB wewnętrzne sterowanie wnętrza elektryczna 1 Przegląd izolacji krótki po przełączeniu lub przerwaniu przewodów
+011AF6	MCPA: PEB wewnętrzne sterowanie elektrycznym mechanizmem wewnętrznym 2 nadzór izolacyjny
+011AF7	MCPA: PEB wewnętrzne sterowanie wnętrza elektryczna maszyny podłączona 2 nadzór izolacyjny krótki przełączenie po przekroczeniu lub przerwaniu przewodu
+011AF8	MCPB: PEB wewnętrzny inwerter błędne zakłócenie sterowanie elektryczna maszyna 1, test ścieżki przełączenia
+011AF9	MCPB: PEB wewnętrzny inwerter błędne zakłócenie sterowanie elektrycznym maszyną 1, włączenie
+011AFA	MCPA: PEB błędy wewnętrzne urządzenia sterujące programowanie inicjalizacja nieprawidłowa.
+011AFB	MCPB: PEB wewnętrzne błędy w oprogramowaniu, nieprawidłowe sterowanie programem.
+011AFE	MCPA: PEB wewnętrzny inwerter błędne zakłócenie sterowanie elektryczna maszyna 2, test ścieżki przełączenia
+011AFF	MCPA: PEB wewnętrzny inwerter błędne zakłócenie sterowania elektryczna maszyna 2, włączenie
+011B01	MCPA: PEB wewnętrzne błędy w oprogramowaniu, nieprawidłowe sterowanie przebiegiem programu.
+011B03	MCPB: Przekaźnik wewnętrzny 1 Utrata/przerwanie
+011B04	MCPA: Wnętrze przekładnika elektryczny 2 Utrata/przerwanie Informacje o śladzie
+011B05	MCPA: PEB błędy zewnętrzne wewnętrzne urządzenie elektryczne 1 High Voltage Interlock Loop zablokowane/ wysokiego napięcia kontakty monitorujące przerwane.
+011B06	MCPA: PEB błędy zewnętrzne wewnętrzna maszyna elektryczna 2 High Voltage Interlock Loop zablokowany/ wysokiego napięcia kontaktów monitorujący przerwany.
+011B07	MCPB: PEB wewnętrzne sterowanie napędową wewnętrzną maszynę elektryczną 1 obszary podwyższenie napięcia wysokiego napięcia z baterii wysokiego napędu
+011B08	MCPA: PEB wewnętrzne sterowanie napędową wewnętrzną maszynę elektryczną 2 obszary podwyższenie napięcia wysokiego napięcia z baterii wysokiego napędu do niskiego
+011B09	MCPB: PEB wewnętrzne sterowanie: zasilanie napięcia (14V) zbyt niskie do pracy urządzenia sterującego
+011B0A	MCPA: PEB wewnętrzne sterowanie: zasilanie napięcia (14V) zbyt niskie do pracy urządzenia sterującego
+011B0F	MCPB: Włączenie elektrycznej maszyny 1 błąd rozpikujące się błędy.
+011B10	MCPA: Włączenie elektrycznej maszyny 2 błędy Ucz się rozwiązywania nie udało się.
+011B11	HCP: Nieprawdopodobność wykrywania momentu obrotowego.
+011B12	HCP: Nieprawdopodobność wykrywania momentu obrotowego.
+011B18	HCP: Hybrydowy pompę olejową nieprawidłowo stwierdzony stan
+011B20	BPCM: Authentifizierung der Kuhlpumpe noch gesperrt durch Battery-Control-Modul
+011B21	HCP: Nieprawdopodobność pomiędzy dynamicznym momentem straty i HCP wewnętrznie obliczonym momentem strat
+011B22	BPCM: Bateria wysokiego napięcia, odporność wewnętrzna na izolację poniżej 1 progu
+011B27	HCP: Wykorzystanie energii elektrycznej w celu zwiększenia poziomu energii elektryczna
+011B28	BPCM: Pompę sterującą z ograniczoną eksploatacją
+011B29	BPCM: Pompy do czyszczenia, działanie bez czyszczenia
+011B2A	BPCM: Pompę, nadpłyn lub nadprzyrost
+011B2B	BPCM: Wypuszczona pompa sterująca
+011B2D	BPCM: Podłączenie przewodów, sieć wysokiego napięcia, przerwanie przewodów
+011B2F	BPCM: Aktywacja sieci wysokiego napięcia nie działała, ochrona otwarta
+011B30	HCP: Właściwe miejsce parkingowe jest wpisane, nie ma potrzeby parkowania.
+011B31	HCP: HCP wewnętrzna kontrola przewodnika.
+011B32	HCP: Nie wykrywam aktualnej pozycji parkingowej.
+011B33	HCP: Własne monitorowanie przewodników HCP, aktualna pozycja parkingowa niewidoczna i nie do wiedzy.
+011B34	HIM: Węgiel, bateria wysokiego napięcia, duemny zawór wodny do przewodu wymiany ciepła
+011B35	HIM: Cykl biegły bateria wysokiej napięcia, duo-walut wodny do wymiennika ciepła, przewód krótki w zależności od masy
+011B36	HIM: Cykl kupkowy Bateria wysokiego napięcia, duemny zawór wodny do wymiany ciepła, przerwanie przewodów
+011B37	HIM: Cykl biegówkowych Bateria wysokiego napięcia, duemny zawór wodny do akumulatora biegówcowego, przewód krótkotrwały do plus
+011B38	HIM: Cykl biegów, akumulator wysokiego napięcia, duemny zawór wodny do akumulatora biegów; przewód krótki w zależności od masy
+011B39	HIM: Cykl biegówkowych Bateria wysokiego napięcia, duemny zawór wodny do akumulatora biegówcowego, przerwanie przewodów
+011B3F	BPCM: Wysokiego napięcia sieć, nadprzestrzenność
+011B40	BPCM: Odcięte odłącza wysokiej napięcia (Service Disconnect)
+011B41	BPCM: Ochrona otwarta z powodu błędu wewnętrznego lub błędów komunikacyjnych
+011B42	BPCM: Przeciwostępność przed obciążeniem, aktywna ochrona przed nadgrzewaniem
+011B43	BPCM: Wysokiej napięcia sieci, odporność na izolację poniżej 2. wartości pływu
+011B44	BPCM: Wysokiego napięcia sieć, odporność na izolację poniżej 1.
+011B45	BPCM: Bateria wysokiego napięcia Plus-pole i zabezpieczenie przed obciążeniem, kleje się kontakty
+011B46	BPCM: Bateria wysokiego napięcia Minuspol ochrona, kontakt kleje
+011B47	BPCM: Wysoka bezpieczeństwo, funkcja diagnostyczna wyłączona
+011B48	BPCM: Pompę do ogrzewania, prędkość obrotu niewyraźna
+011B4A	HCP: Sprzęt sterowania hybrydowym napędem, błędy wewnętrzne
+011B4B	HCP: Pod napięciem wykryto sieć wysokiego napięcia.
+011B4C	HCP: Nadpłynność wykryta sieć komórkowa.
+011B4D	HCP: System sterowania napędem hybrydowym, wewnętrzna kontrola przepływu - błędne polecenie
+011B4E	HCP: System sterowania napędem hybrydowym, wewnętrzna monitorowanie prędkości przekładów - nieprawidłowy sygnał pozycji przewodnika
+011B4F	HCP: Wykrywanie i monitorowanie systemów sterujących silnikiem hybrydowym, wewnętrzne monitorowanie biegów - niewłaściwa pozycja biegu
+011B50	HCP: Wykrywanie i monitorowanie biegów - prędkość pojazdu
+011B51	HCP: HCP wewnętrzne monitorowanie przewodnika przekładów nieprawdopodobność prędkości pojazdu z biegiem.
+011B5F	HCP: Nieprawdopodobność pomiędzy obliczonym poziomem aktualności1 a poziomem realności2
+011B71	HCP: Wyłączenie systemu spowodowane przez sterowanie baterią
+011B72	HCP: Wypadek systemu spowodowany przez sterowanie elektroniczną
+011B73	HCP: Wyłączenie systemu spowodowane nieprawidłowym czujnikiem
+011B74	HCP: Systemy wyłączone przez reakcję zastępczą w czasie awaryjnego biegu
+011C43	BPCM: Wypuszczalność ciepła, czujnik ciepła ciepła
+011C44	BPCM: Wynik ciepła, czujnik temperatury ciepła
+011C45	BPCM: Wypuszczalny, czujnik temperatury, wartość nad docelową
+01215C	HCP: Przesunięcia wyjściowe, niewiarygodne z liczbą kół
+012533	HCP: Wchodzący sygnał czuwanie otwarte
+012797	HCP: Hybrydowa pompa olejowa odbiegająca od biegów docelowych
+015001	SBA: Prężnik zwiększający siłę hamowania
+015002	SBA: Brak napędowy węża błędy elektryczne
+015003	SBA: Przekazywanie podciśnienia z osłabieniem siły hamowania
+015010	SBA: Sensor ciśnienia Tandemhauptzylindra 1 Sygnał zakłócony, plausibilita
+015011	SBA: Sensor ciśnienia Tandemhauptzylindra 2 Sygnał zakłócony, plausibilita
+015012	SBA: Część zębów silnikowych, czujnik ciśnienia
+015013	SBA: Czujnik ciśnienia zębów głównych 2 błędy elektryczne
+015016	SBA: Wykonanie inicjalizacji czujników ciśnienia hamulcowego
+015020	SBA: Wykorzystanie siły hamulcowej, czujnik drogi sygnał
+015021	SBA: Wykorzystanie silnika hamulcowego
+015030	SBA: Szałka czujnika ciśnienia elektryczne1
+015031	SBA: Nieprawidłowy czujnik ciśnienia kanał elektryczny 2
+015032	SBA Sensor podciśnienia Sygnały wiarygodności
+01503F	SBA: Sensory napięcie zasilania
+015040	SBA: Pompa próżniowa błędy elektryczne
+015050	SBA: System hamulcowy - uszkodzenie elektryczne czujnika ciśnienia
+015051	SBA: System hamulcowy - uszkodzenie elektryczne zaworu
+015052	SBA: Jednostka symulacyjna systemu hamulcowego - ogólne błędy
+015062	SBA: Sterowanie węglowodłowe zestawu hamulcowego - krótko zakończone według masy
+015063	SBA: Przesłonecznik węglowy hamulcowy, krótki po Plus
+015067	SBA: Przekaźnik węgla hamulcowego nadpłyn
+015068	SBA: Wykładnik skrętu hamulcowego
+015069	SBA: Wykładnik wzorów hamulcowych
+015070	SBA: Testa wstępna
+015071	SBA: Zatrzymaj siły i odzyskaj siły.
+015072	SBA: Przegląd DSC
+015073	SBA: Numer jazdy nieważny
+015080	SBA: Pod napięciem urządzenia sterowania
+015081	SBA: Przeciwspłynność urządzenia sterującego
+015082	SBA: Urządzenie sterowania: błędy wewnętrzne (hardware)
+01C073	HCP: HL-CAN Bus błędy w przewodzie
+01C074	HCP: HS-CAN Bus błędy w przewodzie
+01D800	BPCM: Pompę lodówkową, utrata komunikacji
+01D801	HCP: Brakuje wiadomości z DME w sprawie HL-CAN
+01D802	HCP: Brakuje wiadomości z TCM (Hybrid Driving Control)
+01D803	HCP: Brakuje wiadomości z BPCM (Hybrid High Voltage Battery).
+01D804	HCP: Brak wiadomości z urządzenia sterowania HIM (modul interfejsu hybrydowego) na HL-CAN
+01D805	HCP: Brakuje wiadomości z urzędu EMPI.
+01D806	HCP: Brakuje wiadomości z DSM (Hybrid Parking System)
+01D807	HCP: Brak wiadomości z urządzenia sterowania HIM (modul interfejsu hybrydowego) na HS-CAN
+01D808	HCP: Brakuje wiadomości z urządzenia sterującego APM (hybrid DC/DC converter)
+01D80A	SBA: Nieprawidłowa komunikacja z DSC
+01D80B	SBA: Nieprawidłowa komunikacja z procesorem HCP
+01D80C	SBA: PT-Can Bus Off błędy
+01D80D	SBA: HS-Can Bus Off błędy
+01D80E	SBA: Nieprawidłowa komunikacja z urzędem kierowniczym DME
+01D815	HCP: Działalności komunikacyjne z MCPA lub MCPB (hybryda 1 lub 2 sterowania silnikiem elektrycznym)
+01D818	HCP: HS-CAN Bus błędy w komunikacji z urzędem sterowania DME
+01D820	HCP: HS-CAN Bus błędy w komunikacji z urządzeniem sterowanym SBA (hybrydowy układ osłonięcia hamulca)
+01D870	MCPB: Brakuje wiadomości z DME na autobusie HS-CAN.
+01D871	MCPA: Brak wiadomości z DME na autobusie HS-CAN
+01D872	MCPA: Brak wiadomości z urzędu sterowania MCPB (Hybrid Electric Motor Control 2) o wewnętrznym połączeniu autobusowym PEB
+01D875	MCPB: Brak wiadomości z kierownictwa BPCM (Hybrid High Voltage Battery) na CAN Bus
+01D876	MCPB: Brak wiadomości z DME na autobusie HL-CAN
+01D878	MCPA: Brak wiadomości z kierownictwa BPCM (Hybrid High Voltage Battery) na CAN Bus
+01D879	MCPA: Brak wiadomości z DME na autobusie HL-CAN
+01D880	MCPB: Brak wiadomości z HCP (Hybrid-Master Control) o wewnętrznym połączeniu autobusowym PEB
+01D881	MCPA: Brak wiadomości z HCP (Hybrid-Master Control) o wewnętrznym połączeniu autobusowym PEB
+01D885	BPCM: Utrata komunikacji z HCP
+01D886	BPCM: Utrata komunikacji z nim
+01D891	EMPI: Brakuje wiadomości z urządzenia sterowania HCP (Hybrid Master Controller) na HL-CAN
+01D892	EMPI: Brak wiadomości z TCM (Hybrid Control) na HL-CAN
+01D89B	MCPB: Brak wiadomości z TCM (Hybrid Driving Control) na temat CAN-bus
+01D89C	MCPA: Brak wiadomości z TCM (Hybrid Driving Control) na temat CAN-bus
+FFFFFF	nieznane miejsce błędu

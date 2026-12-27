@@ -1,0 +1,55 @@
+005D0C	Modu oszczędności energii - aktywny --- (modu transportu aktywny)
+005D0D	Urząd zarządzający wewnętrznie - Konti - EEPROM błędy
+005D0E	Urządzający wewnętrznie - Konti - błędy w kołowaniu
+005D0F	Urządzenie sterowania wewnętrzne - Konty - błędy mechaniczne spojrzenia > - 10 stopni
+005D10	Urządzenie sterujące wewnętrznie - Konty - błędy poziomu temperatury
+005D11	Urządzenie sterujące wewnętrznie - Konty - Modul mocy błędy zewnętrzne (30 ms)
+005D12	Urządzenie sterujące wewnętrznie - Konti - Modul mocy błędy wewnętrznej 1 (10 ms 0 Z)
+005D14	Internalny urządzenie sterowania - Konti - błędy w pamięci RAM/ROM
+005D15	Urząd zarządzający wewnętrznie - Konty - błędy obserwacyjne
+005D16	Urządzenie sterowania wewnętrzne - Konti - błędy w oprogramowaniu startowym
+005D17	Urządzenie sterowania wewnętrzne - Konti - błędy w oprogramowaniu startowym
+005D18	Urząd zarządzający wewnętrznie - Konta - Dane produkcyjne błędy
+005D19	Urząd podatkowy wewnętrzny - Konti - Nieznana wersja HW
+005D1A	Kodowanie - niepowodzona transakcja
+005D1B	Kodujące - błędne podpis
+005D1C	Kodowanie - nieważne dane
+005D1D	Kodujące - Niekodujące dane podatkowe
+005D1E	Kodujące - fałszywe pojazd
+005D1F	Flash - zablokowany
+005D20	Flash - nie udało się napisać
+005D21	Flash - niepoczytanie
+005D22	Flash - nie udało się porównać
+005D24	Diagnostyczny mistrz - wyciągnięcie kolejki
+005D25	Nieprzechodząca pamięć - niewykonanie zapisu
+005D26	Nieprzechodząca pamięć - brak odczytu
+005D27	Nieprzerwana pamięć - nie udało się przeprowadzić kontroli
+005D28	Nieprzechodzące pamięć - Utryski nie udały się
+005D29	Nieprzerwana pamięć - całkowicie nie udało się zapisać
+005D2A	Nieprzerwana pamięć - Całkowita porażka odczytu
+005D2B	Nieprzechodząca pamięć - Fałszywy identyfikator konfig
+0065AC	Kalibracja - nie wykonana
+0065AD	Przekazywanie napięcia - Pod napięciem urządzenie sterujące FRR
+0065AE	Przekazywanie napięcia - nadpłynność urządzenia sterującego FRR
+0065AF	Przekazywanie napięcia - Pod napięciem pojazdu
+0065B0	Przekazywanie napięcia - Nadpłynność pojazdu
+0065B1	Nieprawidłowe funkcjonowanie - czujnik - Dejustowany
+0065B2	Nieprawidłowe funkcjonowanie - czujnik - ślepoty
+0065B3	Nieprawidłowe działanie - czujnik - nadmierna temperatura
+0065B4	Nieprawidłowe funkcjonowanie - czujnik - zbyt niska temperatura
+0065B7	Interfejs LDM - Nieprawdopodobne wartości, FRR
+0065B8	Działalność nieprawidłowego czujnika - Nieprawidłowe zaburzenia radarowe - Promieniowanie/interferencja
+00D147	Działalności komunikacyjne SF-CAN
+00D154	Błąd sygnału - Pojazd dane SF-CAN 1,0x 733 - Nieprawidłowy / Nieodpowiedziany / Żywy / Suma czekowa
+00D156	Błąd sygnałowy - Pojazd dane SF-CAN 3,0x 704 - Nieprawidłowe / Nieodpowiedziane / Żywe / Suma czekowa
+00D157	Błąd sygnałowy - Pojazd dane SF-CAN 4, 0x705 - Nieprawidłowe / Nieodpowiedziane / Żywe / Sumę czekową
+00D158	Błąd sygnałowy - Pojazd dane SF-CAN 5, 0x706 - Nieprawidłowe / Nieodpowiedziane / Żywe / Sumę czekową
+00D159	Błąd sygnałowy - prędkość koła SF-CAN, 0x707 - Nieprawidłowy / Nie zdefiniowany / żywy / sumę czekową
+00D15A	Błąd w wiadomości - Pojazd dane SF-CAN 1, 733 - Timeout
+00D15C	Błąd w wiadomości - Pojazd dane SF-CAN 3, 704 - Timeout
+00D15D	Błąd w wiadomości - Pojazd dane SF-CAN 4, 705 - Timeout
+00D15E	Błąd w wiadomości - Pojazd dane SF-CAN 5, 706 - Timeout
+00D15F	Nieprawidłowy / Nie zdefiniowany / Żywy / Sumę czekową
+00D167	Błąd w wiadomości - prędkość koła SF-CAN, 707 - Timeout
+00D168	Błąd w wiadomości - Status LDM, 701 - Timeout
+00FFFF	nieznane miejsce błędu

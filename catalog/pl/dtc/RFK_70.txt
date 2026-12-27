@@ -1,0 +1,22 @@
+00A808	SG błędy
+00A809	EOL błędy w przeglądzie
+00A80A	Wyjście optyczne ogrzewanie błędne
+00A80B	Wiadomość wideo RGB nieprawidłowa
+00A80C	Wiadomość FBAS błędna
+00A80D	Wpływ pracy nieprawidłowy
+00A80E	Temperatura otoczenia jest zbyt wysoka
+00A811	Aktywny sposób oszczędności energii
+00A812	Wykluczenia z czasem
+00A813	Zmiana czasu
+00A814	Wykluczalny błąd w kącie kierownicy
+00A815	Status błędu w czasie wycofania PDC
+00A816	Działalność PDC
+00A817	Węzeł kierowcy nieprzydatny
+00A818	Dane PDC nieważne
+00A819	Wypłata w czasie GangR
+00A81A	Prędkość błędu w czasie wycofania
+00A81B	Wykluczenie w czasie ruchu
+00A81C	Wykluczenie włączenia
+00E6C4	Działalność linii
+00E6C7	CAN-Bus błędy komunikacyjne
+00FFFF	nieznane miejsce błędu

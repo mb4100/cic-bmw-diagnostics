@@ -1,0 +1,33 @@
+00A1E8	Linkowy silnik wentylacyjny
+00A1E9	Węglowodór w prawo
+00A1EA	Szybkie silniki
+00A1EB	Wymień silnika na prawo
+00A1EC	Stopień końcowy
+00A1ED	Poti temperatura w lewo
+00A1EE	Poti temperatury w prawo
+00A1EF	Poci gbleze po lewej stronie
+00A1F0	Poti Geblaese po prawej
+00A1F1	Wykorzystywane w oparciu o urządzenia
+00A1F2	Temperatura warstwy na lewo
+00A1F3	Temperatura warstwy w prawo
+00A1F4	Monitor odbierania klawiszy
+00A1F5	Przeciwkość przedniej fali środka chłodniczego
+00A1F6	Podłoga przewodu chłodniczego
+00A1F7	Świetlenie symboli po lewej stronie BDT
+00A1F8	Oświetlenie symboli
+00A1F9	OFF oświetlenie funkcjonalne
+00A1FA	Światło funkcjonalne MAX-AC
+00A1FB	Światło funkcjonalne
+00A1FC	Monitor VCC lewy satelitarny
+00A201	KCAN: Temperatura zewnętrzna (kombi)
+00A202	KCAN: Dyming (LSZ)
+00A203	KCAN: Status zatłoczenia (CAS)
+00A204	KCAN: Prędkość silnika (DME1)
+00A205	KCAN: Powermanagement Bateria napięcia (PM)
+00A206	KCAN: Temperatura średnia węgla (DME1)
+00A207	Aktywny sposób oszczędności energii
+00E744	KCAN, fizyczne błędy autobusowe
+00E745	błędy w zarządzaniu siecią
+00E746	MUX4 błędy autobusowe
+00E747	Kontrolator CAN, wyłączony
+00FFFF	nieznane miejsce błędu

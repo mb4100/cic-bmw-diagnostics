@@ -1,0 +1,53 @@
+009C48	Wyrzuty z powietrza (LIN)
+009C49	Wykładnik powietrza do prawej strony (LIN)
+009C4A	Świeży powietrze/przegląd powietrza/prężnik stawkowy (LIN)
+009C4B	Wyrzuty z zakładki do zamrożenia (LIN)
+009C4C	Wyrzuty z zakładów do przechowywania
+009C4D	Systemy napędowe (LIN)
+009C4E	Wyrobki z zakładów do przechowywania
+009C50	Wyrzuty z zakładów do przechowywania
+009C52	Wyrzuty z zakładów do przechowywania
+009C53	PTC (LIN)
+009C54	Posiadanie adresów samochodowych (LIN)
+009C56	Temperaturowe podnóżki
+009C58	Wnętrza czujnika temperatury
+009C5F	Temperaturowe przewiewanie
+009C61	5V wyjście peryferyjne
+009C62	Wyrzuty i odpady
+009C63	Przełączniki dysku scenograficznego
+009C6C	12V wyjście peryferyjne
+009C6E	Sensor słoneczny
+009C75	Podpięcie/przekrojenie
+009C7B	Wnętrza do przepływu
+009C8F	Interwencja w zakresie zarządzania energią
+009C90	Uszkodzony urządzenie podatkowe
+009C97	Wyrównanie
+009CA7	Aktywny sposób oszczędności energii
+009CBE	Wariacja SZM
+00E704	CAN-BUS - fizyczne błędy autobusowe
+00E707	Can-bus off
+00E714	Status klepów
+00E715	Wystarczy przesłanie temperatury zewnętrznej
+00E716	Wystarczy, że wiadomość dimming
+00E717	Wyniki komunikacji
+00E718	Status prądu chłodnego obwodu
+00E719	Kilometry odległości / zasięgu
+00E71A	/Mówienie /Rot moment 3
+00E71B	/Można przesłanie Warmestrom silnik
+00E71C	Szybkość wiadomości Can
+00E71D	Status PDC
+00E71E	Status BFS
+00E71F	Status FAS
+00E720	Can-message Powermanagement Kontrola konsumpcji
+00E721	Czujnik statusu Can-Botschaft AUC
+00E722	Status wiadomości
+00E723	CAN status wiadomości przełomowy
+00E724	CAN status przesłania Funduszu
+00E725	Numer jazdy
+00E726	Wydziały CAN-Message
+00E727	CAN-message LCD światłowodość
+00E728	CAN Relatywne czas
+00E729	CAN status wiadomości HDC
+00E72D	CAN status sprężarki klimatycznej
+00E72E	CAN status wiadomości MSA
+00FFFF	nieznane miejsce błędu

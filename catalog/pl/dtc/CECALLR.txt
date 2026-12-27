@@ -1,0 +1,35 @@
+00A9E9	Aktywny
+00A9F3	Pamięć flash nie może być napisana
+00A9F4	Z pamięci flash nie można było przeczytać
+00A9F5	Nie można uzyskać dostępu do pamięci flash
+00A9F6	Nie można usunąć pamięci flash.
+00A9FA	Brak komunikacji z odbiornikiem GPS
+00A9FC	Brak komunikacji z modułem wewnętrznym odbiorcy
+00A9FE	Brak dostępu do wewnętrznej karty SIM
+00AA00	Karta SIM jest zamknięta
+00AA01	karta SIM nie jest włączona
+00AA02	Antenna GPS: krótki okrąg na pozytywny
+00AA03	Antenna GPS: Przerwanie
+00AA05	Błąd LED awaryjny
+00AA06	Przycisk awaryjny: krótki
+00AA07	Przycisk awaryjny: Przerwanie
+00AA08	Mikrofon 1: Przerwanie
+00AA0A	Antenna wspierająca GSM: przerwa
+00AA0B	Antenna GSM: Przerwanie
+00AA0D	hardware reset
+00AA0E	oprogramowanie odresetowane
+00AA0F	Brak airbagów z sygnałem żywym podczas uruchomienia
+00AA10	Wypłynęła airbag z sygnałem żywym
+00AA11	makijaż z nieznanego powodu
+00AA12	Mikrofon 1: Krótkoobjście do pozytywnego
+00AA13	Mikrofon 1: Krótkoobjście do ziemi
+00AA17	Antena wsparcia GSM: krótkoobwodnik do pozytywny
+00AA18	Antenna wsparcia GSM: krótki obwod do ziemi
+00AA19	Antenna GSM: krótki obwod do pozytywny
+00AA1A	Antenna GSM: krótkociąg do ziemi
+00AA1B	Głosniki awaryjne: krótki okrąg do pozytywny
+00AA1C	Głosniki w nagłych wypadkach: Przerwa
+00AA1D	Głosniki awaryjne: krótki obwod do ziemi
+00E147	Autobus CAN: krótki
+00E150	CAN bus: message Error
+00FFFF	nieznana wina

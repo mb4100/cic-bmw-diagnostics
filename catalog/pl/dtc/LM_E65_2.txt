@@ -1,0 +1,25 @@
+009CA8	wewnętrzny błąd: LM
+009CA9	clamp 30A connection defect
+009CAA	clamp 30B connection defect
+009CAB	jeden przyczep 15 brakuje
+009CAC	uszkodzenie przełącznika światła hamulcowego
+009CAD	b) błędy w komunikacji AHM
+009CAE	uszkodzenie jednostki operacyjnej
+009CAF	uszkodzenie pozycji przełącznika światła 1
+009CB0	uszkodzenie pozycji przełącznika światła 2.
+009CB1	uszkodzenie potencjometru osłabiającego
+009CB2	Wady potencjometru VHAC
+009CB3	uszkodzenie czujnika przedniego poziomu
+009CB4	uszkodzenie czujnika poziomu tylnego
+009CB5	w systemie
+009CB6	VHAC coil broken
+009CB7	Wady kierowcy VHAC
+009CB8	nowe awarie 1
+009CB9	nowe awarie 2
+009CBA	nowe awarie 3
+00E504	CAN-Low: fizyczny błąd
+00E505	Wysoki, krótki obwod
+00E506	przemiana na ziemi: zbyt wysoka
+00E507	Controller, bus off
+00E53E	przedawkowanie wysyłania telegramów
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,488 @@
+022900	Aktywny sposób oszczędności energii
+022908	Kodowanie: urządzenie sterowania nie jest kodowane
+022909	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02290A	Kodowanie: podpis danych kodujących nieważne
+02290B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02290C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF29	Wpis błędu w zakresie błędów składników tylko do celów testowych
+030541	SBS Funkcja czujnika żarówki Modelowy błąd czujnika 1
+030543	SBS Funkcja czujnika dźwiękowego czujnika sygnałowego 1
+030545	SBS Funkcja czujnika żarcia Oprogramowanie obliczania różnorodności HL
+03054A	SBS funkcja kąt kierownicy skuteczny błędy modelu
+03054B	SBS funkcja kąt sterujący skuteczne monitorowanie krawędzi
+03054E	SBS funkcja kąt sterujący skutecznie różnorodniejsza obliczanie HL oprogramowanie
+030557	SBS Funkcja kąt jazdy kierowcy Dane adaptacyjne dotyczące tolerancji na kąt jazdu do maksymalnej wartości
+03055A	SBS Funkcja czujnika prędkości przyspieszenia błędy modelu
+03055B	SBS Funkcja czujnika prędkości przyspieszenia jakość sygnału
+03055C	SBS Funkcja czujnika prędkości przyspieszania Oprogramowanie do obliczania różnorodności HL
+03056B	SBS Funkcja czujnika skrzyżowego przyspieszenia Sensor błędu modelu 1
+03056D	SBS Funkcja czujnika odcinkowego, czujnik jakości sygnału 1
+03056F	SBS Funkcja czujnika skrzyżowego przyspieszenia Oprogramowanie obliczeniowe HL
+03058A	QDMFzgZuPa-SBS Funkcja wykryta przez korektę ruchu
+03058C	SBS funkcja progu przejściowego monitorowania przyspieszania rozszerzone
+03058D	SBS Funkcja Prędkość koncentracji Różnorodność obliczeń HL
+03058E	SBS Funkcja czujników przyspieszania Dane nadawcze
+03058F	QDMFzgZuPa-SBS Funkcja zestawu czujników Zmieniony lub błędny numer serii
+030800	FAS - Globalne odłączenie bezpieczeństwa
+030801	FAS - ACC/DCC - Wyłączenie zabezpieczenia
+030802	FAS - Szybkość ograniczająca - Wyłączenie zabezpieczenia
+480681	Aktywny przewodnik budzenia - Bus Sleep zarejestrowany przy aktywnej przewodzie budzenia
+480686	Sensor prędkości koła - Po prawej stronie - nieprawidłowe rozpoznanie pojazdu
+48068A	Przewodniki pojazdów - Powoli przyspieszenie - Faza 2: Wielkość błędu
+48068B	Przewódcze pojazdów - Pośpieszenie skrzyżowe - Faza 2: Wielkość błędu zbyt duża
+48068C	Podmioty dystrybucyjne - łącze odłączone, ewentualnie przegrzewane
+48069B	RDCi zakłócenie połączenia radiowego przez wpływ obcych
+48069C	RDCi nie można wykryć (zbyt wiele RE)
+48069D	Regulatory pojazdów - Czy kąt jazdy VA koło - etap 1: wielkość błędu jest zbyt duża
+48069E	RDCi kalibracja nie wykrywa się
+4806A1	RDCi elektronika koła wszystkie cztery niewłaściwie zestawione
+4806A6	RDCi Elektrownia kołowa pozycja nieznana
+4806B1	Rygulatory pojazdów - Powoli przyspieszenie - Faza 1: zbyt duża wielkość błędu
+4806B2	Przewódcze pojazdów - Poświetlenie krzyżowe - Faza 1: zbyt duża wielkość błędu
+4806B4	Urządzenie sterowania wewnętrzne - główne błędy kierowcy
+4806B8	RDCi elektronika rowerowa przed lewo bez odbioru
+4806BA	Sensor próżniowy - plausi: przy napięciu hamulca silnika głównego
+4806D9	Władze krajowe - EEPROM błędy
+4806DA	RDCi elektronika rowerowa przed prawicem bez odbioru
+4806F0	RDCi elektronika rowerowa z tyłu na lewo bez odbioru
+4806F1	Czujnik ciśnienia - Przed prawicem - uszkodzony kontakt z wierszem lub czujnikiem
+4806F2	Czujnik ciśnienia - Z prawej strony - Nieprawdopodobna różnica ciśnienia
+4806F3	Czujnik ciśnienia - Z prawej strony - błędy w temperaturze
+4806F4	RDCi elektronika rowerowa z tyłu na prawej stronie bez recepcji
+4806F5	Czujnik ciśnienia - Z prawej strony - błędy w wyniku offsetu
+4806F6	Czujnik ciśnienia - Z prawej przodu - Płynność hydraulicznego układu hamowania
+4806F7	Czujnik ciśnienia - tylne linki - uszkodzony kontakt pióra lub czujnik
+4806F8	Czujnik ciśnienia - Lewy tylny bok - Nieprawdopodobna różnica ciśnienia
+4806F9	Czujnik ciśnienia - lewy od tyłu - błędy w temperaturze
+4806FA	RDCi elektronika rowerowa przednie lewo uszkodzona
+4806FB	Czujnik ciśnienia - tylne linki - Płynność hydraulicznego systemu hamulcowego
+4806FC	Sensor ciśnienia - lewy od tyłu - błędy offsetowe
+480702	RDCi elektronika koła przed prawicem uszkodzona
+480703	Urządzenie sterujące wewnętrznie - błędy węzłowe
+480704	Urząd podatkowy wewnętrzny - błędy w czasie trwania
+480705	Urządzenie sterowania wewnętrzne - HW błędy ASG wewnętrzna, system ASIC
+480706	Urząd zarządzający wewnętrznie - HW błędy ASG wewnętrzny
+480707	W internecie urządzenia sterowania - błędy w pamięci RAM/ROM
+480708	Urząd Internalny - błędy w wymaganie NM-shutdown
+480709	Urządzenie sterujące wewnętrznie - Nieprzewidywalna prądówka zawodowa
+48070B	Urządzający wewnętrznie - Konti - EEPROM błędy - Dane o wywiadzie
+48070C	Urząd podatkowy wewnętrzny - Konti - EEPROM błędy - Dane RPA
+48070D	Urządzający wewnętrznie - Konti - EEPROM błędy - Dane wejściowe
+48070E	Zmiany hamulcowe - błędy w możliwości wykonania
+48070F	RDCi elektronika koła z tyłu na lewo uszkodzona
+480710	Sensor prędkości kół - przedniej lewicy - plausi: kierunek obrotu
+480711	Sensor prędkości ruchu - Z prawej strony - Nieprawdopodobność w przypadku ustawienia ABS
+480712	Sensor prędkości kół - Z prawej strony - błędy elektryczne
+480713	Sensor liczby obrotu - Przed prawicem - Plausi: kierunek obrotu
+480714	Sensor prędkości kół - Przed prawej strony - Nieprawdopodobność w przypadku systemu ABS
+480715	Sensor biegów kółkowych - Przed prawicem - błędy elektryczne
+480716	Sensor prędkości obrotu - tylne linki - plausi: kierunek obrotu
+480717	Sensor prędkości ruchu - Linki tylne - Niewykonalność w przypadku ustawienia ABS
+480718	Sensor prędkości koła - Z tyłu - błędy elektryczne
+480719	Sensor liczby obrotu koła - Po prawej stronie tylnej - Plausi: kierunek obrotu
+48071A	Sensor prędkości ruchu - Po prawej stronie - Nieprawdopodobność w przypadku systemu ABS
+48071B	Sensor prędkości kół - Po prawej stronie - błędy elektryczne
+48071C	Pompy DSC - napięcie zasilania
+48071E	Urządzenie sterowania wewnętrzne - błędy w sprzęcie
+48071F	RDCi Elektrownia kołowa pozycja nieznana
+480728	RDCi elektronika koła z tyłu w prawo uszkodzony
+48072F	Kodowanie - funkcje dekodowane
+480730	Aktywator EPBi - Nieprawidłowe podłączenie elektryczne z tyłu
+480731	EPBi Aktuator - Niewłaściwy tylny napęd elektryczny
+480732	EPBi Aktuator zasilanie Linki uszkodzone
+480733	EPBi Aktuator zasilanie elektryczne Prawny defekt
+480734	EPBi ACTUATOR Links uszkodzony
+480735	EPBi aktywator Prawne defekt
+480744	EPBi Klawiszek przewodu 1 Przesłania krótkotrwałej KL30
+480745	EPBi Klawiszek strumienie 1 Krótki zakres po masie KL31
+480746	EPBi Klawiszek linii 1 Przerwanie linii
+480747	Epibi klawiszek przewód 2 Przesłania krótkotrwałej KL30
+480748	EPBi Klawiszek przewodnik 2 Krótki zakres po masie KL31
+480749	EPBi Klawiszek przewodnik 2 Przerwanie przewodnika
+48074A	EPBi Klawiszek przewodu 3 Przesłania krótkotrwałej KL30
+48074B	EPBi Klawiszek przewodnik 3 Krótki zakres po masie KL31
+48074C	EPBi Klawiszek przewód 3 Przerwa przewodu
+48074D	EPBi Klawiszek przewodu 4 Przesłania krótkotrwałej KL30
+48074E	EPBi Klawiszek przewodnik 4 Krótki zakres po masie KL31
+48074F	EPBi Klawiszek przewodu 4 Przerwa przewodu
+480750	EPBi Klawiszek przewodu 5 Przesłania krótkotrwałej KL30
+480751	EPBi Klawiszek strumienia 5 Krótki zakres po masie KL31
+480752	EPBi Klawiszek przewodu 5 Przerwanie przewodu
+480753	Światło funkcjonalne EPBi - Przekazywanie krótkotrwałego czasu KL30
+480754	Światło funkcjonalne EPBi - Przesłanie krótkie po masie KL31
+480756	Główną częstotliwość budzenia przycisku EPBi
+480757	EPBi przewody klawiszowe niepołączone
+480758	Główne uszkodzenie przycisku EPBi
+480759	Sygnał nieprawdopodobnych smakodawców
+48075F	EPBi Parkowa hamulca nie jest w pełni rozłączona
+480760	EPBi - Metoda montażu jest aktywna
+480762	EPBi Aktuator Links - Elektryczny skrót
+480763	EPBi Aktuator Prawo - Elektryczny krótki kurs
+480764	EPBi Aktuator Links - Wady elektryczne
+480765	EPBi Aktuator Prawo - błędy elektryczne
+480766	EPBi Aktuator Links - Elektryczny krótkotręt GND lub KL30
+480767	EPBi Aktuator Prawa - Elektryczny krótki przewód GND lub KL30
+480768	EPBi H-bruka - Defekt
+480769	EPBi H-bruks - nadtemperatura
+480771	Urząd podatkowy wewnętrzny - EPBi - ECU
+480774	Kontrola hamulca plausi funkcja ACC
+480775	Szencerek ścieżki hamowania - błędy elektryczne górnej paszy błędnej
+480776	Szencerek ścieżki hamowania - błędy elektryczne pod pasem błędnym
+480779	Urządzenie sterujące wewnętrzne naruszenie zabezpieczenia pamięci RAM
+48077C	RDCi elektronika rowerowa przedniej lewej baterie
+48077D	RDCi elektronika rowerowa przednia prawica bateria
+48077E	RDCi elektronika koła tylne lewo bateria napięcie
+48077F	RDCi elektronika rowerowa z tyłu w prawo bateria
+480780	RDCi Elektronika rowerowa
+480781	RDCi pozycja nieznanego fałszywego producenta
+48078A	Wszystkie koła łączące - pozycja łączenia jest otwarta, tylko napęd przedni
+480928	Sensor biegów - Z prawej strony - Brak zęba
+48092B	Przewódcze pojazdów - przyspieszenie skrzyżowe - etap 3: zbyt duża wielkość błędu
+48092F	EPBi Aktuator Niezgodny z stanem aktuatora
+480932	Sensor prądu hamulcowego - zbyt niski poziom prądu hamującego
+48093C	Regulatory pojazdu - Czy kąt jazdy VA koła - etap 3: wielkość błędu jest zbyt duża
+48095D	Przekazywanie napięcia lokalnego - Nadepłynność
+48095E	Główną zasilanie napięcia - Nadepływ wewnętrzny
+480964	Lokalne źródło napięcia - ciężkie obniżenie napięcia
+480965	Wyroby elektryczne i urządzenia elektryczne
+48096F	Przewódcze pojazdów - Powoli przyspieszenie - Faza 3: Amplityka błędu zbyt duża
+480975	Urządzenie sterujące wewnętrznie - odbiornik - błędy VIO
+480976	Wnętrza urządzenia sterowania - nadajnik - nadtemperatura
+4809AB	Główną zasilanie napięcia - Nadepływ zewnętrzny
+4809AC	Główną sieć napędową - nadpłynność zewnętrzna
+4809AD	Internalny urządzenie sterowania - nadajnik - Babbling idiot
+4809B0	Sensor prędkości kół - Z prawej strony - niewłaściwe rozpoznawanie jazdy
+4809B7	Sensor prędkości ruchu - Z tyłu - Brak zęba
+4809B9	Sensor prędkości kół - Z tyłu - niewłaściwe rozpoznawanie jazdy
+4809C2	Sensor biegów - Od tyłu do prawej strony - Brak zęba
+4809CB	Sensor liczby obrotowej kół - Z prawej przodu - Brak zęba
+4809CD	Sensor prędkości koła - Przed prawej stronie - identyfikacja pojazdu nieprawidłowa
+4809D7	Urządzenie sterowania wewnętrzne - błędy autobusowe - błędów niepewnej włączenia
+4809D8	Urządzenie sterowania wewnętrzne - błędy autobusowe - błędów w dostępie do pamięci
+4809D9	Urządzenie sterujące wewnętrznie - czujnik temperatury - błędy elektryczne
+4809DB	Wykładnik wewnętrzny - nadajnik - błędy VCC
+4809DC	ECBA - Wymagane torenie, ale nie ustawione bit uwalniania
+4809DF	Przewódcze pojazdów - Prędkość żądnej - Faza 1: Wielkość błędu zbyt duża
+4809E0	Rygulatory pojazdów - Prędkość żądnej - Faza 2: Wielkość błędu zbyt duża
+4809E1	Rygulatory pojazdów - Prędkość żądnej - Faza 3: Wielkość błędu zbyt duża
+4809E2	Sensor ciśnienia - cylindr główny - błędy w zasiłku napięcia
+4809EA	RDCi urządzenia elektroniczne rowerowe nieznane
+4809EB	RDCi Elektronika rowerowa (pozycja nieznana) brak odbioru
+480A02	Rygulatory pojazdów - Czy kąt jazdy VA koła - Faza 2: Amplityka błędu jest zbyt duża
+480A08	Czujnik ciśnienia - cylindry główne - błędy w przewodzie
+480A0C	RDCi funkcja FBD nie istnieje
+480A11	Sensor obudowy hamulcowej - przednia oś - osiągnięcie granicy opóźnienia
+480A12	Sensor obudowy hamulcowej - tylny osi - osiągnięcie granicy opóźnienia
+480A13	Sensor obudowy hamulcowej - Achsy przedniej - Plausibilność
+480A14	Sensor obudowy hamulcowej - Achsyza tylna - Plausibilność
+480A22	Czujnik ciśnienia - nie kalibrowany
+480A46	RDCi Gateway lub błędy anten
+480A5B	DSC pompa - zmierzona prędkość, mimo że jest zbyt niska na sterowaniu - RFP nie działa
+480A69	Sensor ciśnienia - główny cylinder - niepowodzony test impulsów
+480A85	Szenadnik ścieżki hamowania - nie inicjowany w pozycji zerowej
+480A86	Sensor ścieżki hamowania - plazylizacja linii sygnałowej 1 Przerwanie lub w masie poniżej pasma błędnego
+480A87	Sensor ścieżki hamowania - plazylizacja linii sygnałowej 2 Przerwanie lub w masie poniżej pasma błędnego
+480A88	Sensor ścieżki hamowania - plazylizacja linii sygnałowej 1 krótki przewód do plus
+480A8B	Szencer ciśnienia - niewydolność wewnętrzna plawilizacji
+480A8C	Szencer ciśnienia - monitorowanie alkoholu
+480A8D	Czujnik ciśnienia - plawilizacja Temperatura wewnętrzna
+480A8F	Czujnik ciśnienia - plawilizacja między cylindrem głównym a czujnikiem ciśnienia okrągłego
+480A90	Sensor prędkości kół - Ogólne - Aktywny tryb obrotowy
+480A91	Sensor ciśnienia - cylindry główne - błędy offsetowe
+480A92	Sensor prędkości ruchu - Ogólne - Niskie napięcie w przypadku aktywnych asystentów jazdy
+480A9B	Przewódcze pojazdów
+480A9C	Sensor prędkości kół - Z prawej strony - Niewłaściwy rodzaj czujnika
+480A9D	Sensor prędkości koła - Z prawej strony - Płuszcze do prędkość koła
+480A9E	Sensor prędkości koła - Z prawej przodu - nieoczekiwany skok sygnałowy
+480A9F	Sensor prędkości koła - Z prawej strony - Przegląd alkoholu
+480AA0	Urządzenie sterujące wewnętrznie - Niewłaściwy poziom HW lub nieuprawnione oprogramowanie
+480AA1	ECBA - Plausi opóźnienie pojazdu
+480AA2	Sensor ścieżki hamowania - plawilizacja linii sygnałowej 2 Krótko po Plus
+480AA3	Sensor biegówki - Z prawej przodu - Niewłaściwy rodzaj czujnika
+480AA4	Sensor prędkości koła - Przed prawej - Płuszki do prędkość koła
+480AA5	Sensor prędkości kół - Przed prawej - niespodziewany skok sygnałowy
+480AA6	Sensor prędkości kół - Przed prawej - Przegląd alkoholu
+480AA8	Przesłania włącza 1 do linii sygnałowej 2
+480AA9	Sensor ścieżki hamowania - plazybilizacja zero punkt offset zbyt duży
+480AAA	Sensor prędkości ruchu - Z tyłu - Niewłaściwy rodzaj czujnika
+480AAB	Sensor prędkości koła - Lewy tylny bok - Płuszcze do prędkość koła
+480AAC	Sensor prędkości kół - lewy od tyłu - niespodziewany skok sygnałowy
+480AAD	Sensor prędkości koła - Z tyłu lewicy - Przegląd alkoholu
+480AAE	Sensor ścieżki hamowania - Plausybilizacja sygnał drogowy gradient zbyt mały
+480AAF	Sensor ścieżki hamowania - plawilizacja sygnał drogowy gradient zbyt duży
+480AB1	Sensor prędkości ruchu - Po prawej stronie - Niewłaściwy rodzaj czujnika
+480AB2	Sensor prędkości koła - Po prawej stronie - Płuszcze do prędkość koła
+480AB3	Sensor prędkości kół - Po prawej stronie - nieoczekiwany skok sygnału
+480AB4	Sensor prędkości koła - Po prawej stronie - Przegląd alkoholu
+480AB7	Przekazywanie napięcia Pod napięciem w szczególnej sytuacji operacyjnej
+480AB8	Zarządzanie stanem wewnętrznym Kompletny zakres monitorowania
+480ABF	Szencerek prędkości ruchu - błąd w porównaniu z punktem zerowym
+480AC4	Szencerek ścieżki hamulcowej - Plausybilizacja - Przewód zasilania krótki zakres masy
+480AC5	Sensor ścieżki hamowania - Utrzymanie w pełni - Przekaz przewodu krótkotrwałego po Plus
+D3441F	FLEXRAY Bus 1
+D34420	FLEXRAY Controller Error Bus 1
+D34BFF	Wykrywanie błędów w sieci tylko do celów testowych
+D35418	Wiadomości błędne (status czujników torsowych zabezpieczony, ID: STAT_DS_VRFD) - Timeout
+D35419	Błąd w wiadomości (status czujników torsowych zabezpieczony, ID: STAT_DS_VRFD) - kwotę czekową
+D3541A	Wiadomości błędne (status czujników torsowych zabezpieczony, ID: STAT_DS_VRFD) - Alive
+D35420	Większa liczba bramów, w której jest użyte urządzenie, w którym jest używane urządzenie lub urządzenie
+D35421	Większa liczba bramów, w której jest użyte urządzenie lub urządzenie, w którym jest używane urządzenie lub system zwrotny
+D35422	Większość z nich jest włączona w systemy zestawiania się.
+D35426	Nieprawidłowe - nieprawidłowy
+D35427	Działalność sygnałowa (wymaganie sumy momentu hamulcowego, ID: RQ_BRTORQ_SUM) - Nie zdefiniowana
+D35428	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 3 ust. 1 lit. b) rozporządzenia (UE) nr 1308/2013.
+D3542C	Wypływ sygnału (temperatura zewnętrzna, ID: A_TEMP) - Nieprawidłowy
+D3542E	Większość z nich jest włączona w systemy "WMOM_DRV_7".
+D35444	Wiadomości błędne (przetwarzanie przecznic, ID: EDIENING_WISCHER) - Timeout
+D35445	Błąd w przesyłce (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) - kwotę czekową
+D3544E	Działalność sygnałowa (numer pojazdu, ID: Numer pojazdu) - nieprawidłowe
+D35450	Wypłaty sygnałów (Blink, ID: Blink) - Nieprawidłowe
+D35451	Blinky, ID: Blinken - Timeout
+D35452	Wiadomość błędna (danych linii napędowej 3, ID: DT_PT_3) - Timeout
+D35454	Wiadomość błędna (danych linii napędowej 3, ID: DT_PT_3) - Alive
+D35456	Działalność sygnałowa (danych linii napędowej 3, ID: DT_PT_3) - nieprawidłowy
+D35457	Działalność sygnałowa (danych linii napędowej 3, ID: DT_PT_3) - Nie zdefiniowana
+D3545D	Wiadomość błędna (dane systemu sterującego silnikiem, ID: DT_BRKSYS_ENGMG) - Timeout
+D3545F	Błąd w wiadomości (dane o układzie sterującym silnikiem, ID: DT_BRKSYS_ENGMG) - kwotę czekową
+D35460	Wiadomość błędna (danych układu sterującego silnikiem, ID: DT_BRKSYS_ENGMG) - Alive
+D35461	Działalność sygnałowa (danych z układu sterującego silnikiem, ID: DT_BRKSYS_ENGMG) - nieprawidłowe
+D35463	Działalność w systemie sterującym silnikiem
+D35476	Działalność sygnałowa (przemiar torówki 1, ID: TORQ_CRSH_1) - nieprawidłowy
+D35482	Błąd w wiadomości (numer jazdy, ID: Numer jazdy) - Timeout
+D35489	Błąd sygnałowy (jest siła sztyletka, ID: AVL_FORC_GRD) - kwalifikacja
+D3548B	Błąd w przesyłce (pozycja FAS, ID: RQ_FAS) - kwotę czekową
+D3548F	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie FAS
+D35495	Błąd w przesyłce (statysowy asystent parkingowy, ID: ST_PMA) - kwotę czekową
+D35496	Błąd w wiadomości (status asystenta parkingowego, ID: ST_PMA) - żywy
+D3549B	Błąd sygnałowy (muszą być kąty koła przedniej osi, ID: TAR_WSTA_FTAX_PMA) - kwalifikacje
+D3549C	Właściwe informacje o systemie wprowadzającym się w systemie włącza
+D3549D	Działalność w przypadku błędów sygnałowych (status elektrycznej kierownictwa przedniej osi, ID: ST_EST) - kwalifikacja
+D3549F	Działalność w zakresie systemów sterujących silnikami
+D354A0	Większość z nich nie jest w stanie wypełnić wymogów określonych w załączniku I do niniejszego rozporządzenia.
+D354A1	Wiadomość (jest pozycja EPS, ID: AVL_PO_EPS) - kwalifikacja
+D354A9	Wiadomości błędne (błędność pamięci w sieci napędowej, ID: CTR_ERRM_BN_U) - Timeout
+D354AA	Wypłaty sygnałowe (nieprawidłowy pamięci panewowej napięcie sieci, ID: CTR_ERRM_BN_U) - Nieprawidłowe
+D354AB	Wyróżnienie w systemie CTR_ERRM_BN_U - Nie zdefiniowane
+D354AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) - Timeout
+D354B6	Nieprawidłowy - nieprawidłowe
+D354E5	Większość z nich jest wyłączona z następujących opcji:
+D354F2	Błąd w przesyłce (km / zasięg, ID: KILOMETERSTAND) - Timeout
+D354F6	Działalność sygnałowa (km/dłuż, ID: KILOMETERSTAND) - Nieprawidłowe
+D354F8	Błąd w przesyłce (przędy, ID: KLEMN) - Timeout
+D354F9	Błąd w przesyłce (klemeny, ID: KLEMMEN) - kwotę czekową
+D354FA	Błąd w przesyłce (przeciśnienia, ID: PRZECZNE) - żywe
+D354FC	Wypłaty sygnałowe (klemy, ID: KLEMY) - Nieważne
+D354FD	Działalność w zakresie systemów napędowych - nie określona
+D35513	Większość z nich jest włączona do danych dotyczących danych osobowych, które mogą być wykorzystywane w systemie TORQ.
+D35532	Wiadomość błędna (statysowy klucz radiowy, ID: STAT_FUNKSCHLUESSEL) - Timeout
+D35536	Wyróżnienie w przypadku, w którym system jest używany w celu wykonania wymogów określonych w art. 2 ust. 1 lit. b) niniejszego rozporządzenia
+D35537	Wyróżnienie funkcjonalności - niezaznaczone
+D3553C	Nieprawidłowy - nieprawidłowe
+D35552	Działalność sygnałowa (przypływ momentu kolejowego 1, ID: WMOM_DRV_1) - nieprawidłowy
+D35553	Większość z nich jest włączona do silnika, w którym znajduje się silnik.
+D35557	Większa liczba włączonych włączeń (włączenie biegów 1, ID: WMOM_DRV_1)
+D35558	Większa liczba danych, które są dostępne w systemie:
+D35559	Większość z nich jest włączona do danych osobowych, o których mowa w ust. 1 lit. b).
+D3555A	Większość z nich nie jest w stanie osiągnąć wyników.
+D3555E	Nieprawidłowy - nieprawidłowe
+D3556C	Nieprawidłowy - nieprawidłowe
+D3556D	Większa liczba danych, które są dostępne w systemie WMOM_DRV_3.
+D35570	Większość z nich jest wyłączona z liczby:
+D35571	Większość z nich nie może być wykorzystana w celu zapewnienia zgodności z wymogami określonymi w pkt 1.
+D35572	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. a) i b).
+D35577	Działalność sygnałowa (przyjazd biegów 4, ID: WMOM_DRV_4) - kwalifikacja
+D3557A	Nieprawidłowy - nieprawidłowe
+D3557B	Dysponujący system jest nieodpowiedzialny.
+D35584	Działalność sygnałowa (połączenie czasowe 5, ID: WMOM_DRV_5) - nieprawidłowa
+D35585	Wypłaty sygnałowe (połączenie czasowe 5, ID: WMOM_DRV_5) - Nie zdefiniowane
+D35586	Większość danych przekazywanych przez urządzenie jest włączona do danych przekazujących.
+D3558C	Błąd w przekazywaniu (powiązany czas BN2020, ID: POwiązany czas) - Timeout
+D35590	Działalność w odniesieniu do danych osobowych
+D355A0	Błąd w wiadomości (status załącznika, ID: STAT_ANHAENGER) - Timeout
+D355A4	Wyróżnienia w systemie przenoszenia danych - nieważne
+D355A5	Wyróżnienia w systemie przenośnym (status załącznika, ID: STAT_ANHAENGER)
+D355B4	Wiadomość (status elementu sterowania HDC, ID: ST_OPEL_HDC) - Timeout
+D355B8	Działalność w systemie HDC
+D355B9	Wyróżnienia w systemie sterowania - nie określone
+D355C4	Błąd w wiadomości (statystyka elektrycznej kierownictwa przedniej osi, ID: ST_EST) - Timeout
+D355C8	Niewłaściwe wprowadzanie do obrotu
+D355C9	Wyróżnienie w przypadku pojazdów silnikowych - niewypowiedziane
+D35646	Większa liczba błędów w komunikacji (anglowy pedal jazdy, ID: ANG_ACPD) - Timeout
+D35647	Błąd w przekazywaniu (okiel pedalu, ID: ANG_ACPD) - kwotę czekową
+D35648	Błąd w przekazywaniu (okiel pedalu, ID: ANG_ACPD) - żywe
+D3564C	Działalność w przypadku błędów sygnałowych (anglowy pedal jazdy, ID: ANG_ACPD) - nieprawidłowe
+D3564D	Wypłaty sygnałowe (anglowy pedal jazdy, ID: ANG_ACPD) - Nie zdefiniowane
+D35677	Niewłaściwy sygnał (połączenie biegów 5, ID: WMOM_DRV_5) - kwalifikacja
+D3567D	Błąd w przekazywaniu ( jednostki BN2020, ID: UNITES_BN2020) Timeout
+D3567E	Wiadomości (modus doświadczenia kierowcy, ID: DXP_MOD) - Timeout
+D3568A	b) błędy w komunikowaniu (prędkość napędu elektryzowanego koła 1, ID: WMOM_DRV_ELD_AW_1) - Timeout
+D35693	Wiadomość błędna (danych linii napędowej 1, ID: DT_PT_1) Timeout
+D35694	Wiadomość błędna (paket danych RDC 1, ID: RDC_DT_PCKG_1) - Timeout
+D35695	Większość danych o systemie RDC_DT_PCKG_2) - Timeout
+D35698	Wiadomość błędna (wymaganie strategii pracy biegu, ID:RQ_TORQ_OSTR) - Timeout
+D3569B	Błąd w wiadomości (diagnoza silnika OBD, ID: DIAG_OBD_ENG) - Timeout
+D356A3	Większa liczba włączonych włączeń włączających się włącza włączające włączający się włącze włączającego włącza (włączenie włączająca włączającą włącza)
+D356A4	Błąd w wiadomości (status diagnostyczny OBD 3 dynamika jazdy, ID: ST_DIAG_OBD_3_DRDY) - Timeout
+D356A5	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 02, ID: DISP_CC_DRDY_02) - Timeout
+D356A8	Błąd w wiadomości (status diagnostyczny OBD 1 dynamika jazdy, ID: ST_DIAG_OBD_1_DRDY) - Timeout
+D356AA	Wiadomość błędna (status start power drive, ID: ST_STA_PWR_DRV) - Timeout
+D356B6	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 02, ID: DISP_CC_DRDY_02) - Alive
+D356C6	Wiadomości błędne (moment napędu na elektryzowanym koło 1, ID: WMOM_DRV_ELD_AW_1) - kwotę czekową
+D356DC	Wiadomości błędne (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) - Timeout
+D356DD	Błąd w wiadomości (status dynamiki jazdy, ID: ST_DISP_DRDY) - kwotę czekową
+D356DE	Wiadomość błędna (status dynamiki jazdy, ID: ST_DISP_DRDY) - żywe
+D356E1	Błąd sygnału (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) - nieprawidłowy
+D356E4	Błąd w wiadomości (status dystrybucji długoterminowej przedniej osi, ID: ST_REPAT_XTRQ_FTAX_BAX) - Timeout
+D356E5	b) błędy w przekazie (status dystrybucji długotrwałej osi przedniej, ID: ST_REPAT_XTRQ_FTAX_BAX) - sumę czekową
+D356E6	Wiadomość błędna (status dystrybucji długotrwałej osi przedniej, ID: ST_REPAT_XTRQ_FTAX_BAX) - żywe
+D356F5	Błąd w wiadomości (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) - Timeout
+D356F6	Błąd w wiadomości (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) - żywe
+D35713	Nieważne w przypadku, gdy nie jest to możliwe.
+D35714	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie DXP
+D35720	Wiadomość błędna (paket danych RDC 1, ID: RDC_DT_PCKG_1) - Alive
+D35721	Wiadomość błędna (paket danych RDC 2, ID: RDC_DT_PCKG_2) - Alive
+D35732	Wiadomość błędna (operator tempomat, ID: OP_CCTR) - Timeout
+D35733	Błąd w wiadomości (operator Tempomat, ID: OP_CCTR) - sumę czekową
+D35734	Wiadomość błędna (operator Tempomat, ID: OP_CCTR) - żywa
+D35736	Nieprawidłowy - nieprawidłowe
+D35742	Błąd w wiadomości (status diagnostyczny OBD 3 dynamika jazdy, ID: ST_DIAG_OBD_3_DRDY) - żywe
+D35743	Błąd w wiadomości (status diagnostyczny OBD 1 dynamika jazdy, ID: ST_DIAG_OBD_1_DRDY) - żywe
+D35744	Wiadomości błędne (danych linii napędowej 2, ID: DT_PT_2) - Timeout
+D35745	Błąd w wiadomości (data linii napędowej 2, ID: DT_PT_2) - suma sprawdzana
+D35746	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) - żywe
+D3574D	Większość z nich nie może być wykorzystana w celu zapewnienia zgodności z wymogami określonymi w pkt 1.
+D3574E	Wiadomość nie jest prawidłowa (Radmoment 3, ID: WMOM_DRV_3) - Alive
+D35751	Większość z nich nie może być wykorzystana w celu zapewnienia zgodności z wymogami niniejszego rozporządzenia.
+D35752	Wiadomość błędna (połączenie biegów 1, ID: WMOM_DRV_1) - żywe
+D35755	Wiadomość błędna (zadanie parametryzacji I-Brake/HDC, ID: SPEC_PRMSN_IBRK_HDC) - Timeout
+D35757	b) wprowadzenie do obrotu urządzeń i urządzeń, w których jest używany system lub urządzenie, w którym są używane urządzenia;
+D35758	Wiadomość błędna (zaznaczenie parametryzacji I-Brake/HDC, ID: SPEC_PRMSN_IBRK_HDC) - żywe
+D3576E	Wiadomość błędna (moment napędu elektryzowanego koła 1, ID: WMOM_DRV_ELD_AW_1) - żywe
+D35772	Nieprawidłowy - nieprawdopodobny
+D35775	Nieprawidłowe błędy sygnałowe (danych linii napędowej 1, ID: DT_PT_1)
+D35777	Działalność w systemie RDC
+D35778	Działalność w systemie RDC
+D3577B	Nieprawidłowy - nieprawidłowe
+D35789	Nieprawidłowy - nieprawidłowe
+D3578A	Błąd sygnałowy (status diagnostyczny OBD 1 dynamika jazdy, ID: ST_DIAG_OBD_1_DRDY) - nieprawidłowy
+D3578F	Działalność sygnałowa (Status start power drive, ID: ST_STA_PWR_DRV) - nieprawidłowy
+D357B2	DXP_MOD - Kwalifikacja
+D357C8	Nieprawidłowe przesyłanie sygnału (prędkość napędu elektryzowanego koła 1, ID: WMOM_DRV_ELD_AW_1) - kwalifikacja
+D357CA	Błąd sygnału (powinięcie strategii pracy biegu, ID:RQ_TORQ_OSTR) - kwalifikacja
+D357CC	Wypłaty sygnałowe (status startowej mocy napędu, ID: ST_STA_PWR_DRV) - kwalifikacja
+D357E1	Działalność w zakresie braku (powiadanie wartości prędkości hamulca, ID: RQ_BRTORQ_SUM) - kwalifikacja
+D357E7	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) - Kwalifikacja
+D357EA	Wiadomość błędna (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) - Timeout
+D357F2	Większość z nich jest wyłączona z następujących:
+D357F5	Błąd sygnału (status pojazdu, ID: ST_DISP_KI) - kwalifikacja
+D35833	Błąd sygnałowy (status diagnostyczny OBD 3 dynamika jazdy, ID: ST_DIAG_OBD_3_DRDY) - Nie zdefiniowana
+D35834	Wypłaty sygnałowe (status diagnostyczny OBD 1 dynamika jazdy, ID: ST_DIAG_OBD_1_DRDY) - Nie zdefiniowane
+D35851	Wiadomość błędna (PIA data request, ID: PIA_DT_INQY) - Timeout
+D3585A	Wiadomości błędne (PIA Data Set, ID: PIA_DT_SET) - Timeout
+D35864	Wiadomości błędne (konfiguracja PIA, ID: PIA_SU) - Timeout
+D3586C	Błąd w przekazie (transakcja PIA, ID: PIA_TRANA) - Timeout
+D358AD	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. a) i b).
+D358B5	Wiadomość błędna (status pokazu komputera, ID: ST_DISP_KI) - Timeout
+D358B6	Błąd w przesyłce (status pojazdu, identyfikacja: ST_DISP_KI) - kwotę czekową
+D358B9	Wyróżnienia w systemie komunikacyjnym - nieważne
+D358BA	Wyróżnienia w systemie komunikacyjnym - nie określone
+D358E1	Większość zwrotów w czasie ruchu
+D358E6	Błąd w wiadomości (statysowy asystent parkingowy, ID: ST_PMA) - Timeout
+D358F8	Błąd sygnału (status dystrybucji długotrwałej osi przedniej, ID: ST_REPAT_XTRQ_FTAX_BAX) - nieprawidłowy
+D358F9	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. b).
+D35932	Wiadomości (czas/data, ID: CZYTA_DATUM) - Timeout
+D35936	Wyrzuty w czasie i datie - nieważne
+D35937	Działalność sygnału (godzina/data, ID: CZYTA_DATUM) - Nie zdefiniowana
+D3593C	Wiadomość błędna (przypisywanie pasywnej wartości parowej, ID: SPEC_DMP_QTA_PSV) - Timeout
+D3593E	Wiadomość błędna (przypisywanie pasywnej wartości parowej, ID: SPEC_DMP_QTA_PSV) - żywe
+D35940	Wyróżnienie w przypadku błędów sygnałowych (przekazanie pasywnej wartości parowej, ID: SPEC_DMP_QTA_PSV) - Nieprawidłowe
+D35941	Większość z nich nie jest w stanie wypełnić wymogów określonych w załączniku I do niniejszego załącznika.
+D35948	Wyrzuty w przypadku, w których nie ma żadnych danych dotyczących potrzeb do wykonywania tych czynności, mogą zostać zawarte w załączniku I.
+D35949	Większość z nich nie może być wykorzystana w celu zapewnienia zgodności z wymogami określonymi w załączniku I do niniejszego rozporządzenia.
+D35996	Wypłaty sygnału (status asystenta parkingowego, ID: ST_PMA) - Nieprawidłowe
+D359AB	Nieprawidłowy - DT_PT_2
+D359BF	Wiadomość błędna (jest moment sterujący kierowcy, ID: AVL_STMOM_DV_ACT) - Timeout
+D359C0	Błąd w wiadomości (jest momentem kierowcy, id: AVL_STMOM_DV_ACT) - sumę czekową
+D359C1	Wiadomość (jest moment sterujący kierowcy, ID: AVL_STMOM_DV_ACT) - żywe
+D359C3	Błąd sygnałowy (jest momentem kierowcy, id: AVL_STMOM_DV_ACT) - nieprawidłowy
+D359CA	Działalność sygnałowa (danych linii napędowej 3, ID: DT_PT_3) - Kwalifikacja
+D35A08	Większość z nich jest włączona w systemy automatyczne.
+D35A09	Większość z nich nie może być wykorzystana w celu zapewnienia zgodności z wymogami określonymi w pkt 1.
+D35A0A	Większość z nich jest włączona w systemy "WMOM_DRV_6".
+D35A0C	Dysponujący system jest nieodpowiedni.
+D35A0D	Większość z nich jest włączona do silnika, w którym znajduje się silnik.
+D35A9C	Właściwe informacje dotyczące wprowadzania do obrotu w celu zapewnienia zgodności z wymogami niniejszego rozporządzenia
+D35B00	Wiadomość błędna (wymaganie funkcji hydraulicznej, ID: RQ_HYDFN) - Timeout
+D35B01	Błąd w wiadomości (pożyczalność hydrauliczna wymagana, ID: RQ_HYDFN) - kwotę sprawdzoną
+D35B02	Błąd w wiadomości (wymaganie funkcji hydraulicznej, ID: RQ_HYDFN) - żywe
+D35B03	Dysponencja - Wymaganie funkcji hydraulicznej, ID: RQ_HYDFN
+D35B04	Działalność sygnałowa (wymaganie funkcjonowania hydraulicznego, ID: RQ_HYDFN) - Nieprawidłowe
+D35B05	Wypłaty sygnałowe (powinięcie funkcji hydraulicznej, ID: RQ_HYDFN) - Nie zdefiniowane
+D35B0A	Wiadomość błędna (widoczność Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) - Timeout
+D35B0C	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) - Alive
+D35B0E	Wiadomość o błędzie sygnałowym (wyświetlanie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) - Nieprawidłowe
+D35B26	Wiadomość błędna (jest pozycja EPS, ID: AVL_PO_EPS) - Timeout
+D35B27	Błąd w wiadomości (jest pozycja EPS, ID: AVL_PO_EPS) - kwotę czekową
+D35B28	Wiadomość błędna (jest pozycja EPS, ID: AVL_PO_EPS) - Alive
+D35B2A	Wyróżnienia w systemie EPS - nieważne
+D35B2B	Wiadomość o błędzie sygnałowym (jest pozycja EPS, ID: AVL_PO_EPS) - Nie zdefiniowana
+D35B3F	Większa liczba błędów w wiadomościach (Radmoment Drive 5, ID: WMOM_DRV_5) - Timeout
+D35B40	Błąd w wiadomości (Radmoment Drive 5, ID: WMOM_DRV_5) - suma sprawdzana
+D35B41	Większość z nich jest włączona do danych dotyczących danych osobowych, które są dostępne w danej wersji.
+D35B43	Większa liczba błędów w wiadomościach (Radmoment Drive 7, ID: WMOM_DRV_7) - Timeout
+D35B44	Większość z nich jest włączona do danych osobowych, o których mowa w ust. 1 lit. a) i b).
+D35B45	Większość z nich jest włączona do danych osobowych, o których mowa w ust. 1 lit. b).
+D35B47	Wypłaty sygnału (przyjazd biegów 7, ID: WMOM_DRV_7) - Nieprawidłowe
+D35B48	Wypłata sygnału (przyjazd biegów 7, ID: WMOM_DRV_7) - Nie zdefiniowana
+D35C0C	Większa liczba błędów w wiadomościach (jest silna, ID: AVL_FORC_GRD) - Timeout
+D35C0D	Błąd w przesyłce (jest silna, ID: AVL_FORC_GRD) - kwotę czekową
+D35C0E	Większość z nich nie jest w stanie wypełnić wymogów określonych w załączniku I do niniejszego rozporządzenia.
+D35C18	b) błędy w przekazie (muszą być pod kątem przedniej osi, ID: TAR_WSTA_FTAX_PMA) - Timeout
+D35C19	Błąd w wiadomości (muszą być kąty koła przedniej osi, ID: TAR_WSTA_FTAX_PMA) - kwotę czekową
+D35C1A	b) błędy w komunikacie (muszą być pod kątem przedniej osi parkowej, ID: TAR_WSTA_FTAX_PMA) - Alive
+D35C1C	Wiadomości błędne (status ruchów, ID: STAT_GANG_RUECKWAERTS) - Timeout
+D35C1D	Większość urządzeń, które są włączone do urządzenia lub urządzeń, nie może być objęte systemem włączonym do urządzenia.
+D36500	Wiadomości błędne (informacja o stanowisku xDrive, ID: XDRV_AVT_INFO) - Timeout
+D36508	Właściwe informacje dotyczące wprowadzania do obrotu
+D3650C	Błąd w wiadomości (wartość surowej danych z czujników, ID: SEN_CLU_DT_RAW) - Timeout
+D3650D	Błąd w przekazywaniu (wartość pierwotna danych z czujników, ID: SEN_CLU_DT_RAW) - kwotę czekową
+D3650E	Błąd w przekazie (wartość surowych danych z czujników, ID: SEN_CLU_DT_RAW) - Alive
+D3650F	Działalność w systemie SEN_CLU_DT_RAW - nieprawidłowa
+D36510	Działalność w systemie - niezaznaczona
+D36511	Właściwe informacje dotyczące danych osobowych
+D36C02	Wiadomość o błędzie sygnałowym (wyświetlanie Checkcontrol Dynamics 02, ID: DISP_CC_DRDY_02) - Nie zdefiniowane
+D36C04	Wiadomość o błędzie sygnałowym (wyświetlanie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) - Nie zdefiniowane
+D36C08	Większość z nich nie jest w pełni zgodna z wymogami określonymi w załączniku I.
+D36C09	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 5 ust. 1 lit. b) niniejszego artykułu.
+D36C0A	Wypłaty sygnałowe (Blink, ID: Blink) - Nie zdefiniowane
+D36C0D	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) - Nie zdefiniowana
+D36C19	Działalność sygnałowa (kręgu biegów 1, ID: TORQ_CRSH_1) - Nie zdefiniowana
+D36C1A	Wypłaty sygnałowe (numer jazdy, ID: Numer jazdy) - Nieodpowiedziane
+D36C24	Działalność sygnałowa (jest siła sztyletów, ID: AVL_FORC_GRD) - nieprawidłowa
+D36C25	Większość zwrotów w przypadku, gdy nie jest to możliwe, może być wykonywana przez urządzenie.
+D36C27	Działalność sygnałowa (jest momentem kierowcy, ID: AVL_STMOM_DV_ACT) - Nie zdefiniowana
+D36C2A	Działalność sygnałowa (km/obszar, ID: KILOMETERSTAND) - Nie zdefiniowana
+D36C3A	Większość zwrotów włączonych do silnika
+D36C3B	Większość zwrotów włączonych do silnika
+D36C41	Błąd w sygnalizacji (muszą być kąty koła przedniej osi, ID: TAR_WSTA_FTAX_PMA) - nieważne
+D36C42	Błąd sygnałowy (muszą być kąty koła przedniej osi, ID: TAR_WSTA_FTAX_PMA) - Nie zdefiniowane
+D36C49	Wyróżnienie w przypadku, w którym nie ma żadnych danych o charakterze, w odniesieniu do których nie ma żadnego potwierdzenia.
+D36C4A	Wyróżnienie w przypadku, w którym pojawiło się zagrożenie, należy uwzględnić:
+D36C4C	Nieprawidłowy - nieprawidłowe
+D36C53	Wyróżnienie (status parkingowy, ID: ST_PMA) - Nie zdefiniowane
+D36C60	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. a) i b).
+D36C81	Działalność sygnałowa (status czujników torsowych zabezpieczony, ID: STAT_DS_VRFD) - Nieprawidłowe
+D36C82	Wyróżnienie w przypadku, gdy urządzenie jest niewykorzystane przez urządzenie lub urządzenie, w którym urządzenie jest używane do wykonywania działań.
+D36D01	Działalność w przypadku błędów sygnałowych (anglowy pedal jazdy, ID: ANG_ACPD) - kwalifikacja
+D36D07	Błąd sygnału (jest momentem kierowcy, id: AVL_STMOM_DV_ACT) - kwalifikacja
+D36D1B	Większa liczba błędów w wiadomościach (pozycja FAS, ID: RQ_FAS) - Timeout
+D36D1E	Niewłaściwy sygnał (uprawianie tempomat, ID: OP_CCTR) - Kwalifikacja
+D36D2D	Wiadomość błędna (pozycja FAS, ID: RQ_FAS) - żywa
+D36D37	Wiadomość błędna (Wydanie Checkcontrol Dynamics 05, ID: DISP_CC_DRDY_05) - Timeout
+D36D39	Wiadomość błędna (widoczność Checkcontrol Dynamics 05, ID: DISP_CC_DRDY_05) - Alive
+D36D3B	Wiadomość o błędzie sygnałowym (wyświetlanie Checkcontrol Dynamics 05, ID: DISP_CC_DRDY_05) - Nie zdefiniowane
+D36D3E	Dysponujący system jest włączony do systemu "Dysponujące system" i do systemu "Signal Error" (show checkcontrol driving dynamics 05, ID: DISP_CC_DRDY_05) - nieprawidłowy
+D36D44	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. a) i b).
+D36D54	Działalność sygnałowa (tlen 1, ID: TORQ_CRSH_1) - kwalifikacja
+D36D58	Działalność sygnałowa (przypływ biegów 1, ID: WMOM_DRV_1) - kwalifikacja
+FFFFFF	nieznane miejsce błędu

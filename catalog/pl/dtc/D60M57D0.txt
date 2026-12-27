@@ -1,0 +1,779 @@
+003E90	Czujnik szyby skrętu, sygnał
+003E91	Czujnik szyby skrętu, sygnał
+003EB0	Szybkość obliczenia
+003EC0	Sensor węża, sygnał
+003EC1	Sensor węża, sygnał
+003EC7	Monitoring master / slave
+003EDC	Kodowanie wariantów
+003EDD	Kodowanie wariantów
+003EE0	Sensor temperatury węgla, sygnał
+003EE1	Sensor temperatury węgla, sygnał
+003EE2	Sensor temperatury węgla, sygnał
+003EE3	Sensor temperatury węgla, sygnał
+003EEA	Przetwarzanie energii elektrycznej
+003EEB	Przetwarzanie energii elektrycznej
+003EEC	Przetwarzanie energii elektrycznej
+003EED	Przetwarzanie energii elektrycznej
+003EF3	Sensor temperatury węgla, wiarygodność
+003EFA	Szacuje się, że w odniesieniu do tego rodzaju urządzeń, które są stosowane w produkcji oleju lub oleju, nie ma zastosowania w przypadku produktów objętych niniejszą dyrektywą.
+003EFB	Szacuje się, że w odniesieniu do tego rodzaju urządzeń, które są stosowane w produkcji oleju lub oleju, nie ma zastosowania w przypadku produktów objętych niniejszą dyrektywą.
+003EFC	Szacuje się, że w odniesieniu do tego rodzaju urządzeń, które są stosowane w produkcji oleju lub oleju, nie ma zastosowania w przypadku produktów objętych niniejszą dyrektywą.
+003EFD	Szacuje się, że w odniesieniu do tego rodzaju urządzeń, które są stosowane w produkcji oleju lub oleju, nie ma zastosowania w przypadku produktów objętych niniejszą dyrektywą.
+003F00	/Ladedruckfuehler, sygnał
+003F01	/Ladedruckfuehler, sygnał
+003F02	/Ladedruckfuehler, sygnał
+003F03	/Ladedruckfuehler, sygnał
+003F05	MIL OFF
+003F0A	CAN bus C
+003F0B	CAN bus C
+003F0C	CAN bus C
+003F0D	CAN bus C
+003F10	Potencjometr modułu pedałowego przyspieszacza 1, sygnał
+003F11	Potencjometr modułu pedałowego przyspieszacza 1, sygnał
+003F13	Potencjometr modułu pedałowego przyspieszacza 1, sygnał
+003F15	Na MIL
+003F1A	Layer_MANHYDR
+003F1B	Layer_MANHYDR
+003F1C	Layer_MANHYDR
+003F1D	Layer_MANHYDR
+003F20	Potencjometr modułu pedałowego przyspieszacza 2, sygnał
+003F21	Potencjometr modułu pedałowego przyspieszacza 2, sygnał
+003F23	Potencjometr modułu pedałowego przyspieszacza 2, sygnał
+003F25	Charge air hose monitoring
+003F2A	Layer_MANLUFT
+003F2B	Layer_MANLUFT
+003F2C	Layer_MANLUFT
+003F2D	Layer_MANLUFT
+003F30	Sygnał czujnika ciśnienia kolejowego
+003F31	Sygnał czujnika ciśnienia kolejowego
+003F35	Charge air hose monitoring idle
+003F40	Badanie zwalczania czujnika ciśnienia kolejowego
+003F41	Badanie zwalczania czujnika ciśnienia kolejowego
+003F50	Sygnał prędkości drogowej
+003F51	Sygnał prędkości drogowej
+003F52	Sygnał prędkości drogowej
+003F53	Sygnał prędkości drogowej
+003F57	Podwyższenie ciśnienia
+003F62	Sygnał prędkości drogowej nad CAN
+003F70	Sygnał czujnika temperatury powietrza przyjmowanego
+003F71	Sygnał czujnika temperatury powietrza przyjmowanego
+003F72	Sygnał czujnika temperatury powietrza przyjmowanego
+003F77	Podwyższenie ciśnienia, jazdy
+003F80	Sensor temperatury otoczenia, sygnał
+003F81	Sensor temperatury otoczenia, sygnał
+003F82	Sensor temperatury otoczenia, sygnał
+003F90	Sensor oeldrucks, sygnał
+003F91	Sensor oeldrucks, sygnał
+003F97	Płyta ciśnienia wzmacniająca, napięcie zasilania
+003FA0	Sensor temperatury oleju
+003FA1	Sensor temperatury oleju
+003FA2	Sensor temperatury oleju
+003FA3	Sensor temperatury oleju
+003FC0	Sensor przepływu powietrza
+003FD0	Sensor przepływu powietrza
+003FE0	Sensor przepływu powietrza
+003FE1	Sensor przepływu powietrza
+003FF0	Sensor przepływu powietrza
+003FF1	Sensor przepływu powietrza
+004000	Sensor temperatury paliwa, sygnał
+004001	Sensor temperatury paliwa, sygnał
+004010	Czujnik ciśnienia odwrotnego wydechu przed filtrem cząstek, sygnał
+004011	Czujnik ciśnienia odwrotnego wydechu przed filtrem cząstek, sygnał
+004020	Sensor temperatury gazu wydechowego przed filtrem cząstek, sygnał
+004021	Sensor temperatury gazu wydechowego przed filtrem cząstek, sygnał
+004030	Czujnik temperatury gazu wydechowego w górę od katalizatora, sygnał
+004031	Czujnik temperatury gazu wydechowego w górę od katalizatora, sygnał
+004032	Czujnik temperatury gazu wydechowego w górę od katalizatora, sygnał
+004060	Sensor ciśnienia otoczenia (w Steuergeraet zainstalowany), sygnał
+004061	Sensor ciśnienia otoczenia (w Steuergeraet zainstalowany), sygnał
+004062	Sensor ciśnienia otoczenia (w Steuergeraet zainstalowany), sygnał
+004063	Sensor ciśnienia otoczenia (w Steuergeraet zainstalowany), sygnał
+004072	Przełącznik złącza, sygnał
+004073	Przełącznik złącza, sygnał
+004082	Brake light / brake test switch
+004083	Brake light / brake test switch
+004093	Informacje - przypadek bezpieczeństwa
+0040A0	Sygnał obciążenia generatora
+0040A1	Sygnał obciążenia generatora
+0040B0	Ścieżka błędu 1 dla ciśnienia klimatyzacji (N)
+0040B1	Ścieżka błędu 1 dla ciśnienia klimatyzacji (N)
+0040B2	Ścieżka błędu 1 dla ciśnienia klimatyzacji (N)
+0040B3	Ścieżka błędu 1 dla ciśnienia klimatyzacji (N)
+0040C0	Ścieżka błędu 2 dla ciśnienia klimatyzacji (N)
+0040C1	Ścieżka błędu 2 dla ciśnienia klimatyzacji (N)
+0040D0	Ścieżka błędu dla analogowego ciśnienia klimatyzacyjnego (N)
+0040D1	Ścieżka błędu dla analogowego ciśnienia klimatyzacyjnego (N)
+0040E0	generator
+00410C	Swirl flap plate
+004112	Ścieżka awarii etapu mocy klimatyzacji (N)
+004113	Ścieżka awarii etapu mocy klimatyzacji (N)
+004120	DDE main relay
+004121	DDE main relay
+004130	Swirl flap plate, driving
+004141	Swirl flap plate, driving
+004152	Swirl flap plate, driving
+004153	Swirl flap plate, driving
+004155	Wyczerpanie płytki, jazdy
+004156	Wyczerpanie płytki, jazdy
+004157	Wyczerpanie płytki, jazdy
+004158	Wyczerpanie płytki, jazdy
+004160	Pompa przedwzorowa, sterowanie
+004161	Pompa przedwzorowa, sterowanie
+004162	Pompa przedwzorowa, sterowanie
+004163	Pompa przedwzorowa, sterowanie
+004165	system filtrów particulate
+004166	system filtrów particulate
+004175	Sensor temperatury gazu wydechowego przed filtrem cząstek, sygnał
+004176	Sensor temperatury gazu wydechowego przed filtrem cząstek, sygnał
+004178	Sensor temperatury gazu wydechowego przed filtrem cząstek, sygnał
+004180	Podwyższenie ciśnienia, jazdy
+004185	Czujnik temperatury gazów wydechowych przed Cat, Signal
+004186	Czujnik temperatury gazów wydechowych przed Cat, Signal
+004188	Czujnik temperatury gazów wydechowych przed Cat, Signal
+004191	Podwyższenie ciśnienia, jazdy
+004195	Torque demand air conditioning
+00419A	Czujnik ciśnienia otoczenia (w Steuergeraet zainstalowany)
+00419B	Czujnik ciśnienia otoczenia (w Steuergeraet zainstalowany)
+0041A2	Podwyższenie ciśnienia, jazdy
+0041A3	Podwyższenie ciśnienia, jazdy
+0041A6	Ambasada (CBS_RESET, 0x580)
+0041A7	Ambasada (CBS_RESET, 0x580)
+0041A8	Ambasada (CBS_RESET, 0x580)
+0041AA	Czujniki ciśnienia ładowania
+0041AB	Czujniki ciśnienia ładowania
+0041B0	Właściciele, kontroler
+0041B5	Ścieżka błędu dla temperatury skrzynki biegów
+0041BA	Sensor ciśnienia odwrotnego wydechu
+0041BB	Sensor ciśnienia odwrotnego wydechu
+0041C0	Wyczerpanie płytki, jazdy
+0041C1	Wyczerpanie płytki, jazdy
+0041C2	Wyczerpanie płytki, jazdy
+0041C3	Wyczerpanie płytki, jazdy
+0041CD	Czujniki ciśnienia wiarygodności
+0041D1	Właściciele, kontroler
+0041D5	Sygnał sondy Lambda Nernst
+0041D6	Sygnał sondy Lambda Nernst
+0041D7	Sygnał sondy Lambda Nernst
+0041D8	Sygnał sondy Lambda Nernst
+0041DA	Władza motoryzacyjna 2, kontrola
+0041DB	Władza motoryzacyjna 2, kontrola
+0041DC	Władza motoryzacyjna 2, kontrola
+0041DD	Władza motoryzacyjna 2, kontrola
+0041E2	Właściciele, kontroler
+0041E3	Właściciele, kontroler
+0041E5	Prąd sygnałowy pompy sondy Lambda
+0041E6	Prąd sygnałowy pompy sondy Lambda
+0041E7	Prąd sygnałowy pompy sondy Lambda
+0041E8	Prąd sygnałowy pompy sondy Lambda
+0041ED	autentykacja cykliczna
+0041F0	Elektrowstrzygacz, sterowanie
+0041F1	Elektrowstrzygacz, sterowanie
+0041F2	Elektrowstrzygacz, sterowanie
+0041F3	Elektrowstrzygacz, sterowanie
+0041F5	Szygnał sondy Lambda wirtualna ziemia
+0041F6	Szygnał sondy Lambda wirtualna ziemia
+0041F7	Szygnał sondy Lambda wirtualna ziemia
+0041F8	Szygnał sondy Lambda wirtualna ziemia
+0041FD	autentykacja cykliczna
+004203	Glow plug
+004205	Kontrola ogrzewania sondy Lambda
+004206	Kontrola ogrzewania sondy Lambda
+004207	Kontrola ogrzewania sondy Lambda
+004208	Kontrola ogrzewania sondy Lambda
+00420B	Wykorzystanie energii elektrycznej musi kontrolować operację regeneracji
+004211	Cylindr 1, sterowanie
+004212	Cylindr 1, sterowanie
+004213	Cylindr 1, sterowanie
+004217	lambda próbki
+00421B	Wykonanie kontroli 2 w operacji regeneracyjnej
+004221	Cylindr 2, sterowanie
+004222	Cylindr 2, sterowanie
+004223	Cylindr 2, sterowanie
+004225	lambda próbki
+004226	lambda próbki
+00422A	Wykorzystanie energii elektrycznej musi kontrolować operację regeneracji
+004231	Cylindr 3, sterowanie
+004232	Cylindr 3, sterowanie
+004233	Cylindr 3, sterowanie
+004235	Władze państwowe wewnętrznie 21
+004236	Władze państwowe wewnętrznie 21
+00423A	Wykonanie kontroli 2 w operacji regeneracyjnej
+004241	Cylindr 4, sterowanie
+004242	Cylindr 4, sterowanie
+004243	Cylindr 4, sterowanie
+004245	Podatkowe wewnętrzne 22
+004246	Podatkowe wewnętrzne 22
+00424D	Transition mode RgnNrm
+004251	Cylindr 5, sterowanie
+004252	Cylindr 5, sterowanie
+004253	Cylindr 5, sterowanie
+004258	Wskaźnik podatkowy wewnętrznie 23
+00425D	Potencjometr modułu pedałowego przyspieszacza, wiarygodność
+004261	Glow plug cylinder 6, sterowanie
+004262	Glow plug cylinder 6, sterowanie
+004263	Glow plug cylinder 6, sterowanie
+004267	Lambda prob shunt detection
+004271	Glow plug cylinder 7, driving
+004272	Glow plug cylinder 7, driving
+004273	Glow plug cylinder 7, driving
+004275	Lambda próba ogrzewania
+004276	Lambda próba ogrzewania
+004281	Glow plug cylinder 8 sterowanie
+004282	Glow plug cylinder 8 sterowanie
+004283	Glow plug cylinder 8 sterowanie
+004287	lambda próbki
+004288	lambda próbki
+00428B	Wzmocnienie kontroli ciśnienia stadium niskiego ciśnienia, odchylenie
+004293	Zarządzający wewnętrznie 16
+004296	lambda próbki
+004298	lambda próbki
+00429A	Wzmocnienie kontroli ciśnienia stadium niskiego ciśnienia, odchylenie
+0042B1	relay świetlny
+0042B2	relay świetlny
+0042B5	monitorowanie prędkości
+0042C0	Światło wskaźnika ciśnienia oleju, sterowanie
+0042C1	Światło wskaźnika ciśnienia oleju, sterowanie
+0042C2	Światło wskaźnika ciśnienia oleju, sterowanie
+0042C3	Światło wskaźnika ciśnienia oleju, sterowanie
+0042C7	Monitoring oscylacji ZMS
+0042D0	Status awarii w fazie napędowej dla MIL (N)
+0042D1	Status awarii w fazie napędowej dla MIL (N)
+0042D2	Status awarii w fazie napędowej dla MIL (N)
+0042D3	Status awarii w fazie napędowej dla MIL (N)
+0042E2	Przełączanie PCV sterowania ciśnieniem kolejowym
+0042F2	Przełączanie sterowania ciśnieniem kolejowym MEUN
+004302	Węzeł do sterowania przepływem, węzeł sterowania
+004303	Węzeł do sterowania przepływem, węzeł sterowania
+004310	Węzeł do sterowania przepływem, węzeł sterowania
+004321	Węzeł do sterowania przepływem, węzeł sterowania
+004325	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
+004326	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
+004327	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
+004328	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
+004332	Kontrola zaworu sterowania ciśnieniem kolejowym
+004333	Kontrola zaworu sterowania ciśnieniem kolejowym
+004335	Kuehlerjalousie (kontroliwana nerka), kontrola
+004336	Kuehlerjalousie (kontroliwana nerka), kontrola
+004337	Kuehlerjalousie (kontroliwana nerka), kontrola
+004338	Kuehlerjalousie (kontroliwana nerka), kontrola
+004340	Kontrola zaworu sterowania ciśnieniem kolejowym
+004351	Kontrola zaworu sterowania ciśnieniem kolejowym
+004360	Obecne przepisy dotyczące zaworu sterowania ciśnieniem na szynach
+004361	Obecne przepisy dotyczące zaworu sterowania ciśnieniem na szynach
+004362	Obecne przepisy dotyczące zaworu sterowania ciśnieniem na szynach
+00437D	Przeglądanie momentu obrotowego DCC
+004382	Badanie aktywatora zaworu sterowania ciśnieniem kolejowym
+00438A	Ambasada (ANF_RADMOM_PT, 0xBF)
+00438B	Ambasada (ANF_RADMOM_PT, 0xBF)
+00438C	Ambasada (ANF_RADMOM_PT, 0xBF)
+00438D	Ambasada (ANF_RADMOM_PT, 0xBF)
+004390	Sygnał czujnika temperatury powietrza ładowania
+004391	Sygnał czujnika temperatury powietrza ładowania
+004392	Sygnał czujnika temperatury powietrza ładowania
+004397	Badanie aktywatora zaworu sterowania przepływem
+00439C	Płyta ciśnieniowa, okno 4
+0043A0	Kontrola relé inhibitora
+0043A1	Kontrola relé inhibitora
+0043A2	Kontrola relé inhibitora
+0043A3	Kontrola relé inhibitora
+0043B0	Status awarii w fazie zasilania dla światła systemu (N)
+0043B1	Status awarii w fazie zasilania dla światła systemu (N)
+0043B2	Status awarii w fazie zasilania dla światła systemu (N)
+0043B3	Status awarii w fazie zasilania dla światła systemu (N)
+0043C0	Prędkość, sterowanie
+0043D1	Prędkość, sterowanie
+0043E2	Prędkość, sterowanie
+0043E3	Prędkość, sterowanie
+0043EA	Średnia adaptacja ilościowa
+0043EB	Średnia adaptacja ilościowa
+0043ED	Średnia adaptacja ilościowa
+0043F0	Ogrzewacz elektryczny, sterowanie
+0043F1	Ogrzewacz elektryczny, sterowanie
+0043F2	Ogrzewacz elektryczny, sterowanie
+0043F3	Ogrzewacz elektryczny, sterowanie
+0043FD	lambda próbki
+004403	Podatkowe wewnętrznie 17
+00440A	lambda próbki
+00440B	lambda próbki
+004410	Cylindr 1 wstrzykiwacza, sterowanie
+004411	Cylindr 1 wstrzykiwacza, sterowanie
+004412	Cylindr 1 wstrzykiwacza, sterowanie
+004413	Cylindr 1 wstrzykiwacza, sterowanie
+00441A	Cylindr 1 wstrzykiwacza, sterowanie
+00441B	Cylindr 1 wstrzykiwacza, sterowanie
+00441C	Cylindr 1 wstrzykiwacza, sterowanie
+00441D	Cylindr 1 wstrzykiwacza, sterowanie
+004420	Cylinder wstrzykiwaczy 2, sterowanie
+004421	Cylinder wstrzykiwaczy 2, sterowanie
+004422	Cylinder wstrzykiwaczy 2, sterowanie
+004423	Cylinder wstrzykiwaczy 2, sterowanie
+00442A	Cylinder wstrzykiwaczy 2, sterowanie
+00442B	Cylinder wstrzykiwaczy 2, sterowanie
+00442C	Cylinder wstrzykiwaczy 2, sterowanie
+00442D	Cylinder wstrzykiwaczy 2, sterowanie
+004430	Cylindry wstrzykiwacze 3, sterowanie
+004431	Cylindry wstrzykiwacze 3, sterowanie
+004432	Cylindry wstrzykiwacze 3, sterowanie
+004433	Cylindry wstrzykiwacze 3, sterowanie
+00443A	Cylindry wstrzykiwacze 3, sterowanie
+00443B	Cylindry wstrzykiwacze 3, sterowanie
+00443C	Cylindry wstrzykiwacze 3, sterowanie
+00443D	Cylindry wstrzykiwacze 3, sterowanie
+004440	Cylindr 4 wstrzykiwacza, sterowanie
+004441	Cylindr 4 wstrzykiwacza, sterowanie
+004442	Cylindr 4 wstrzykiwacza, sterowanie
+004443	Cylindr 4 wstrzykiwacza, sterowanie
+004445	Ambasada (DREHMOMENT_ANF_AFS, 0xB9)
+004446	Ambasada (DREHMOMENT_ANF_AFS, 0xB9)
+004447	Ambasada (DREHMOMENT_ANF_AFS, 0xB9)
+004448	Ambasada (DREHMOMENT_ANF_AFS, 0xB9)
+00444A	Cylindr 4 wstrzykiwacza, sterowanie
+00444B	Cylindr 4 wstrzykiwacza, sterowanie
+00444C	Cylindr 4 wstrzykiwacza, sterowanie
+00444D	Cylindr 4 wstrzykiwacza, sterowanie
+004450	Cylinder wstrzykiwacz 5, sterowanie
+004451	Cylinder wstrzykiwacz 5, sterowanie
+004452	Cylinder wstrzykiwacz 5, sterowanie
+004453	Cylinder wstrzykiwacz 5, sterowanie
+004457	Ambasada (STEERING ANGLE, 0xC4)
+004458	Ambasada (STEERING ANGLE, 0xC4)
+00445A	Cylinder wstrzykiwacz 5, sterowanie
+00445B	Cylinder wstrzykiwacz 5, sterowanie
+00445C	Cylinder wstrzykiwacz 5, sterowanie
+00445D	Cylinder wstrzykiwacz 5, sterowanie
+004460	Cylinder wstrzykiwacz 6, sterowanie
+004461	Cylinder wstrzykiwacz 6, sterowanie
+004462	Cylinder wstrzykiwacz 6, sterowanie
+004463	Cylinder wstrzykiwacz 6, sterowanie
+00446A	Cylinder wstrzykiwacz 6, sterowanie
+00446B	Cylinder wstrzykiwacz 6, sterowanie
+00446C	Cylinder wstrzykiwacz 6, sterowanie
+00446D	Cylinder wstrzykiwacz 6, sterowanie
+004473	Wskazówka podatkowa wewnętrzna 18
+00447A	lambda próbki
+00447B	lambda próbki
+004480	Podatkowa rada wewnętrzna 19
+00448A	lambda próbki
+00448B	lambda próbki
+004491	Wskaźnik podatkowy wewnętrznie 20
+00449A	Podwyższenie ciśnienia
+00449B	Podwyższenie ciśnienia
+00449D	Podwyższenie ciśnienia
+0044A0	Wstrzykiwacze Bank 1, kontrola
+0044A1	Wstrzykiwacze Bank 1, kontrola
+0044A2	Wstrzykiwacze Bank 1, kontrola
+0044A3	Wstrzykiwacze Bank 1, kontrola
+0044A5	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 1
+0044A6	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 1
+0044A7	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 1
+0044A8	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 1
+0044AA	Wstrzykiwacze Bank 1, kontrola
+0044AB	Wstrzykiwacze Bank 1, kontrola
+0044AC	Wstrzykiwacze Bank 1, kontrola
+0044AD	Wstrzykiwacze Bank 1, kontrola
+0044B0	Wstrzykiwacze Bank 2, kontrola
+0044B1	Wstrzykiwacze Bank 2, kontrola
+0044B2	Wstrzykiwacze Bank 2, kontrola
+0044B3	Wstrzykiwacze Bank 2, kontrola
+0044B5	Cylindry do wstrzykiwacza do dostosowania do ilości zerowej 2
+0044B6	Cylindry do wstrzykiwacza do dostosowania do ilości zerowej 2
+0044B7	Cylindry do wstrzykiwacza do dostosowania do ilości zerowej 2
+0044B8	Cylindry do wstrzykiwacza do dostosowania do ilości zerowej 2
+0044BA	Wstrzykiwacze Bank 2, kontrola
+0044BB	Wstrzykiwacze Bank 2, kontrola
+0044BC	Wstrzykiwacze Bank 2, kontrola
+0044BD	Wstrzykiwacze Bank 2, kontrola
+0044C0	Liczba wymaganych zastrzyków ograniczona
+0044C1	Liczba wymaganych zastrzyków ograniczona
+0044C2	Liczba wymaganych zastrzyków ograniczona
+0044C5	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 3
+0044C6	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 3
+0044C7	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 3
+0044C8	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 3
+0044CC	Podwyższenie ciśnienia
+0044D5	Cylinder do wstrzykiwacza do dostosowania ilości zerowej 4
+0044D6	Cylinder do wstrzykiwacza do dostosowania ilości zerowej 4
+0044D7	Cylinder do wstrzykiwacza do dostosowania ilości zerowej 4
+0044D8	Cylinder do wstrzykiwacza do dostosowania ilości zerowej 4
+0044DC	Podwyższenie ciśnienia
+0044E5	Cylindr wstrzykiwacza do dostosowywania ilości zerowej 5
+0044E6	Cylindr wstrzykiwacza do dostosowywania ilości zerowej 5
+0044E7	Cylindr wstrzykiwacza do dostosowywania ilości zerowej 5
+0044E8	Cylindr wstrzykiwacza do dostosowywania ilości zerowej 5
+0044EC	Podwyższenie ciśnienia, jazdy
+0044F5	Cylinder do wstrzykiwacza do dostosowania ilości 0 6
+0044F6	Cylinder do wstrzykiwacza do dostosowania ilości 0 6
+0044F7	Cylinder do wstrzykiwacza do dostosowania ilości 0 6
+0044F8	Cylinder do wstrzykiwacza do dostosowania ilości 0 6
+0044FC	Podwyższenie ciśnienia
+004501	Odchylenie od kontroli
+004507	Odchylenie od kontroli
+00450A	Kontrola temperatury gazów wydechowych przed Kat, odchylenie
+00450B	Kontrola temperatury gazów wydechowych przed Kat, odchylenie
+00451A	Kontrola temperatury gazu wydechowego przed odchyleniem systemu filtrów cząstek
+00451B	Kontrola temperatury gazu wydechowego przed odchyleniem systemu filtrów cząstek
+004521	Zwiększenie kontroli ciśnienia, odchylenie kontroli
+00452A	system filtrów particulate
+004530	Zwiększenie kontroli ciśnienia, odchylenie kontroli
+00453B	Powertrain CAN bus
+00453C	Powertrain CAN bus
+00453D	Powertrain CAN bus
+00455A	Kontrola bieżąca dla łożysk silnikowych, nabycie wartości analogowej
+00455B	Kontrola bieżąca dla łożysk silnikowych, nabycie wartości analogowej
+004560	Kontrola ilościowa wiarygodności ciśnienia kolejowego
+004567	Ambasada (CODIERING_PM, 0x395)
+004568	Ambasada (CODIERING_PM, 0x395)
+00456A	Kontrola bieżąca dla łożysk silnikowych 2, nabycie wartości analogowej
+00456B	Kontrola bieżąca dla łożysk silnikowych 2, nabycie wartości analogowej
+004570	Kontrola ilościowa wiarygodności ciśnienia kolejowego
+004577	Ambasada (CTR_CRASH_SWO_EKP, 0x135)
+004578	Ambasada (CTR_CRASH_SWO_EKP, 0x135)
+00457A	Temperatura gazów wydechowych przed kotem, wiarygodność
+00457D	Temperatura gazów wydechowych przed kotem, wiarygodność
+004580	Kontrola ilościowa wiarygodności ciśnienia kolejowego
+004587	Filtry paliwowe
+00458A	Temperatura gazów wydechowych przed kotem podczas regeneracji, wiarygodność
+004590	Kontrola ilościowa wiarygodności ciśnienia kolejowego
+004597	Ambasada (PRGG_CCTR, 0x331)
+004598	Ambasada (PRGG_CCTR, 0x331)
+00459A	Temperatura gazów wydechowych przed filtrem cząstek, wiarygodność
+00459D	Temperatura gazów wydechowych przed filtrem cząstek, wiarygodność
+0045A0	Kontrola ilościowa wiarygodności ciśnienia kolejowego
+0045AA	Temperatura gazów wydechowych przed filtrem cząstek podczas regeneracji, wiarygodność
+0045E3	Monitoring master / slave
+0045F2	Monitoring master / slave
+0045F3	Monitoring master / slave
+0045F5	Ambasada (DREHMOMENT_ANF_ACC, 0xB7)
+0045F6	Ambasada (DREHMOMENT_ANF_ACC, 0xB7)
+0045F7	Ambasada (DREHMOMENT_ANF_ACC, 0xB7)
+0045F8	Ambasada (DREHMOMENT_ANF_ACC, 0xB7)
+004600	Kontrola ciśnienia, wiarygodność ciśnienia kolejowego
+004605	system filtrów particulate
+004610	Kontrola ciśnienia, wiarygodność ciśnienia kolejowego
+004618	Czujnik ciśnienia otoczenia (w Steuergeraet zainstalowany)
+004620	Kontrola ciśnienia, wiarygodność ciśnienia kolejowego
+004628	system filtrów particulate
+004630	Kontrola ciśnienia, wiarygodność ciśnienia kolejowego
+004637	Embassy (Park Consumer, 0x?)
+004638	Embassy (Park Consumer, 0x?)
+004640	Kontrola ciśnienia, wiarygodność ciśnienia kolejowego
+004645	Producenci gazu spalin
+004650	Ciśnienie kolejowe, prawdopodobieństwo ciśnienia regulowane (nv)
+004656	Wynagrodzenie podatkowe wewnętrznie 24
+004660	napięcie zasilania
+004661	napięcie zasilania
+004665	system filtrów particulate
+004666	system filtrów particulate
+004667	system filtrów particulate
+004670	Napęty napędowe 1
+004671	Napęty napędowe 1
+004677	drottle
+004680	Napęty napędowe 2
+004681	Napęty napędowe 2
+004687	drottle
+004690	napięcie napędowe 3
+004691	napięcie napędowe 3
+004697	drottle
+0046A0	Wskaźnik podatkowy wewnętrzny 1
+0046A1	Wskaźnik podatkowy wewnętrzny 1
+0046A2	Wskaźnik podatkowy wewnętrzny 1
+0046A3	Wskaźnik podatkowy wewnętrzny 1
+0046A7	Swirl flap plate
+0046B0	Systemy podatkowe wewnętrznie 2
+0046B1	Systemy podatkowe wewnętrznie 2
+0046B2	Systemy podatkowe wewnętrznie 2
+0046B3	Systemy podatkowe wewnętrznie 2
+0046B7	Swirl flap plate
+0046C0	Władze krajowe 3
+0046C1	Władze krajowe 3
+0046C7	Swirl flap plate
+0046D0	Wskaźnik podatkowy wewnętrzny
+0046D1	Wskaźnik podatkowy wewnętrzny
+0046D2	Wskaźnik podatkowy wewnętrzny
+0046D3	Wskaźnik podatkowy wewnętrzny
+0046D5	Kontrola przejścia kompresora
+0046D6	Kontrola przejścia kompresora
+0046D7	Kontrola przejścia kompresora
+0046D8	Kontrola przejścia kompresora
+0046E5	Kontrola zaworu Wastegate
+0046EA	Badanie ciśnienia w trybie diagnostycznym
+0046F6	Kontrola zaworu Wastegate
+004703	Internalny system podatkowy 7
+004707	Kontrola zaworu Wastegate
+004708	Kontrola zaworu Wastegate
+004711	Wskaźnik podatkowy wewnętrznie 8
+004712	Wskaźnik podatkowy wewnętrznie 8
+004713	Wskaźnik podatkowy wewnętrznie 8
+004715	Dummy error 1
+004716	Dummy error 1
+004717	Dummy error 1
+004718	Dummy error 1
+00471A	sprawdzenie masy oleju silnika krytycznego
+00471B	sprawdzenie masy oleju silnika krytycznego
+004723	Internalny system podatkowy 9
+00472B	sprawdzenie wiśkości oleju silnika krytycznego
+004730	Przepływ kontroli zaworu
+004731	Przepływ kontroli zaworu
+004732	Przepływ kontroli zaworu
+004740	Podatkowe systemy wewnętrzne
+004763	Jednostka kontroli wewnętrznej 13 (N)
+004772	Podatkowe wewnętrznie 14
+004773	Podatkowe wewnętrznie 14
+004780	Wskaźnik podatkowy wewnętrznie 15
+004781	Wskaźnik podatkowy wewnętrznie 15
+004782	Wskaźnik podatkowy wewnętrznie 15
+004783	Wskaźnik podatkowy wewnętrznie 15
+004792	Monitoring master / slave
+004793	Monitoring master / slave
+0047F7	Ambasada (STAT_SITZENING_GURT, 0x2FA)
+0047F8	Ambasada (STAT_SITZENING_GURT, 0x2FA)
+004803	Przeglądanie momentu obrotowego ACC
+00480A	system filtrów particulate
+004810	Torch zaangażowania ACC
+00481A	system filtrów particulate
+004820	Kontrola mocy wyjściowej powietrza
+004821	Kontrola mocy wyjściowej powietrza
+004822	Kontrola mocy wyjściowej powietrza
+004823	Kontrola mocy wyjściowej powietrza
+00482A	Modu energetycznego aktywnego
+00482B	Modu energetycznego aktywnego
+00482C	Modu energetycznego aktywnego
+004830	Wpływ
+004831	Wpływ
+004832	Wpływ
+00483D	drottle
+004841	Odchylenie od kontroli 2,
+00484A	Sygnał potencjometru modułu pedałowego przyspieszacza
+004850	Odchylenie od kontroli 2,
+004857	Swirl flap plate
+00485A	Węzeł sterujący przezwyciężeniem EGR Cooler
+00485B	Węzeł sterujący przezwyciężeniem EGR Cooler
+00485C	Węzeł sterujący przezwyciężeniem EGR Cooler
+00485D	Węzeł sterujący przezwyciężeniem EGR Cooler
+004863	Kontrola rejsów
+004867	Swirl flap plate
+00486D	Wskazówki podatkowe
+004870	Zidentyfikowanie błędnego wystrzelania w wielu cylindrach
+004877	Swirl flap plate
+004880	Dropouts ID cylinder 1
+004887	Swirl flap plate
+004890	Dropouts ID cylinder 2
+004896	Swirl flap plate
+0048A2	Ambasada (ASC1)
+0048A3	Ambasada (ASC1)
+0048A5	Ambasada (VEH_MOD, 0x315)
+0048A6	Ambasada (VEH_MOD, 0x315)
+0048A7	Ambasada (VEH_MOD, 0x315)
+0048A8	Ambasada (VEH_MOD, 0x315)
+0048B2	Ambasada (ASC2)
+0048B3	Ambasada (ASC2)
+0048C2	Ambasada (EGS1)
+0048C3	Ambasada (EGS1)
+0048D2	Ambasada (INSTR2)
+0048D3	Ambasada (INSTR2)
+0048E2	Ambasada (INSTR3)
+0048E3	Ambasada (INSTR3)
+0048F0	Autobus CAN
+0048F1	Autobus CAN
+0048F2	Autobus CAN
+0048F3	Autobus CAN
+004900	Wykorzystanie torku DSC (nv)
+004910	CAN bus B
+004911	CAN bus B
+004912	CAN bus B
+004913	CAN bus B
+004920	Torque intervention gear (nv)
+004930	Dropouts ID cylinder 3
+004940	Dropouts ID cylinder 4
+004950	Dropouts ID cylinder 5
+004960	Dropouts ID cylinder 6
+004991	Ambasada (STAT_KOMBI, 0x1B4)
+004992	Ambasada (STAT_KOMBI, 0x1B4)
+004993	Ambasada (STAT_KOMBI, 0x1B4)
+0049A2	Ambasada (A_TEMP_RELATIVE TIME, 0x310)
+0049A3	Ambasada (A_TEMP_RELATIVE TIME, 0x310)
+0049A7	Embassy (RQ_STG_EFAN, 0x?)
+0049A8	Embassy (RQ_STG_EFAN, 0x?)
+0049B7	Ambasada (STAT_EKP, 0x335)
+0049B8	Ambasada (STAT_EKP, 0x335)
+0049C5	Sensor temperatury gazu wydechowego w górę od turbiny, sygnał
+0049C6	Sensor temperatury gazu wydechowego w górę od turbiny, sygnał
+0049D7	Ambasada (ASC4)
+0049D8	Ambasada (ASC4)
+0049E7	drottle
+0049F2	Ambasada (WHEEL_SPEED, 0xCE)
+0049F3	Ambasada (WHEEL_SPEED, 0xCE)
+0049F7	Swirl flap plate
+004A02	terminal 15
+004A03	terminal 15
+004A05	Generator (Layer_BSD)
+004A06	Generator (Layer_BSD)
+004A07	Generator (Layer_BSD)
+004A08	Generator (Layer_BSD)
+004A10	Bit-serial data interface BSD
+004A13	Bit-serial data interface BSD
+004A15	Generator (Layer_GEN)
+004A16	Generator (Layer_GEN)
+004A17	Generator (Layer_GEN)
+004A18	Generator (Layer_GEN)
+004A25	Inteligentny czujnik baterii (Layer_DIBS1)
+004A26	Inteligentny czujnik baterii (Layer_DIBS1)
+004A27	Inteligentny czujnik baterii (Layer_DIBS1)
+004A28	Inteligentny czujnik baterii (Layer_DIBS1)
+004A30	Wielofunkcyjne kierownictwo, sygnał
+004A31	Wielofunkcyjne kierownictwo, sygnał
+004A32	Wielofunkcyjne kierownictwo, sygnał
+004A33	Wielofunkcyjne kierownictwo, sygnał
+004A35	Inteligentny czujnik baterii (Layer_DIBS2)
+004A36	Inteligentny czujnik baterii (Layer_DIBS2)
+004A37	Inteligentny czujnik baterii (Layer_DIBS2)
+004A38	Inteligentny czujnik baterii (Layer_DIBS2)
+004A40	Błąd interfejsu EWS
+004A41	Błąd interfejsu EWS
+004A42	Błąd interfejsu EWS
+004A43	Błąd interfejsu EWS
+004A45	Inteligentny czujnik baterii (Layer_DIBS3)
+004A46	Inteligentny czujnik baterii (Layer_DIBS3)
+004A47	Inteligentny czujnik baterii (Layer_DIBS3)
+004A48	Inteligentny czujnik baterii (Layer_DIBS3)
+004A4A	Filtr cząstek zmniejszający moment obrotowy
+004A50	EWS EEPROM variable code storage błędny
+004A51	EWS EEPROM variable code storage błędny
+004A55	Bateria zarządzania zasilą (Layer_PMBATT)
+004A56	Bateria zarządzania zasilą (Layer_PMBATT)
+004A57	Bateria zarządzania zasilą (Layer_PMBATT)
+004A58	Bateria zarządzania zasilą (Layer_PMBATT)
+004A60	Manipulacja EWS
+004A61	Manipulacja EWS
+004A62	Manipulacja EWS
+004A63	Manipulacja EWS
+004A65	Sieć zarządzania zasilami (Layer_PMBN)
+004A66	Sieć zarządzania zasilami (Layer_PMBN)
+004A67	Sieć zarządzania zasilami (Layer_PMBN)
+004A68	Sieć zarządzania zasilami (Layer_PMBN)
+004A70	Map FMTC_trq2qBas_MAP wrong
+004A7D	Przeglądanie momentu obrotowego DCC
+004A80	Charge air hose monitoring
+004A8A	Wykrycie błędu
+004A8B	Wykrycie błędu
+004A8C	Wykrycie błędu
+004A8D	Wykrycie błędu
+004A92	Ambasada (ASC3)
+004A93	Ambasada (ASC3)
+004A97	Ambasada (CBS_RESET_2, 0x580)
+004A98	Ambasada (CBS_RESET_2, 0x580)
+004AA2	Ambasada (EGS2)
+004AA3	Ambasada (EGS2)
+004AA7	Ambasada (STAT_ANHAENGER, 0x2E4)
+004AA8	Ambasada (STAT_ANHAENGER, 0x2E4)
+004AB0	elektryczny grzejnik
+004AB2	elektryczny grzejnik
+004AB7	Ambasada (DATUM, 0x2F8)
+004AB8	Ambasada (DATUM, 0x2F8)
+004AC0	Elektryczne grzejniki 2 (nv)
+004AC2	Elektryczne grzejniki 2 (nv)
+004AC5	Wykrywacz QLTCD
+004AC6	Wykrywacz QLTCD
+004AC7	Wykrywacz QLTCD
+004AC8	Wykrywacz QLTCD
+004AD0	Elektryczne ogrzewanie pomocnicze 3 (nv)
+004AD2	Elektryczne ogrzewanie pomocnicze 3 (nv)
+004AD5	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 1
+004AD6	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 1
+004ADD	Test rozpoczęcia diagnostyczny
+004AE0	E-Boxluefter, sterowanie
+004AE1	E-Boxluefter, sterowanie
+004AE2	E-Boxluefter, sterowanie
+004AE3	E-Boxluefter, sterowanie
+004AE5	Cylindry do wstrzykiwacza do dostosowania do ilości zerowej 2
+004AE6	Cylindry do wstrzykiwacza do dostosowania do ilości zerowej 2
+004AEA	Diagnostic mode injection cut
+004AF0	Urządzenia sterowania sygnałem czujnika temperatury
+004AF1	Urządzenia sterowania sygnałem czujnika temperatury
+004AF5	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 3
+004AF6	Cylindry wstrzykiwacza do dostosowania do ilości zerowej 3
+004B00	Urządzenia do sterowania temperaturą
+004B05	Cylinder do wstrzykiwacza do dostosowania ilości zerowej 4
+004B06	Cylinder do wstrzykiwacza do dostosowania ilości zerowej 4
+004B10	Regulator gładkości
+004B11	Regulator gładkości
+004B15	Cylindr wstrzykiwacza do dostosowywania ilości zerowej 5
+004B16	Cylindr wstrzykiwacza do dostosowywania ilości zerowej 5
+004B20	Elektryczne urządzenia
+004B22	Elektryczne urządzenia
+004B25	Cylinder do wstrzykiwacza do dostosowania ilości 0 6
+004B26	Cylinder do wstrzykiwacza do dostosowania ilości 0 6
+004B30	Elektryczny napęd 2 (nv)
+004B32	Elektryczny napęd 2 (nv)
+004B35	Szencerek jakości (Layer_QLT)
+004B36	Szencerek jakości (Layer_QLT)
+004B37	Szencerek jakości (Layer_QLT)
+004B38	Szencerek jakości (Layer_QLT)
+004B40	Elektryczny napędowiec 3 (nv)
+004B42	Elektryczny napędowiec 3 (nv)
+004B50	dostosowanie kwoty
+004B60	Kwota rekompensaty
+004B90	Przegląd ciśnienia kolejowego przy starcie silnika
+004BA0	Sygnał czujnika temperatury powietrza przyjmowanego
+004BA1	Sygnał czujnika temperatury powietrza przyjmowanego
+004BB0	Supply air mass meter
+004BB1	Supply air mass meter
+004BB5	Sensor przepływu powietrza
+004BB6	Sensor przepływu powietrza
+004BB7	Sensor przepływu powietrza
+004BC0	Sensor przepływu powietrza
+004BC1	Sensor przepływu powietrza
+004BC2	Sensor przepływu powietrza
+004BC5	Czujnik temperatury powietrza wewnętrznego (dla miernika masy powietrza sygnału odniesienia)
+004BC6	Czujnik temperatury powietrza wewnętrznego (dla miernika masy powietrza sygnału odniesienia)
+004BC7	Czujnik temperatury powietrza wewnętrznego (dla miernika masy powietrza sygnału odniesienia)
+004BD2	Torque requirement ARS
+004BD5	Podmioty, włączające się do obrotu
+004BD6	Podmioty, włączające się do obrotu
+004BD7	Podmioty, włączające się do obrotu
+004BD8	Podmioty, włączające się do obrotu
+004BE2	Ambasada (GEARBX_DATA, 0xBA)
+004BE3	Ambasada (GEARBX_DATA, 0xBA)
+004BE7	Wykorzystując w tym celu, należy zapewnić odpowiednie informacje na temat:
+004BE8	Wykorzystując w tym celu, należy zapewnić odpowiednie informacje na temat:
+004BF2	Ambasada (HEAT_AC, 0x1B5)
+004BF3	Ambasada (HEAT_AC, 0x1B5)
+004BF7	Ambasada (MILEAGE_RANGE, 0x330)
+004BF8	Ambasada (MILEAGE_RANGE, 0x330)
+004C00	Ambasada (OP_CRCTLACC, 0x194)
+004C01	Ambasada (OP_CRCTLACC, 0x194)
+004C02	Ambasada (OP_CRCTLACC, 0x194)
+004C03	Ambasada (OP_CRCTLACC, 0x194)
+004C06	Ambasada (STAT_ARS, 0x1AC)
+004C07	Ambasada (STAT_ARS, 0x1AC)
+004C08	Ambasada (STAT_ARS, 0x1AC)
+004C12	Ambasada (STAT_DSC, 0x19E)
+004C13	Ambasada (STAT_DSC, 0x19E)
+004C15	Ambasada (TERMINAL, 0x130)
+004C16	Ambasada (TERMINAL, 0x130)
+004C17	Ambasada (TERMINAL, 0x130)
+004C18	Ambasada (TERMINAL, 0x130)
+004C20	Ambasada (TORQUE_DSC, 0xB6)
+004C21	Ambasada (TORQUE_DSC, 0xB6)
+004C22	Ambasada (TORQUE_DSC, 0xB6)
+004C23	Ambasada (TORQUE_DSC, 0xB6)
+004C27	Informacja (VELOCITY, 0x1A0)
+004C28	Informacja (VELOCITY, 0x1A0)
+004C3C	Ambasada (SOLL_MOM_ANF, 0xBB)
+004C3D	Ambasada (SOLL_MOM_ANF, 0xBB)
+004CB2	Ambasada (PWRMNG_LOADV, 0x334)
+004CB3	Ambasada (PWRMNG_LOADV, 0x334)
+004CE0	system filtrów particulate
+004CF3	Sensor ciśnienia odwrotnego wydechu, sygnał
+004D00	Sensor ciśnienia odwrotnego wydechu
+004D01	Sensor ciśnienia odwrotnego wydechu
+004D03	Sensor ciśnienia odwrotnego wydechu
+004D13	system filtrów particulate
+004D23	system filtrów particulate
+004D40	system filtrów particulate
+004D73	system filtrów particulate
+004DF0	Ambasada (TORQUE_GEARBX, 0xB5)
+004DF1	Ambasada (TORQUE_GEARBX, 0xB5)
+004DF2	Ambasada (TORQUE_GEARBX, 0xB5)
+004DF3	Ambasada (TORQUE_GEARBX, 0xB5)
+00CD87	Powertrain CAN bus

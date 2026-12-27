@@ -1,0 +1,37 @@
+027300	Aktywny sposób oszczędności energii
+02FF73	Test DTC Appl dla mistrzów diagnostycznych
+800303	Wady w sprzęcie: uszkodzony łańcuch LED
+800304	Wady w sprzęcie: uszkodzenie zasilania latarni
+800307	Działalność sprzętu: uszkodzony czujnik temperatury dla oświetlenia w tle
+800308	Nieprawidłowe działanie sprzętu: uszkodzony czujnik temperatury na płytce głównej
+800309	Wady w sprzęcie: uszkodzony czujnik temperatury panelu TFT
+80030A	Działalność sprzętu: czujnik środowiskowy nie działa
+80030B	Działalność sprzętu: ścieżka pomiaru napięcia sieci jest uszkodzona
+800330	Nadtemperatura wykryta na panelu TFT
+800331	Wykryto nadtemperaturę głównej płytki przewodniej
+800333	Nadtemperatura wykryta w oświetleniu
+800334	PWM Redukcja na temperaturę podłoża
+80034A	Kodowanie: Urządzenie podatkowe nie kodowane
+80034B	Kodowanie: wystąpiły błędy w kodowaniu
+80034C	Kodyzacja: nielegalne podpisywanie danych
+80034D	Kodowanie: Kodowanie nie pasuje do pojazdu
+800351	Wideo łączność: brak V-SYNC
+800352	Wideo połączenie: brakuje LVDS łącza
+800355	Większość linii nie jest w porządku
+800370	Wykryte pod napięciem
+800371	Wykryto nadpłynność
+E5C40B	Autobus K-CAN
+E5C414	Autobus modułu sterowania K-CAN
+E5CBFF	Test DTC Com dla mistrzów diagnostycznych
+E5D402	Wiadomość (0x328 czasu względnego):
+E5D415	0x2CE CTR_Monitor: Wyłączenie
+E5D416	/Mówiść (0x3A0 stan pojazdu): Wypadek
+E5D417	/Mówienie (0x202 DIMMUNG): Wypadek
+E5D418	Przesłanie (0x12F KLEMME): Wyłączenie
+E5D420	Wiadomość (0x393 LCD_BRIG_CLCTR): Wypadek
+E5EC02	Sygnał (0x202) impfangen ungultig: CTR_ILUM_SW
+E5EC03	Sygnał (0x393) ungultig empfangen: DSTN_LCD_LUM
+E5EC04	Signal (0x393) ungultig empfangen: DMPNG_LCD_LUM
+E5EC05	Sygnał (0x12F) impfangen ungultig
+E5EC06	Sygnał (0x3A0) nieprawidłowy: Status_Slockre_error memory_FZM
+FFFFFF	nieznane miejsce błędu

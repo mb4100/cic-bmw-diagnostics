@@ -1,0 +1,160 @@
+026A00	Aktywny sposób oszczędności energii
+02FF6A	Wpis błędu w zakresie błędów składników tylko do celów testowych
+802F80	Górnik SLV: krótki kurs po minusie
+802F81	Główny łącznik SLV: krótki po plusie lub przerwie
+802F82	Główny nadawca SHV: Krótki termin po minus
+802F83	Wyróżniki SHV: krótki po plusie lub przerwie
+802F84	Główny podmiot LNV: krótki termin po minusie
+802F85	Właściciele LNV: krótki okres po przekroczeniu lub przerwie
+802F86	Wyróżniki SNV: krótki termin po minusie
+802F87	Wyróżniki SNV: krótki okres po przekroczeniu lub przerwie
+802F88	KHV: Krótki kurs w pozycji minus
+802F89	Przekaźnik KHV: krótki termin po przekroczeniu lub przerwie
+802F8C	STV: Krótki kurs do minus
+802F8D	STV: krótki po plusie lub przerwie
+802F8E	LBV: krótki kurs po minusie
+802F8F	LBV: krótki termin po przekroczeniu lub przerwie
+802F90	LKV: krótki okres po minusie
+802F91	Podmiot LKV: krótki okres po przekroczeniu lub przerwie
+802F92	Silnik SLV: silnik przeciążający lub krótkotrwałego, krótkottrwałego niskiego boku po plusie lub krótkuttrwałego wysokiego boku po minusie
+802F93	Silnik SLV: krótki przełącznik na niską stronę po minusie lub przerwie
+802F94	Silnik SHV: nadciśnienie lub silnik krótkotrwałkowy, krótkottrwałkowy niski strona po plusie lub krótkotrzwałkowy wysoki strona po minusie
+802F95	Silnik SHV: krótki zakres nisko-strona po minusie lub przerwie
+802F96	silnik LNV: nadciśnienie lub skrócenie silnika, skrócenia niskiej strony po plusie lub skrócenia wysokiej strony po minusie
+802F97	Silnik LNV: krótki zakres nisko-strona po minusie lub przerwie
+802F98	Silnik SNV: silnik przeciążający lub krótkotrwałego, krótkottrwałego niskiego strona po plusie lub krótkuttrwałego wysokiego stronu po minusie
+802F99	Silnik SNV: krótki zakres nisko-strona po minusie lub przerwie
+802F9A	Silnik KHV: nadciśnienie lub silnik krótkotrwałego, krótkottrwałego niskiego boku po plusie lub krótkot trwałego boku po minusie
+802F9B	silnik KHV: krótki zakres nisko-strona po minusie lub przerwie
+802F9E	Silnik STV: silnik przeciążający lub krótkotrwałego, krótkottrwałego niskiego boku po plusie lub krótkuttrwałego wysokiego boku po minusie
+802F9F	Silnik STV: krótki przełącznik low-side po minusie lub przerwie
+802FA0	Silnik LBV: nadciśnienie lub silnik krótkotrwałego, krótkottrwałego niskiego boku po plusie lub krótkot trwałego boku po minusie
+802FA1	Silnik LBV: krótki zakres nisko-strona po minusie lub przerwie
+802FA2	Silnik ciężarowy: nadpłyn lub silnik krótkotrwałego, krótkottrwałego niskiego boku po plusie lub krótkot trwałego boku po minusie
+802FA3	Silnik LKV: krótki zakres nisko-strona po minusie lub przerwie
+802FA4	Poduszki pod kątem ciepła: krótki wstrzyknięcie po plus
+802FA5	Temperaturowe poduszki ogrzewające pole: przerwanie lub krótkie zamknięcie po minusie
+802FA6	Poduszki oświetleniowe: uszkodzony.
+802FA7	Temperaturowy czujnik Heizfeld Lehne: krótki wstrzyknięcie do plus
+802FA8	Temperaturowy czujnik Heatfield Lehne: przerwanie lub przełączenie w pozycji minus
+802FA9	Temperaturowy czujnik Heizfeld Lehne: wypełniacz uszkodzony
+802FAA	Poduszki do ciepła: krótkie po plusie lub przeciążeniu
+802FAB	Poduszki ciepłowe: krótko zamknięte po minusie lub przerwie
+802FAC	Heizfeld Lehne: krótki okres po plusie lub przeciążeniu
+802FAD	Węgiel cieplny: krótki okres po minusie lub przerwie
+802FAF	Osiedle klimatyczne: krótki okres po minusie lub przeciążeniu
+802FB0	Zapewnienie klimatu siedzenia: krótki okres po plusie lub przerwie
+802FB1	Kierowanie klimatu siedzenia poduszki: krótkość po minus lub przerwę
+802FB2	Kontrola klimatu siedzenia poduszki: krótkość po plus
+802FB3	Kontrola klimatu siedzenia poduszki: co najmniej jeden powietrznik w stanie alarmu
+802FB4	Kontrola klimatu siedzący: krótki okres po minus lub przerwie
+802FB5	Kontrola klimatu siedzenia
+802FB6	Kontrola klimatu siedzenia: co najmniej jeden powietrznik w stanie alarmu
+802FB7	Silnik aktywny: silnik płytkowy wstrzymaną lub przerwaną, przełącznik płytkowski wstrzymanie lub przerwanie
+802FB8	Siedziba aktywna magnetyczna: krótka po minusie lub przeciążeniu
+802FB9	Magnet aktywny: krótki wstrzyknięcie po plusie lub przerwie
+802FBA	Węzełowy blok wspierający ładunek: krótki okres po minusie lub przeciążeniu
+802FBB	Blok dylipowy: krótko zamknięty po plusie lub nie zakładany.
+802FBC	Pompy z pomocą ładunkową: krótkie po minusie lub przeciążeniu
+802FBD	Pompy podnoszące się: krótkie zamknięcie po przekroczeniu lub przerwie
+802FBE	Przełącznik SVS: krótki wstrzyknięcie do minus
+802FBF	Przełącznik SVS: Przesłanie krótkie po przekroczeniu lub przerwie
+802FC0	/Switcher SVS: /Switch jest włączony
+802FC1	Przełącznik Easy Entry: Obydwu stron krótkoterminowy do minus
+802FC2	Przełącznik Easy Entry: Przełącznik jest włączony
+802FC3	Przełącznik LVK: przełączenie krótkie po minusie
+802FC4	Przełącznik LVK: krótki przełącznik po przekroczeniu lub przerwie
+802FC5	Przełącznik LVK: Niewłaściwy
+802FC6	Włączanie lin: włączenie jest włączone
+802FC7	UKB: Rozszerzenie zakresu adaptacji w przypadku zmiany
+802FC8	UKB: Rozszerzenie przedziału adaptacji w przypadku odwrotu
+802FCA	Przekazywanie pozycji siedzącej kobieta-mężczyzna: brak wysyłania pozycji siedzenia z powodu braku lub nieprawidłowej kalibracji (SLV przedniej)
+802FCE	Relaje napięcia zasilania (30s): krótki przewlek po minus lub uszkodzenie sterownika
+802FCF	Relaje napięcia zasilania (30 s): krótki wstrzyknięcie po plus
+802FD2	Nie wznowienie przemieszczania siedziby z powodu czasu ruchu warunkiem uruchomienia silnika
+802FD3	Wykryte nadpłynność
+802FD4	Wykryte pod napięciem
+802FD5	Przełącznik LIN: błędy przeciążenie PWM
+802FD6	Wykładnik LIN: błędy w EEPROM
+803000	Kodowanie: urządzenie sterowania nie jest kodowane
+803001	Kodowanie: wystąpiły błędy w kodowaniu
+803002	Kodyzacja: nielegalne podpisywanie danych
+803003	Kodowanie: Kodowanie nie pasuje do pojazdu
+803004	Kodowanie: nieprawdopodobne dane podczas transakcji
+803005	UKB: Wyłączenie UKB z powodu braku kalibracji (SLV od tyłu)
+803006	Poziom powietrza siedzącego: ograniczona zmiana ze względu na brak kalibracji (SLV z tyłu i/lub SNV z góry)
+803007	Wykładnik LIN: fałszywy identyfikator wariantów
+803008	PIA: Wynik ograniczenia w porcie ze względu na brak kalibracji
+803009	Masaż rozdzielczy ciśnienia: krótki czas po minusie lub przeciążeniu
+803010	Masaż rozdzielczy ciśnienia: krótki po plusie lub przerwie
+803011	Masaż rozdzielczy ciśnienia: wymóg pompy nie został opublikowany
+803012	Przegląd temperatury płyty: wyłączenie, przemieszczenie siedzenia z powodu nadtemperatury
+803013	Monitoring temperatury płyty: wyłączenie ogrzewania siedzenia z powodu nadtemperatury
+803015	Władze wewnętrzne urządzeń sterujących: napięcie zasilania (U12s lub U12h)
+803016	Wewnętrzne błędy w urzędzie podatkowym: błędy we zakresie danych UKB
+803017	Wewnętrzne błędy urządzeń kontrolnych: nieprawdopodobna wartość pomiaru prądu dla UKB
+803018	Ogrzewanie: wyłączanie z powodu ograniczenia mocy ogrzewania w poduszce
+803019	Ogrzewanie: wyłączone z powodu ograniczenia mocy ciepła w łonie
+80301A	Wykładnik linii lin: włączony
+80301B	Wykładnik linii lin: błąd przeciążenie PWM (oświetlenie)
+80301C	Wykładnik linii lin: błędy w EEPROM
+80301D	Lin: fałszywy identyfikator wariantów
+80301E	Nie przemieszczanie siedziby z powodu warunków startu silnika
+80301F	F07 Szybko-poziomowe siedziba wielofunkcyjna: ograniczona przesuwa z powodu braku kalibracji (SLV przed i lub LNV za plecami)
+803020	Silnik SLV: Wyłączenie poprzez ograniczenie czasu ustawienia
+803021	Silnik SHV: Wyłączenie przez ograniczenie czasu ustawienia
+803022	Silnik LNV: wyłączenie przez ograniczenie czasu przepływu
+803023	Silnik SNV: wyłączenie przez ograniczenie czasu ustawienia
+803024	Silnik KHV: Wyłączenie przez ograniczenie czasu ustawienia
+803026	Silnik STV: Wyłączenie przez ograniczenie czasu ustawienia
+803027	Silnik LBV: wyłączenie przez ograniczenie czasu ustawienia
+803028	Silnik ciężarowy: wyłączenie poprzez ograniczenie czasu ustawienia
+803029	Poziom podłoża: ograniczone przemieszczenie z powodu braku kalibracji (SLV w tył i- lub SHV w dół i-lub KHV w dóle)
+80302A	Pole oznaczenia KHV: ograniczona przekształcenie z powodu braku kalibracji (SHV w dół i- lub LNV przed i- lub KHV poniżej)
+80302B	Konfiguracja: Aktor lub czujnik z wersji sprzętowej nie wspierany
+80302C	PreCrash: brak przekształcenia preCrash ze względu na brak kalibracji (LNV z przodu lub LNV z tyłu przy F07 fund)
+80302D	Pomoc w wyjściu: brak automatycznego przemieszczania SLV z powodu braku kalibracji (SLV z tyłu)
+803040	Główny urządzenie sterowania: wykryto pod napięciem
+803041	Gotowy urządzenie sterowania: wykryto nadpłynność
+803042	Gotowe urządzenie sterowania: nadtemperatura płytki z napędem
+803043	Główny urządzenie sterowania: błędy w EEPROM
+803044	Główny urządzenie sterowania: Timeout recepcja wiadomości transmisji
+803045	Gotowy urządzenie sterowania: niezgodne z prawem prędkość sygnału
+803046	Gotowy urządzenie sterowania: nielegalny sygnał Ta
+803047	Gotowy urządzenie sterowania: nielegalny sygnał
+803048	Gotowe urządzenie sterujące: Nieprawidłowe ustawienie sygnału na dach
+803049	Gotowy urządzenie sterujące: niezgodne z prawem przyczepka sygnału
+80304A	Główny urządzenie sterowania: nieprawidłowy parametr sygnału
+80304B	Główny urządzenie sterowania: brakuje zasilania KL30A
+80304C	Główny urządzenie sterowania: ogrzewanie na lewo przerwanie
+80304D	Gotowe urządzenie sterujące: ocieplenie na lewo krótkoterminowe w zależności od minus lub nadciśnienia
+80304E	Główny urządzenie sterujące: ogrzewanie po lewej stronie krótkoterminowe do plus
+80304F	Główny urządzenie sterowania: ogrzewanie po lewej stronie krótkotrwałego przełączenia do Plus (załączony relej bezpieczeństwa KL30A)
+803050	Gotowe urządzenie sterujące: ogrzewanie po lewej stronie skrótówka do Plus (bezpieczeństwo KL30A i KL30B zamknięte)
+803051	Główny urządzenie sterujące: uszkodzenie podgrzewki lewego kierowcy
+803052	Gotowe urządzenie sterujące: zasięg powietrza w lewo krótki zakres do minus lub przeciążenia
+803053	Główny urządzenie sterowania: podłączenie powietrza do lewej skrzyni po przełączeniu lub przerwie
+803054	Gotowy urządzenie sterowania: węgiel lewy nieprawidłowy sygnał prędkości
+803055	Gotowy urządzenie sterowania: brakuje zasilania na prawo kl30B
+803056	Gotowe urządzenie sterujące: ogrzewanie na prawo, krótki zakres do minus lub przeciążenia
+803057	Główny urządzenie sterowania: ogrzewanie na prawo przerwanie
+803058	Główny urządzenie sterujące: ogrzewanie na prawo krótki zakres do plus
+803059	Główny urządzenie sterowania: ogrzewanie po prawej stronie krótkoterminowe po Plus (z zamkniętym relem bezpieczeństwa KL30B)
+80305A	Gotowe urządzenie sterujące: ogrzewanie na prawo, skrót do Plus (bezpieczeństwo KL30A i KL30B zamknięte)
+80305B	Główny urządzenie sterowania: napęd napędowy w prawo
+80305C	Gotowe urządzenie do przechowywania powietrza: zasięg powietrza w prawo
+80305D	Główny urządzenie sterowania: zasięg powietrza w prawo krótki po plusie lub przerwie
+80305E	Gotowy urządzenie sterowania: linię powietrzną w prawo nieprawidłowy sygnał prędkości
+80305F	Przesłonecznik komórkowy: klawiszek w lewo
+803060	Przełącznik sterowania grzejnikiem: klawiszek jest po prawej stronie
+803070	Przełącznik komórkowy: błędy w EEPROM
+E3840B	K-CAN Fizyczne błędy autobusowe
+E38414	Autobus modułu sterowania K-CAN
+E38BFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+E38C1E	Lin-bus: Nie odpowiada na poleczenie
+E38C1F	Lin-bus: przełącznik nie odpowiada
+E38C20	Lin-bus: Przełącznik komórkowy nie odpowiada
+E38C21	Lin-bus: Głóźnik nie odpowiada
+E39400	0x097, Status Precrash Master: Wypadek
+E3AC00	Sygnał (0x23A) niewłaściwy: Nummer_Schlussel_Personalisierung_Aktuell
+FFFFFF	nieznane miejsce błędu

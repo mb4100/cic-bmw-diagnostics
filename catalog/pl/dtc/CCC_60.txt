@@ -1,0 +1,33 @@
+00A3CE	Usługi CD niedostępne
+00A3CF	Płyta CD jest w odzysku
+00A3D0	Błąd komunikacyjny dysku CD
+00A3D1	Brak połączenia między chipem towarzyszym a odbiorcą CAN
+00A3D2	Brak połączenia pomiędzy chipem towarzyszym a rozszerzaczem I/O
+00A3D3	/Nie ma połączenia / między chipem towarzyszącym / i MOST
+00A3D4	Nie można podłączyć się do tunera
+00A3D5	Nie można się połączyć z ASK
+00A3D6	Nie można podłączyć się do LVDS
+00A3D7	Nie można połączyć się z NAV
+00A3D8	Nie można podłączyć się do tylnego LVDS
+00A3D9	Usługi DVD nie są dostępne
+00A3DA	Napęd DVD jest dostępny w ustawieniu
+00A3DB	Błąd komunikacji z dyskiem DVD
+00A3DC	Nieprawidłowa kwota kontroli FIB
+00A3DD	Brak połączenia przemówienia I2S - DSP (ASK) - przemówienie w
+00A3DE	Wideo w defekt (obsolete)
+00A3DF	Odchylenie pomiędzy zegarem SH4 a zegarem w czasie rzeczywistym
+00A3E0	Różnica między zegarem PCI a zegarem w czasie rzeczywistym
+00A3E1	Wady w SDRAM
+00A3E2	Defects in the external SDRAM
+00A3E3	Wady w NAND Flash
+00A3E4	FlashFileSystem nie uruchomił się.
+00A3E5	Połączenie IPC z bramą
+00A3E6	Data kodująca CRC error
+00E1CC	Urządzenie nie otrzymuje wiadomości monitor lub odpowiedź (Error_Monitoring).
+00E1CD	Nie można uruchomić całkowitego ringu (Error_WakeUp_Failed).
+00E1CE	Chociaż wyłączenie było wysłane światło nie było.
+00E1CF	Centralny rejestr jest zniszczony (Error_Registry_New).
+00E1D0	Wykonano diagnozę złamania pierścienia (Error_Ring_Diagnose).
+00E1D1	Długie lub częste odblokowania (Error_Unlock_Long).
+00E1D2	Wyłączenie z powodu nadmiaru temperatury (Error_Tempshutdown).
+00FFFF	nieznana lokalizacja błędu

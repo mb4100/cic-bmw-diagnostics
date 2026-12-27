@@ -1,0 +1,283 @@
+002712	CDKDMMVE - Aktywacja zaworu solenoidowego DM-TL
+002713	CDKLSVV - Odwrócone sondy Lambda lub zestawienie włącza Modul sterowania HDEV odwrócony
+002716	CDKHSHE - Aktywacja czujnika ogrzewania wzdłuż strumienia kotów
+00271A	CDKLSV - Lambda prob upstream of cat
+00271B	CDKHSVE - Sonda ogrzewania wyjściowego w górnej części przewodu katalizatora
+00271C	CDKLSH - Lambda próbę w dół cat
+00271D	CDKHSV - Lambda próby ogrzewania upstream of cat
+00271E	CDKHSH - Lambda sondy ogrzewania w dół strumienia kotów
+002721	CDKLASH - Lambda próbki starzenia się w dół cat
+002728	CDKFRAO - LR adaptacja wielokrotna range2
+00272A	CDKFRAU - LR adaptacja wielokrotna range1
+00272C	CDKRKAT - LR adaption additive per time
+00272E	CDKRKAZ - LR adaptacja dodatku za pośrednictwem zapalania
+002730	CDKFMAS - Mix adaption summ error
+002731	CDKENWS - włączyć kontroler camshaft
+002733	CDKFMAS - Mix adaption summ error Bank2
+002737	CDKWFS - EWS3.3 manipulacja guard
+002738	CDKKAT - Transformacja katalityczna
+002742	CDKMD00 - Wykrycie awarii cyl.1
+002743	CDKMD01 - Wykrywanie awarii cyl.7
+002744	CDKMD02 - Wykrywanie awarii cyl.5
+002745	CDKMD03 - Wykrywanie awarii cyl.11
+002746	CDKMD04 - Wykrywanie awarii cyl.3
+002747	CDKMD05 - Wykrywanie awarii cyl.9
+002748	CDKMD06 - Wykrywanie awarii cyl.6
+002749	CDKMD07 - Wykrywanie awarii cyl.12
+00274A	CDKMD08 - Rozpoznawanie awarii cyl.2
+00274B	CDKMD09 - Wykrywanie awarii cyl.8
+00274C	CDKMD10 - Wykrywanie awarii cyl.4
+00274D	CDKMD11 - Wykrywanie awarii cyl.10
+00274E	CDKMD - Wykrycie błędu sumy
+002753	CDKDZKU0 - Monitor magneto 1
+002754	CDKDZKU1 - Wykorzystujący zapalnik 5
+002755	CDKDZKU2 - Wykorzystujący zapalnik 3
+002756	CDKDZKU3 - Wykładnik zapalny 6
+002757	CDKDZKU4 - Wykorzystujący zapalnik 2
+002758	CDKDZKU5 - Wykorzystujący zapalnik 4
+002759	CDKDZKU0 - Wykorzystujący zapalnik 7
+00275A	CDKDZKU1 - Wykładnik zapalny 11
+00275B	CDKDZKU2 - Sprzęt sterujący 9
+00275C	CDKDZKU3 - Sprzęt sterujący 12
+00275D	CDKDZKU4 - Wykorzystujący zapalnik 8
+00275E	CDKDZKU5 - Monitor magneto 10
+002760	CDKSLS - System powietrza wtórnego
+002762	CDKSLV - Sekundarna węża powietrza
+002764	CDKSLPE - Activate relay for secondary air pump
+002765	CDKSLVE - Activate secondary air valve
+002769	CDKDVEFO - Sprint test napędowy zaworu regulator otwarcia sprężyny
+00276A	CDKSGA - Wybór modułu sterowania
+00276D	CDKTES - Węgiel wentylacyjny funkcjonalny check
+002772	CDKTEVE - Aktywowanie zaworu wentylacyjnego
+002774	CDKCCLOCK - moduł mocy zegarów systemu wiarygodności
+002775	CDKUFMV - Monitor obrotowy silnika poziom 2
+002776	CDKMFL - Interfejs wielofunkcyjny kółka sterującego
+002778	CDKKUPPL - Przełącznik złącza
+002779	CDKURRAM - Moduł kontrolny samotestowy RAM
+00277A	CDKBREMS - Przesłania hamulcowe
+00277B	CDKURROM - Moduł sterowania automatyczny test ROM
+00277C	CDKURRST - Moduł sterujący samotest RESET
+00277D	CDKUB - Napędy akumulatora
+00277E	CDKMDB - Poziom ograniczania momentu 1
+00277F	CDKN - Czujnik oświata skręcowego
+002780	CDKBM - Sensor znaku odniesienia
+002781	CDKPH - Włączenie czujnika węgla
+002782	CDKPH2 - Wypływ czujnika węgla
+002783	CDKLM - Gotowy film powietrza masa metrów
+002785	CDKDK - Potencjometr węzłowy
+002786	CDKDK1P - Potencjometr węzłowy 1
+002787	CDKDK2P - Potencjometr węża pogotowia 2
+002788	CDKVFZ - Prędkość jazdy
+002789	CDKSWE - Poor road recognition
+00278A	CDKTUM - Temperatura otoczenia
+00278B	CDKTM - Temperatura silnika
+00278C	CDKTA - Temperatura wprowadzania powietrza
+00278D	CDKTKA - Wypływ czujnika temperatury radiatora
+00278E	CDKDDSS - Przewód do wprowadzania czujnika ciśnienia różnicowego
+002791	CDKDVET - Kodowy wymiennik bez adaptacji
+002792	CDKDVEL - Monitor pozycji zaworu
+002793	CDKDVER - Działanie DK-Actuator Control
+002794	CDKDVEE - Aktywacja podłącza węża
+002795	CDKDVEF - Sprint test z napędowym zaworem sprężynowy
+002796	CDKDVEU - Check bottom stop
+002797	CDKDVEV - b. W przypadku gdy urządzenie wzmacniające nie jest w stanie wypełnić wymogów określonych w pkt 1.
+002798	CDKDVEN - Check emergency air point
+002799	CDKDVEUB - Odwołanie dostosowania DV z powodu warunków środowiskowych
+00279A	CDKDVEUW - Cancel during UMA
+00279B	CDKTHS - Głóźnik termostat jamming
+00279C	CDKETS - Aktywacja chłodzenia pola charakterystycznego dla termostatu
+00279D	CDKMLE - aktywacyjny silnik
+00279E	CDKAKRE - Aktywacja węża wyprężania
+00279F	CDKLUEA - Wynik fanA
+0027A0	CDKELS - Aktywacja E box fan
+0027A2	CDKMLE - silnik fan 2 aktywowany
+0027A4	CDKDWA - EWS3.3 Interfejs EWS-DME
+0027B0	CDKTUME - czujnik temperatury środowiska, sygnał
+0027B1	CDKTUMP - czujnik temperatury środowiska, wiarygodność
+0027B3	CDKEGFE - Aktywacja pasująca do zaworu napędowego/HFM
+0027B4	CDKDSU - Środowisko czujnika ciśnienia
+0027B5	CDKENWSE - Aktywacja inlet VANOS
+0027B7	CDKKPE - Aktywacja relayu pompy paliwowej
+0027B8	CDKPDDSS - Czujnik ciśnienia różnicy wiarygodności
+0027B9	CDKPUE - Sensor ciśnienia środowiska, sygnał
+0027BA	CDKPUR - Czujnik ciśnienia środowiska, Wiarygodność
+0027BB	CDKANWS - węzeł sterowania wiązką
+0027BD	CDKANWSE - Aktywacja wyjścia VANOS
+0027C1	CDKPHM - Czujnik wioski głównej
+0027C2	CDKKOSE - Aktywacja kontrolera kompresora klimatyzacyjnego
+0027C8	CDKTESG - DM-TL ruchego wycieku
+0027CA	CDKDMPME - Aktywacja silnika pompy DM-TL
+0027CB	CDKDMTKNM - DM-TL Very fine leak (0.5 mm) MIL off
+0027CC	CDKDMTK - DM-TL fine leak
+0027CD	CDKDMTL - Moduł DM-TL
+0027CE	CDKUFRLIP - Błąd czujnika obciążenia, przewodu lub ECU
+0027D5	CDKLLR - Nieprawidłowe sterowanie
+0027D9	CDKDHDMTE - Activation of DM-TL heating
+0027DA	CDKDGEN - Błąd generatora
+0027DC	CDKWCA - EWS3.3 altnerating code saving
+0027E1	CDKUFSPSC - Monitor czujnika wartości pedału
+0027E2	CDKKS1 - Sensor uderzający1
+0027E3	CDKKS2 - Sensor uderzający2
+0027E4	CDKKS3 - Sensor uderzający3
+0027E5	CDKKS3 - Sensor uderzający3
+0027E6	CDKKRNT - Badanie zerowe sterowania uderzeniem
+0027E7	CDKKROF - Wstrzymanie kontroli uderzenia
+0027E8	CDKKRTP - Puls badania kontrolnego uderzenia
+0027E9	CDKKRNT2 - Kontrola uderzeniowa zero bank testowy2
+0027EA	CDKCHDEV - HDEV CAN timeout
+0027EC	CDKCGE - Błąd sygnału CAN-EGS
+0027ED	CDKCAS - b) błędy w sygnale CAN-ASC/DSC
+0027EE	CDKCINS - b) błędy w sygnale klasterowym instrumentów CAN
+0027EF	CDKCACC - b) błędy w sygnale CAN-ACC
+0027F2	CDKFST - Plausibility tank fill level
+0027F3	CDKCVVT - Moduł sterowania VVT CAN-Timeout
+0027F4	CDKFSTSI - poziom paliwa, sygnał
+0027F5	CDKFSTP - poziom paliwa, wiarygodność
+0027F6	CDKFPP - Sensor wartości pedału
+0027F7	CDKFP1P - Potencjometr czujnika wartości pedału1
+0027F8	CDKFP2P - Potencjometr wartości czujnika pedału2
+0027FA	CDKSTS - Automatyczny start
+0027FD	CDKSTA - Automatyczne uruchomienie
+0027FE	CDKKROF2 - Wykluczanie banków zwrotnych
+0027FF	CDKKRTP2 - Banek pulsowy kontroli uderzenia2
+002813	CDKUFSGA - Grupa monitorowania modułu sterowania A
+002814	CDKUFSGB - Grupa monitorowania modułu sterowania B
+002815	CDKUFSGC - Grupa monitorów modułu sterowania C
+002816	CDKUFNC - Monitor prędkości silnika
+002818	CDKULSU - Sonda monitorowania napięcia w powietrzu (sonda nie zainstalowana, ale podłączona)
+002819	CDKCDM - time out ECU-coupling
+00281E	CDKSUE - Aktywacja DISA
+002822	CDKMTOEL - Wykorzystanie elektryczności
+002823	CDKHSVSA - Lambda probe heating upstream of cat (w thrust)
+002825	CDKLAVH - Lambda próbki starzenia się w dół cat
+002827	CDKHELSU - Włączenie ogrzewania do ścieżki sygnału
+002828	CDKCARS - b) błędy sygnału CAN-ARS
+002829	CDKCCAS - b) błędy sygnału CAN-CAS
+00282A	CDKCIHKA - b) błęd sygnału ICAN-HKA
+00282B	CDKCPWML - b) błęd sygnału CAN-PWML
+00282C	CDKCSZL - Błąd sygnału CAN-SZL
+00282E	CDKBWF - PWG movement
+00283A	CDKOEZS - Sensor poziomu oleju błędu
+00283D	CDKCANA - PT CAN bus off
+00283E	CDKVVTE - VVT enable cable activation
+00283F	CDKPOELS - Wyłącznik ciśnienia oleju wiarygodności
+002841	CDKLUVE - Aktywacja zawórów do wstrzyknięcia zamkniętych w powietrzu
+002842	CDKGEN2 - 2. generator błędu
+002843	CDKPLLSU - Plausibility diagnostic LSU by LSH rear cat
+002844	CDKICLSU - Samodiagnostyczna komunikacja z CJ125 SPI
+002846	CDKANSKE - Aktywacja zaworu przyjmowania
+002847	CDKDDSA - Aktywacja przełącznika ciśnienia
+002848	CDKHDEVRE - Wynik relay HDEV SG
+002849	CDKLSUIP - Cable break on pump current
+00284A	CDKLSUKS - Kable z sondami krótkotrwałego obwodów do ziemi lub Ub
+00284B	CDKASVE - Węzeł blokujący powrót kontroli
+00284C	CDKDYLSU - LSU dynamic too slow
+00284F	CDKVAT - Prędkość wyświetlania w klastrach
+002850	CDKDVFFS - Sensor wytycznych VVT
+002851	CDKDVFFS2 - Czujnik kierunku VVT (Bank2)
+002852	CDKDVFRS - Sensor odniesienia VVT
+002853	CDKDVFRS2 - Sensor odniesienia VVT (bank2)
+002854	CDKDVPLA - VVT sensor plausbilizacja
+002855	CDKDVPLA2 - Środki te mogą być wykorzystywane w celu uzyskania odpowiednich informacji.
+002856	CDKDVUSE - napięcie zasilania czujnika VVT
+002857	CDKDVUSE2 - napięcie zasilania czujnika VVT (bank2)
+002858	CDKDVLRN - VVT learn function stop
+002859	CDKDVLRN2 - VVT learn function stop (bank2)
+00285A	CDKDVSTE - Monitor aktywatora VVT
+00285B	CDKDVSTE2 - Monitor aktywatorów VVT (bank2)
+00285C	CDKDVCAN - Komunikacja VVT-CAN
+00285D	CDKDVCAN2 - Komunikacja VVT-CAN (bank2)
+00285E	CDKDVFSG - Władza wewnętrzna modułu sterowania VVT
+002860	CDKDVEST - Wydajność VVT
+002862	CDKDVULV - Przekaz energii VVT
+002864	CDKDPMEE - DM-TL pump activation error
+002865	CDKDVPMN - Performance limit VVT operacja awaryjna
+002866	CDKDVAN - VVT zaprzestać uczenia się niezbędne
+002867	CDKDVOVL - Przeciążenie systemu VVT
+00286D	CDKEVLE3 - wyjście HDEV9, kabel 9
+00286E	CDKEVLE4 - wydajność HDEV12, kabel 12
+00286F	CDKEVLE5 - wyjście HDEV8, kabel 8
+002870	CDKEVLE6 - wydajność HDEV10, kabel 10
+002871	CDKHDEVH1 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002872	CDKHDEVH2 - podciśnienie wysokiego zaworu wtryskowego wysoko strona 11
+002873	CDKHDEVH3 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002874	CDKHDEVH4 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002875	CDKHDEVH5 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002876	CDKHDEVH6 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002877	CDKHDEVL1 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002878	CDKHDEVL2 - podciśnienie wysokiego zaworu wtryskowego wysoko strona 11
+00287A	CDKHDEVL3 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+00287D	CDKHDEVL4 - podciśnieniowa zawór do wstrzyknięcia z niskiej strony 12
+00287E	CDKHDEVL5 - zawór do wstrzyknięcia pod wysokim ciśnieniem z niskiej strony 8
+00287F	CDKHDEVL6 - zawór do wstrzyknięcia pod wysokim ciśnieniem z niskiej strony 10
+002880	CDKRBVE - aktywacja return ventilacyjna
+002889	CDKNVRMON - Monitor plausibility RAM backup
+0028C8	CDKFRST - Odchylenie LR
+0028D6	CDKCOD - HO process error, no coding
+0028D7	CDKDGENBS - Komunikacja generatora
+0028D8	CDKNVRBUP - Błąd zapasowy RAM
+0028DB	CDKMINHUB - Min stroke adaption stop several times
+0028DC	CDKDGENBS2 - 2. komunikacja z generatorem
+0028DE	CDKHBOOST1 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem
+0028DF	CDKHBOOST2 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem 5
+0028E0	CDKHBOOST3 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem 3
+0028E1	CDKHBOOST4 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem cyl 6
+0028E2	CDKHBOOST5 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem cyl 2
+0028E3	CDKHBOOST6 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem 4
+0028E4	CDKHBOOST1 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem 7
+0028E5	CDKHBOOST2 - wstrzykiwacz wysokiego ciśnienia cyl 11
+002901	CDKHBOOST3 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem
+002902	CDKHBOOST4 - wstrzykiwacz wysokiego ciśnienia cyl 12
+002903	CDKHBOOST5 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem 8
+002904	CDKHBOOST6 - wstrzykiwacz wysokiego ciśnienia
+00290F	CDKDSKV - Badanie czujnika wysokiego ciśnienia (dysensor ciśnienia na szlaku sygnałowym)
+002913	CDKEVLE1 - wyjście HDEV1, kabel 1
+002914	CDKEVLE2 - output HDEV5 wire 5
+002915	CDKEVLE3 - wyjście HDEV3, kabel 3
+002916	CDKEVLE4 - wydajność HDEV6, kabel 6
+002917	CDKEVLE5 - wyjście HDEV2, kabel 2
+002918	CDKEVLE6 - wyjście HDEV4, kabel 4
+002919	CDKEVLE1 - wyjście HDEV7, kabel 7
+00291A	CDKEVLE2 - wyjście HDEV11 kabel 11
+00291B	CDKHDEVH1 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+00291C	CDKHDEVH2 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem
+00291D	CDKHDEVH3 - z wysokiego ciśnienia zawór do wstrzyknięcia w górnej stronie 3
+00291E	CDKHDEVH4 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+00291F	CDKHDEVK - zawór do wstrzyknięcia wysokiego ciśnienia, komunikacja
+002920	CDKHDEVL1 - zawór do wstrzyknięcia pod wysokim ciśnieniem z niskiej strony 1
+002921	CDKHDEVL2 - Węzeł do wstrzyknięcia pod wysokim ciśnieniem w dół 5
+002922	CDKHDEVL3 - zawór do wstrzyknięcia pod wysokim ciśnieniem z niskiej strony 3
+002923	CDKHDEVL4 - podciśnienie wtryskowe zaworu z niską stroną 6
+002924	CDKHDR - Kontrola ciśnienia kolejowego
+00292B	CDKLSUIA - LSU dopasowania kablu
+00292D	CDKLSUUN - LSU Nernst break komórki
+002930	CDKLSUVM - LSU wirtualny earth break
+002932	CDKMSVE - zawór sterowania ciśnieniem wyjściowym
+002937	CDKUFRKC - Monitor funkcji: plawizacja Lambda
+002940	CDKHDEVH5 - Węzeł do wstrzyknięcia wysokiego ciśnienia
+002941	CDKHDEVH6 - podciśnienie wysokiego zaworu do wstrzyknięcia
+002942	CDKHDEVL5 - zawór do wstrzyknięcia pod wysokim ciśnieniem w dół 2
+002943	CDKHDEVL6 - zawór do wstrzyknięcia pod wysokim ciśnieniem z niskiej strony 4
+002944	CDKUF2SG - DME coupling messages
+00296C	CDKCTXU - TXU CAN timeout
+00296D	CDKMBV - Porównanie torku silnika
+002971	CDKSGAPL - Program and data state plausibilisation of master and slave
+00297C	CDKRLMAX - RL limiting
+00298E	CDKHDEV1 - zawór do wstrzyknięcia wysokiego ciśnienia 1
+00298F	CDKHDEV2 - zawór do wstrzyknięcia wysokiego ciśnienia 5
+002990	CDKHDEV3 - zawór do wstrzyknięcia wysokiego ciśnienia 3
+002991	CDKHDEV4 - zawór do wstrzyknięcia wysokiego ciśnienia 6
+002992	CDKHDEV5 - zawór do wstrzyknięcia pod wysokim ciśnieniem 2
+002993	CDKHDEV6 - zawór do wstrzyknięcia wysokiego ciśnienia 4
+002994	CDKHDEV1 - zawór do wstrzyknięcia wysokiego ciśnienia 7
+002995	CDKHDEV2 - zawór do wstrzyknięcia wysokiego ciśnienia 11
+002996	CDKHDEV3 - zawór do wstrzyknięcia wysokiego ciśnienia 9
+002997	CDKHDEV4 - zawór do wstrzyknięcia wysokiego ciśnienia 12
+002998	CDKHDEV5 - zawór do wstrzyknięcia wysokiego ciśnienia 8
+002999	CDKHDEV6 - zawór do wstrzyknięcia wysokiego ciśnienia 10
+0029AE	CDKCFC - otwarta pułapka zbiornika paliwa
+00CD87	CDKCANA - PT CAN bus off
+00CD8B	CDKCANB - Local CAN bus off
+00CDC7	CDKCANA - PT CAN bus off
+00CDCB	CDKCANB - Local CAN bus off
+00FFFF	CDKZZZ - nieznana lokalizacja błędu

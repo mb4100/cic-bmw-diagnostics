@@ -1,0 +1,21 @@
+00A388	czerwony sygnał z wyjścia RGB 2 poza tolerancją
+00A389	zielony sygnał z wejścia RGB poza tolerancją lub uszkodzenie łączności RGB
+00A38A	niebieski sygnał z wejścia RGB poza zasięgiem
+00A38B	sygnał synchroniczny z wejścia PGB poza tolerancją
+00A38C	Sygnał wejściowy FBAS niezdolny do tolerancji
+00A38D	odległe napięcie poza tolerancją
+00A38E	odległy prąd tolerancja zewnętrzna
+00A390	Sygnał wyjściowy FBAS 1 wyłączony z tolerancji
+00A391	Sygnał wyjściowy FBAS 2 nie jest tolerowany
+00A392	czerwony sygnał z wyjścia RGB1 poza tolerancją
+00A393	zielony sygnał z wyjścia RGB1 poza tolerancją lub uszkodzony włączenie RGB
+00A394	niebieski sygnał z wyjścia RGB 1 poza zasięgiem
+00A395	czerwony sygnał z wejścia RGB poza tolerancją
+00A396	zielony sygnał z wyjścia RGB1 poza tolerancją lub uszkodzony włączenie RGB
+00A397	niebieski sygnał z wyjścia RGB 2 poza zasięgiem
+00DBCC	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00DBCE	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00DBD0	Ring diagnosis check done (error_Ring_diagnose).
+00DBD1	to long or/and to much unlock (error_unlock_long).
+00DBD2	Jedno urządzenie zostało wyłączone przez over temp (Error_Temp_Shutdown).
+00FFFF	Nieznana lokalizacja błędu

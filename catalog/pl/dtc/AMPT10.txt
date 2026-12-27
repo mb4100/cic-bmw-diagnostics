@@ -1,0 +1,21 @@
+023700	Aktywny sposób oszczędności energii
+02FF37	Test DTC aplikacja dla diagnostycznych mistrzów
+B7F481	Kodowanie: Urządzenie podatkowe nie kodowane
+B7F482	Kodowanie: wystąpiły błędy w kodowaniu
+B7F483	Kodowanie: nielegalne podpisywanie danych
+B7F484	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F485	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F490	Właściwe urządzenia sterowania
+B7F491	Wewnętrzne błędy urządzenia sterowania Hardware
+B7F492	Nieprawidłowe dane kodujące do wyrównania
+B7F4A0	Kierownik: wykryto nadtemperaturę
+B7F4E0	Logiczna część: wykryto pod napięciem
+B7F4E1	Część obciążenia: wykryto pod napięciem
+B7F4E2	Logiczna część: wykryto nadpłynność
+B7F4E3	Część obciążenia: wykryto nadpływ
+D6C43F	Węzły odbiorcze: nie odebrały wiadomości; wypełniony bufer
+D6C440	Włączone systemy monitorowania wywołały reset
+D6C442	Podstawowy element nadawcy-przejmujący (FOT): temperatura przekracza krytyczny progi
+D6C445	Host wywołał reset w przypadku fatalnego błędu z INIC
+D6CBFF	Test DTC sieci diagnostycznych mistrzów
+FFFFFF	nieznane miejsce błędu

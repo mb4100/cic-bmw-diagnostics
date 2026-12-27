@@ -1,0 +1,223 @@
+020B00	Aktywny moduł oszczędności energii (DFC_CustDiagEnrgModeXX)
+02FF0B	System sterowania SCR wewnętrznie (DM_TEST_APPL, DFC_I14229_ROETst_Appl)
+805180	Wyliczenie czasu ustawienia silnika uszkodzone (DFC_EngDa_TiEngOff)
+805181	Przekład w SCR SG wewnętrzna zasilanie napięcia 5V (DFC_MonUMaxSupply1)
+805182	Podpłynność w SCR SG wewnętrzna zasilanie napędowe 5V (DFC_MonUMinSupply1)
+805183	Nieprawidłowe włączenie czujnika1 (DFC_SSpMon1)
+805184	Nieprawidłowe włączenie czujnika2 (DFC_SSpMon2)
+805185	Nieprawidłowe włączenie czujnika3 (DFC_SSpMon3)
+805186	Aktywny, pusty czołg (DFC_UDCRdcAgRmn)
+805188	Brak uwalniania ogrzewania przez zasilanie (DFC_UHCFailHtrRls)
+805189	Ogrzewanie podłącza bez wymogu (DFC_UHCPLExtShCirErr)
+80518A	Ogrzewanie podwodów, przerwanie przewodów (DFC_UHCPLOLDurCtl, Pin6)
+80518B	Ogrzewanie aktywne bez wymogu (DFC_UHCTnkExtShCirrErr)
+80518C	Ogrzewanie aktywne, zbyt niska moc szczytowa (DFC_UHCTnkOLDurCtl)
+80518E	SCR napięcie napędowe przekroczonej górnej granicy (DFC_BattUSRCMax)
+80518F	SCR napięcie napędowe poniżej granicy (DFC_BattUSRCMin)
+805190	Nadwyżka napięcia baterii, wyłączona diagnoza końcowa (DFC_DevLibBattUHi)
+805191	Niskie napięcie baterii, wyłączona diagnostyka końcowa (DFC_DevLibBattULo)
+805192	Pompa odwrotna, zbyt niska moc ciepła (DFC_SCRPODUrSolPmpBkFlw)
+805193	Pompa przednia, zbyt niska moc ciepła (DFC_SCRPODUrSolnPmp)
+805194	Wyłączenie węzła do dawki, przełącznik (DFC_UDosVlvOL)
+805195	SCR-kontrolator wewnętrzny (okres końcowy nadtemperatury dawkowania, DFC_UDosVlvOvrTemp)
+805196	Kładka dozująca, krótki wstrzyknięcie po Plus (DFC_UDosVlvSCB, Pin8)
+805197	Wyrzutki do dawkowania, krótkie po Plus (DFC_UDosVlvSCBHS, Pin74)
+805198	Wyróżniony w załączniku I do rozporządzenia (WE) nr 1069/2009 należy uwzględnić:
+805199	Wyróżnia się to, że w przypadku zastosowań w odniesieniu do urządzeń objętych pozycją 8A001.b.
+80519A	Poziom czujnika pasywnej czołgi, błędy czujnika (DFC_UPasTnkCLSSensMon)
+80519D	Aktywny czujnik poziomu zbiornika, błędy czujnika (DFC_UTnkCLSSensMon)
+8051A0	Pompa odwrotowa, przerwanie przewodów (DFC_UrBackFlowPmpOL, Pin50)
+8051A2	Pompa odwrotowa, krótkoterminowa po Plus (DFC_UrBackFlowPmpSCB, Pin50)
+8051A3	Pompa odwrotowa, zamknięcie kursu według masy (DFC_UrBackFlowPmpSCG, Pin50)
+8051A4	Pompę przewozową, przerwanie przewodów (DFC_UrRefillPmpOL, Pin49)
+8051A5	SCR-kontrola wewnętrzna (stopniowy pomp nadtemperatury, DFC_UrRefillPmpOvrTemp)
+8051A6	Pompa transferująca, kurs końcowy po Plus (DFC_UrRefillPmpSCB, Pin49)
+8051A7	Pompa transferująca, zamknięcie kursu według masy (DFC_UrRefillPmpSCG, Pin49)
+8051A8	Pompę przednią, przerwanie przewodów (DFC_UrSolnPmpOL, Pin29)
+8051A9	W internecie urządzenie sterujące SCR ( końcowy poziom pompy przewodowej nad temperaturą, DFC_UrSolnPmpOvrTemp)
+8051AA	Pompa przednia, skrót po Plus (DFC_UrSolnPmpSCB, Pin29)
+8051AB	Pompy przednie, krótki wstrzyknięcie według masy (DFC_UrSolnPmpSCG, Pin29)
+8051AC	Ciśnienie systemowe, błędy prasowe (niezależnie od stanu, DFC_SCRMonOvrPresErr)
+8051AD	Prasę systemu, błędy w budowie druku (DFC_SCRMonPresBuildUpErr)
+8051AF	Ogrzewanie podłączone do drutu, zbyt niska moc (DFC_UHCPLPTCOpCirErr)
+8051B0	Ogrzewanie podłącza, zbyt wysoka moc (DFC_UHCPLPTCShCirErr)
+8051B1	Ogrzewanie aktywne, zbyt niska moc (DFC_UHCTnkPTCOpCirErr)
+8051B2	Ogrzewanie aktywne, zbyt wysoka moc (DFC_UHCTNKPTCShCirrErr)
+8051B7	Sensor temperatury otoczenia nie zainstalowany w urządzeniu sterowania SCR (DFC_EnvTDef)
+8051C0	Ogrzewanie podwodów, przerwanie przewodów (DFC_UHtrPLOL, Pin6)
+8051C1	SCR-kontrolator wewnętrzny (kolejny poziom ogrzewania przewodów dozujących nadtemperaturę, DFC_UHtrPLOvrTemp)
+8051C4	Ogrzewanie drukowe, krótki przewód po Plus (DFC_UHtrPLSCB, Pin6)
+8051C5	Ogrzewanie podwojowe, kurs zamknięcia według masy (DFC_UHtrPLSCG, Pin6)
+8051C8	Ograniczenie aktywności, przerwanie przewodów (DFC_UHtrTnkOL, Pin2)
+8051C9	SCR-kontrolator wewnętrzny (określenie aktywnego ogrzewania nadmorska, DFC_UHtrTnkOvrTemp)
+8051CC	Ogrzewanie aktywne, krótko po Plus (DFC_UHtrTnkSCB, Pin2)
+8051CD	Gotowe ogrzewanie aktywności, zamknięcie kursu według masy (DFC_UHtrTnkSCG, Pin2)
+8051D0	Sensor pełnowartościowy Passivtank, oberer Grenze uberschritten (DFC_UPasTnkCLSLvlPhyRngHi)
+8051D1	Passivtank Fullstandssensor, poniżej Grenze unterschritten (DFC_UPasTnkCLSLvlPhyRngLo)
+8051D4	Sensor ciepła pasywny, przekroczony górną granicę (DFC_UPasTnkCLSTPhyRngHi)
+8051D5	Sensor ciepła pasywny, niższej granicy (DFC_UPasTnkCLSTPhyRngLo)
+8051D6	Sensor temperatury, zbiornika pasywny, DFC_UPasTnkCLSTSRCMax
+8051D7	Sensor temperatury, zbiornika pasywny, Signal Range Check Min (DFC_UPasTnkCLStSRCMin)
+8051D8	Fullstandssensor Aktivtank, oberer Grenze uberschritten (DFC_UTnkCLSLvlPhyRngHi)
+8051D9	Fullstandssensor Aktivtank, poniżej Grenze unterschritten (DFC_UTnkCLSLvlPhyRngLo)
+8051DC	Część węgla węgla (DFC_UTnkCLSTPhyRngHi)
+8051DD	Czujnik ciepła aktywny, poniżej granicy (DFC_UTnkCLSTPhyRngLo)
+8051DE	Częstość emisji energii elektrycznej
+8051DF	Temperatursensor Aktivtank, Signal Range Check Min (DFC_UTnkCLSTSRCMin)
+8051E0	Zablokowany zawór dawkowy (DFC_SCRPODPlaususUDosVlv)
+8051E1	Ciśnienie systemu, błędy prasowe w pracy dawkowania (DFC_SCRMonMetCtlOvrPresErr)
+8051E2	Prężenie systemu błędy w pracy podawania (DFC_SCRMonMetCtlUndrPresErr)
+8051E6	Temperaturowy czujnik Aktywny zbiornik, bez odbioru sygnału mimo ogrzewania (DFC_SCRPODTnkTempResp)
+8051E7	Węzeł dozujący, nadgrzewany (DFC_UDosVlvOvht)
+8051E9	SCR wewnętrzny urządzenie sterowania EEP błędy (DFC_EEPEraseErr)
+8051EA	SCR wewnętrzny, EEP błędy w odczytaniu (DFC_EEPRdErr)
+8051EB	SCR wewnętrzny, EEP błędy w pisaniu (DFC_EEPWrErr)
+8051EC	Nieistotne i zmarłe ścieżki błędu dla BMW (wczesne otwieranie głównej tory, tylko Daimler) (DFC_MRlyErlyOpng)
+8051ED	Właściwa trasa nieistotna dla BMW i zmarła (płynna trasa klejąca; tylko Daimler) (DFC_MRlyStk)
+8051F0	SCR-kontrolator wewnętrzny, błędy w umożliwianiu funkcjonalnych komputerów i modułu monitorowania (DFC_MoCComErrCnt)
+8051F1	SCR Internal Control Panel, zakłócenie komunikacji SPI (DFC_MoCComSPI)
+8051F2	SCR-kontrolator wewnętrzny, nieważny nazwa danych osobowych (DFC_SSwtSVarMngDataSetIdErr)
+8051F3	SCR-kontrolator wewnętrzny, błędy w przełączaniu wersji danych (DFC_SSwtSVarMngDatasetSwtErr)
+8051F4	SCR wewnętrzny, EEPROM błędy w odczytaniu słowa kodu (DFC_SSwtSVarMngEEPErr)
+8051F5	Software reset (kodek błędu widoczny dla wszystkich testerów; DFC_SWReset_0)
+8051F6	Odresetowanie oprogramowania (kodek błędu niewidoczny dla wszystkich testerów; DFC_SWReset_1)
+8051F7	Recetowanie oprogramowania (przyciśnięte ścieżki błędu z cechą; DFC_SWReset_2)
+8051F9	Płuszczność aktywnego tankowego sygnału poziomu do sygnału temperatury (płynny = żółty sygnał poziomu, DFC_UTnkCLSTVDPlausChkWrm)
+8051FA	Pumpy przewodowe, nie można wykryć ciśnienia (DFC_SCRPODPlausSplyPmp)
+8051FB	Pasywny czujnik temperatury zbiornika, błędy w offsetowej temperaturze odniesienia (DFC_UPasTnkCLSTVDPlausTMax)
+8051FC	Pasywny czujnik temperatury zbiornika, błędy w offsetowej temperaturze odniesienia (DFC_UPasTnkCLSTVDPlausTMin)
+8051FD	Sensor temperatury zbiornika aktywnego, błędy w wyniku offsetowania temperatury odniesienia (DFC_UTnkCLSTVDPlausTMax)
+8051FE	Sensor temperatury zbiornika aktywnego, błędy w wyniku offsetowania temperatury odniesienia (DFC_UTnkCLSTVDPlausTMin)
+8051FF	SCR-kontrolator wewnętrzny (określenie końcowe pompy zwrotnej nadtemperatury, DFC_UrBackFlowPmpOT)
+805200	Pompa odwrotowa, przerwanie przewodu (DFC_SCRRlyBackFlowPmpOL, Pin55)
+805201	SCR-kontrolator wewnętrzny (określenie końcowe pompy zwrotnej nadtemperatury, DFC_SCRRlyBackFlowPmpOT)
+805202	Pompa odwrotowa, końca kursów po Plus (DFC_SCRRlyBackFlowPmpSCB, Pin55)
+805203	Pompa odwrotowa, zamknięcie kursu według masy (DFC_SCRRlyBackFlowPmpSCG, Pin55)
+805204	Przetwarzanie czujników, przerwanie przewodu (DFC_SCRRlySnsrSplyOL)
+805205	SCR-kontrolator wewnętrzny (stopniowe zasilanie czujnika nadtemperatury, DFC_SCRRlySnsrSplyOT)
+805206	Przekazywanie czujników, przełączenie krótkie po Plus (DFC_SCRRlySnsrSplySCB)
+805207	Przekazywanie czujników, krótki zakres masy (DFC_SCRRlySnsrSplySCG)
+805208	Pumpy przewodnie, przerwanie przewodów (DFC_SCRRlySplyPmpOL, Pin51)
+805209	Gotowe urządzenie sterujące SCR wewnętrznie (kolejny poziom nadtemperatury pompy przewodowej, DFC_SCRRlySplyPmpOT)
+80520A	Pompa przednia, krótkoterminowa po Plus (DFC_SCRRlySplyPmpSCB, Pin51)
+80520B	Pompy przewodnie, zamknięcie kursu według masy (DFC_SCRRlySplyPmpSCG, Pin51)
+80520C	Pompę przewozową, przerwanie przewodów (DFC_SCRRlyUrRefillPmpOL, Pin76)
+80520D	SCR-kontrola wewnętrzna (stopniowy pompę przepływową nad temperaturą, DFC_SCRRlyUrRefillPmpOT)
+80520E	Pompa przenosząca, skrót po Plus (DFC_SCRRlyUrRefillPmpSCB, Pin76)
+80520F	Pompa transferowa, zamknięcie kursu według masy (DFC_SCRRlyUrRefillPmpSCG, Pin76)
+805210	Podmioty, w których działają urządzenia i urządzenia do ogrzewania poddających się podpożyczeniu
+805211	Ogrzewanie podłącza, physical range check low (DFC_UHtrPLPhysRngLoDiag)
+805212	Dosierleitungsheizung, wysoka kontrola zasięgu sygnału (DFC_UHtrPLSRCMaxDiag)
+805213	Dosierleitungsheizung, Sygnał Check Range (DFC_UHtrPLSRCMinDiag)
+805214	Ogrzewanie aktywne, physical range check high (DFC_UHtrTnkPhyRngHiDiag)
+805215	Ogrzewanie aktywne, physical range check low (DFC_UHtrTnkPhyRngLoDiag)
+805216	Aktivtankheizung, Sygnał Check Range wysoki (DFC_UHtrTnkSRCMaxDiag)
+805217	Aktivtankheizung, Sygnał z zakresem sprawdzenia niskiego (DFC_UHtrTnkSRCMinDiag)
+805218	Sensor poziomowy Pasywny zbiornik, kontrola zasięgu sygnału maks (DFC_UPasTnkCLSLvlSRCMax)
+805219	Sensor poziomowy Pasywny zbiornik, kontrola zasięgu sygnału min (DFC_UPasTnkCLSLvlSRCMin)
+80521A	Sensor poziomowy Aktivtank, sprawdzenie zasięgu sygnału max (DFC_UTnkCLSLvlSRCMax)
+80521B	Sensor poziomowy Aktivtank, Kontrola zasięgu sygnału min (DFC_UTnkCLSLvlSRCMin)
+80521C	Płuszczność zawartości paliwa Aktywny czołg, zbyt wysoki w stanie eksploatacji (DFC_SCRPODPlausUTnkLvlHi)
+80521D	Płuszczność zawartość paliwa Aktywny czołg, zbyt niski w stanie eksploatacji (DFC_SCRPODPlausUTnkLvlLo)
+80521E	Plausibility Levelsensor Aktywny zbiornik, niewłaściwy w wykrywaniu łupów (DFC_SCRPODUrTankLvlDynPlaus)
+80521F	Zła jakość AdBlue, osiągnięty limit adaptacji (DFC_RdcAgQlDetFail)
+805220	Czas do zamknięcia pętli błędy w późniejszym uruchomieniu druków (DFC_SCRPODTiTilClsdLoop)
+805221	Płuszczność pompy odwrotnej, błędy w konstrukcji prądu (DFC_SCRPODPRednErr)
+805222	Plausibility Temperatura pompy przewodniej, offset do temperatury paliwa zbyt duża
+805223	Plausibility Temperatura zbiornika aktywny zbiornik, oznakowanie miejsca zamrażania AdBlue (DFC_UTnkCLSTVDOffsetChk)
+805224	SCR-kontrolator wewnętrzny (defekt podłączenia CAN, DFC_BusDiagBusOffNodeA)
+805225	SCR-kontrolator wewnętrzny (defektowany sprzęt CAN, DFC_BusDiagHwCan)
+805229	Oprogramowanie SCR (niewłaściwe oprogramowanie w urządzeniu sterującym, DFC_VehCtryTypChk)
+80522A	Płuszczność złącza 15WUP do CAN złącza 15, sygnał (DFC_T15Npl, Pin44)
+80522B	SCR urządzenie sterujące wewnętrznie (sensor temperatury urządzenia sterującego Signal Range Check max, DFC_TECUSRCMax_0)
+80522C	SCR urządzenie sterujące wewnętrznie (sensor temperatury urządzenia sterującego Signal Range Check max, DFC_TECUSRCMax_1)
+80522D	SCR urządzenie sterujące wewnętrznie (sensor temperatury urządzenia sterującego Signal Range Check min, DFC_TECUSRCMin_0)
+80522E	SCR urządzenie sterujące wewnętrznie (sensor temperatury urządzenia sterującego Signal Range Check min, DFC_TECUSRCMin_1)
+80522F	Pompa transferowa, fizyczny zakres Check high (DFC_UrRefillPmpPhyRngHiDiag)
+805230	Pompy transferujące, fizyczny zakres Check low (DFC_UrRefillPmpPhyRngLoDiag)
+805231	Transferpumpe, Check Signal Range max (DFC_UrRefillPmpSRCMaxDiag)
+805232	Transferpumpe, Sygnał Check Range min (DFC_UrRefillPmpSRCMinDiag)
+805235	System sterujący SCR wewnętrznie ( ROE buffer pełny, DFC_I14229_ROE_BufFull)
+805236	SCR (ROE nie udało się przesłać, DFC_I14229_ROE_TxFailed)
+805237	Sensor temperatury otoczenia na urządzeniu sterowania SCR, fizyczny zakres Check high (DFC_EnvTPRCMax)
+805238	Sensor temperatury otoczenia na urządzeniu sterowania SCR, fizyczny zakres Check low (DFC_EnvTPRCMin)
+805239	Płuszczność podłącza do dawkowania (DFC_SCRPODURDosVlvTCoilPlaus)
+80523A	Informacja o blokadzie do obliczania pozostałości zasięgu DME1 (DFC_FIdRdcAgMlgRmn)
+80523B	Informacja o blokadzie odchylenia zużycia AdBlue od DME1 (DFC_FIdSCRCtlDvtRgntCons)
+80523C	Informacja o blokadzie dla aktywnej wypełnienia czołgu DME1 (DFC_FIdSCRCtlEmptTnk)
+80523D	Informacja o blokadzie dla emisji NOx_DME1 (DFC_FIdSCRCtlHINOXEmi)
+80523E	Informacja o blokadzie do naprawy indukcji DME1 (DFC_FIdSCRCtlHealRls)
+80523F	Zastosowanie blokady do sprawdzonego rozwiązania błędów FID Indukcja DME1 (DFC_FIdSCRCtlHealRlsTst)
+805240	Informacja o bloku dla systemu regenerującego SCR DME1 (DFC_FIdSCRCtlIncorRgnt)
+805241	Informacja o blokadzie do obliczania stopnia działania DME1 (DFC_FIdSCRCtlRdcAgEffErr)
+805242	Informacja o blokadzie dla identyfikacji jakości DME1 (DFC_FIdSCRCtlRdcAgQlDet)
+805243	Informacja o blokadzie dla jakości AdBlue DME1 (DFC_FIdSCRCtlRdcAgQlDetFail)
+805244	Informacja o ograniczeniu jakości środka redukcyjnego DME1 (DFC_FIdSCRCtlRdcAgQlErr)
+805247	SCR urządzenie sterowania wewnętrznie (sensor temperatury urządzenia sterowania Signal Range Check max, DFC_TECUPhysRngHi_0)
+805248	SCR urządzenie sterowania wewnętrznie (sensor temperatury urządzenia sterowania Signal Range Check max, DFC_TECUPhysRngHi_1)
+805249	SCR urządzenie sterowania wewnętrznie (sensor temperatury urządzenia sterowania Signal Range Check min, DFC_TECUPhysRngLo_0)
+80524A	SCR urządzenie sterowania wewnętrznie (sensor temperatury urządzenia sterowania Signal Range Check min, DFC_TECUPhysRngLo_1)
+80524B	Plausibility Temperatura sprzętu wodno-chłodzona węzeł dozujący do temperatury odniesienia (DFC_SCRPODAdvDosVlvTMon)
+80524C	Wykorzystanie wody w zbiornikach elektrycznych
+80524D	Pumpę z odwrotną, zbyt dużą objętością (DFC_SCRPODVolLrnOverMaxBFP)
+80524E	Pumpy z odwrotną potrzebą, zbyt małe objętość (DFC_SCRPODVolLrnUndrMinBFP)
+80524F	Pasywny czujnik poziomu zbiornika, przełomowy (DFC_UPasTnkCLSBrknWire)
+805250	Poziom czujnika pasywnej czołgi, błędy obwodu wibracji (DFC_UPasTnkCLSChrgPmp)
+805252	Pasywny czujnik poziomu zbiornika, błędy odgłosu (DFC_UPasTnkCLSNoEcho)
+805253	Aktivtank Levelsensor, Drahtbruch (DFC_UTnkCLSBrknWire)
+805254	Aktywny czujnik poziomu zbiornika, błędy obwodu wibracji (DFC_UTnkCLSChrgPmp)
+805256	Aktywny czujnik poziomu zbiornika, błędy echo (DFC_UTnkCLSNoEcho)
+805257	SCR urządzenie sterujące wewnętrznie (Sensor temperatury urządzenia sterującego w skrócie do Plus, DFC_TECUCPUSCB)
+805258	SCR urządzenie sterujące wewnętrznie (sensor temperatury urządzenia sterującego krótko po masie, DFC_TECUCPUSCG)
+805259	SCR urządzenie sterowania wewnętrznie (eror czujnika temperatury urządzenia sterowania, DFC_TECUCPUSensErr)
+80525A	Moduł przedni, blokadowany kanał odkurzający po cyklu powstawania (DFC_SCRMonBackFlowCh)
+80525B	Odchylenie od dawkowania, za mało dawkowanej ilości (DFC_SCRPODCnsDeMonMax)
+80525C	Odchylenie od dawkowania, zbyt duża ilość dawkowanej ilości (DFC_SCRPODCnsDeMonMin)
+80525D	DFC_SCRMonPresBuildUpPurg
+80525E	Wypłynęcia ciśnienia po cyklu powstawania, miejsce przyjmowania pompy przedniej zamrożone (DFC_SCRMonSplyPmpIntkChDfrst)
+80525F	Wykonując ciśnienie po cyklu montażu zbyt szybko, interfejs pompy doserówka jest zamrożony (DFC_SCRMonSplyPmpPLineDfrst)
+805260	SCR sterownik aktywny w trybie montażu (DFC_BasSvrApplAsblyMode)
+805261	Internalnie sterowanie SCR (eror podczas testu pamięci ROM, DFC_MoCROMErrXPg)
+805262	Wykrycie wycieku, zbyt niskie ciśnienie systemu po przerwie dawkowania (DFC_SCRPODLeakDetn)
+805263	Prężenie systemu, wartość adaptacyjna Model prędu zbyt duży (DFC_SCRPODMonPAdjmt)
+805264	SCR urządzenie sterowania wewnętrznie (sensor temperatury urządzenia sterowania Signal Range Check max, DFC_TECUPhysRngHi_2)
+805265	SCR urządzenie sterujące wewnętrznie (sensor temperatury urządzenia sterującego Signal Range Check min, DFC_TECUPhysRngLo_2)
+805266	Pompy przepływowe, zbyt duże (DFC_UrRefillPmpOverI)
+805267	Dosierventil klemtowany geopen (DFC_SCRPODPlausUDosVlvOpenBlkd)
+805268	Pumpę przepływową (DFC_SCRPODRefillPmp)
+CBCBFF	System sterowania SCR wewnętrznie (DM_TEST_COM, DFC_I14229_ROETst_Netw)
+CBD400	Przesłanie (poświetlenie długoterminowe, 0x199, DFC_ComENGATO) brakuje odbiorcy SCR, nadawca ICM QL
+CBD401	Przesłanie (świat pośredni, 0x19A, DFC_ComENGBTO) brakuje odbiorcy SCR, nadawcy ICM QL
+CBD402	Przesłanie (zdolność trasy, 0x163, DFC_ComENGCTO) brakuje odbiorcy SCR, nadawca ICM QL
+CBD403	Przesłanie (prędkość skręcenia 1, 0xA5, DFC_ComENGDTO) brakuje odbiorcy SCR, nadajnika DME1
+CBD404	Wiadomość (prędkość pojazdu, 0x1A1, DFC_ComENGFTO) brakuje odbiorcy SCR, nadawcy ICM QL
+CBD406	Wiadomość (danych linii napędowej 2, 0x3F9, DFC_ComENGJTO) brakuje odbiorcy SCR, nadajnika DME1
+CBD407	Wiadomość (danych linii napędowej 1, 0x3FB, DFC_ComENGKTO) brakuje odbiorcy SCR, nadajnika DME1
+CBD408	Przekazanie danych SCR, 0x188, DFC_ComENGMTO) brakuje odbiorcy SCR, nadawcy DME1
+CBD409	Wiadomość (pozycja dostarczania dodatku SCR, 0x84, DFC_ComENGNTO) brakuje odbiorcy SCR, nadajnika DME1
+CBD40A	Przesłanie (temperatura zewnętrzna, 0x2CA, DFC_ComENGOTO) brakuje odbiorcy SCR, nadajnika kombi
+CBD40B	Wiadomość (względny czas BN2020, 0x328, DFC_ComENGPTO) wysyłana przez odbiorcę SCR, nadawca kombi
+CBD40D	Botschaft (Langsbeschleunigung Schwerpunkt, 0x199, DFC_ComENGADLC) Signal ungultig
+CBD40E	Botschaft (Querbeschleunigung Schwerpunkt, 0x19A, DFC_ComENGBDLC) Signal ungultig
+CBD40F	Botschaft (Neigung Fahrbahn, 0x163, DFC_ComENGCDLC) Signal ungultig
+CBD410	Botschaft (Drehmoment Kurbelwelle 1, 0xA5, DFC_ComENGDDLC) Signal ungultig
+CBD411	Wiadomość (prędkość pojazdu, 0x1A1, DFC_ComENGFDLC) Sygnał nieprawdziwy
+CBD413	Botschaft (Daten Antriebsstrang 2, 0x3F9, DFC_ComENGJDLC) Signal ungultig
+CBD414	Botschaft (Daten Antriebsstrang 1, 0x3FB, DFC_ComENGKDLC) Signal ungultig
+CBD415	Botschaft (Bereitstellung Daten SCR, 0x188, DFC_ComENGMDLC) Signal ungultig
+CBD416	Botschaft (Anforderung Bereitstellung SCR-Additiv, 0x84, DFC_ComENGNDLC) Signal ungultig
+CBD417	Wiadomość (temperatura zewnętrzna, 0x2CA, DFC_ComENGODLC) Sygnał nieprzyzwoity
+CBD418	Botschaft (Relativzeit BN2020, 0x328, DFC_ComENGPDLC) Sygnał niewinny
+CBD41A	Przesłanie (temperatura danych silnika, 0x2CB, DFC_ComENGQTO) brakuje odbiorcy SCR, nadajnika DME1
+CBD41B	Wiadomość (temperatura danych silnika, 0x2CB, DFC_ComENGQDLC) Sygnał nieprzyzwoity
+CBD41C	Przesłanie (typ pojazdu, 0x388, DFC_ComENGRTO) brakuje odbiorcy SCR, nadajnika CAS
+CBD41D	Przesłanie (klemy, 0x12F, DFC_ComENGSTO) brakuje odbiorcy SCR, nadawca CAS
+CBD41E	Przesłanie (typ pojazdu, 0x388, DFC_ComENGRDLC) brak sygnału
+CBD41F	/Sygnał brakujący
+CBD420	Przesłanie (km, 0x330, DFC_ComENGTTO) brakuje odbiorcy SCR, nadawcy kombi
+CBD421	Botschaft (Kilometerstand, 0x330, DFC_ComENGTDLC) Signal ungultig
+CBD422	Przesłanie (czas relacyjny, 0x328, DFC_ComCtrSecInt) brakuje odbiorcy SCR, nadawcy kombi
+CBEC00	Sygnał (prężenie powietrza_motora_napęd w wiadomości 0x3FB; DFC_EnvPSig) nie jest odbierany
+CBEC01	Sygnał (TEMP_EX w wiadomości 0x2CA; DFC_EnvTSig) nie jest odbierany
+CBEC03	DFC_T15Sig
+FFFFFF	nieznane miejsce błędu

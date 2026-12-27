@@ -1,0 +1,52 @@
+025E00	Aktywny sposób oszczędności energii
+02FF5E	Diagnoza Master aplikacja
+802680	Nieprawidłowe oznaczenie funkcji
+802682	System blokady: blokada przeprasowanie przodu uszkodzona
+802683	System blokady: blokada przeprasowająca nie działa (obciążenie cieplne)
+802684	System zamykania: Zniszczanie przednich ciosów
+802685	System blokady: blokada wyłączona przed drukowaniem (obciążenie cieplne)
+802686	System zatłoczenia: zatłoczenie zadnych ciuchów uszkodzone
+802687	System blokady: blokada wyłączona od tyłu (obciążenie cieplne)
+802688	System zamknięcia: zamknij ręczne przejście jest uszkodzone
+802689	System blokady: blokady bezprzewodowe wyłączone (obciążenie cieplne)
+80268A	System odwrotny: nie udało się odwrócić dźwigni
+80268B	System zwrotny: uszkodzony silnik
+80268C	Nieprawidłowe oświetlenie wyszukiwania
+80268E	Przyciśnięcie klawiatury parkingowej
+802690	Przycisnąć kontroler zabezpieczający
+802692	Sensory Hall błędy proste
+802694	Dwa błędy w czujnikach Hall
+802696	Pod napięciem
+802698	Nadpłynność
+80269A	ROM Check CRC32 nie ma
+80269C	Waktydog uszkodzony
+8026F0	Urządzenie podatkowe nie jest zakodowane
+8026F1	Błąd wystąpił podczas transakcji w zakresie kodów danych
+8026F2	Sygnacja na danych sieciowych jest nieważna
+8026F3	Urządzenie sterowania nie jest kodowane dla pojazdu
+8026F4	Dostępne dane w sieci nie są wiarygodne
+E0840A	GWS, PT-CAN: błędy w komunikacji
+E08486	GWS, PT-CAN2: błędy w komunikacji
+E08BFF	Diagnoza Magister komunikacji
+E09400	Brak wiadomości (danych pokazujące napęd napędowy, 0x3FD), odbiorca GWS (PT-CAN), nadawca EGS (PT- CAN)
+E09402	Wiadomość (danych wyświetlania napędu napędowego, 0x3FD) nie aktualna, odbiorca GWS (PT-CAN), nadawca EGS (PT- CAN)
+E09404	Wiadomość (danych pokazujące napęd napędowy, 0x3FD) Kładka próby fałszywa, odbiorca GWS (PT-CAN), nadawca EGS (PT- CAN)
+E09408	Przesłanie brakuje, odbiorca GWS (PT-CAN), nadawca CAS (PT- CAN)
+E0940A	Przesłanie (zdrumienie, 0x202) brakuje, odbiorca GWS (PT-CAN), nadawca FRM (PT- CAN)
+E0940C	Przesłanie (LCD regulacja jasności, 0x393) brakuje, odbiorca GWS (PT-CAN), nadawca KOMBI (PT- CAN)
+E0940E	Brak wiadomości (prędkość pojazdu, 0x1A1), odbiorca GWS (PT-CAN), nadawca ICM (PT- CAN)
+E09410	Brakuje wiadomości (danych pokazujące napęd napędowy, 0x3FD), odbiorca GWS (PT-CAN2), nadawca EGS (PT- CAN2)
+E09412	Wiadomość (danych pokazujące napędy napędu, 0x3FD) nie aktualna, odbiorca GWS (PT-CAN2), nadawca EGS (PT- CAN2)
+E09414	Przekaz (danych pokazujące napęd napędowy, 0x3FD) Kładka próby fałszywa, odbiorca GWS (PT-CAN2), nadawca EGS (PT- CAN2)
+E09418	Przesłanie (przęg, 0x12F) brakuje, odbiorca GWS (PT-CAN2), nadawca CAS (PT- CAN2)
+E09420	Przesłanie (czas względny, 0x328) brakuje, odbiorca GWS (PT-CAN), nadawca kombi (PT- CAN)
+E09422	Brak wiadomości (stan pojazdu, 0x3A0) odbiorca GWS (PT-CAN), nadawca JBE (PT- CAN)
+E09424	Brakuje wiadomości (danych linii napędowej 2, 0x3F9), odbiorca GWS (PT-CAN), nadawca (DME)
+E0AC00	Schnittstelle EGS (Daten Anzeige Getriebestrang): Signal ungultig
+E0AC04	Schnittstelle CAS (Klemmen): Signal ungultig
+E0AC06	Schnittstelle FRM (Dimmung): Signal ungultig
+E0AC08	Interfejs KOMBI (regulacja jasności LCD): sygnał nieprzyzwoity
+E0AC0A	Interfejs ICM (prędkość pojazdu): Signal nieprawidłowy
+E0AC20	Schnittstelle EGS (Daten Anzeige Getriebestrang): Signal ungultig
+E0AC24	Schnittstelle CAS (Klemmen): Signal ungultig
+FFFFFF	nieznane miejsce błędu

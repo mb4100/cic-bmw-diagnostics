@@ -1,0 +1,8 @@
+024A00	Aktywny sposób oszczędności energii
+02FF4A	Diagnozowanie błędów testowych: Application
+803BFB	Niezkodzona rada podatkowa
+803BFC	Nie udało się wprowadzić kodów danych
+803BFD	Tempel testowy kodujący nie jest zgodny z VIN pojazdu
+803BFF	Dane kodujące nie są wiarygodne
+DB8BFF	Diagnostyczny mistrz błędów testowych: sieć
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,3 @@
+00A7A8	Wiadomość włączenia MMI
+00A7A9	Wypłata synchronizacyjna z wejścia CIC
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,82 @@
+005D4C	węża zabezpieczenia
+005D4D	direction valve
+005D4E	proporcjonalny przednia osza węża
+005D4F	proporcjonalny zawór rear axle
+005D50	Szaf przedni czujnika ciśnienia dostaw
+005D51	Sensor ciśnienia dostaw w tylnej osi
+005D52	Sensor ustawienia przełącznika zasilania
+005D53	Sensor przyspieszania bocznego
+005D54	nauczyć się czujnika ciśnienia przedniej osi
+005D55	uczenie się czujnika ciśnienia w tylnej osi
+005D57	uczenie się czujnika przyspieszenia bocznego
+005D5A	spójność LWL
+005D5B	ciśnienie konsystencji przedniej osi
+005D5C	Ciśnienie konsistencji w osi tylnej
+005D5E	pomiar spójności prądu Prop-klapa
+005D5F	Węże zmieniające pomiar prądu konsekwencji
+005D60	czujnik poziomu oleju
+005D61	KL30 ARS ECU
+005D62	ECU wewnętrzne
+005D64	Kodowanie błędu danych
+005D65	status direction valve
+005D67	Konsynencja VIN
+005D68	czujniki kalibracyjne
+005D69	błąd w pamięci
+005D6C	wdrożenie: zawór kierunkowy pod napędem
+005D6D	wdrożenie: zawór kierunkowy bez mocy
+005D6E	Wdrożenie: Niepewność bezpieczeństwa i przedniej osi bez zamknięcia zasilania lub uszkodzeń czujnika p_va
+005D6F	wdrożenie: usterka czujnika p_HA
+005D70	wdrożenie: ruro przepływu zwrotnego zamknięte lub (wypadek osi bezpiecznej i tylnej bez zasilania,
+005D71	wdrożenie: niepewność bez zamknięcia zasilania, i (blokowanie zaworu lub powrót do
+005D72	wdrożenie: niebezpieczne bez zamknięcia zasilania
+005D73	wdrożenie: niebezpieczny os i przednia osi bez zamknięcia zasilania
+005D74	wdrożenie: silnik oscylacyjny VA ściśle
+005D75	Wdrożenie: Węzeł bezpieczny lub węzeł z napędem lub sztyki zaworu przedniej osi
+005D76	wdrożenie: czujnik ciśnienia wymieniony
+005D77	wdrożenie: ustawienie ciśnienia przednia oś do wolnej lub charakterystycznej linii FA pFA(l) (problema VBL) lub usterki czujnika pFA
+005D78	implementing: Front axle valve stucks closed
+005D79	wdrażanie: lek podsumowania FA lub usterka pFA czujnika
+005D7A	wdrożenie: charakterystyczna linia przednia osi
+005D7D	wdrożenie: silnik oscylacyjny HA ściśle
+005D7E	wdrożenie: usterka czujnika pVA lub czujnika PHA
+005D7F	wdrożenie: zawieszenie zaworu tylnej osi
+005D80	wdrożenie: ustawienie ciśnienia Achła tylna do powolnej lub charakterystycznej linii RA pRA(l) (problema VBL)
+005D81	wdrożenie: zawieszenie zaworu RA otwarte lub wadę lewą zaworu kontrolnego
+005D82	wdrożenie: zawieszenie zaworu RA otwarte lub usterka prawej zaworu kontrolnego
+005D83	Implementing: Dynamic error RA/FA
+005D84	wdrażanie: zbyt wolny wzrost ciśnienia (FA i RA)
+005D85	wdrożenie: charakterystyczna linia osi tylnej
+005D8A	wdrożenie: charakterystyczna linia błędu przedniej osi
+005D8B	wdrożenie: charakterystyczna linia błędu tylnej osi
+00626C	Sygnał CAN z akceleracją boczną
+00626D	Działalność akceleracji bocznej czujnik ARS
+006271	Sprawdzenie napędu: brak bezpieczeństwa i przedniej osi bez zamknięcia zasilania lub uszkodzenia czujnika P_FA
+006272	Sprawdzenie napędu: nie działa bezpiecznie i zamyka się zasilanie zaworu tylnej osi
+006273	Sprawdź napęd: nie działa bezpiecznie Ok, przednia i tylna osi otwierają się włączone
+006274	Sprawdź napędy: nie działa bezpiecznie bez zamkniętej mocy i przedniej osi
+006275	Sprawdzenie napędu: niewypełnione zabezpieczenie bez zamknięcia zasilania i otwarcia przedniej osi, zaworu tylnej osi
+006276	Sprawdzenie napędu: zawór przedniej osi otwarty
+006277	Przewiduj kontrolę: FS or HA oer VA valve stream
+006278	Kontrola przewidywalna: ciśnienie krążenia tymczasowe do wysokiego (prawdopodobnie olejowe do zimnego)
+006279	Przewidywalna kontrola: ciśnienie krążenia trwałe do wysokiego
+00627A	Predrive Check: silnik zatrzymany w trakcie jazdy
+00627B	Predrive Check: hook up afer reset during run
+006288	wdrożenie: usterka czujnika analogowego zapytania
+006289	wdrożenie: awaria sygnału czujnika analogowego
+00628A	wdrożenie: nieprawidłowość niskich poziomów lub nieprawidlowość zaprzestania wdrożenia rozpoczęcie
+00628B	implementing: implementing aborted
+00D1C7	CAN bus off
+00D1DD	DSC przejścia pojazdu z przyspieszeniem CAN
+00D1DE	DSC
+00D1DF	Pojazd CAN Speed
+00D1E0	MOŻNIE Temperatura zewnętrzna
+00D1E1	Woda chłodząca silnika o temperaturze CAN
+00D1E2	CAN status Clamp 15
+00D1E3	CAN status Clamp 50 ingnition switch pozycja starter
+00D1E4	CAN angle of steering wheel
+00D1E5	CZN silnik-prędkość silnika
+00D1E8	CAN gradient angle of steering wheel
+00D1EB	CAN current kilometres
+00D1ED	CAN status DSC
+00D1F1	Szybkość wiadomości CAN
+00D1F2	CAN Message clamb status

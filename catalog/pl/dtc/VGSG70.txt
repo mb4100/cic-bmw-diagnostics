@@ -1,0 +1,65 @@
+005208	Wykładnik silnika zamiennego
+0052D0	Inkrementator DIR - Zarządzanie
+0052D1	Wzrostowe wsparcie pracowników
+0052D2	Inkrementator IMP - Zarządzanie
+0052D4	Wzrostownicy nie są w stanie uwierzyć
+005398	Kode programowe błędów w badaniu
+005399	Nieprawidłowe wyniki próby EEPROM
+00539A	Nieprawidłowe monitorowanie
+00539B	Większa ramka
+00539D	Władze wewnętrzne urządzenia kontrolnego
+00539E	Nieprawidłowy system VTG
+0053A0	Niekodujące urządzenie i błędne kodowanie
+0053FB	Brak zasobów
+0053FC	KL30 napięcie zasilania
+0053FD	KL30g napięcia zasilania
+0053FE	Nieoczekiwany reset
+0053FF	15 wiarygodności
+005460	Prędkość silnika
+005461	Załamanie sterowania silnikiem zastępczym
+005462	Nieprawidłowy silnik zastępczy lub zwiększony zapotrzebowanie na siłę łączenie
+005463	Złamanie mechaniczne
+0054C4	Nieprawidłowe kalibracja
+0054C5	Prędkość silnika Ofset prędkość
+0054C6	Szczotki i szczotki
+0054C7	Model - Inkrementator nieprawdopodobny
+0054C8	Odporność klasyfikacyjna na silniku zastępczym
+0054C9	Czujnik temperatury w silniku zastępczym
+0055C0	Wyłączenie VGSG, wyłączenie systemów awaryjnych z powodu błędnych sygnałów CAN.
+0055C1	Wykorzystanie węgla
+0055C2	Wykręcenie koła, bez DXC.
+0055C3	VGSG włącza system napędowy na wszystkie koła.
+0055C4	Właściwie to jest to, że nie ma żadnych danych dotyczących tego rodzaju informacji.
+0055C5	Posiadają one w celu zapewnienia bezpieczeństwa i bezpieczeństwa.
+0055C6	Właściwy organ ochrony zdrowia i ochrony danych
+0055C7	Właściciele i podmioty, które nie posiadają żadnych informacji, mogą być odpowiedzialne.
+0055C8	Właściwy organ publiczny
+0055C9	Właściwe organy mogą być wykorzystywane w celu uzyskania odpowiednich informacji.
+0055CA	/CAN_MESSAGE_KILOMETERSTAND, 330
+0055CB	Właściwie to jest to, że nie ma żadnych informacji o tym.
+0055CD	Wykorzystanie środków finansowych w celu zapewnienia bezpieczeństwa
+0055CE	Właściciele danych mogą mieć dostęp do danych dotyczących danych, o których mowa w ust. 1 lit. b).
+0055CF	Wykorzystanie danych z zakładów
+0055D0	Wyniki te obejmują:
+0055D1	Wykorzystanie wzorów i urządzeń
+0055D2	/CAN_MESSAGE_WMOM_DRV_1, 143
+0055D3	Działania w zakresie:
+0055D4	/CAN_MESSAGE_WMOM_DRV_5, DD
+00CF4B	CAN Bus Off
+00CF54	/CAN_TIMEOUT_SOLL_MOM_ANF, BB
+00CF55	Działania w zakresie przestrzeni elektrycznej
+00CF56	Działania w zakresie bezpieczeństwa i bezpieczeństwa
+00CF57	WYCZYTKOŚĆ, 1A0
+00CF58	Właściwe informacje dotyczące tego rodzaju danych
+00CF59	A8
+00CF5A	/CAN_TIMEOUT_KILOMETERSTAND, 330
+00CF5B	Właściwie to jest to, że nie ma żadnych informacji o tym.
+00CF5D	Wykorzystujące środki finansowe
+00CF5E	Właściwe informacje dotyczące tego typu danych mogą zostać przekazane w formie:
+00CF5F	Wykorzystanie danych z systemów:
+00CF60	Wykorzystanie węglowodą
+00CF61	/CAN_TIMEOUT_ENGINE_1, 1D0
+00CF62	/CAN_TIMEOUT_WMOM_DRV_1, 143
+00CF63	Działania w zakresie:
+00CF64	W celu zapewnienia zgodności z wymogami określonymi w niniejszej dyrektywie:
+00FFFF	nieznane miejsce błędu

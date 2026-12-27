@@ -1,0 +1,139 @@
+005021	Władza SV1: prąd nadprężny
+005022	Szacuje się, że nie ma żadnych źródeł energii.
+005023	Własnik SV3: nadprzemiana
+005024	Władza SV4: prąd nadprężny
+005025	Związek 1: Adaptacja Kisspoint
+005026	Związek 2: Adaptacja Kisspoint
+005027	Ciśnienie systemu: niewłaściwe ciśnienie
+005028	PV6: Adaptacja
+005029	Związek 1: Pełny czas
+005030	Wykład 2: Pełny czas
+005031	Zapojenie 2: Adaptacja momentu odniesienia
+005054	Parkowanie: przekroczenie czasu bezpieczeństwa w przypadku starzenia się
+005055	Parkowanie: zawieszony zawór zaparcia
+005056	Sensor bloku parkingowego
+005057	Przekraczenie czasu zabezpieczenia podczas wykładni
+005058	Parkinglock:Utrzymanie klawiszu niewyraźne
+005059	Parkowanie: nieuprawnione ruchy
+005060	Parkowanie: błędy elektryczne w magnesie parkowania
+005061	Błąd przepływu bloku
+005062	Błąd przyczepów zaparkowych
+005063	N-faza zatrzymania nad testerem wyłączona
+005072	Zaopatrzenie w grupę zaworu 1: błędne
+005073	Wypływ węzłowy grupy 2: błędny
+005074	Wypływ węzłowy grupy 3: błędny
+005124	Poziom 2 Diagnoza
+005126	Mody oszczędności energii: aktywny
+005127	Wymaganie: błędne
+005128	N-faza zatrzymania aktywna od 20 minut
+005129	Elektryczny błąd w magnesie bloku parkowego (nie jest możliwy napływ)
+005130	Samokształtowanie
+005131	Poziom 2 Cel ochrony 13, 14, 16, 19, Temic
+005132	Poziom 2 Cel ochrony
+005133	Poziom 2 Cel ochrony 1. 10
+005134	Poziom 2 Cel ochrony 9a, 9b
+005135	Błąd poziomu 2
+005136	P.S. Niewykorzystanie
+005137	Nauczenie się Kisspointu: przerwane
+005138	Wymaganie CAN
+005139	Nieuprawnione włamanie się do parku
+005A25	Wskazówki: błędne
+005A41	Szencer ciśnienia łącze 1: całkowita wyłączność
+005A42	Zapojenie 1: Adaptacja momentu odniesienia
+005A43	Szencer ciśnienia łącznik 2: całkowita uszkodzenie
+005A44	Wykład 1: błędne ciśnienie
+005A45	Wykładnik 2: błędne ciśnienie
+005A46	Przełącznik PV3: Przesłonięcie krótkie/przesłonienie
+005A47	Węzeł regulacyjny PV4: włączenie krótkowy/włączone
+005A48	Przełącznik PV6: Przesłonięcie krótkoterminowe/przesłoneczne
+005A4B	Przełącznik PV1: włączenie krótkie/włączanie
+005A4C	Przełącznik PV2: Przesłonięcie krótkie/przesłonienie
+005A52	Ogrzewanie przekładów: faza żółta
+005A53	Ogrzewanie biegów: fase czerwona
+005A54	Ogrzewanie biegów: faza czarna
+005A55	Przełącznik PV7: Przesłonięcie/przesłonienie
+005A56	Wypłynność: nie wykryto prądu pęcherza
+005A57	Sensor do wstrzykiwań: wpis ciepła
+005A58	Senzor wtryski: uszkodzenie elektryczne
+005A59	Wykręcenie 1: Wentila 1 nie włącza się do zbiornika
+005A5A	Szybkość odłączenia 2: Szybkie odłączenie, nie włącza się do zbiornika
+005A5B	Węzeł PV7: węzeł przyciska się
+005A60	Przewody: prędkość obrotu
+005A61	Wykładnik 1/3: błędy
+005A62	Przełącznik 2/R: błędy
+005A63	Wykładnik 6/4: błędy
+005A64	Wykładnik 5/7: błędy
+005A65	Szencerz przełącznik 6/4: błędy
+005A66	Sensor 5/7: błędy
+005A67	Sensor pole przełącznika 2/R: błędy
+005A68	Sensor prętnik 1/3: błędy
+005A69	Wynik przepływu po adaptacji: osiągnięcie granicy zużycia
+005A6A	Pozaadaptacyjna wartość Neutralizowanie: osiągnięcie granicy zużycia
+005A6B	Wykładnik 1/3: błąd przepływu
+005A6C	Przełącznik 2/R:Błąd biegu
+005A6D	5/7: błąd przepływu
+005A6E	Szybki 6/4: błąd przepływu
+005A70	Sensor temperatury 1: błędny
+005A71	Sensor temperatury 2: nieprawidłowy
+005A72	Szacuje się, że nie ma żadnych źródeł energii.
+005A73	Wypływy: błędna wartość napięcia
+005A74	Wchodzący czujnik biegów częściowych 1: wartość niewyraźna
+005A75	Wchodzący czujnik biegów częściowych 2: wartość nie do wiedzy
+005A76	Sensor prędkości napędu: wartość niewłaściwa
+005A80	Przetłumaczenie UH2_7V4: błędne
+005A81	Wpływ wewnętrzny 5V (VCC5 5V): błędny
+005A82	Przetwarzanie czujnika SV1_ 5V: błędne
+005A83	Przetwarzanie czujnika SV2_ 5V: błędne
+005A84	błędy z wielokrotnymi danymi środowiskowymi
+005A85	Główna diagnostyka: błędy
+005A86	Wartość temperatury TC1766: błędna plawilizacja
+005A87	Kontrola napędu: błędy wewnętrzne (dane EEPROM)
+005A88	Kontrola napędu: błędy wewnętrzne (dane EEPROM, blok C-E)
+005A8B	Przekładniki nadtemperaturą
+00CF07	Błąd komunikacyjny: PT-CAN
+00CF10	Powiadomienie (pozycja torów napędowych, PT-CAN) od LDM
+00CF11	Wiadomość (temperatura zewnętrzna / czas względny, PT-CAN) z instrumentu kombinowanego
+00CF12	Powiadomienie (operujące przełącznik biegów 2, PT-CAN) od GWS
+00CF13	Przesłanie (przewodnik 1, PT-CAN) z kierownictwa silnika
+00CF14	Przesłanie (moment 2, PT-CAN) od sterowania silnikiem
+00CF15	Przesłanie (przewodnik 3, PT-CAN) z kierownictwa silnika
+00CF16	Przekaz (ACC, PT-CAN) od ACC
+00CF17	Powiadomienie (pozycja torów DSC, PT-CAN) od DSC
+00CF18	Wiadomość (prędkość, PT-CAN) z DSC
+00CF19	Powiadomienie (kilometrowa długość / zasięg, PT-CAN) z instrumentu kombinowanego
+00CF1A	Powiadomienie (statuje się wciskiem PT-CAN) CAS
+00CF1B	Przekaz (Zawędź, PT-CAN) z DSC
+00CF1C	Przesłanie (danych silnika, PT-CAN) od kierowcy silnika
+00CF1D	Przesłanie z RDC (przytłumaczenie, PT-CAN)
+00CF1E	Przesłanie (prędkość kolejowa, PT-CAN) od DSC
+00CF1F	Przesłanie z kierownictwa silnika (Radmoment Drive Strang 2, PT-CAN)
+00CF20	Przesłanie DSC (Rad Tolerancy, PT-CAN)
+00CF21	Przesłanie DSC (Czredne dane zrównoważonego rozwoju, PT-CAN)
+00CF22	Przekaz (przechowanie/kontakty pasa, PT-CAN) z SSFA
+00CF23	Powiadomienie AHM (Status załącznika, PT-CAN)
+00CF24	Powiadomienie (Status DSC, PT-CAN) od DSC
+00CF25	Powiadomienie JBBF (Status kontaktowego hamulca, PT-CAN)
+00CF26	Przekaz (ZV i stan złożenia, PT-CAN) z CAS
+00CF27	Przesłanie (operator biegówki 2, LIN) GWS
+00CF28	Powiadomienie (OBD-Data Motor, PT-CAN) od kierowcy silnika
+00CF29	Powiadomienie (status MSA, PT-CAN) od kierowcy silnika
+00CF30	Sygnał von der DSC: Geschwindigkeit Rad VL
+00CF31	Sygnał von der DSC: Geschwindigkeit Rad VR
+00CF32	Sygnał von der DSC: Geschwindigkeit Rad HL
+00CF33	Sygnał von der DSC: Geschwindigkeit Rad HR
+00CF34	Sygnał von der Motorsteuerung: Drehmoment_Ist_DME
+00CF35	Sygnał od sterowania silnikiem: przełącznik hamulcowy
+00CF36	Sygnał von der Motorsteuerung: Winkel Fahrpedal
+00CF37	Sygnał von der DSC: Status_DSC
+00CF38	Sygnał z sterowania silnikiem: prędkość ruchu_przerwanie_przejeżdżania
+00CF39	Sygnał vom CAS: Status Klemme 15
+00CF3A	Sygnał z CAS: Status Schlussel
+00CF3B	Sygnał od FRM: Status Turkontakt Fahrer
+00CF3C	Sygnał z SSFA: Klasse Gewicht Sitz
+00CF3D	Sygnał od GWS: Sygnały nieprawdopodobne
+00CF3E	Sygnał od sterowania silnikiem: prędkość silnika
+00CF3F	Sygnał vom CAS: Status Pasywny dostęp aktywny
+00CF40	Sygnał z CAS: Status Schlussel gultig
+00CF41	Sygnał z SSFA: Schalter Gurtschloss FA
+00CF42	Sygnał DSC: Wszystkie cztery kolory nieważne
+00FFFF	nieznane miejsce błędu

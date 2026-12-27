@@ -1,0 +1,10 @@
+00A128	Działalność urządzenia czujnika deszczu A128
+00A129	nie optyczna inicjalizacja możliwa A129
+00A12A	Nadtemperatura A12A
+00A12B	Przekręt A12B
+00A12D	Działanie w celu uzyskania odpowiednich informacji.
+00A12E	Niewłaściwe kalibracja czujnika światła A12E
+00A12F	Płuszczność czujnika światła A12F
+00A130	Płuszczność czujnika słonecznego A130
+00A131	Działalność urządzeń
+00FFFF	nieznane miejsce błędu

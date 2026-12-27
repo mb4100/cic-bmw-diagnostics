@@ -1,0 +1,104 @@
+027100	Aktywny sposób oszczędności energii
+027108	Kodowanie: urządzenie sterowania nie jest kodowane
+027109	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02710A	Kodowanie: podpis danych kodujących nieważne
+02710B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02710C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02710D	Kodyzacja: Kodyzowane dane nie kwalifikowane
+02FF71	Wpis błędu w zakresie błędów składników tylko do celów testowych
+802800	Światło hamowania przyczep: przeciążenie lub krótki zakres masy
+802801	Światło przyczepów z lewej strony: przeciążenie lub krótki zakres masy
+802802	Światło przyczepnik po prawej stronie: przeciążenie lub krótki zakres masy
+802803	Światło końcowe załączników z lewej strony: przeciążenie lub krótkie przełączanie według masy
+802804	Światło końcowe załączników po prawej stronie: przeciążenie lub krótkie zamknięcie według masy
+802805	Światło od tyłu załączników: przeciążenie lub skrócenie w zależności od masy
+802806	Światło mgłowe załączników: przeciążenie lub krótkie zamknięcie według masy
+802807	Światło hamulcowe przyczep: uszkodzenie światła lub przerwanie przewodów
+802808	Światło błyskawiczne załączników z lewej strony: uszkodzony światło lub przerwana przewody
+802809	Światło błyskawiczne przyczepów po prawej stronie: uszkodzenie światła lub przerwanie przewodów
+80280A	Światło końcowe załącznika z lewej strony: uszkodzenie światła lub przerwanie przewodów
+80280B	Światło końcowe załączników po prawej stronie: uszkodzenie światła lub przerwanie przewodów
+80280C	Światło od tyłu załączników: uszkodzenie światła lub przerwanie przewodów
+80280D	Światło mgłowe załączników: uszkodzenie lampy lub przerwanie przewodów
+80280E	Stop / Turn Light Trailer Left: Przeciążenie lub skrócenie według masy
+80280F	Stop / Turn Light Trailer Right: Przeciążenie lub skrócenie według masy
+802810	Tail And License Lights Trailer: przeciążenie lub skrócenie po masie
+802811	Reversing Light Trailer: przeciążenie lub skrócenie po masie
+802812	Stop / Turn Light Trailer Left: niewłaściwy światło lub przerwanie przewodów
+802813	Stop / Turn Light Trailer Right: uszkodzenie światła lub przerwanie przewodów
+802814	Tail And License Lights Trailer: uszkodzony światło lub przerwana przewody
+802815	Reversing Light Trailer: uszkodzenie światła lub przerwanie przewodów
+80281E	Światło hamulcowe sygnału sprzętowego: przerwanie przewodu lub przełączenie w zależności od masy
+80281F	Światło hamulcowe sygnału sprzętowego: błędy w przewodzie w kontakcie z napięciem na pokładzie
+802820	Światło oświetleniowe dla sygnału sprzętowego: przerwanie przewodów lub przełączenie po masie
+802821	Światło oświetlenie sygnału sprzętowego: błędy w przewodzie w kontakcie z napięciem na pokładzie
+80282B	Silnik AHV: krótki wstrzyknięcie po Plus
+80282C	Silnik AHV: wyłączenie prądu nadprężnego
+80282E	Urządzenie przyczepowe: niewykonane podpięcie
+80282F	Urządzenie dołączone: niepowodzone losy
+802830	Urządzenie załącznikowe: Nie inicjowane
+802831	Szybkie przełączniki: uszkodzenie lub błędy w przewodzie, jeśli ma się do kontaktu z napięciem na pokładzie
+802832	Urządzenie przyczepowe: wykryte pomiędzy pozycjami
+802836	Klawisze AHV: uszkodzenie lub błędy w przewodzie z krótkim zakończeniem po minus
+802839	Ogólnie rzecz biorąc, włącza D nie jest podłączona
+80283A	Przełącznik zamykający 1 krótki przełączenie po plus
+80283B	Nie-reversieren durch Sperrbolzen S2 aktiviert
+80283C	Przełącznik z zakrętami 1 Niemożliwe do uznania
+80283D	Przełącznik z torem 2 Krótki przełączenie po plus
+80283E	AHV - Niepowodzenia w zabezpieczeniu budowy
+80283F	Przełącznik z torem 2 Niemożliwe do uznania
+802840	Brak/przerwanie zasilania KL30f
+802841	Brak/przerwanie napędu KL30f po prawej stronie
+802842	Brak/przerwanie prądu KL30b
+802843	Przekaz napięcia Lokalny nadpłyn KL30f prawo
+802844	Przekaz napięcia Lokalny nadpłyn KL30b
+802845	Przekaz napięcia Lokalny pod napięciem KL30f w lewo
+802846	Przekaz napięcia Lokalny pod napięciem KL30f w prawo
+802847	Przekaz napięcia Lokalny pod napięciem KL30b
+802848	Przekazywanie napięcia Globalne nadpłynność zewnętrzna
+802849	Przekazywanie napięcia Globalne nadpłynność wewnętrzna
+80284A	Przekazywanie napięcia Globalne pod napięcie zewnętrzne
+80284B	Przekazywanie napięcia Globalne pod napięcie wewnętrzne
+80284C	Przekaz napięcia Lokalny nadpłyn KL30f lewej
+80284D	Motor Hallsensor defekt
+80284E	Urządzenie sterowania wewnętrzne Dataflash
+80284F	Wewnętrzna uszkodzona pamięć RAM/ROM
+802850	Urząd podatkowy wewnętrzny Watchdog
+802851	Klawisze AHV: uszkodzenie lub błędy w przewodzie z krótkim załączeniem po plus
+802852	silnik AHV: krótki przełącznik po odcięciu lub przerwaniu przewodów
+802857	Wyróżnienia w zakresie bezpieczeństwa i ochrony przed szkodami
+802858	Ogólnie rzecz biorąc, włącza A nie jest włączony
+E54468	Moduł sterowania BODY-CAN
+E54BFF	Wykrywanie błędów w sieci tylko do celów testowych
+E5544E	Działalność sygnałowa (numer pojazdu, ID: Numer pojazdu) - nieprawidłowe
+E55450	Wypłaty sygnałów (Blink, ID: Blink) - Nieprawidłowe
+E55451	Blinky, ID: Blinken - Timeout
+E55482	Błąd w wiadomości (numer jazdy, ID: Numer jazdy) - Timeout
+E554AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) - Timeout
+E554B0	Właściwe informacje o niewykonaniu pojazdu
+E554B8	Błąd w wiadomości (prędkość pojazdu, ID: V_VEH) - Timeout
+E554B9	Błąd w przesyłce (prędkość pojazdu, ID: V_VEH) - kwotę sprawdzoną
+E554BA	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) - żywe
+E554BE	Wypłaty sygnałowe (prędkość pojazdu, ID: V_VEH) - Nieważne
+E554F2	Błąd w przesyłce (km / zasięg, ID: KILOMETERSTAND) - Timeout
+E554F6	Działalność sygnałowa (km/dłuż, ID: KILOMETERSTAND) - Nieprawidłowe
+E554F8	Błąd w przesyłce (przędy, ID: KLEMN) - Timeout
+E554FC	Wypłaty sygnałowe (klemy, ID: KLEMY) - Nieważne
+E555BC	Większość danych dotyczących danych osobowych, które zostały przekazane przez Komisję w dniu 1 lipca 2017 r.
+E555BD	Błąd w wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC) - kwotę czekową
+E555BE	Błąd w wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC) - żywe
+E555C2	Nieprawidłowy - nieprawidłowe
+E556AC	Błąd w wiadomości (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Timeout
+E556B0	Błąd sygnałowy (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Nieważne
+E55744	Wiadomości błędne (danych linii napędowej 2, ID: DT_PT_2) - Timeout
+E557E4	Wiadomości błędne (stan lampy, ID: STAN LAMP) - Timeout
+E557E8	Działalność sygnału (stan lampy, ID: STAN LAMP) - Niezgodne z prawem
+E559AB	Nieprawidłowy - DT_PT_2
+E56C0A	Wypłaty sygnałowe (Blink, ID: Blink) - Nie zdefiniowane
+E56D08	Blink-direction (ID:FLSDIR) - Timeout
+E56D09	Błąd w przesyłaniu (Blink Direction, ID:FLSDIR) - kwotę czekową
+E56D0A	Blink-direction (ID:FLSDIR) - żywe
+E56D0B	Nieprawidłowy - nieprawidłowe
+E56D3F	Wiadomość błędna (status centralnego zamykania, ID: ST_CLSY_DO_LA) - Timeout
+E56D42	Wyróżnienie w przypadku, gdy system jest niewykorzystany przez urządzenie lub urządzenie.
+FFFFFF	nieznane miejsce błędu

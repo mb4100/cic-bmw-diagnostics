@@ -1,0 +1,36 @@
+005FCC	przednia część sygnału przyspieszenia lewą zbyt nisko
+005FCD	przedni sygnał przyspieszenia lewy zbyt duży
+005FCE	Zwolniony przedni sygnał przyspieszania niewiarygodny
+005FD0	przedni sygnał przyspieszania jest zbyt niski
+005FD1	przedni sygnał przyspieszania jest zbyt duży
+005FD2	sygnał przyspieszania przedni prawy nieprawdopodobny
+005FD4	sygnał przyspieszenia z tyłu zbyt nisko
+005FD5	sygnał przyspieszenia z tyłu jest zbyt duży
+005FD6	sygnał przyspieszenia z tyłu w prawo niewiarygodny
+005FD8	sygnał przyspieszenia niewiarygodny
+005FE1	przekroczona maksymalna wartość korekty kąta kierownictwa
+005FE2	CAN Bus off (until / up to VS2)
+005FE4	Valves front over-current
+005FE5	Valves rear Over-current
+005FE6	Valve error front axle
+005FE7	Valve error rear axle
+005FE8	Węzeły krótkotrwałkowe z przednią osią
+005FE9	Węzeły krótkotrwałe twarde w tylnej osi
+005FF0	Prędkość pojazdu: czas wycofania lub nieprawidłowy
+005FF1	prędkość analogiczna koła lewej: zbyt duże odchylenie
+005FF2	analogiczna prędkość koła prawej: zbyt duże odchylenie
+005FF3	Szybkość przednia lewo: zbyt duże odchylenie
+005FF4	Prędkość przednia prawica koła CAN: zbyt duże odchylenie
+005FF5	Temperatura zewnętrzna CAN-Outside: czas wycofania lub nieważna
+005FF6	Kilometry bieżące w ramach CAN: czas wycofania lub nieważne
+005FF7	Węg sterujący CAN: Time out lub nieważny
+005FF8	Prędkości koła CAN-Wheel: czas wycofania lub nieprawidłowy
+005FF9	EDCK niezkodzony
+005FFA	Czujniki napędu zasilania: zbyt duże odchylenie
+005FFB	Deviation Clamp EDC too large
+005FFC	Deviation Clamp 30 too big
+005FFD	Deviation Wake up wire too big
+006004	EDCK-SW w trybie rozwoju
+00600A	EEPROM error
+00D747	CAN bus off
+00FFFF	Nieznana lokalizacja błędu

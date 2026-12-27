@@ -1,0 +1,234 @@
+005D8E	- nieprawidłowy zestaw czujników.
+005D8F	- błędy z grupy czujników wewnętrznych.
+005D90	- Wypłynęła skrzynia elektryczna.
+005D91	- Złamanie prędkości przedniej i lewej ekstrapolacji.
+005D92	- Prędkość ruchu pulsowego
+005D93	- Fałszywe skrzynia przednie lewo wykrywające rozpoczynające v_porównanie.
+005D94	- Złamanie prędkości przedniej i lewej, obserwacja długotrwała.
+005D95	- Wypłynność przednia lewa sprawdź duplikatę częstotliwości biegów.
+005D96	- wykrywanie rotacji przedniej lewej.
+005D97	- napięcie zasilania zestawu czujników wykraczające poza ważny zakres.
+005D9A	- przedni czujnik ciśnienia, lewy defekt.
+005D9B	- czujnik ciśnienia, wiarygodność przedniej lewej.
+005D9C	- czujnik ciśnienia, przednia lewa wiarygodność.
+005D9D	- Czujnik ciśnienia lewy przedni wyciek hydrauliczny Front
+005D9E	- czujnik ciśnienia, błędy przedniego lewego gradientu p1.
+005D9F	- czujnik ciśnienia, przednia lewa wiarygodność błędy fine tuning.
+005DA0	- Złapacz prędkości przednia prawica jest elektrycznie wadliwy.
+005DA1	- Złamanie prędkości, przednia prawica.
+005DA2	- Prędkość pulsowa, przednia prawica.
+005DA3	- Płynność skrzyni przednia odczuwanie rozpoczynające v_porównanie.
+005DA4	- Długotrwałe obserwacje przedniej prawej.
+005DA5	- Wypłynność przednia prawica sprawdza duplicatę częstotliwości biegów.
+005DA6	- wykrywanie rotacji z przodu w prawo.
+005DA7	- hydrauliczne wyciek przednie lub tylne osi
+005DAA	- czujnik ciśnienia, przednia prawica elektrycznie wadliwy.
+005DAB	- czujnik ciśnienia, prawą wiarygodność.
+005DAC	- czujnik ciśnienia, wiarygodność przedniej prawej przedniej osi.
+005DAD	- czujnik ciśnienia, przednia prawa wyciek hydrauliczny
+005DAE	- czujnik ciśnienia, przednia prawa p1 błędy gradientu.
+005DAF	- czujnik ciśnienia, przednia prawa wiarygodność błędy dostosowania.
+005DB0	- Wzdłużnie defektywne lewo.
+005DB1	- Wypłynęcie z prawej strony.
+005DB2	- Puls wheel rear left periodic monitoring.
+005DB3	- Pogoda z tyłu w lewo rozpoczynająca porównanie.
+005DB4	- Długotrwałe monitorowanie.
+005DB5	- Wykrywanie duplicaty częstotliwości biegów.
+005DB6	- wykrywanie rotacji, tylna lewej.
+005DBA	5 dBA - czujnik ciśnienia z tyłu, który ma wadę elektryczną w lewej.
+005DBB	- prawomocność czujnika ciśnienia tylnej lewej.
+005DBC	- wiarygodność czujnika ciśnienia tylnej lewej osi.
+005DBD	- czujnik ciśnienia tylny lewy hydrauliczny wyciek tylnej osi
+005DBE	- błędy z tyłu czujnika ciśnienia w lewym gradientie p1.
+005DBF	- błęd dostosowywania prawdopodobieństwa w tylnej części czujnika ciśnienia.
+005DC0	- Złamanie prędkości, prawe od tyłu.
+005DC1	- Wypłynęła rear right extrapolation.
+005DC2	- Puls wheel rear right periodic monitoring
+005DC3	- błędów w prędkości, odkrywając start v_comparison.
+005DC4	- Długotrwałe obserwacje.
+005DC5	- Załamania biegów, rear right check for duplicate impulse wheel frequency.
+005DC6	- wykrywanie rotacji z prawej tyłu.
+005DCA	- Czujnik ciśnienia z prawej tyłu jest wadliwy.
+005DCB	- czujnik ciśnienia, prawą wiarygodność.
+005DCC	- czujnik ciśnienia, wiarygodność tylnej prawej osi.
+005DCD	- czujnik ciśnienia, tylna prawica hydrauliczne wyciek z tyłu osi
+005DCE	- czujnik ciśnienia, tylny prawy p1 błąd gradientu.
+005DCF	- czujnik ciśnienia, prawicowy błąd dostosowania prawdopodobieństwa.
+005DD0	- Brakuje danych regulacji zaworu.
+005DD1	- RPA EEPROM sprawdził, że jest błędem.
+005DD2	- brak danych dotyczących regulacji zaworu przyjmowania.
+005DD3	- ECU wewnętrzna: system operacyjny ECU (OSEC) rozpoznaje błędy wewnętrzne ECU
+005DD4	- RPA wyłączony przez sprężynowy system sterowania
+005DD7	- RPA + nie może siedzieć, podczas fazy inicjalizacji zbiera się brak lub niewystarczająca kalibracja, opony do RPA+ nie nadają się
+005DE0	- Nie / nieprawidłowo inicjowana wersja Lining Wear VA
+005DE1	- Lining Wear HA nie / niepoprawnie inicjowana.
+005DE2	- Wyładowanie Wear VA osiąga krytyczną grubość powłoki.
+005DE3	- Położenie Wear HA osiąga grubość powłoki krytyczną.
+005DEC	- Informacje: aktywowana FLR (redukcja mocy jazdy)
+005DEF	WLC (Converter Launch Control) wyłączony / wyłączony
+005DF0	- Pompa jest nieprawidłowa.
+005DF1	- uszkodzony złącze silnika pompy.
+005DF2	- błędy z napędem ROM/RAM_Check.
+005DF4	- napięcie zasilania deski < 9 voltów.
+005DF5	- Wstęp wewnętrzny.
+005DF7	- napięcie zasilania deski> 18 voltów.
+005DF8	- pod napięciem kl30
+005DFF	- silnik pompy, maksymalna prędkość przekroczona
+005E00	- band end test active.
+005E01	- band end test timeout.
+005E02	- błąd kalibracji czujnika prędkości żacia w końcowym badaniu pasma.
+005E03	- błąd czujnika prędkości żacia w bandzie końcowej.
+005E04	- błąd czujnika przyspieszania bocznego badania końcowego pasma.
+005E05	- błędy w pobliżu akceleracji bocznej i wskaźnika żagania: odwrócone.
+005E06	- nieprawidłowo zamontowany czujnik prędkości żacia końcowego zespołu badawczego.
+005E07	- nieprawidłowo zamontowany czujnik przyspieszania bocznego końcowego badania pasma.
+005E08	- błąd czujnika kąta kierownictwa.
+005E09	- Wystarczy testować błędy w przełączniku.
+005E18	- Wiarygodne przesłanie CAN DME/DDE.
+005E19	- DME / DDE, momentu obrotowego silnika nie można ustawić.
+005E1A	- błędy sygnału DME/ DDE.
+005E1B	- błędy w sygnale momentu obrotowego silnika DME / DDE.
+005E1C	- Błąd sygnału PT-CAN.
+005E1D	- Numer podwozia PT-CAN nieważny.
+005E1F	- Nieprawidłowy numer podwozia PT-CAN / ECU nie inicjowany.
+005E20	- czujnik ciśnienia 1 jest wadliwy elektrycznie.
+005E24	- 1 czujnik ciśnienia nieprawdopodobny.
+005E25	- 1 czujnik ciśnienia nieprawdopodobny błąd dostosowania.
+005E26	- Sensory zasilania.
+005E28	- błąd LDM: uberwachung przyspieszacza, żądanie hamowania LDM przeciwnym przyspieszaczemu jest nieprawdopodobne
+005E29	- błąd LDM: Umożliwienie przechowywania, żądanie hamowania LDM bez zgody
+005E2A	- O rozpoznawaniu hamulców za pomocą hamowania DCC
+005E2B	- Pod wykryciem hamowania przez hamowanie DCC
+005E2C	- hydrauliczne przepływ frontu
+005E2D	- DSC różnica ciśnienia ruchu przedniego / tyłu przekroczyła dopuszczalne ciśnienie różnicowe
+005E2E	- przełączenie wiarygodności.
+005E2F	- czujnik temperatury.
+005E30	- sygnał czujnika przyspieszenia bocznego poza ważnym zakresem lub uszkodzony elektrycznie.
+005E31	- błąd zkompensowania czujnika przyspieszania bocznego.
+005E32	- czujnik przyspieszania bocznego nieprawdopodobny.
+005E33	- błąd zkompensowania czujnika przyspieszania bocznego.
+005E34	- Szygnał czujnika nieprzydatnego zasięgu lub uszkodzony elektrycznie
+005E35	- Niewiarygodny czujnik.
+005E36	- Sensor niskookierowania offsetuje błąd.
+005E37	- Sensor szybkiego przyspieszenia.
+005E38	- sygnał czujnika prędkości żacia poza ważnym zakresem lub uszkodzony elektrycznie.
+005E39	- błędy z czujnikami wycofania.
+005E3A	- Sensor prędkości żałobów zrekompensował błędy.
+005E3B	- Sensor prędkości żarcia zrekompensował błędy CBIT.
+005E3C	- Sensor prędkości jawy nieprawdopodobny.
+005E3D	- błąd w samotestie czujnika przyspieszania bocznego.
+005E3F	- F-CAN SSL błędy w kodowaniu.
+005E40	- sygnał czujnika kąta kierownictwa nieprawdopodobny zwrot.
+005E43	- wewnętrzny czujnik kąta kierownictwa.
+005E44	- czujnik kąta kierownictwa stracił inicjalizację
+005E45	- błąd czujnika kąta kierownictwa przy ocenie sygnału kąta kierowania w DSC
+005E46	- sygnał czujnika kąta kierownictwa, błędy zwrotne
+005E47	- terminale błędów czujnika kąta kierownictwa Status
+005E48	- kontrola tolerancji awarii sygnału czujnika kąta kierowniczego
+005E49	- błąd inicjalizacji czujnika kąta kierownictwa
+005E4E	- Sprawdzenie zwrotu czujnika DSC.
+005E4F	- DSC stała kontrola.
+005E50	- Nieprawidłowy numer seryjny F-CAN SSL.
+005E51	- Numer seryjny F-CAN SSL nieważny.
+005E52	- Sygnał aktywatora AFS nie do wiary.
+005E53	- GMK zablokowany przez AFS.
+005E54	- GMK zablokowany z powodu stałej kontroli GMK.
+005E58	- ASC ECU w niewłaściwym pojeździe.
+005E59	- błędy w kodowaniu.
+005E5B	- Przycisk DSC dłuższy niż 10 sekund nacisku lub błędy.
+005E5C	- Błąd przycisku RPA.
+005E5D	- Niski poziom płynności hamulcowej / wadliwy przełącznik.
+005E5E	- Złamanie przełącznika światła hamującego, błędy wiarygodności.
+005E60	- Złama się sygnału PT-CAN Engine4
+005E61	- Złamać sygnał PT-CAN Engine5
+005E62	- Wypłynność sygnału urządzenia PT-CAN1
+005E63	- uszkodzenie sygnału PT-CAN Instr_Cluster3
+005E64	- PT-CAN Instr_Cluster3 plausibility err_1
+005E65	- PT-CAN Instr_Cluster3
+005E66	- Złamanie sygnału F-CAN Engine4
+005E67	- Sygnał PT-CAN DCC err_1
+005E68	- PT-CAN DCC signal error_2
+005E70	- Informacje: ze względu na wynik jazdy z pasywnego getastetem DSC nieprawdopodobne sygnały czujnika, RPA i inne dodatkowe funkcje są wyłączone
+005EFB	- ELUP / system próżniowy:
+005EFE	uszkodzony czujnik próżni: ELUP / system próżni - 5EFE
+005EFF	- system ELUP / próżni: wadliwy pompę lub ster ster sterujący elektryczny próżni (AE)
+0094B0	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - nie jest możliwa synchronizacja z podwodem.
+0094B1	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - niepowodzony test łączności dla PDA.
+0094B2	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - zbyt wysoka jasność otoczenia.
+0094B3	- Sensor kąta kierownictwa F-CAN SZL: błąd czujnika - ścieżki odniesienia nie znaleziono.
+0094B4	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika
+0094B5	- Sensor kąta kierownictwa F-CAN SZL: błąd czujnika - nielegalny kod.
+0094B6	- F-CAN SZL czujnik kąta kierownictwa: błąd czujnika - skok kąta zbyt duży.
+0094B7	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - przekroczony zakres pomiaru kąta kierowania (około przepływu)
+0094B8	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - weryfikacja kąta przez główną i podbłąd
+0094B9	- czujnik kąta kierownictwa F-CAN SZL: niekalibrowany czujnik - wadliwy EEPROM (po ponownym podłączeniu KL30)
+0094BA	- Sensor kąta kierownictwa F-CAN SZL: błąd czujnika - LWS_BelZeit_0 Błąd wewnętrzny oprogramowania.
+0094BB	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - błąd LWS_VglAbwurf w podwzgle kierownictwa.
+0094BC	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - błąd LWS_CRCFehlInCDB w danych EEPROM.
+0094BD	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - Informacje: pod napięciem, LWS_CRCRamSave error in the RAM area
+0094BE	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - dysk kodu LWS_Winkelpraediktion jest wadliwy.
+0094BF	- czujnik kąta kierownictwa F-CAN SZL: usterka czujnika - wadliwe połączenie LWS_TimeoutSubCom z SUB.
+0094C0	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - terminal LWS_BelTimeout 30 jest zbyt długi.
+0094C1	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - błąd komunikacji LWS_TimeoutSub Sub.
+0094C2	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - LWS_KeinAbgleich dane z punktu zerowego w błędzie.
+0094C3	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - ogólny błąd sensora LWS_ERROR.
+0094C4	- Sensor kąta kierownictwa F-CAN SZL: błąd czujnika - LWS_REF_NOTFOUND nie znaleziono ścieżki odniesienia.
+0094C5	- Sensor kąta kierownictwa F-CAN SZL: błąd czujnika - LWS_CRCSaveRamCopy błąd w pamięci RAM.
+0094C6	94C5 - czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - błąd LWS zero CRC
+0094C7	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - LWS_CRCLwsNullShw błąd CRC danych punktu zerowego.
+0094C8	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - dane konfiguracyjne LWS_CRCLwsShw błąd CRC.
+0094C9	- czujnik kąta kierownictwa F-CAN SZL: błąd czujnika - błędy LWS_TimeoutEEPROM EEPROM.
+0094E0	- F-CAN SZL EEPROM uszkodzony procesor.
+0094E1	- F-CAN SSL EEPROM uszkodzony - kodywanie wewnętrzne samochodu.
+009500	- F-CAN SSL undervoltage UBatt < 8,5 V
+009501	- F-CAN SSL nadmiernie napięcia UBatt> 16,5 V.
+009502	- F-CAN SZL czujnik kąta kierownictwa wykrywa napięcie
+009503	- F-CAN SSL wykrył nadpęty czujnika kąta kierownictwa
+009510	- Wyłącznik kolumny kierowniczej FGR / ACC (LST) zależy (wszystkie przełączniki wstępne)
+009511	- Wyłącznik kolumny kierowniczej FGR / ACC (LST) nieprawdopodobny - Nieprawidłowe połączenie z wyłącznikiem krążowym
+009512	- Przełącznik kolumny kierowniczej FGR / ACC (LST) jest elektrycznie wadliwy.
+009518	- przełącznik do wycieraczki (SWS) (wszystkie przełączniki próbne) - kontakt mechanicznie wadliwy.
+009519	- przełącznik do wycieraczki (SWS) nieprawdopodobny- Nieprawidłowa kombinacja w przełączniku do wycieracza
+00951A	- uszkodzony przełącznik wycieraczki (SWS) - uszkadzony elektrycznie.
+009520	- kierownictwo MFL: mechanicznie wadliwy kontakt.
+00C987	- F-CAN SZL.
+00C994	- (nie otrzymuje wiadomości w czasie administracyjnym) F-CAN SSL komunikacja z prędkością koła z DSC, Timeout
+00C995	- Wiarygodność prędkości koła F-CAN SSL, komunikacja z DSC, prędkość kół> 300 km/h
+00C996	- Wiarygodność prędkości koła F-CAN SSL, komunikacja z DSC, prędkość koła < 300 km/h
+00C997	- (nie otrzymują wiadomości w czasie, który można zarządzać) F-CAN SSL Radtoleranzabgleich, komunikacja z DSC, Timeout
+00C998	- F-CAN SSL Wielkość ruchu, komunikacja z DSC
+00C99A	- F-CAN SSL rdzeniowe tolerancje
+00C99B	- F-CAN SSL Sync, brak komunikacji z DSC, wygraną.
+00C99C	- F-CAN SSL, status terminala, brak komunikacji z DSC, wygraną.
+00D347	- PT-CAN wyłączony.
+00D34B	- F-CAN bus off.
+00D354	- PT-CAN DME / DDE_1
+00D355	- PT-CAN DME / DDE_2
+00D356	- PT-CAN DME / DDE_3 - Przesunięcie momentu 3
+00D357	- Przekaz PT-CAN 1 - Brak wiadomości o przesyłaniu danych 186
+00D358	- PT-CAN Instrumentcluster_1 - zagraniczna temperatura / relatywny czas 784 brakuje
+00D359	- PT-CAN Instrumentcluster_2 - brakująca wiadomość o kilometrach 816
+00D35A	- PT-CAN Gateway_1 - wiadomość o stanie terminala 304 brakuje
+00D35B	D35 B - PT-CAN LDM Error - message 213: request wheel torque brake, ANF_RADMOM_BREMSE
+00D35C	- PT-CAN ACC_2.
+00D35D	- PT-CAN ACC Długie przesłanie 419 zaginione
+00D360	- PT-CAN Motronic_4 plausibility
+00D361	- brakuje wiadomości z wyprzedzeniem PT-CAN VIN 896
+00D362	- PT-CAN Motronic_5
+00D363	- PT-CAN Instrument_cluster_3
+00D364	- Operator PT-CAN_Key_Tempo
+00D365	- Wysyłanie wiadomości PT-CAN o awarii zawieszenia powietrza
+00D368	- ELUP / system próżniowy: wiadomość PT_CAN 8Dh STAT_ELUP nieważna
+00D36E	- wiadomość PT-CAN 310h A_TEMP_RELATIVZEIT brakuje lub jest nieważna, nie można obliczyć modelu temperatury opon RPA +
+00D370	- F-CAN Sensorcluster_1 wiadomość 205 brakuje
+00D371	- brakuje wiadomości F-CAN Sensorcluster_2 209
+00D372	- F-CAN Sensorcluster_3 wiadomość 212 brakuje
+00D373	- Brakuje wiadomości z czujnika F-CAN SWA 200 lub 201
+00D374	- Brakuje 195 wiadomości z czujnika SWA.
+00D375	- F-CAN AFS - wymiana wiadomości AFS DSC 118 brakuje
+00D376	- Brakuje wiadomości F-CAN AFS 11F
+00D377	dopasowania - brakuje wiadomości PT_CAN_Timeout 740 (Status_Anhaenger)
+00D378	- Brakuje wiadomości PT_CAN_Timeout 944 (Status_Gang_Rueckwaerts)
+00D379	- brakuje wiadomości PT_CAN 776 Status MSA
+00F14A	- Wystarczy testować błędy w przełączniku.
+00FFFF	nieznana wina

@@ -1,0 +1,9 @@
+00A468	Cable break Ext.
+00A469	Wewnętrzna awaria elektroniczna
+00A46A	Uebertemp zamknięcie (nie uszkodzone)
+00A46B	EEP check sum wrong
+00A46C	Aktywny tryb oszczędności energii
+00A46D	Dysfunkcje sterowania jednostką główną CID przez reset
+00E5C4	Komunikacja: może być niska
+00E5C7	Komunikacja: Wypłata autobusu
+00FFFF	nieznana lokalizacja błędu

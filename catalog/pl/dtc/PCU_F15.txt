@@ -1,0 +1,51 @@
+022E00	Aktywny sposób oszczędności energii
+02FF2E	Wpis błędu w zakresie błędów składników tylko do celów testowych
+803D00	Kodowanie: urządzenie sterowania nie jest kodowane
+803D01	Kodowanie: nieprawdopodobne dane podczas transakcji
+803D02	Kodowanie: Kodowanie nie pasuje do pojazdu
+803D03	Kodyzacja: nielegalne podpisywanie danych
+803D04	Kodowanie: wystąpiły błędy w kodowaniu
+803D05	PCU: Sieć N1, nadpłynność
+803D06	PCU: Przewody budzące się, przerwania przewodu lub krótkoterminowe w masie
+803D09	PCU: Przewody budzące, krótkie po plus
+803D0A	PCU: N1 sieć, pod napięciem
+803D0B	PCU: Włączenie sieci N1, krótkie po masie
+803D0D	PCU: Przewodnik budzący, przewodnik krótki po masie
+803D0E	PCU: Połączenie sieci N2, krótkie po Plus
+803D0F	Bateria dodatkowa (ES2): niewystarczająca pojemność
+803D10	Bateria dodatkowa (ES2): wykryto końcówkę komórkową
+803D11	PCU: Sieć N2, nadprzestrzenność
+803D12	Bateria dodatkowa (ES2): bateria dodatkowa nie podłączona do PCU
+803D13	PCU: łącze sieci N2, łącze krótkie według masy
+803D14	PCU: Sieć N2, nadpłynność
+803D15	PCU: Włączenie sieci N1, przerwanie przewodów
+803D16	PCU: Włączenie sieci N2, przerwanie przewodów
+803D17	PCU: Sieć N1, nadprzestrzenność
+803D19	PCU: Nadtemperatura
+803D1A	Bateria dodatkowa (ES2): bateria dodatkowa obciążona nisko
+803D1B	PCU: N2 sieć, pod napięciem
+803D1C	Wykryte pod napięciem
+803D1D	Wykryto nadpłynność
+803D1E	PCU ma wewnętrzny błąd systemu
+803D1F	Wpływ wewnętrzny niestabilny
+803D20	Przepływ prądu do urządzenia na stronie N1 dla kierunku prądu N2 do N1
+803D21	Przepływ prądu do urządzenia na stronie N2 dla kierunku prądu N1 do N2
+803D22	Bateria dodatkowa: podłączenie sieci N2, podłączenie krótkie według masy
+803D49	PCU: Błąd ROM (sumowanie dowodu)
+803D4A	PCU: Błąd ROM (wywołany przez EccH)
+803D4B	PCU: Błąd testu RAM
+803D4C	PCU: Błąd w testowaniu stacka
+803D4D	Wykryto N1 pod napięciem (długość)
+803D4E	Wykryte N2 pod napięciem (długość)
+803D4F	Wykryte pod napięciem kl. 30F (długość)
+803D50	Sygnał do "Crash-Abschaltung empfangen
+D4840A	Wykluczenie modułu sterowania FA-CAN
+D48BFF	Wykrywanie błędów w sieci tylko do celów testowych
+D49400	Przekroczenie czasu w ramach ST_ENERG_GEN Frame
+D49401	DT_PT_2 Frame
+D49402	Przekroczenie czasu ramy FLLUPT_GPWSUP
+D49403	Przekroczenie czasu ramy POWERMGMT_CTR_COS
+D49404	Przepływ czasu KLEMMEN Frame
+D49405	Przekroczenie czasu CTR_CR Frame
+D49406	Timeout: brak komunikacji CAN pomimo przycisku 15
+FFFFFF	nieznane miejsce błędu

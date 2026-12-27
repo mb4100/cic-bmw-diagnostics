@@ -1,0 +1,52 @@
+025E00	Aktywny sposób oszczędności energii
+02FF5E	Wykres błędów w zakresie błędów składników tylko do celów testowych
+802680	Nieprawidłowe oznaczenie funkcji
+802688	System zamknięcia: zamknij ręczne przejście jest uszkodzone
+802689	System blokady: blokada ręczna gazowa wyłączona (obciążenie cieplne)
+80268A	System odwrotny: nie można odwrócić dźwigni
+80268B	System zwrotny: uszkodzony silnik
+80268C	Nieprawidłowe oświetlenie
+80268E	Przyciska się klawiszek
+802690	Przyciśnięcie testera znamionowania
+802692	Szencerze Hall błędy
+802694	Dwa błędy z czujnikami Hall
+802695	Sensory Hall nie do wiedzy
+802696	Wykryte pod napięciem
+802698	Wykryto nadpłynność
+80269A	ROM Check CRC32 nie ma
+80269C	Waktydog uszkodzony
+80269D	Dryvelogic Wippe: krótkie zakończenie według masy
+80269E	Drivelogic Wippe: krótki koniec po plusie
+80269F	Wypka drogowa: przełom
+8026F8	DTC rezerwy
+8026F9	DTC rezerwy
+8026FA	DTC rezerwy
+8026FB	DTC rezerwy
+8026FC	DTC rezerwy
+8026FD	DTC rezerwy
+8026FE	DTC rezerwy
+E0840A	Wykluczenie modułu sterowania FA-CAN
+E08486	Autobuz odłączony
+E08BFF	Wykrycie błędów w sieci tylko do celów testowych
+E09400	Brak wiadomości (danych pokazujące napęd, 0x3FD), odbiorca GWS (PT-CAN), nadawca EGS (PT- CAN)
+E09402	Wiadomość (dany pokazujące napęd napędu, 0x3FD) nie aktualna, odbiorca GWS (PT-CAN), nadawca EGS (PT- CAN)
+E09404	Wiadomość (dany pokazujące napęd napędowy, 0x3FD) Kłamna suma próby, odbiorca GWS (PT-CAN), nadawca EGS (PT- CAN)
+E09408	Przesłanie (klemeny, 0x12F) brakuje, odbiorca GWS (PT-CAN), nadawca CAS (PT- CAN)
+E0940A	Przesłanie (zdrążenie, 0x202) brakuje, odbiorca GWS (PT-CAN), nadawca FRM (PT- CAN)
+E0940C	Brakuje wiadomości (LCD regulacja jasności, 0x393), odbiorca GWS (PT-CAN), nadawca KOMBI (PT- CAN)
+E0940E	Brak wiadomości (prędkość pojazdu, 0x1A1), odbiorca GWS (PT-CAN), nadawca ICM (PT- CAN)
+E09410	Brakuje wiadomości (danych pokazujące napęd napędowy, 0x3FD), odbiorca GWS (PT-CAN2), nadawca EGS (PT- CAN2)
+E09412	Wiadomość (dany pokazujące napęd napędowy, 0x3FD) nie aktualna, odbiorca GWS (PT-CAN2), nadawca EGS (PT- CAN2)
+E09414	Wiadomość (dany pokazujące napęd napędowy, 0x3FD) Kłamna suma próby, odbiorca GWS (PT-CAN2), nadawca EGS (PT- CAN2)
+E09418	Przesłanie (klemeny, 0x12F) brakuje, odbiorca GWS (PT-CAN2), nadawca CAS (PT- CAN2)
+E09420	Przesłanie (czas względny, 0x328) brakuje, odbiorca GWS (PT-CAN), nadawca kombi (PT- CAN)
+E09422	Brakuje wiadomości (stan pojazdu, 0x3A0) odbiorca GWS (PT-CAN), nadawca JBE (PT- CAN)
+E09424	Brakuje wiadomości (danych linii napędowej 2, 0x3F9), odbiorca GWS (PT-CAN), nadawca (DME)
+E0AC00	Schnittstelle EGS (Daten Anzeige Getriebestrang): Signal ungultig
+E0AC04	Schnittstelle CAS (Klemmen): Signal ungultig
+E0AC06	Schnittstelle FRM (Dimmung): Signal ungultig
+E0AC08	Interfejs KOMBI (regulacja jasności LCD): Sygnał nieprzyzwoity
+E0AC0A	Interfejs ICM (prędkość pojazdu): Signal nieprawidłowy
+E0AC20	Schnittstelle EGS (Daten Anzeige Getriebestrang): Signal ungultig
+E0AC24	Schnittstelle CAS (Klemmen): Signal ungultig
+FFFFFF	nieznane miejsce błędu

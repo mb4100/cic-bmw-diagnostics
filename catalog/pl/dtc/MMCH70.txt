@@ -1,0 +1,11 @@
+009D48	Załadowanie błędów mechanicznych
+009D4A	Załamania mechaniczne
+009D4B	błędy Eject
+009D4C	Błąd ATC Diagnoza
+009D4D	Błąd Podwójne wprowadzenie
+009D4E	błędy w trybie bezpieczeństwa
+00D54E	Error_Light_Not_Off
+00D550	Błąd diagnostyczny
+00D552	Błąd Temp_Shut_Down
+00D553	Błąd MOST Channel
+00FFFF	nieznane miejsce błędu

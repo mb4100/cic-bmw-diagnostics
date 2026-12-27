@@ -1,0 +1,57 @@
+0093A8	Wojskowy reset UP
+0093A9	Połączenie z systemem monitorowania czasu
+0093AA	Nielegalny opcode UP
+0093AB	nieprawidłowy numer ciała
+0093AC	Wady w czasie systemu
+0093AD	Identyfikator czasu wyjścia 01H (STVL)
+0093AE	Identyfikator czasu wyjścia 02H
+0093AF	Identyfikator czasu 03H (STVR)
+0093B0	Timeout ID 04H
+0093B1	Działalność w zakresie:
+0093B2	Timeout ID 06H (SASL)
+0093B3	Identyfikator czasu 07H (SBSR)
+0093B4	Działania w zakresie bezpieczeństwa i bezpieczeństwa
+0093B5	Timeout ID 09H (SFZ)
+0093B6	Identyfikator Timeout ID 0AH (SIM)
+0093B7	Timeout ID 0BH (SASL)
+0093B8	Działalność w zakresie:
+0093B9	Timeout ID 0DH (SFZ)
+0093BA	Identyfikator Timeout
+0093BB	Timeout ID 0FH
+0093BC	Timeout ID 20H (SSFA)
+0093BD	Działanie w ramach programu "Działania na rzecz Użytkowników"
+0093BE	Timeout ID 22H (SSH)
+0093BF	Timeout ID 43H (ZGM)
+0093C0	Kodowanie danych błąd
+0093C1	Stack overflow
+0093C2	Pre-Drive-Check_3 : to few telegrams
+0093C3	Pre-Drive-Check_3 : błęd danych w telegramach
+0093C4	Pre-Drive-Check_3: błąd przenoszenia
+0093C5	nieprawdopodobna ciężkość awarii
+0093C6	Error w trasach alarmu
+0093C8	Moduł wyłączony: 2 (SZL)
+0093C9	Moduł wyłączony: 3 (SASL)
+0093CA	Moduł wyłączony: 4 (SASR)
+0093CB	Moduł wyłączony: 5 (SFZ)
+0093CC	Moduł wyłączony: 6 (STVL)
+0093CD	Moduł wyłączony: 7 (SSFA)
+0093CE	Moduł wyłączony: 8 (SBSL)
+0093CF	Moduł wyłączony: 9 (STVR)
+0093D0	Moduł wyłączony: 10 (SSBF)
+0093D1	Moduł wyłączony: 11 (SBSR)
+0093D2	Moduł wyłączony: 12 (SSH)
+0093D3	Moduł wyłączony: 13
+0093D4	Moduł wyłączony: 14
+0093D5	Moduł wyłączony: 15
+0093D6	Moduł wyłączony: 16
+0093D7	Moduł wyłączony: 17
+0093D8	Moduł wyłączony: 18
+0093D9	Niewłaściwa ochrona nad napięciem
+0093DB	Wypłynęta część wysokiego napięcia
+0093DC	Algorytmowe parametry niezgodne
+0093DD	EAM parametry niespójne
+0093DE	Aktywowana detonacja
+0093DF	Pod wykrytym napięciem
+0093E0	COP-Watchdog błędny
+009487	Brak komunikacji telefonicznej
+009488	Kradzież alarm wyciśnięty

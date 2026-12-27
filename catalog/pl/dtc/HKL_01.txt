@@ -1,0 +1,45 @@
+026B00	Aktywny sposób oszczędności energii
+02FF6B	Wpis błędu w zakresie błędów składników tylko do celów testowych
+801701	Błąd wewnętrzny w urzędzie podatkowym
+801703	Wykryte pod napięciem
+801704	Wykryte nadpłynność
+801706	HKL ochrona gier aktywna
+801707	silnik HKL po lewej stronie: krótki wstrzyknięcie do Plus
+801708	silnik HKL po lewej stronie: przełączenie krótkie po minus lub KL30
+801709	Silnik HKL po lewej stronie: Przerwanie
+801710	Motor HKL po prawej stronie: Przesłanie do Plus
+801711	Motor HKL po prawej stronie: krótki zakres po minus lub KL30
+801712	Węglowodany silnik w prawo: Przerwanie
+801713	Szenadnik HKL 1 po lewej stronie: Przesłanie w czasie krótkim po minusie lub przerwie
+801714	Szencer HKL 1 po lewej stronie: Przesłanie do Plus
+801715	Szacunek HKL 2 po lewej stronie: krótki przełącznik po minusie lub przerwie
+801716	Senzor HKL 2 po lewej stronie: krótki wstrzyknięcie do Plus
+801717	HKL Hall Sensor 1 po prawej stronie: Przesłonięcie po minusie lub przerwie
+801718	HKL-Sensor Hall 1 po prawej stronie: Przesłonięcie do Plus
+801719	Senzor HKL Hall 2 po prawej stronie: krótki wstrzyknięcie po minusie lub przerwie
+801720	HKL-Sensor Hall 2 po prawej stronie: Przesłonięcie do Plus
+801727	Gotowe klawisze HKL w oświetleniu: krótki odcinek minus
+801728	Przyciski HKL w oświetleniu: krótki odcinek po Plus
+801729	Główna klawiatura w oświetleniu: Przerwanie
+801730	Szacuje się, że w przypadku pojazdów elektrycznych, które są częstotliwością prądu, nie można zastosować urządzeń elektrycznych.
+801732	Manualne zamknięcie po wyłączeniu HKL
+80175F	HKFM Buzzer: Krótki kurs do minus
+801760	HKFM Buzzer: Krótki kurs po Plus
+801771	Kodowanie: urządzenie sterowania nie jest kodowane
+801772	Kodowanie: wystąpiły błędy w kodowaniu
+801773	Kodyzacja: nielegalne podpisywanie danych
+801774	Kodowanie: Kodowanie nie pasuje do pojazdu
+801775	Kodowanie: nieprawdopodobne dane podczas transakcji
+E3C40B	K-CAN Fizyczne błędy autobusowe
+E3C414	Autobus modułu sterowania K-CAN
+E3CBFF	Wykrywanie błędów w sieci tylko do celów testowych
+E3D401	Prędkość pojazdu nie dopuszczalna
+E3D402	Temperatura poza obszarem pracy
+E3D403	Status zatwierania niewłaściwy
+E3D404	Klawisze wewnętrzne niewłaściwe
+E3D405	CAN-ID - Signal Taster Heckklappenlift aussen und innen (an und in Heckklappe)
+E3D406	CAN-ID - Sygnał smakowy Fernbedienung
+E3D407	CAN-ID - Sygnał Softcloseautomatik
+E3D408	CAN-ID - Signal Centerlocktaster ungultig
+E3D409	Ciśnienie przycisku przejściowego lub uszkodzenie
+FFFFFF	nieznane miejsce błędu

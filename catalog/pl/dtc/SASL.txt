@@ -1,0 +1,99 @@
+009528	Wojskowy reset UP
+009529	Wykład zegarkowy
+00952A	Nielegalny opcode UP
+00952B	nieprawidłowy numer ciała
+00952C	Wypłata czasu systemu
+00952D	Identyfikator czasu wyjścia 01H (STVL)
+00952E	Identyfikator czasu wyjścia 02H
+00952F	Identyfikator czasu 03H (STVR)
+009530	Timeout ID 04H
+009531	Timeout ID 05H (SBSL)
+009532	Działalność w zakresie:
+009533	Działalność z tytułu czasu wyjścia
+009534	Działalność z tytułu czasu wyjścia
+009535	Timeout ID 09H (SFZ)
+009536	Identyfikator czasu wyjścia 0AH (SIM)
+009537	Działalność z tytułu czasu wyjścia
+009538	Działalność w zakresie:
+009539	Timeout ID 0DH (SFZ)
+00953A	Id 0EH
+00953B	Timeout ID 0FH
+00953C	Timeout ID 20H (SSFA)
+00953D	Działalność z tytułu czasu wyjścia (SSBF)
+00953E	Działalność z tytułu czasu wyjścia
+00953F	Identyfikacja czasu 71H (SIM)
+009540	Kodujące dane Checksum error
+009541	Stack overflow
+009542	Pre-Drive-Check_3 : to few telegrams
+009543	Pre-Drive-Check_3 : błędy w danych w telegramach
+009544	Pre-Drive-check_3: błędy w przeprowadzce
+009545	nieprawdopodobna ciężkość awarii
+009546	Szybkie obwody lub obwody detonacyjne H/L-Side-Switch1
+009547	Okres detonacji krótkotrwałej1 do ziemi
+009548	Okres detonacji krótkotrwałej1 do Plus
+009549	Resistor detonation pill detonation circuit1 to few
+00954A	Resistor detonation pill detonation circuit1 to big
+00954B	Okres detonacji pigułek do detonacji rezystorowych1 nie mierzony
+00954C	Okres wybuchu przerwania1
+00954D	Obwodów eksploatacji napięcia
+00954E	Częstość detonacji, obwód detonacyjny
+00954F	Kodowanie/konfiguracja detonacja circuit1 dysonant
+009550	Przerwanie obwód wyładowy obwód detonacyjny1
+009551	Szybkie obwody lub obwody wybuchowe H/L-Side-Switch2
+009552	Okres detonacji krótkotrwałej2 do ziemi
+009553	Okres detonacji krótkotrwałej 2 do Plus
+009554	Resistor detonation pill detonation circuit2 to few
+009555	Resistor detonation pill detonation circuit2 to big
+009556	Okres detonacji tabletek do detonacji z rezystorem2 nie mierzony
+009557	Okres wybuchu przerywania2
+009558	Obwod tensowy detonacyjny2 niepowołany
+009559	Capacity detonacji obwód detonacyjny2 nieznany
+00955A	Kodowanie/konfiguracja detonation circuit2 dissonant
+00955B	Przerwanie obwód wyładowy obwód detonacyjny2
+00955C	Szybkie obwody lub obwody wybuchowe H/L-Side-Switch3
+00955D	Okres detonacji krótkotrwałej3 do ziemi
+00955E	Okres detonacji krótkotrwałej3 do Plus
+00955F	Resistor detonation pill detonation circuit3 to few
+009560	Resistor detonation pill detonation circuit3 to big
+009561	Okres detonacyjny pigułek do detonacji opornych3 nie mierzony
+009562	Okruh detonacyjny zakłócający3
+009563	Obwodów eksploatacji napięcia3 niezależnie
+009564	Pojemność detonacji, obwód detonacyjny3 niepowołany
+009565	Kodowanie/konfiguracja detonacja circuit3 dysonant
+009566	Przerwanie obwód wyładowy obwód detonacyjny3
+009567	Szybkie obwody lub obwody detonacyjne H/L-Side-Switch4
+009568	Okres detonacji krótkotrwałej4 do ziemi
+009569	Okres detonacji krótkotrwałej4 do Plus
+00956A	Resistor detonation pill detonation circuit4 to few
+00956B	Resistor detonation pill detonation circuit4 to big
+00956C	Okres detonacji pigułek do detonacji opornych4 nie mierzony
+00956D	Okres wybuchu przerwania4
+00956E	Obwodów eksploatacji napięcia4
+00956F	Capacity detonacji obwód detonacyjny4 N.I.O.
+009570	Kodowanie/konfiguracja detonacja circuit4 dysonant
+009571	Przerwanie obwód wyładowy obwód detonacyjny4
+009572	Error in alarm path
+009573	Sensor przyspieszania błędu:Ofsetowany do dużego (w kierunku x)
+009574	Sensor przyspieszania błędu: Sama sprawdź wartość do dużej (w kierunku x)
+009575	błędy Sensor przyspieszenia:Self check value to few (x-direction)
+009576	Sensor przyspieszenia błędu:Offset to big (y-direction)
+009577	Sensor przyspieszania błędu:Self check value to big (y-direction)
+009578	Błąd Sensor przyspieszania:Selfcheck wartość do nielicznych (w kierunku y)
+009579	Błąd stanu Sensor przyspieszania (w kierunku Y)
+00957A	Algorytmowe parametry niezgodne
+00957B	EAM parametry niespójne
+00957C	Aktywowana detonacja
+00957D	COP-Watchdog błędny
+009589	Krótkie obwody lub zakłócenia obwody detonacyjne złącza bocznego niska1
+00958A	Krótkie obwody lub przerwy obwody detonacyjne wysokiego przełącznika bocznego1
+00958B	Krótkie obwody lub przerwy obwody detonacyjne złącza bocznego niskiego poziomu
+00958C	Krótkie obwody lub przerwy obwody detonacyjne wysokiego przełącznika bocznego2
+00958D	Krótkie obwody lub przerwy obwody detonacyjne złącza bocznego niskiego poziomu
+00958E	Krótkie obwody lub przerwy obwody detonacyjne wysokiego przełącznika bocznego
+00958F	Krótkie obwody lub przerwy obwody detonacyjne złącza bocznego w dół4
+009590	Krótkie obwody lub przerwy obwody detonacyjne wysokiego przełącznika bocznego
+009591	Komunikacja z detonacją - IC zakłócona
+009592	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+009593	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009594	Modu oszczędności energii aktywny
+009595	Kodowanie niepełne

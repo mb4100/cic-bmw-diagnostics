@@ -1,0 +1,61 @@
+00612C	Kontroler awarii sprzętu
+00612D	Yaw moment wynagrodzenie error
+00612E	VIN comparison
+00612F	Błędy w danych kodujących
+006130	Błąd boot lub flash MPC
+006131	Flash process or flash error NEC
+006132	No 2 procesor SZL znaleziony lub zablokowany
+006133	napięcie silnika
+006134	silnik bieżący
+006135	Nowo zainstalowane lub zakwalifikowane SSL
+006136	Pozycja i pozycja silnika zasilania czujnika
+006137	Sensor pozycji silnika
+006138	Silnik nad temperaturą
+006139	Veh Ref. Prędkość lub kierunek niepewny lub niedostępny
+00613A	Wpływ zasilania kl. 30 (< 7,5 volt)
+00613B	czujniki dynamiki jazdy
+00613C	Nieprawidłowy związek sumy kątowej
+00613D	elec. lock error
+00613E	mechanical lock error
+00613F	Plausibility steering angle wheel (total steering angle)
+006140	Wzór kierowcy z wyższym kątem kierownictwa
+006141	Przegląd dynamiki silnika
+006142	Władza ECO
+006143	Serwowalwy
+006144	Samoimmunologiczne monitorowanie
+006145	brak monitorowania związku sumy kąta
+006146	Sensor temperatury silnika
+006147	Koło kierownicze pod kątem zasilania czujnikiem (wspólny kąt kierownicy)
+006149	łączny monitoring prędkości pozycyjnej
+00614A	nie inicjowany kąt pozycji silnika
+00614B	ERCOSEK error
+00CE84	niewykorzystane
+00CE85	niewykorzystane
+00CE86	niewykorzystane
+00CE87	Błąd w komunikacji F-CAN
+00CE88	niewykorzystane
+00CE89	niewykorzystane
+00CE8A	niewykorzystane
+00CE8B	Błąd w komunikacji PT-CAN
+00CE8C	niewykorzystane
+00CE8D	niewykorzystane
+00CE8E	niewykorzystane
+00CE8F	niewykorzystane
+00CE90	niewykorzystane
+00CE91	niewykorzystane
+00CE92	niewykorzystane
+00CE93	inicjalizacja ambasady (górek kierowcy powyżej, ID = 0C9)
+00CE94	Wiadomość (sensor dynamiki jazdy 1, ID = 0CD) z F-CAN
+00CE95	Ambasada (sensor dynamiki jazdy 2, ID = 0D1) z F-CAN
+00CE96	Embassy (wheel speeds, id = 0CE) from the DSC F-CAN
+00CE97	Ambasada (koło kąta kierownictwa (cały kąt kierownictwa), ID = 0C3) z F-CAN
+00CE98	Ambasada (interwencje kontrolne DSC_AFS, id = 11E) z DSC F-CAN
+00CE99	Ambasada (okoł kierownicy powyżej, ID = 0C9) z SSL F-CAN
+00CE9C	Embassy (DSC status, id = 19E) from the DSC PT-CAN
+00CE9D	Embassy (engine torque 1, ID = 0A8) from the DME PT-CAN
+00CE9E	Embassy (engine torque 3, id = 0AA) from DME PT-CAN
+00CE9F	Embassy (motor data, ID = 1D0) from DME PT-CAN
+00CEA0	Ambasada (automatyczny start-stop silnika, ID = 308) z DME PT-CAN
+00CEA1	Message (terminal status, ID = 130) by the CAS PT-CAN
+00CEA3	Ambasada (mileage, ID = 330) from KombiInstr. PT-CAN
+00FFFF	nieznana wina

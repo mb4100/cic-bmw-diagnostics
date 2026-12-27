@@ -1,0 +1,2 @@
+00A5E8	błędy testowanie pamięci MMI
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,54 @@
+00630C	Władze wewnętrzne urządzenia kontrolnego
+00630D	Urządzenie podatkowe niezakodowane
+00630E	Nie zrekompensowane urządzenia podatkowe
+00630F	Sygnał HSensor VL
+006310	HSensor Signal VR
+006311	Sygnał HSensor HL
+006312	HSensor Signal HR
+006313	Przekazywanie czujnika VL
+006314	HS Sensor Przekazywanie VR
+006315	Wykorzystanie czujnika HL
+006316	Wykorzystanie czujników HR
+006317	Możliwość ograniczenia
+006318	Włącz linki
+006319	Enable prawa
+00631A	Błąd satelitarny
+00631B	Błąd satelitarny VR
+00631C	błędy satelity HL
+00631D	Błąd satelitarny HR
+00631E	Przekazywanie napięcia
+00631F	FlexRay konfiguracyjny nadajnik
+00D747	PT-CAN błędy w komunikacji
+00D74B	F-CAN błędy w komunikacji
+00D74C	FlexRay Bus Error Transceiver
+00D74F	Synchronizacja FlexRay (kontrolator)
+00D754	Przesłanie (kilometry wysokości/obszar, 0x330)
+00D755	Informacja (temperatura zewnętrzna/czas względny, 0x310)
+00D756	Przesłanie (prędkość PT-CAN, 0x1A0)
+00D757	Powiadomienie (Status DSC PT-CAN, 0x19E)
+00D758	Wiadomość (klawisze funkcjonujące w kierunku dynamiki pionowej, 0x28C)
+00D759	Wiadomość (danych silnika, 0x1D0)
+00D75A	Przesłanie (statuje zatwierdzenia, 0x130)
+00D75B	Przesłanie (tramwacyjny moment 3 PT-CAN, 0x0AA)
+00D75C	Wiadomość (data obsługi, 0x0BA)
+00D75D	Powiadomienie (status modułu ARS, 0x1AC)
+00D75E	Informacja (statysowy klucz radiowy, 0x23A)
+00D75F	Przesłanie (w zakresie zarządzania siecią PT-CAN, 0x4B9)
+00D760	Powiadomienie (około koła kolejowego 2 F-CAN, 0x0C9)
+00D761	Przesłanie (kwardynamiczne ARS VDM, 0x0F7)
+00D762	Przesłanie (wymiana AFS DSC, 0x118)
+00D763	Wskazówka (górny kąt koła F-CAN, 0x0C8)
+00D764	Wiadomość (prędkość koła F-CAN, 0x0CE)
+00D765	Przekazanie (CLU status VDA, 0x165)
+00D766	Przesłanie (CLU1 VDA, 0x0D8)
+00D767	Przesłanie (CLU2 VDA, 0x0E3)
+00D768	Informacja o statusie EDCS VL
+00D769	Sprawozdanie (Status EDCS VR)
+00D76A	Informacja o statusie EDCS HL
+00D76B	Sprawozdanie (status EDCS HR)
+00D76C	Przekaz (FlexRay zarządzanie siecią)
+00D76D	Botschaft (Sensor Daten ROSE, 0x12A)
+00D76E	Powiadomienie (powierzchnia koła górnej 2 F-CAN, 0x0C9)
+00D76F	Przesłanie (prędkość PT-CAN, 0x1A0)
+00D770	Wiadomość (status M-Drive, 0x399)
+00FFFF	nieznane miejsce błędu

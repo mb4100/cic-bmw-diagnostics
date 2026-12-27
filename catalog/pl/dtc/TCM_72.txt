@@ -1,0 +1,68 @@
+010218	TCM: Przemyślone nadtemperatury
+010562	TCM: Bateria zniszczona
+010563	TCM: Bateria nadpłynność wykryta
+010604	TCM: TCM błędy wewnętrznych urządzeń sterowania
+010605	TCM: TCM błędy wewnętrznych urządzeń sterowania ROM-check nieprawidłowy
+01060B	TCM: TCM błędy wewnętrznych urządzeń sterujących Analog cyfrowy przewód błędny
+01060C	TCM: TCM błędy wewnętrznego urządzenia sterowania procesor problem wydajności
+010634	TCM: TCM wewnętrzny czujnik temperatury urządzenia sterującego (platyna)
+010658	TCM: Właszczyźnik napędowy 1 Przeciwkowania ciśnieniowe
+010659	TCM: Przekaźnik napięcia 1 Wentila sterowania ciśnieniem Krótki zakres po Plus
+010667	TCM: Problemy z wydajnością wewnętrznego czujnika temperatury TCM
+010668	TCM: TCM wewnętrzny czujnik temperatury krótkoterminowy według masy
+010669	TCM: TCM wewnętrzny czujnik temperatury krótki przewlekły po Plus
+010711	TCM: Sensor temperatury 1 Wypłaty z zakresu pomiaru lub błędów w lokalizacji
+010712	TCM: Czujnik temperatury 1 przewód biegły krótki po masie
+010713	TCM: Sensor temperatury 1 przewód biegły do plus
+010721	TCM: Problem z zakresem pomiaru lub wydajnością czujnika biegów
+010723	TCM: Odbiór drogowy-Sensor Sygnał nieprawidłowy
+010751	TCM: Węzeł magnetyczny 1 jest błędny lub zatłumaczony
+010752	TCM: Węzeł magnetyczny 1 jest błędny lub zamknięty
+010756	TCM: Węzeł magnetyczny 2 jest błędny lub zatłoczony
+010757	TCM: Węzeł magnetyczny 2 jest błędny lub zamknięty
+010776	TCM: Elektroniczna skrzynia sterująca 2 przyciska się
+010777	TCM: Elektroniczna przewódź ciśnieniowa 2 zamknięta
+01077C	TCM: Przesunięcie przewodu lub krótki przełącznik po masie
+01077E	TCM: Sensorów temperatury przewodniki błędy w zakresie pomiaru lub w miejscu.
+010796	TCM: Elektroniczna skrzyniarka ciśnienia 3 przyciska się i otwiera
+010797	TCM: Elektroniczna przewódź ciśnieniowa 3 zamknięta
+01079A	TCM: Element łączenia C1 Łączka łączenia istniejąca dłużej niż dopuszczalne
+01079B	TCM: Element łączenia C2 Łączka łączenia istniejący czas trwania większy niż dopuszczalny
+01079C	TCM: Element łączenia C3 łącze łączenia istniejący czas trwania wyższy niż dopuszczalny
+01079D	TCM: Element łączenia C4 Łączka łącząca istniejący czas trwania wyższy niż dopuszczalny
+010961	TCM: Elektroniczna klawiarka do sterowania ciśnieniem 1 Problem z zakresem pomiaru lub wydajnością
+010962	TCM: Elektroniczne przełączniki do sterowania ciśnieniem 1 Krótko zamknięte według masy
+010963	TCM: Elektroniczna przewódź ciśnieniowa 1 Przerwanie przewodów lub krótki przełączenie po Plus
+010965	TCM: Elektroniczna klawiatura do sterowania ciśnieniem 2 Problem z zakresem pomiaru lub wydajnością
+010966	TCM: Elektroniczne przełączniki do sterowania ciśnieniem 2
+010967	TCM: Elektroniczna przewódź ciśnieniowa 2 Przerwanie przewodów lub krótki przełączenie po Plus
+010969	TCM: Elektroniczna klawiarka sterowania ciśnieniem 3 Problem z zakresem pomiaru lub wydajnością
+010970	TCM: Elektroniczne przełączniki do sterowania ciśnieniem 3 Krótko zamknięte według masy
+010971	TCM: Elektroniczna przewódź ciśnieniowa 3 Przerwanie przewodów lub krótki przewód po Plus
+010973	TCM: Węzeł magnetyczny 1 Krótki zakres masy
+010974	TCM: Wypływ przewodów lub krótki przełącznik po plusie
+010976	TCM: Węzeł magnetyczny 2 Krótko zamknięte według masy
+010977	TCM: Kłopot przewodu lub krótki wstrzymanie po Plus
+0116D9	TCM: TCM wewnętrzne błędy urządzenia podatkowego urządzenie podatkowe nie zostało zaprogramowane
+0116E3	TCM: Problemy z wydajnością wewnętrznego czujnika temperatury TCM
+0116E4	TCM: TCM wewnętrzny czujnik temperatury (Sensor przełączenia)
+0116E5	TCM: TCM wewnętrzny czujnik temperatury (Sensor przełączenia)
+0116F3	TCM: TCM błędy wewnętrznych urządzeń sterowania RAM błędy redundancji danych
+011798	TCM: TCM błędy wewnętrzne urządzenia sterowania EEPROM błędy w pisaniu
+01179A	TCM: TCM błędy wewnętrzne urządzenia sterowania EEPROM błędy w odczytaniu
+011828	TCM: Elektroniczne obudowy kontroli ciśnienia: nieprawidłowe lub niewykonalne w aktualnym stanie eksploatacji
+011829	TCM: Kontrola łączenia: wartości docelowe błędne lub nieprawdopodobne w obecnym stanie eksploatacyjnym
+01185F	TCM: TCM błędy wewnętrzne EWS blokada aktywna
+01215C	TCM: Przesunięcia wyjściowe nie do wiedzy z liczbą kół
+012534	TCM: Szybkość wchodząca sygnał
+012714	TCM: Elektroniczna skrzyniarka ciśnienia 4 przyciska się i otwiera
+012715	TCM: Elektroniczna skrzyniarka ciśnienia 4 zamknięta
+012719	TCM: Elektroniczna klawiatura do sterowania ciśnieniem 4 Problem z zakresem pomiaru lub wydajnością
+012720	TCM: Elektroniczne przełączniki do sterowania ciśnieniem 4 Krótki zakład według masy
+012721	TCM: Elektroniczna przewódź ciśnieniowa 4 Przerwanie przewodów lub krótki przełączenie po Plus
+01C073	TCM: HL-CAN Bus błędy w przewodzie
+01C100	TCM: Brakuje wiadomości z DME
+01C293	TCM: Brak wiadomości z urządzenia sterowania HCP (Hybrid Control Processor).
+01D1A8	TCM: Brakuje wiadomości EWS z CAS
+01D809	TCM: Brak wiadomości z urządzenia sterowania HIM (modul interfejsu hybrydowego) na HL-CAN
+FFFFFF	nieznane miejsce błędu

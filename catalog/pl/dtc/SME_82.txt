@@ -1,0 +1,519 @@
+020700	Aktywny sposób oszczędności energii
+02FF07	Wpis do pamięci błędów w zakresie komponentów tylko do celów testowych
+21F000	Przełącznik główny (K2 Mst): przełącznik krótki po masie
+21F001	Przełącznik główny (K2 Mst): przełączenie krótkie do Ubatt
+21F002	Główny przełącznik (K2 Mst): przewód otwarty
+21F003	Główny przełącznik (K1 Mst): krótki przełącznik według masy
+21F004	Główny przełącznik (K1 Mst): krótki przełącznik do Ubatt
+21F005	Główny przełącznik (K1 Mst): przewód otwarty
+21F006	Główny przełącznik (K3 Mst): krótki przełącznik według masy
+21F007	Przełącznik główny (K3 Mst): przełączenie krótkie do Ubatt
+21F008	Główny przełącznik (K3 Mst): przewód otwarty
+21F009	EEPROM: Dane NV mają wartości początkowe
+21F00A	ECU: nieoczekiwany wygasek
+21F00B	INFO: Niewypuszczona pompa cząsteczkowa
+21F00C	HPI: Zbyt niskie ciepło
+21F00D	ErSt_Heating: zbyt wysoka temperatura
+21F00E	ErSt_Cooling: błędy w zaworu
+21F00F	CSC CAN: Steuerungsmodul BUS INVALID
+21F010	Wartość pamięci_106
+21F011	Wartość przechowywania_54
+21F012	Przekaz napięcia wewnętrzny: 5V napięcie zbyt niskie
+21F013	Osiągnięcie w celu osiągnięcia celów wdrożeniowych
+21F014	CSC: Krótki dojazd do Ubatt
+21F015	Przekaz elektryczny czujnik U/i: krótki przełączenie według masy
+21F016	Przekaz elektryczny U/i sensor: przełączenie do Ubatt
+21F017	RTC: Wartości czasu rzeczywistego nie są wiarygodne
+21F018	RTC: Wykonane w błędnym czasie
+21F019	Węzełkowy: krótki zakład według masy
+21F01A	Węzeł kułowy: włączenie do Ubatt
+21F01B	Węzełkowy: przewodnik otwarty
+21F01C	Czujnik Kuhlung: ausserhalb Bereich (oben)
+21F01D	Temp.-Sensor Kuhlung: ausserhalb Bereich (unten)
+21F01E	Plausibility Temperatura komórki: INVALID Wartość zamienną w użyciu
+21F01F	Temperaturowy czujnik chłodzenia: krótki zakres według masy
+21F020	Sensor temp. Chłodzenie: krótki przewód do ubatt lub otwarty przewód
+21F021	EEPROM, NV dane: błędy w odczytaniu
+21F022	EEPROM, NV dane: błędy w pisaniu
+21F023	Wartość przechowywania_57
+21F024	ECU: nieoczekiwany reset
+21F025	ECU: Temperatura jest zbyt wysoka
+21F026	RAM: Defekt w fazie inicjalizacji
+21F027	RAM: Wady w okresie bieżącym
+21F028	ROM: Defekt w fazie inicjalizacji
+21F029	ROM: Wady w okresie bieżącym
+21F02A	Przegląd izolacji: błędy w kontakcie z pomiarem izolacji
+21F02B	Przegląd izolacji: niezależne zewnętrzne pomiary izolacji DC
+21F02C	Przegląd izolacji: nieprzyjemny do obciążenia
+21F02D	Przegląd izolacji: HV napięcie baterii (referencja) poza obszarem
+21F02E	HVS: U/i-Sensor - CRC-Fehler bei Empfang auf Sensor
+21F02F	HVS: U/i czujnik - temperatura czujnika poza zasięgiem
+21F030	HVS: U/i sensor - CRC błędy pamięci programowej
+21F031	HVS: U/i czujnik - CRC błędy danych kalibracyjnych na głównym kontrolerze
+21F032	HVS: U/i czujnik - błędy zasilania napięcia frontowy element konstrukcyjny
+21F033	HVS: U/i czujnik - błędy napięcie odniesienia frontowy element konstrukcyjny
+21F034	HVS: U/i czujnik - pomiar błędu, wykrycie nadprzemiany
+21F035	HVS: U/i czujnik - błędy danych kalibracyjnych frontowy element końcowy
+21F036	HVS: U/i czujnik - przepaść przewodu
+21F037	U/i czujnik: wykryto błędy w napięciu odniesienia linii roboczej
+21F038	U/i sensor: wykryto błędy w danych kalibracyjnych linii sprzętu
+21F039	U/i sensor: wykryto błędy w pamięci programowej linii dyspozycyjnej
+21F03A	Sensor U/i: błędy w konfiguracji konstrukcji frontowej
+21F03B	HVS: U/i czujnik - błąd w trybie działania
+21F03C	HVS: U/i-Sensor - bezbłędny odreset
+21F03D	Wartość przechowywania_network_10
+21F03E	U/i-Sensor-Kurzstatus: KOM-Fehler rozpoznawany na czujniku
+21F03F	Status krótkiego czujnika U/i: wykryte błędy pomiarowe w MŚP
+21F040	U/i-Sensor-Kurzstatus: wewnętrzny sensor-Fehler rozpoznany na MŚP
+21F041	U/i-Sensor Layer: wykryte błędy CRC w MŚP
+21F042	U/i-Sensor: Diagnozowanie przedawnienia
+21F043	Przegląd awarii (pozycja 30C): nieprawdopodobny / błąd
+21F044	Część 30C: wartość poza obszarem górnym
+21F045	Przegląd izolacji: błędy w kontakcie z masowymi wąskim Slave1
+21F046	Klemme30F: wartość poza obszarem górnym
+21F047	Plausibilność pomiaru napięcia modułu: kontrola naprężenia komórek nie jest wiarygodna
+21F048	Przyczep 15: wartość poza obszarem górnym
+21F049	Plausibility Elektrowa wartość: Elektrowa nieprawdopodobna.
+21F04A	Określenie 15: nieprawdopodobne / błąd
+21F04B	Stan ładowania: osiągnięcie krytycznego górnego limitu SoC
+21F04C	HVS: Poziom 2 - Niepowodzenie testowania ścieżki wyłączenia komputerów bezpieczeństwa
+21F04D	HVS: Nie udało się przetestować ścieżki przełączenia Lowside
+21F04E	HVS: Poziom1 - Niepowodzenie testowania ścieżki przełączenia K1
+21F04F	HVS: Poziom1 - Niepowodzenie testowania ścieżki odłączenia K2
+21F050	Funkcja CSC: mind. ein T-Sensor im Modul 9 ausserhalb Bereich (oben)
+21F051	Funkcja CSC: mind. ein T-Sensor im Modul 9 ausserhalb Bereich (unten)
+21F052	Funkcja CSC: mind. ein T-Sensor im Modul 10 ausserhalb Bereich (oben)
+21F053	Funkcja CSC: mind. ein T-Sensor im Modul 10 ausserhalb Bereich (unten)
+21F054	Funkcja CSC: mind. ein T-Sensor im Modul 11 ausserhalb Bereich (oben)
+21F055	Funkcja CSC: mind. ein T-Sensor im Modul 11 ausserhalb Bereich (unten)
+21F056	Funkcja CSC: mind. ein T-Sensor im Modul 12 ausserhalb Bereich (oben)
+21F057	Funkcja CSC: mind. ein T-Sensor im Modul 12 ausserhalb Bereich (unten)
+21F058	Funkcja CSC: mind. ein T-Sensor im Modul 13 ausserhalb Bereich (oben)
+21F059	Funkcja CSC: mind. ein T-Sensor im Modul 13 ausserhalb Bereich (unten)
+21F05A	Funkcja CSC: Moduł napięcia 9 poza zakresem (High)
+21F05B	Funkcja CSC: Moduł napięcia 9 poza zasięgiem (Low)
+21F05C	Funkcja CSC: napięcie modułu 10 poza zasięgiem (High)
+21F05D	Funkcja CSC: Moduł napięcia 10 poza zasięgiem (Low)
+21F05E	Funkcja CSC: napęd modułu 11 poza zasięgiem (High)
+21F05F	Funkcja CSC: Moduł napięcia 11 poza zasięgiem (Low)
+21F060	Funkcja CSC: Moduł napięcia 12 poza zasięgiem (High)
+21F061	Funkcja CSC: Moduł napięcia 12 poza zasięgiem (Low)
+21F062	Funkcja CSC: Moduł napięcia 13 poza zasięgiem (High)
+21F063	Funkcja CSC: Moduł napięcia 13 poza zasięgiem (Low)
+21F064	Główny łącznik: neg. Ochrona kleju Sław 1
+21F065	Główny łącznik: neg. Ochrona kleju Sław 2
+21F066	Główny przełącznik: pozycja ochrona kleju Sław 1
+21F067	Główny przełącznik: pozycja ochrona kleju Slave 2
+21F068	Główny łącznik: pozycja zabezpieczenia nie może być zamknięta Slave 1
+21F069	Główny zasłonnik: nie można zamknąć zabezpieczenia Slave 2
+21F06A	Główny przełącznik: neg. Ochrona nie może być zamknięta
+21F06B	Główny zasłonnik: neg. Ochrona Ochrona nie może być zamknięta Slave 1
+21F06C	Główny zasłonnik: neg. Ochrona Ochrona nie może być zamknięta Slave 2
+21F06D	Wartość przechowywania_125
+21F06E	HVS: Poziom 2 - Odładowanie wykryte
+21F06F	HVS: Poziom 2 - Timeout przełączenie ścieżki testowania komputerów bezpieczeństwa
+21F070	CSC CAN: brakuje CSC
+21F071	CSC CAN: brak napięć komórkowych
+21F072	Funkcja CSC: Nie przyjmuje się polecenia standby
+21F073	HVS: Czujnik Kuhlung Master: nieprawdopodobny
+21F074	HVS: Czujnik Kuhlung Slave1: nieprawdopodobny
+21F075	HVS: Czujnik Kuhlung Slave2: nieprawdopodobny
+21F076	Wartość przechowywania_network_9
+21F077	Wartość przechowywania_network_8
+21F078	Wartość przechowywania_network_7
+21F079	Wartość przechowywania_network_6
+21F07A	Wartość przechowywania_network_5
+21F07B	Wypłaty izolacyjne związane z jednoczesnym klejem ochronnym
+21F07C	Kategoria 5 lub 6 błędów podczas przesłuchania
+21F07D	Poziom 2: Wykrycie pod napięciem pojedynczej komórki
+21F07E	Węzeł kułowy: nie może się zamknąć
+21F07F	Węzeł kuchenny: nie otwiera się
+21F080	Funkcja CSC: minimum. napięcie komórkowe w module 1 poza obszarem (powyżej)
+21F081	Funkcja CSC: minimum. napięcie komórkowe w modułowi 1 poza obszarem (poniżej)
+21F082	Funkcja CSC: minimum. napięcie komórkowe w module 2 poza obszarem (powyżej)
+21F083	Funkcja CSC: minimum. napięcie komórkowe w module 2 poza obszarem (poniżej)
+21F084	Funkcja CSC: minimum. napięcie komórkowe w module 3 poza obszarem (powyżej)
+21F085	Funkcja CSC: minimum. napięcie komórkowe w module 3 poza obszarem (poniżej)
+21F086	Funkcja CSC: minimum. napięcie komórkowe w module 4 poza obszarem (powyżej)
+21F087	Funkcja CSC: minimum. napięcie komórkowe w modułowi 4 poza obszarem (poniżej)
+21F088	Funkcja CSC: minimum. napięcie komórkowe w module 5 poza obszarem (powyżej)
+21F089	Funkcja CSC: minimum. napięcie komórkowe w module 5 poza obszarem (poniżej)
+21F08A	Funkcja CSC: minimum. napięcie komórkowe w module 6 poza obszarem (powyżej)
+21F08B	Funkcja CSC: minimum. napięcie komórkowe w module 6 poza obszarem (poniżej)
+21F08C	Funkcja CSC: minimum napięcie komórkowe w module 7 poza obszarem (powyżej)
+21F08D	Funkcja CSC: minimum. napięcie komórkowe w module 7 poza obszarem (poniżej)
+21F08E	Funkcja CSC: minimum. napięcie komórkowe w module 8 poza obszarem (powyżej)
+21F08F	Funkcja CSC: minimum. napięcie komórkowe w modulu 8 poza obszarem (poniżej)
+21F090	Funkcja CSC: mind. ein T-Sensor im Modul 1 ausserhalb Bereich (oben)
+21F091	Funkcja CSC: mind. ein T-Sensor im Modul 1 ausserhalb Bereich (unten)
+21F092	Funkcja CSC: mind. ein T-Sensor im Modul 2 ausserhalb Bereich (oben)
+21F093	Funkcja CSC: mind. ein T-Sensor im Modul 2 ausserhalb Bereich (unten)
+21F094	Funkcja CSC: mind. ein T-Sensor im Modul 3 ausserhalb Bereich (oben)
+21F095	Funkcja CSC: mind. ein T-Sensor im Modul 3 ausserhalb Bereich (unten)
+21F096	Funkcja CSC: mind. ein T-Sensor im Modul 4 ausserhalb Bereich (oben)
+21F097	Funkcja CSC: mind. ein T-Sensor im Modul 4 ausserhalb Bereich (unten)
+21F098	Funkcja CSC: mind. ein T-Sensor im Modul 5 ausserhalb Bereich (oben)
+21F099	Funkcja CSC: mind. ein T-Sensor im Modul 5 ausserhalb Bereich (unten)
+21F09A	Funkcja CSC: mind. ein T-Sensor im Modul 6 ausserhalb Bereich (oben)
+21F09B	Funkcja CSC: mind. ein T-Sensor im Modul 6 ausserhalb Bereich (unten)
+21F09C	Funkcja CSC: mind. ein T-Sensor im Modul 7 ausserhalb Bereich (oben)
+21F09D	Funkcja CSC: mind. ein T-Sensor im Modul 7 ausserhalb Bereich (unten)
+21F09E	Funkcja CSC: mind. ein T-Sensor im Modul 8 ausserhalb Bereich (oben)
+21F09F	Funkcja CSC: mind. ein T-Sensor im Modul 8 ausserhalb Bereich (unten)
+21F0A0	Funkcja CSC: Moduł napięcia 1 poza zasięgiem (High)
+21F0A1	Funkcja CSC: Moduł napięcia 1 poza zasięgiem (Low)
+21F0A2	Funkcja CSC: Moduł napięcia 2 poza zasięgiem (High)
+21F0A3	Funkcja CSC: Moduł napięcia 2 poza zasięgiem (Low)
+21F0A4	Funkcja CSC: Moduł napięcia 3 poza zasięgiem (High)
+21F0A5	Funkcja CSC: Moduł napięcia 3 poza zasięgiem (Low)
+21F0A6	Funkcja CSC: Moduł napięcia 4 poza zasięgiem (High)
+21F0A7	Funkcja CSC: Moduł napięcia 4 poza zasięgiem (Low)
+21F0A8	Funkcja CSC: Moduł napięcia 5 poza zasięgiem (High)
+21F0A9	Funkcja CSC: Moduł napięcia 5 poza zasięgiem (Low)
+21F0AA	Funkcja CSC: Moduł napięcia 6 poza zasięgiem (High)
+21F0AB	Funkcja CSC: Moduł napięcia 6 poza zasięgiem (Low)
+21F0AC	Funkcja CSC: Moduł napięcia 7 poza zasięgiem (High)
+21F0AD	Funkcja CSC: Moduł napięcia 7 poza zasięgiem (Low)
+21F0AE	Funkcja CSC: Moduł napięcia 8 poza zasięgiem (High)
+21F0AF	Funkcja CSC: Moduł napięcia 8 poza zasięgiem (Low)
+21F0B0	Funkcja CSC: pojawiła się otwarta linia
+21F0B1	Funkcja CSC: uszkodzona jednostka symetryczna
+21F0B2	Funkcja CSC: temperatura ECU zbyt wysoka
+21F0B3	Funkcja CSC: wystąpiła odłączenie termiczne
+21F0B4	Funkcja CSC: Otrzymanie nieprawidłowego zapytania
+21F0B5	Funkcja CSC: nie można symetryzować, osiągnięto najniższe napięcie symetryczne
+21F0B6	Funkcja CSC: CSC Wake-Up uszkodzona
+21F0B7	Funkcja CSC: Komunikacja Frontend/CSC nie działa
+21F0B8	Funkcja CSC: nieprawdziwy CAN DB
+21F0B9	Funkcja CSC: CAN wykryte awarie komunikacyjne
+21F0BA	Funkcja CSC: nie przeszła próby ADC 1 LTC6802
+21F0BB	Funkcja CSC: nie przeszła próby ADC 2 LTC6802
+21F0BC	Funkcja CSC: LTC6801 Nie zdał samotestu
+21F0BD	Funkcja CSC: RAM nie przeszedł testu samodzielnego
+21F0BE	Funkcja CSC: ROM nie zdał testu samodzielnego
+21F0BF	Wartość przechowywania_12
+21F0C0	Temperatura komórki: Temperatura modułu 9/13 nie jest wiarygodna
+21F0C1	Temperatura komórki: Temperatura modułu 10/13 niewyraźna
+21F0C2	Temperatura komórki: Temperatura modułu 11/13 niewyraźna
+21F0C3	Temperatura komórki: Temperatura modułu 12/13 niewyraźna
+21F0C4	Temperatura komórki: Temperatura modułu 13/13 niewyraźna
+21F0C5	Temperatury komórek: 9/13 Nadtemperatura
+21F0C6	Temperatury komórek: 10/13Przekres temperatury
+21F0C7	Temperatury komórek: 11/13Przekroczona temperatura
+21F0C8	Temperatury komórek: 12/13 nadtemperatura
+21F0C9	Temperatury komórek: 13/13Przekrojenie temperatury
+21F0CA	Nadtemperatury płytki kołowej
+21F0CB	Nadmiar temperatury płytki kołowej Slave1 pamięci
+21F0CC	Nadmiar temperatury płytki kołowej Slave2 pamięci
+21F0CD	Przewyższenie dopuszczalnej temperatury delta płytki kołowej - komórki
+21F0CE	Przegląd izolacji: wewnętrzne pomiary izolacji nie są wiarygodne S1
+21F0CF	Przegląd izolacji: nieprawdopodobne pomiar izolacji wewnętrznego S2
+21F0D0	Szybkie monitorowanie izolacji: wewnętrzne ostrzeżenie izolacyjne S1 (odpowiednia ochrona, przepływ)
+21F0D1	Szybkie monitorowanie izolacji: wewnętrzne ostrzeżenie o izolacji S2 (ochrona otwarta, przepływ)
+21F0D2	Przegląd izolacji: wewnętrzny błąd izolacyjny S1 (ochrona otwarta, przepływ)
+21F0D3	Przegląd izolacji: wewnętrzny błąd izolacyjny S2 (ochrona otwarta, przepływ)
+21F0D4	Nie wykonane przez Init Slave1
+21F0D5	Init Slave2 nie działa
+21F0D6	Nieprawidłowy moduł w pamięci głównej
+21F0D7	Nieprawidłowy moduł w pamięci Slave1
+21F0D8	Moduł nieprawidłowy w pamięci Slave2
+21F0D9	Niewolnik HV zbyt długi
+21F0DA	Przeładowe zabezpieczenie zbyt ciepłe
+21F0DB	Wartość przechowywania_53
+21F0DC	Wartość przechowywania_69
+21F0DD	Wartość przechowywania_70
+21F0DE	Wartość pamięci_71
+21F0DF	Wartość pamięci_72
+21F0E0	Wartość pamięci_73
+21F0E1	Wartość przechowywania_74
+21F0E2	Wartość przechowywania_75
+21F0E3	Wartość przechowywania_76
+21F0E4	Wartość pamięci_77
+21F0E5	Wartość pamięci_78
+21F0E6	Wartość przechowywania_79
+21F0E7	Wartość przechowywania_80
+21F0E8	Wartość pamięci_81
+21F0E9	Wartość przechowywania_82
+21F0EA	Wartość przechowywania_83
+21F0EB	Wartość przechowywania_84
+21F0EC	Wartość przechowywania_85
+21F0ED	Wartość pamięci_86
+21F0EE	Wartość pamięci_87
+21F0EF	Wartość pamięci_88
+21F0F0	U/i-Sensor: Uberlauf Messung Ubatt
+21F0F1	Wartość przechowywania_89
+21F0F2	Wartość przechowywania_90
+21F0F3	Wartość przechowywania_91
+21F0F4	Wartość przechowywania_92
+21F0F5	Wartość przechowywania_network_2
+21F0F6	Czujnik temp.-Sensor Kuhlung S1: ausserhalb Bereich (oben oder unten)
+21F0F7	Czujnik temperatury Kuhlung S2: ausserhalb Bereich (oben oder unten)
+21F0F8	HVS: Główny przełącznik (K2): błędy kierowcy
+21F0F9	HVS: Główny przełącznik (K1): błędy kierowcy
+21F0FA	HVS: Główny przełącznik (K3): błędy kierowcy
+21F0FB	Węzeł kułowy: błędy kierowcy
+21F0FC	HVS: CSC błędy kierowcy
+21F0FD	HVS: Wyłączenie głównej ochrony - aktywny tryb flash
+21F0FE	HVS: Główny przełącznik: błędy sterowania Slave1
+21F0FF	HVS: Główny przełącznik: błędy sterowania Slave2
+21F100	Serwis odłączony: nie jest włączony
+21F101	U/i-Sensor: Uberlauf Strommessung
+21F102	Krash: Wykryto krash I (ACAN, odwracalny)
+21F103	Zastanawianie: Zastanawienie II (ACAN i KL30C, nieodwracalne)
+21F104	12 V zasilanie (KL 30 F): pod napięciem
+21F105	12 V zasilanie (KL 30 F): nadpłynność
+21F106	Przegląd awarii (KL 30 C): pod napięciem
+21F107	Wartość przechowywania_58
+21F108	Wartość przechowywania_59
+21F109	Główny łącznik: ostrzeżenie
+21F10A	Główny przełącznik: osiągnięty okres trwania życia
+21F10B	Główny łącznik: neg. Ochrona klejujący mistrz
+21F10C	U/i-Sensor: Uberlauf Messung Uk2
+21F10D	Przegląd elektryczny: wykrycie nadprzemiany
+21F10E	Główny przełącznik: pozycja ochrona klejujący mistrz
+21F10F	Główny łącznik: pozycja ochrona nie może być zamknięta
+21F110	Główny przełącznik: wyłączone pod ciężarem
+21F111	Przegląd elektryczny: poza obszarem (powyżej)
+21F112	Przegląd elektryczny: poza obszarem (poniżej)
+21F113	Obserwacja prądu: przekroczenie tolerancji poniżej granicy prądu
+21F114	Przegląd prądu: przekroczenie tolerancji górny limit prądu
+21F115	U/i-Sensor: Uberlauf Messung Uq
+21F116	Przegląd energii elektrycznej: przekroczenie mocy przechowywania
+21F117	Wartość przechowywania_60
+21F118	Wartość pamięci_61
+21F119	U/i-Sensor: Messbereichsuberschreitung Stromsensor (oben)
+21F11A	U/i-Sensor: Messbereichsuberschreitung Stromsensor (unten)
+21F11B	U/i-Sensor: Messbereichsuberschreitung Ubatt (oben)
+21F11C	U/i-Sensor: Messbereichsuberschreitung Ubatt (unten)
+21F11D	Wartość przechowywania_62
+21F11E	Wartość przechowywania_63
+21F11F	Wartość przechowywania_64
+21F120	Wartość przechowywania_65
+21F121	Tłumienie komórkowe: naruszenie górnej granicy HW
+21F122	Tłumienie komórkowe: naruszenie granicy HW
+21F123	Wpływ napięcia komórkowego: przekroczenie tolerancji górny limit napięcia
+21F124	Tłumienie komórkowe: przekroczenie tolerancji poniżej granicy napięcia
+21F125	Celem tensiowym: przekroczenie tolerancji górny limit napięcia (potrzeb przechowywania)
+21F126	Celem tensiowym: przekroczenie tolerancji poniżej granicy napięcia (czynność przechowywania)
+21F127	Elektryczne urządzenia:
+21F128	Spinaczka baterii: przekroczenie tolerancji poniżej granicy napięcia
+21F129	HV-Interlock: kein Signal erzeugt
+21F12A	HV Interlock: otwarty przewód
+21F12B	HV-Interlock: krótki przełącznik w ścieżce
+21F12C	HV-Interlock: krótki przejazd do Ubatt
+21F12D	HV-Interlock: krótko zamknięte według masy
+21F12E	HV Interlock: napięcie zbyt wysokie
+21F12F	HV-Interlock: wykryto przerwanie
+21F130	Przegląd izolacji: błędy zewnętrzne w izolacji prądu DC (ochrona zamknięta, faza eksploatacyjna)
+21F131	U/i-Sensor: Messbereichsuberschreitung Uk2 (oben)
+21F132	U/i-Sensor: Messbereichsuberschreitung Uk2 (unten)
+21F133	Przegląd izolacji: zewnętrzne ostrzeżenie o izolacji DC (ochrona zamknięta, faza eksploatacyjna)
+21F134	Przegląd izolacji: błędy izolacyjne AC lub DC (załączona ochrona, faza eksploatacyjna lub kolejna)
+21F135	U/i-Sensor: Messbereichsuberschreitung Uq (oben)
+21F136	U/i-Sensor: Messbereichsuberschreitung Uq (unten)
+21F137	Przeglądanie izolacji: ostrzeżenie izolacyjne AC lub DC (załączona ochrona, faza eksploatacyjna lub połączenie)
+21F138	Przegląd izolacji: błędy wewnętrzne w izolacji MST (ochrona otwarta, przepływ)
+21F139	U/i-Sensor: Range-Check-Verletzung Slave1
+21F13A	Przeglądanie izolacji: Przeglądanie izolacji wyłączone
+21F13B	Opieki nad izolacją: wewnętrzne ostrzeżenie o izolacji MST (odpowiednia ochrona, przepływ)
+21F13C	Przegląd izolacji: zewnętrzne pomiary izolacji nie są wiarygodne (ochrona zamknięta)
+21F13D	Przegląd izolacji: wewnętrzne pomiary izolacji nieprawdopodobne MST
+21F13E	Wskazówka: prąd jest zbyt wysoki
+21F13F	Wypłata: niewłaściwa strona prądu
+21F140	Wniosek: Za długo
+21F141	Wniosek: czas jest za krótki
+21F142	Wskazówka: wykryto krótkotrwałe w środkowym okręgu
+21F143	Wartość pamięci_66
+21F144	Płuszczność napięcia baterii: napięcie nieprzewidywalne, brak wartości zamiennego
+21F145	U/i-Sensor: Range-Check-Verletzung Slave2
+21F146	HVS: Przekazywanie energii elektrycznej CSC - otwarta linia
+21F147	Płuszczalność Spęt międzyokołowy: Spęt nie jest wiarygodny, brak wartości zamiennego
+21F148	HVS: Przekaz elektryczny U/i-dysensor - przewód otwarty
+21F149	Wartość pamięci_network_3
+21F14A	Temperatura komórki: temperatura modułu 1/13 nie do wiedzy
+21F14B	Temperatura komórki: Moduł 2/13 nie do wiedzy
+21F14C	Temperatura komórki: Temperatura modułu 3/13 niewykonalna
+21F14D	Temperatura komórki: Temperatura modułu 4/13 niewyraźna
+21F14E	Temperatury komórek: Temperatura modułu 5/13 niepojęta
+21F14F	Temperatura komórki: Temperatura modułu 6/13 nie jest wiarygodna
+21F150	Temperatury komórek: Temperatura modułu 7/13 niewyraźna
+21F151	Temperatura komórki: Temperatura modułu 8/13 niewyraźna
+21F152	Wpływ włączony
+21F153	Plausibility Temperatura komórki: wartość zamienną w użyciu
+21F154	Plausibility Temperatura komórki: brak wartości zamiennego
+21F155	Mieszanie napięcia komórkowego: wszystkie napięcia nie są odporne na napięcia.
+21F156	Mierzenie napięcia komórkowego: jeden lub więcej napięć komórkowych nie jest dopuszczalne
+21F157	Plausibilność pomiaru napięcia modułu: kontrola naprężenia komórek nie jest wiarygodna
+21F158	Nie udało się przeprowadzić diagnostyki pompy na wodę.
+21F159	Plausibility Elektrowa wartość: Elektrowa nieprawdopodobna.
+21F15A	Wartość pamięci_16
+21F15B	Wartość przechowywania_17
+21F15C	Wartość przechowywania_18
+21F15D	Wartość przechowywania_19
+21F15E	Wartość przechowywania_20
+21F15F	Wartość przechowywania_21
+21F160	Wartość przechowywania_22
+21F161	Wartość przechowywania_23
+21F162	Wartość przechowywania_24
+21F163	Wartość przechowywania_25
+21F164	Wartość przechowywania_26
+21F165	Wartość przechowywania_27
+21F166	Wartość przechowywania_28
+21F167	Wartość przechowywania_29
+21F168	Wartość przechowywania_30
+21F169	Wartość przechowywania_31
+21F16A	Wartość przechowywania_32
+21F16F	Temperatury komórek: zbyt wiele czujników jest uszkodzone lub nie do wiedzy
+21F170	Temperatura komórki: 1/13 nadtemperatury
+21F171	Temperatury komórek: 2/13 nadtemperatura
+21F172	Temperatury komórek: 3/13 nadtemperatura
+21F173	Temperatury komórek: 4/13 nadtemperatura
+21F174	Temperatury komórek: 5/13 nadtemperatura
+21F175	Temperatury komórek: 6/13 nadtemperatura
+21F176	Temperatury komórek: 7/13 nadtemperatura
+21F177	Temperatura komórki: 8/13 Nadtemperatura
+21F178	CPI: Niedobór wydajności krowiej
+21F179	Płuszczność napięcia akumulatora Mistrz: napięcie nie jest wiarygodne, brak wartości zamiennego
+21F17A	Płuszczność napięcia baterii Slave1: napięcie niewykonalne, brak wartości zamiennego
+21F17B	Płuszczalność napięcia baterii Slave2: napięcie niewykonalne, brak wartości zamiennego
+21F17C	Plausibility Bateria napięcia: wartość zamienną w użyciu
+21F17D	Plausibility Battery Voltage Master: wartość zamienną w użyciu
+21F17E	Płuszczność napięcia baterii Slave1: wartość zamienną w użyciu
+21F17F	Płuszczność napięcia baterii Slave2: wartość zamienną w użyciu
+21F180	Zatrudnienie baterii: Niski SOH (graniczny poziom ostrzeżenia)
+21F181	Zatrudnienia baterii: Niski SOH (graniczny poziom błędu)
+21F182	Stan ładowania: osiągnięcie krytycznego górnego limitu SoC
+21F183	Wartość przechowywania_67
+21F184	Stan ładunku: osiągnięcie krytycznego dolnego limitu SoC
+21F185	Stan ładunku:SoC nie do wiedzy
+21F186	Obserwacja komórek: komórki są bardzo niezrównoważone
+21F187	Obserwacja komórek: wykryto defekt komórkowy
+21F188	Drygowanie: obniżenie granicy prądu rozładowania ze względu na temperaturę / granicę SOC
+21F189	Droszenie: obniżenie granicy prądu ładowania z powodu temperatury / granicy SOC
+21F18A	Wyłączenie głównych przełączników po błędach
+21F18B	Wartość pamięci_68
+21F18C	Zapobieganie podłączeniu: ochrona przed nadgrzewaniem
+21F18D	Zapobiega przełączaniu: Maksymalna liczba przebiegłych prób nieprawidłowych.
+21F18E	Zapobiega podłączeniu: napięcie międzyokołowe poza dopuszczalnym zakresem
+21F18F	Zabrania się podłączenia: nie spełnione cechy bezpieczeństwa
+21F190	Wstrzymuje się łączenie: bit transportu ustawiony
+21F192	Elektryka bez potrzeby mocy
+21F196	Płuszczność napięcia międzyokołowego: wartość zamienną w użyciu
+21F1A0	Poziom 2: Wykrycie nadtemperatury
+21F1A1	Poziom 2: wykryto nadpływ jednostkowy
+21F1A2	Poziom 2: Wykrycie nadprzemiany
+21F1A3	Poziom 2: Temperatura nie do wiedzy
+21F1A4	Poziom 2: napięcie komórkowe niewyraźne
+21F1A5	Poziom 2: prąd nie do wiedzy
+21F1A6	Eskalacja: KAT5 po KAT6
+21F1B0	Koncepcja bezpieczeństwa: błędy w przepływie programu
+21F1B1	Koncepcja bezpieczeństwa: wykryto nieprawidłowe wyłączenie
+21F1B2	Wartość przechowywania_93
+21F1B3	Wartość przechowywania_94
+21F1B4	Wartość przechowywania_95
+21F1B5	Wartość pamięci_96
+21F1B6	Wartość przechowywania_97
+21F1B7	Wartość przechowywania_98
+21F1B8	Wartość przechowywania_99
+21F1B9	Wartość przechowywania_100
+21F1BA	Wartość pamięci_101
+21F1BB	Wartość pamięci_102
+21F1BC	Wartość przechowywania_103
+21F1BD	Wartość przechowywania_104
+21F1BE	Wartość przechowywania_105
+21F1C0	Główny przełącznik (K1 Sl1): Przesłanie krótkie według masy
+21F1C1	Główny przełącznik (K1 Sl1): przełączenie krótkie do Ubatt
+21F1C2	Główny przełącznik (K1 Sl1): przewód otwarty
+21F1C3	Główny przełącznik (K2 Sl1): Przesłanie krótkie według masy
+21F1C4	Główny przełącznik (K2 Sl1): przełączenie krótkie do Ubatt
+21F1C5	Główny przełącznik (K2 Sl1): otwarty
+21F1C6	Przełącznik główny (K1 Sl2): przełączenie krótkie według masy
+21F1C7	Przełącznik główny (K1 Sl2): przełączenie krótkie do Ubatt
+21F1C8	Główny przełącznik (K1 Sl2): przewód otwarty
+21F1C9	Przełącznik główny (K2 Sl2): przełącznik krótki po masie
+21F1CA	Przełącznik główny (K2 Sl2): przełączenie krótkie do Ubatt
+21F1CB	Przełącznik główny (K2 Sl2): przewód otwarty
+21F1CC	Wartość przechowywania_107
+21F1CD	Wartość przechowywania_55
+21F1CE	Wartość pamięci_108
+21F1CF	Wartość przechowywania_56
+21F1D0	Nieprawidłowy napęd 5V lub CPU Temp lub RTC lub cool_sens Slave 1
+21F1D1	Nieprawidłowy napęd 5V lub CPU Temp lub RTC lub cool_sens Slave 2
+21F1D2	Przekaz energii U/i sensor Slave 1: krótki kontakt do Ubatt lub Ground
+21F1D3	Przekaz energii U/i-Sensor Slave 2: Krótki kontakt do Ubatt lub Ground
+21F1D4	Pompa kuplowa: krótki przejście do Ubatt
+21F1D5	Pompy kuplowe: otwarte przewody
+21F1D6	Przegląd izolacji: zewnętrzne pomiary izolacji DC nieważne Slave1
+21F1D7	Przegląd izolacyjny: obciążenie oprócz napięcia nie dolegające Slave1
+21F1D8	Przegląd izolacji: HV napięcie baterii (referencja) poza obszarem Slave1
+21F1D9	Przegląd izolacji: błędy w kontakcie ze środkiem izolacyjnym Slave2
+21F1DA	Przegląd izolacji: zewnętrzne pomiary izolacji DC nieważne Slave2
+21F1DB	Przegląd izolacyjny: obciążenie oprogramowanie nie do dopuszczenia Slave2
+21F1DC	Przegląd izolacji: HV napięcie baterii (referencja) poza obszarem Slave2
+21F1DD	Pompa kułowa: krótki zakres masy
+21F1DE	U/i czujnik: błąd Slave 1
+21F1DF	U/i czujnik: błąd Slave 2
+21F1E0	Przyczep 30C Slave1: błąd
+21F1E1	Przyczep 30F Slave1: błąd
+21F1E2	Przycisk 15 Slave1: błąd
+21F1E3	Przycisek 30C Slave2: błędy
+21F1E4	Przyczep 30F Slave2: błędy
+21F1E5	Przycisnąć 15 Slave2: błędy
+21F1E6	Funkcja CSC: minimum. napięcie komórkowe w modulu 9 poza obszarem (powyżej)
+21F1E7	Funkcja CSC: minimum. napięcie komórkowe w modułie 9 poza obszarem (poniżej)
+21F1E8	Funkcja CSC: minimum. napięcie komórkowe w module 10 poza obszarem (powyżej)
+21F1E9	Funkcja CSC: minimum. napięcie komórkowe w module 10 poza obszarem (poniżej)
+21F1EA	Funkcja CSC: minimum. napięcie komórkowe w module 11 poza obszarem (powyżej)
+21F1EB	Funkcja CSC: minimum. napięcie komórkowe w modulu 11 poza obszarem (doła)
+21F1EC	Funkcja CSC: minimum. napięcie komórkowe w modulu 12 poza obszarem (powyżej)
+21F1ED	Funkcja CSC: minimum. napięcie komórkowe w module 12 poza obszarem (poniżej)
+21F1EE	Funkcja CSC: minimum. napięcie komórkowe w module 13 poza obszarem (powyżej)
+21F1EF	Funkcja CSC: minimum. napięcie komórkowe w module 13 poza obszarem (poniżej)
+21F1F0	FLS_E_ERASE_FAILED
+21F1F1	FLS_E_WRITE_FAILED
+21F1F2	FLS_E_READ_FAILED
+21F1F3	FLS_E_COMPARE_FAILED
+21F1FA	Wartość przechowywania_33
+21F1FB	Wartość przechowywania_34
+21F1FC	Wartość przechowywania_35
+21F1FD	Wartość przechowywania_36
+21F1FE	Wartość przechowywania_37
+CAC400	Wartość przechowywania_38
+CAC401	Wartość przechowywania_39
+CAC402	Wartość przechowywania_40
+CAC403	Wartość przechowywania_41
+CAC404	Wartość przechowywania_42
+CAC405	Wartość przechowywania_43
+CAC406	Wartość przechowywania_44
+CAC407	Wartość przechowywania_45
+CAC408	Główne zasilanie: neg i pos ochrona kleje Slave 1
+CAC409	Główny łącznik: neg i pos ochrona klejujący Sław 2
+CAC47D	A-CAN: błędy autobusowe
+CAC486	A-CAN: moduł sterowania BUS OFF
+CACBFF	Wpis błędów w pamięci sieciowej tylko do celów testowych
+CACC09	CSC CAN: moduł sterowania BUS OFF
+CAD400	CAN wiadomość nieważna SPEC_DCSW_HVSTO
+CAD401	CAN wiadomość nieprawdziwa A_TEMP
+CAD402	Wartość przechowywania_46
+CAD403	Wartość przechowywania_47
+CAD404	Wartość pamięci_48
+CAD405	Wartość przechowywania_49
+CAD406	Wartość przechowywania_50
+CAD407	CAN wiadomość nielegalny numer pojazdu
+CAD408	CAN wiadomość nieważne FZZSTD
+CAD409	CAN wiadomość nieważna RLS_COOL_HVSTO
+CAD40A	CAN wiadomość nieważne V_VEH
+CAD40B	CAN-Message nielegalnie Kilometersstand
+CAD40C	CAN przesłanie niegodne klimatyzacja
+CAD40D	Wartość przechowywania_51
+CAD40E	CAN wiadomość niegodziwy RELATIVE TIME
+CAD40F	CAN wiadomość nieważna ST_DCDC
+CAD410	CAN wiadomość nieważna ST_HYB_2
+CAD411	CAN wiadomość nieprawdziwa CTR_CRASH_SWO_EKP
+CAD412	Wartość przechowywania_52
+CAD413	CAN przesłanie nieważne SPEC_HVSTO
+CAD414	CAN wiadomość nieważna STAT_ZV_KLAPPEN
+CAD415	CAN wiadomość nieważna ST_SME_S1
+CAD416	CAN wiadomość nieważna ST_SME_S2
+CAF400	Relacyjny czas (0x328): Wypadek
+FFFFFF	nieznane miejsce błędu

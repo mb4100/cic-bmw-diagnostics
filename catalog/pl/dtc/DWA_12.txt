@@ -1,0 +1,44 @@
+025000	Aktywny sposób oszczędności energii
+02FF50	Test DTC, DM_TEST_APPL
+804C00	DWA, piezo-połącza: wewnętrzna przerwa przewodów w sekundowym okręgu
+804C01	DWA, piezo nadajnik: wewnętrzny krótki w sekundach
+804C02	DWA, piezo-połącza: wewnętrzne przerwanie przewodów w pierwotnym okręgu
+804C03	DWA, LED lustra: uszkodzenie lub przerwanie przewodów
+804C04	DWA, lustra LED: krótki zakres po masie
+804C05	DWA alarm, szczegóły w pamięci alarmowej
+804C06	DWA, MUW_Sensor VR: brak komunikacji
+804C07	DWA, MUW_Sensor HR: brak komunikacji
+804C08	DWA, MUW_Sensor HL: brak komunikacji
+804C09	DWA, MUW_Sensor VL: brak komunikacji
+804C0A	DWA, MUW_Sensor HI: brak komunikacji
+804C0B	DWA, MUW_Sensor VR: Wiadomość błędu
+804C0C	DWA, MUW_Sensor HR: zgłoszenie błędu
+804C0D	DWA, MUW_Sensor HL: Wiadomość błędu
+804C0E	DWA, MUW_Sensor VL: zgłoszenie błędu
+804C0F	DWA, MUW_Sensor HI: Wiadomość błędu
+804C10	DWA, MUW_Sensor LIN-bus: Lin-bus upadł
+804C11	Kodowanie: urządzenie sterowania nie jest kodowane
+804C12	Kodowanie: wystąpiły błędy w kodowaniu
+804C13	Kodyzacja: nielegalne podpisywanie danych
+804C14	Kodowanie: Kodowanie nie pasuje do pojazdu
+804C15	Kodowanie: nieprawdopodobne dane podczas transakcji
+804C16	DWA, zasilanie wewnętrzne: pod napięciem
+804C17	DWA, wewnętrzne zasoby: nadpłynność
+804C19	DWA, czujnik skłonności: błędy wewnętrzne podczas samotestowania
+804C1A	DWA, wewnętrzna sieć napędowa: błędna
+804C1B	DWA, piezo nadajnik: wewnętrzny skrót w pierwszym okręgu
+804C53	Wykryte pod napięciem
+804C54	Wykryte nadpłynność
+DD0468	Częstość ruchu
+DD0BFF	Test DTC, DM_TEST_COM
+DD1402	ZEITBOTSCHAFTTIMEOUT_ZGW
+DD1403	12F: Wyłączenie, sygnał niezdolny
+DD1404	Wiadomość (2FC, ZV i stan złożenia): Wypadek, sygnał nieprzyzwoity
+DD1405	Botschaft (3D6, Konfiguracja DWA CKM): Signal ungultig
+DD1406	Wiadomość (256, Challenge Passive Access): Wypadek, sygnał nieprzyzwoity
+DD1407	Wiadomość (2A0, sterowanie centralne): Wypadek, sygnał nieprawidłowy
+DD1408	Przesłanie (0EC, status centralnego zamknięcia Tor Schloss): Wypadek, sygnał nieważny
+DD1409	Botschaft (23A, Status Funkschlussel): Signal ungultig
+DD140A	Wiadomość (2F8, data czasu): brak, sygnał nieważny
+DD140B	Wiadomość (26E, sterowanie FH SHD centralne (komfort)): Wyłączenie, sygnał nieprawidłowy
+FFFFFF	nieznane miejsce błędu

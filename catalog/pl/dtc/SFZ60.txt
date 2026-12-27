@@ -1,0 +1,91 @@
+009AA8	Wojskowy reset UP
+009AA9	Połączenie z systemem monitorowania czasu
+009AAA	Nielegalny opcode UP
+009AAB	nieprawidłowy numer ciała
+009AAC	Wady w czasie systemu
+009AAD	Identyfikator czasu 01H (TE_FAT)
+009AAF	Działalność czasu ID 03H (TE_BFT)
+009AB1	Identyfikator Timeout ID 05H (SBSL)
+009AB3	Identyfikator czasu 07H (SBSR)
+009AB5	Timeout ID 09H (SFZ)
+009AB6	Działanie w ramach programu "Działania na rzecz Użytkowników"
+009AB7	Timeout ID 0BH (SBSL)
+009AB8	Timeout ID 0CH (SBSR)
+009AB9	Timeout ID 0DH (SFZ)
+009ABA	Timeout ID 0EH (SFZ)
+009ABC	Timeout ID 20H (SBSL)
+009ABD	Timeout ID 21H (SBSR)
+009ABF	Działalność w zakresie:
+009AC0	Kodujące dane
+009AC1	Kodowanie niepełne
+009AC2	Pre-Drive-Check_3 : to few telegrams
+009AC3	Pre-Drive-Check_3 : błęd danych w telegramach
+009AC4	Pre-Drive-Check_3: błąd przenoszenia
+009AC5	nieprawdopodobna ciężkość awarii
+009AC6	Sensor przyspieszania błędu:Offset do dużej (w kierunku x)
+009AC7	Sensor przyspieszania błędu: Sama sprawdź wartość na dużą (w kierunku x)
+009AC8	Sensor przyspieszania:Selfcheck wartość do kilku (x-direction)
+009AC9	Sensor przyspieszania błędu:Offset do dużej (w kierunku y)
+009ACA	Sensor przyspieszania błędu:Przeglądanie wartości na dużą (w kierunku)
+009ACB	Sensor przyspieszenia:Selfcheck wartość do nielicznych (w kierunku y)
+009ACC	Algorytmowe parametry niezgodne
+009ACD	COP-Watchdog błędny
+009AF0	krótki lub (przewodniczący) przerw obwodu detonacyjnego H/L-Side-Switch1
+009AF1	krótki obwód detonacji1 po ziemi
+009AF2	krótki obwód detonacyjny1 po Plus
+009AF3	resistor detonation pill detonation circuit1 to few
+009AF4	Resistor detonation pill detonation circuit1 to big
+009AF5	obwód detonacyjny pigułki detonacyjnej opornego1 nie mierzony
+009AF6	(przewodnictwo) przerwanie obwodu detonacyjnego1
+009AF7	Obwod tensowy do detonacji1 N.O.
+009AF8	Dysponator detonacyjny
+009AF9	Kodowanie/konfiguracja detonacja circuit1 dysonant
+009AFA	(przewodnictwo) przerwanie obwodu wyładowania obwodu detonacyjnego1
+009AFB	krótki lub (przewodniczący) przerw obwodu detonacyjnego H/L-Side-Switch2
+009AFC	krótkie obwody detonacyjne2 po ziemi
+009AFD	krótki obwód detonacyjny2 po Plus
+009AFE	resistor detonation pill detonation circuit2 to few
+009AFF	Resistor detonation pill detonation circuit2 to big
+009B00	obwód detonacji pigułki detonacyjnej rezystorów2 nie mierzony
+009B01	(przewodnictwo) przerwanie obwodu detonacyjnego2
+009B02	Obwodów eksploatacji napięcia2 niezależne
+009B03	Dysponator detonacyjny
+009B04	Kodujące/konfiguracyjne detonacja circuit2 dysonant
+009B05	(przewodnictwo) przerwanie obwodu wyładowania obwodu detonacyjnego2
+009B06	Aktywowana detonacja
+009B07	Error at alarm path
+009B09	U-ASE-Control niższa wartość w trakcie uruchomienia
+009B10	przekroczona wartość górna U-ASE-Control
+009B11	błęd modułu przejściowego interfejsu nieważny kod błędu
+009B12	rollover modul fałszywe dane kalibracyjne
+009B13	moduł rollover Koprocesor nie jest dostępny
+009B14	błędy modułu przemieszczania interfejsu nieważny połączenie
+009B15	błąd modułu przemieszczania interfejsu nieważny porządek połączeń
+009B16	rollover moduł ingterface błędy nielegalny reentrance
+009B17	Moduł przejściowy błęd ścieżki uzbrojenia z badania czujnika nisko-g
+009B18	Moduł przejścia z przemieszczeniem - skrót do ziemi
+009B19	Moduł przemieszczania - skrót drogi do plus
+009B1A	moduł rollover Winkelbeschl.-Sensor Autodiagnostyczny błąd obwodu
+009B1B	Moduł rollover Winkelbeschl.-Sensor Error podczas rozpoczęcia samodiagnostyki
+009B1C	moduł rollover Winkelbeschl.-Sensor Error podczas zakończenia samodiagnostyki
+009B1D	Winkelbeschl-Sensor Zero position by initialization defective
+009B1E	Moduł przemieszczania Winkelbeschl.-Sensor błęd samodiagnostyki
+009B1F	Moduł przemieszczania Winkelbeschl.-Sensor skrót do plus
+009B20	Moduł przewrotu Winkelbeschl.-Sensor skrót do ziemi
+009B21	Moduł przemieszczania się Sensor przyspieszania pionowego Low-g błędy autodiagnostyczne przez podniecenie deflkcji
+009B22	Moduł przemieszczania się Sensor przyspieszania pionowego Niższy poziom zero-g niewłaściwy
+009B23	Moduł przemieszczania się Sensor przyspieszania pionowego Przesąknięcie niskiego poziomu g do plus
+009B24	Moduł przemieszczania się Sensor przyspieszania pionowego
+009B25	błędy w interfejsie modułu przemieszczania nieprawidłowe dane z modułu przamieszczania
+009B26	Moduł przemieszczania kodujący aktywowanie nieprawidłowy przemieszczenie
+009B27	Moduł przemieszczania się błędy ścieżki zbrojnej z badania czujnika High-G
+009B29	FeTraWe aktywne
+009B2A	Komunikacja z detonacją - IC zaburzona
+009B2B	krótki lub (przewodniczący) przerw obwodu detonacyjnego Low-Side-Schalter
+009B2C	krótki lub (przewodniczący) przerw obwodu detonacyjnego High-Side-Schalter1
+009B2D	krótki lub (przewodniczący) przerw obwodu detonacyjnego Low-Side-Schalter2
+009B2E	krótki lub (przewodniczący) przerw obwodu detonacyjnego High-Side-Schalter2
+009B30	rollover module ingterface error Data logging
+009B32	Moduł przemieszczania się błędy ścieżki zbrojnej Podejrzewanie skrótów do plus
+009B33	EAM parametry niespójne
+009B42	Moduł przewrotu Sygnał na linii obrotowej jest uszkodzony

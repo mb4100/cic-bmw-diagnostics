@@ -1,0 +1,181 @@
+004E20	Elektryczna płytka napędowa A
+004E21	Elektryczna płytka napędowa A
+004E22	Elektryczna płytka napędowa A
+004E25	Elektryczna płytka napędowa D
+004E26	Elektryczna płytka napędowa D
+004E27	Elektryczna płytka napędowa D
+004E2A	Elektryczna płytka napędowa B
+004E2B	Elektryczna płytka napędowa B
+004E2C	Elektryczna płytka napędowa B
+004E30	Elektryczna płytka ciśnieniowa E
+004E31	Elektryczna płytka ciśnieniowa E
+004E32	Elektryczna płytka ciśnieniowa E
+004E35	Elektryczna płytka napędowa C
+004E36	Elektryczna płytka napędowa C
+004E37	Elektryczna płytka napędowa C
+004E3A	Elektryczna płytka ciśnieniowa WK
+004E3B	Elektryczna płytka ciśnieniowa WK
+004E3C	Elektryczna płytka ciśnieniowa WK
+004E40	Elektryczna tablica ciśnieniowa SYS
+004E41	Elektryczna tablica ciśnieniowa SYS
+004E42	Elektryczna tablica ciśnieniowa SYS
+004E45	Pozycja solenoidowa
+004E46	Pozycja solenoidowa
+004E47	Pozycja solenoidowa
+004E55	Solenoid valve HIS
+004E56	Solenoid valve HIS
+004E57	Solenoid valve HIS
+004E5A	Solenoid parking brake holding magnet
+004E5B	Solenoid parking brake holding magnet
+004E5C	Solenoid parking brake holding magnet
+004E70	Konwerter lockup clutch
+004E7F	monitorowanie tłumaczeń
+004E81	Złącze monitorowania tłumaczeń A
+004E82	Złącze monitorowania tłumaczeń B
+004E83	Złączenie monitorowania tłumaczeń C
+004E84	Sprzęg monitorowania tłumaczeń D
+004E85	Sprzęg monitorowania tłumaczeń E
+004E86	Sprzęty monitorowania tłumaczeń A i B
+004E87	Sprzęty monitorowania tłumaczeń A i D
+004E88	Sprzęty monitorowania tłumaczeń B i D
+004E89	Złącza monitorowania tłumaczeń B i E
+004E8A	Złącza monitorowania tłumaczeń C i D
+004E8B	Sprzęty monitorowania tłumaczeń A i E
+004E8C	Sprzęty monitorowania tłumaczeń A i C
+004E8D	Sprzęty do monitorowania tłumaczeń B i C
+004E8E	Sprzęty do monitorowania tłumaczeń C i E
+004E8F	Złącza monitorowania tłumaczeń D i E
+004E90	Sprzęty monitorowania tłumaczeń A, B i C
+004E91	Złącza monitorowania tłumaczeń A, B i E
+004E92	Sprzęty monitorowania tłumaczeń B, C i E
+004E93	Sprzęty monitorowania tłumaczeń B, D i E
+004E94	Złącza monitorowania tłumaczeń B, C i D
+004E95	Sprzęty monitorowania tłumaczeń C, D i E
+004E96	Złącza monitorowania tłumaczeń A, C i D
+004E97	Złącza monitorowania tłumaczeń A, D i E
+004E98	Sprzęty monitorowania tłumaczeń A, B i D
+004E9A	obwód monitorowania tłumaczeń 1 -> x
+004E9B	obwód monitorowania tłumaczeń 2 -> x
+004E9C	obwód monitorowania tłumaczeń 3 -> x
+004E9D	obwód monitorowania tłumaczeń 4 -> x
+004E9E	obwód monitorowania tłumaczeń 5 -> x
+004E9F	obwód monitorowania tłumaczeń 6 -> x
+004EA0	obwód monitorowania tłumaczeń 7 -> x
+004EA1	obwód monitorowania tłumaczeń 8 -> x
+004EA2	Monitoring tłumaczeń wszystkich sprzęg
+004EB0	Grupa elektryczna EGS
+004EB1	Grupa elektryczna EGS
+004EB2	Grupa elektryczna EGS
+004EB3	Grupa elektryczna EGS
+004EB5	Większość zestawu
+004EB6	Większość zestawu
+004EBA	Przekaz zasilania czujnika
+004EC0	Sensor prędkości wyjściowej
+004EC4	Sensor prędkości wyjściowej
+004EC5	Sensor prędkości turbiny
+004EC6	Sensor prędkości turbiny
+004EC8	czujnik pozycji
+004EC9	zaparkowanie
+004ECA	zaparkowanie
+004ECB	tip kierowcy
+004ECC	tip kierowcy
+004ECD	Władza pozycyjna
+004ECE	czujniki
+004ECF	czujniki
+004ED0	Czujnik temperatury oleju
+004ED1	Czujnik temperatury oleju
+004ED2	Czujnik temperatury podłoża CG130
+004ED3	Sensor temperatury podłoża
+004ED4	Czujnik temperatury podłoża CG130
+004ED5	Czujnik temperatury podłoża LM71
+004ED6	Czujnik temperatury podłoża LM71
+004ED7	czujniki
+004EE5	Watchdog
+004EE6	Watchdog
+004EF0	EPROM
+004EF2	EEPROM
+004EF3	kodujące
+004EF5	reset
+004EFA	Pozytywna interwencja silnika
+004EFB	Pozytywna interwencja silnika
+004EFC	Utrzymanie pozycji
+004EFD	Utrzymanie pozycji
+004F00	Szybkość
+004F01	Szybkość
+004F13	czujnik temperatur
+004F25	Pozytywna interwencja silnika
+004F35	Kolizja środków
+004F4B	EWS
+004F5A	Logika płytki ciśnieniowej elektrycznej
+004F5B	Logika płytki ciśnieniowej elektrycznej
+004F5C	Logika płytki ciśnieniowej elektrycznej
+004F5D	Logika płytki ciśnieniowej elektrycznej
+004F90	Zarządca reakcji bezpieczeństwa
+004F95	urządzenie mikrocontroller
+004F9A	wskaźnik pozycji
+004F9B	wskaźnik pozycji
+004FA5	Logika płytki ciśnieniowej elektrycznej
+004FAA	specyfikacja pozycji
+004FB0	HIS (MSA)
+004FB2	Swoje słowo
+004FB5	prędkość pojazdu
+004FCA	interfejs GWS
+004FCB	interfejs GWS
+004FD0	specyfikacja pozycji
+004FD5	Niewłaściwe wykorzystanie
+004FE5	Sensor momentu obrotowego
+004FF1	Czujnik temperatury oleju
+004FF2	Czujnik temperatury oleju
+004FF3	Czujnik temperatury podłoża CG130
+004FF4	Czujnik temperatury podłoża LM71
+004FF5	Szybki, nieprzewidziany
+004FF6	Szybki, nieprzewidziany
+004FF7	Szybki, nieprzewidziany
+004FF8	Negatywne interwencje silnika
+004FF9	Negatywne interwencje silnika
+004FFB	Intensity torque intervention
+004FFE	SAB counter
+005101	DSC interface (stunt driver) (ST_CT_BRPD_DME, 0xA8)
+00510B	Interfejs DSC
+00510C	Interfejs DSC
+00510D	Interfejs DME / DDE
+00510E	Interfejs DME/DDE (ambasada STAT_MSA, 0x308, sygnał ST_MSA_FN)
+005110	Interface ACSM / SSFA (FA) belt (SW_BLBT_DVRG, 0x2F1) (new) or (SW_ BLBT_DR, 0x3FA) (old)
+005115	Interface DME/DDE (prędkość) (RPM_ENG, 0xAA)
+005116	Interfejs DME / DDE
+005118	Interfejs DSC
+005125	Interfejs CAS (przyłączony) (ST_DSW_DRD, 0x2FC or ST_DSW _DRD_VRFD_2, 0x1E1h)
+00512A	Interfejs DME / DDE (akcelerator)
+005130	interfejs GWS
+005135	Interface DME / DDE (prędkość silnika)
+005136	Interfejs DME/DDE (prędkość docelowa w czasie pracy silnika RPM_IDLG_TAR, 1D0h i RPM_ IDLG_ TAR_EXT, 383h)
+005137	Interfejs DME / DDE
+00CF07	CAN
+00CF10	Message (torque 1 PT-CAN, A8h) for (EGS_EL, PT-CHAN) of (dmex, PT- CAN)
+00CF17	Embassy (OBD data engine 3EFh) for (EGS_EL, PT-CAN) of (dmex, PT- CAN)
+00CF1A	Błąd grupy ambasady 1 (patrzenie podczas jazdy = istotne) dla (EGS_EL, PT-CAN) z (dmex, PT- CAN)
+00CF1B	Błąd grupy ambasady 2 (działanie w czasie jazdy = możliwe) dla (EGS_EL, PT-CAN) z (dmex, PT- CAN)
+00CF1C	Błąd grupy ambasady 3 (działanie podczas jazdy = brak) dla (EGS_EL, PT-CAN) z (dmex, PT- CAN)
+00CF20	Embassy (wheel speed PT-CAN, CEh) for (EGS_EL, PT-CANN) of (DSC, PT- CAN)
+00CF2A	Błąd grupy ambasady 1 (patrzenie podczas jazdy = istotne) dla (EGS_EL, PT-CAN) z (DSC_Modul, PT- CAN)
+00CF2B	Błąd grupy ambasady 2 (działanie w czasie jazdy = możliwe) dla (EGS_EL, PT-CAN) z (DSC_Modul, PT- CAN)
+00CF2C	Błąd grupy ambasady 3 (działanie podczas jazdy = brak) dla (EGS_EL, PT-CAN) z (DSC_Modul, PT- CAN)
+00CF31	Ambasada (selektor sprzętu operacyjnego 2, 198h) dla (EGS_EL, PT-CAN) (GWS, PT- CAN)
+00CF32	Ambasada (elektor sprzętu operacyjnego LIN, 2h) dla (EGS_EL, PT-CAN) (GWS, LIN)
+00CF35	interfejs GWS
+00CF47	Błąd grupy ambasady 3 (patrzenie podczas jazdy = nie) dla (EGS_EL, PT-CAN) (kombi, PT-KAN)
+00CF4A	Embassy (Status damper program, 326H) for (EGS_EL, PT-CAN) of (VDM, PT­CAN)
+00CF55	Błąd grupy ambasady 1 (patrzenie podczas jazdy = istotne) dla (EGS_EL, PT-CAN) (CAS, PT- CAN)
+00CF56	Błąd grupy ambasady 2 (działanie podczas jazdy = możliwe) dla (EGS_EL, PT-CAN) (CAS, PT- CAN)
+00CF57	Błąd grupy ambasady 3 (patrzenie podczas jazdy = brak) dla (EGS_EL, PT-CAN) (CAS, PT- CAN)
+00CF5C	Embassy (status trailers, 2E4h) for (EGS_EL, PT-CAN) of (AHM, PT- CAN)
+00CF5F	Ambasada (pozycja opóźnienia EMF PT-CAN, AEh) dla (EGS_EL, PT-CANA) (EMF, PT- CAN)
+00CF60	Message (status EMF PT-CAN, 201h) for (EGS_EL, PT-CANN) of (EMF, PT- CAN)
+00CF61	Embassy (Stella demand EMF, 1A7h) for (EGS_EL, PT-CAN) of (EMF, PT-
+00CF64	Embassy (seat occupancy beltkontakte, 2FAh) for (EGS_EL, PT-CAN) of (ACSM, PT-
+00CF65	Embassy (Status by sensors Fused BN2000, 1E1h) for (EGS_EL, PT-CAN) of (FRMFA, PT- CAN)
+00CF66	Ambasada (selektor sprzętu operacyjnego, 192h) dla (EGS_EL, PT-CAN) (SSL, PT-KAN)
+00CF67	Embassy (SSL on K-Line) for (EGS_EL, PT-CAN) of (SSL, K-Lline)
+00CF6E	Ambasada (uznanie statusu kierowcy, 2F1h) dla (EGS_EL, PT-CAN) (ACSM, PT-KAN)
+00CF70	Wiadomość (Bedienung_HDC, 0x31A) jest uszkodzona, odbiornik EGS_EL (PT-CAN), nadajnik IHKA (K CAN)
+00FFFF	nieznana wina

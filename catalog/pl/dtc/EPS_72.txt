@@ -1,0 +1,27 @@
+0063EC	Wypłaty sprzętowe
+0063ED	Czujnik torów napędowych 1 (FC 33)
+0063EE	Działalny czujnik torów sterujących 2 (FC 34)
+0063EF	Czerwony numer 1 nieuczony / inicjowany (FC 9)
+0063F0	Z kolei, w przypadku gdy pojazd nie jest w stanie osiągnąć odpowiedniego poziomu, należy uwzględnić:
+0063F1	Z kolei, w odniesieniu do pojazdów silnikowych, należy uwzględnić:
+0063F2	Wykorzystanie pozytywności (FC44)
+0063F3	Wyłączenie ze względu na napięcie zasilania (FC 59)
+0063F4	Redukcja z powodu nadtemperatury (FC 55)
+0063F5	Redukcja z powodu napięcia zasilania (FC 56)
+0063F6	Redukcja ze względu na przeciążenie (FC 57)
+0063F8	Wyrzuty SW (FC 52)
+0063F9	Redukcja wynikająca z rozpoznania szczurów (FC 54)
+0063FA	Gryb w bieżnikach
+0063FC	Bateria odkryta (FC 62)
+0063FD	Działalność czujnika torów sterujących wszystkich czujników (FC 63)
+0063FE	Działalność radiowa czujnika torów kierowniczych1 (FC 80)
+0063FF	Funkcjonalny błąd czujnika torów sterujących2 (FC 81)
+006400	Działalność promienia wszystkich czujników napędu sterującego (FC 82)
+006401	Redukcja z powodu błędów końcowych (FC 65)
+006402	Czerwone urządzenie 2 niewykonane / inicjalizowane (FC 10)
+00D507	Działalność urządzeń i urządzeń do przechowywania
+00D514	Przekaz PT-CAN (danych silnika, ID=1D0h) (FC 48)
+00D515	Informacja z PT-CAN (powyżej, ID=0C4h) (FC 37)
+00D516	Wiadomość z PT-CAN (status przyczepy, ID=130h) (FC 42)
+00D517	Informacja z PT-CAN (prędkość, ID=1A0h) (FC 47)
+00FFFF	nieznane miejsce błędu

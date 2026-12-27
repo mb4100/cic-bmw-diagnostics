@@ -1,0 +1,140 @@
+00AAE8	VSM_EVENT_OPMODE
+00AAE9	CODING_EVENT_NOT_CODED
+00AAEA	CODING_EVENT_TRANSACTION_FAILED
+00AAEB	Właściwie to nie jest to możliwe.
+00AAEC	CODING_EVENT_WRONG_VEHICLE
+00AAED	Właściwy organ odpowiedzialny za:
+00AAEE	Błąd wewnętrzny w urzędzie podatkowym
+00AAEF	Wykryte pod napięciem
+00AAF0	Wykryte nadpłynność
+00AAF1	Przekazanie napięcia czujników ultrasonograficznych: przełączenie krótkie między plusem a minusem
+00AAF2	Sensor ultrasonograficzny z tyłu na lewo, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+00AAF3	Sensor ultrasonograficzny z tyłu w lewo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AAF4	Sensor ultrasonograficzny z tyłu w lewo: Sensor uszkodzony (czas wygaszenia)
+00AAF5	Sensor ultrasonograficzny z tyłu, lewej strony: Sensor uszkodzony (odbiór odbioru)
+00AAF6	Sensor ultrasonograficzny wskazuje Strona linki: Sensor antwortet nicht
+00AAF7	Sensor ultrasonograficzny z tyłu w lewo: Sensor uszkodzony (erory weryfikacyjne)
+00AAF8	Sensor ultrasonograficzny z tyłu, zewnętrzny w lewo, przewodnik sygnałowy: krótki kontakt do Plus
+00AAF9	Sensor ultrasonograficzny z tyłu, zewnętrzny w lewo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AAFA	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (czas wygaszenia)
+00AAFB	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (rzędzie odbioru)
+00AAFC	Sensor ultrasonograficzny wskazuje linky Aussen: Sensor antwortet nicht
+00AAFD	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (błąd weryfikacyjny)
+00AAFE	Sensor ultrasonograficzny w środku do lewej strony, przewód sygnałowy: krótki wstrzyknięcie do Plus
+00AAFF	Sensor ultrasonograficzny z tyłu w środku do lewej strony, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB00	Użytkownik oddziaływania dźwięku ultrasonograficznego w środku do lewej strony: uszkodzony czujnik (czas zanieczyszczenia)
+00AB01	Sensor ultrasonograficzny z tyłu w środku do lewej strony: Sensor uszkodzony (tramwa odbiorcza)
+00AB02	Sensor ultrasonograficzny wskazuje linky Mitte:
+00AB03	Użytkownik z odwrotnego środka na lewo: uszkodzony czujnik (eror weryfikacyjny)
+00AB04	Sensor ultrasonograficzny w tylnej części środkowej prawej, przewodnik sygnału: krótki przewód do Plus
+00AB05	Sensor ultrasonograficzny z tyłu w środku prawej, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB06	Sensor ultrasonograficzny z tyłu, w środku prawej strony: Sensor uszkodzony (czas wybuchu)
+00AB07	Sensor ultrasonograficzny z tyłu, w środku na prawej stronie: Sensor uszkodzony (świat odbioru)
+00AB08	Sensor ultrasonograficzny wskazuje Mitte rechts:
+00AB09	Sensor ultrasonograficzny w tył, w środku prawej strony: Sensor uszkodzony (eror weryfikacyjny)
+00AB0A	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik sygnałowy: krótki przełączenie do Plus
+00AB0B	Sensor ultrasonograficzny z tyłu, zewnętrzny prawy, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB0C	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (czas wycisku)
+00AB0D	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (rocznik odbioru)
+00AB0E	Sensor ultrasonograficzny wskazuje Aussen rechts: Sensor antwortet nicht
+00AB0F	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (erory weryfikacyjne)
+00AB10	Sensor ultrasonograficzny z tyłu po prawej stronie, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+00AB11	Sensor ultrasonograficzny z tyłu po prawej stronie, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB12	Sensor ultrasonograficzny z tyłu w prawo: Sensor uszkodzony (czas wybuchu)
+00AB13	Sensor ultrasonograficzny z tyłu w prawej stronie: Sensor uszkodzony (odbiornik)
+00AB14	Sensor ultrasonograficzny wskazuje Strona prawna:
+00AB15	Sensor ultrasonograficzny z tyłu w prawo: Sensor uszkodzony (erory weryfikacyjne)
+00AB16	Sensor ultrasonograficzny z przodu w lewo, przewodnik sygnału: krótki przełączenie do Plus
+00AB17	Sensor ultrasonograficzny z przodu na lewo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB18	Sensor ultrasonograficzny z przodu w lewo: Sensor uszkodzony (czas wybuchu)
+00AB19	Sensor ultrasonograficzny z przodu w lewo: uszkodzony (odbiór odbioru)
+00AB1A	Sensor ultrasonograficzny vorn Strona linki: Sensor antwortet nicht
+00AB1B	Sensor ultrasonograficzny z przodu w lewo: Sensor uszkodzony (eror weryfikacyjny)
+00AB1C	Sensor ultrasonograficzny przedniej, zewnętrznej lewej, przewodnik sygnału: krótki kontakt do Plus
+00AB1D	Sensor ultrasonograficzny z przodu na zewnątrz w lewo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB1E	Sensor ultrasonograficzny z przodu na zewnątrz, z lewej strony: Sensor uszkodzony (czas wycisku)
+00AB1F	Sensor ultrasonograficzny z przodu na zewnątrz, z lewej: uszkodzony czujnik (filia odbiorcza)
+00AB20	Odpowiedź czujnika ultrasonograficznego
+00AB21	Sensor ultrasonograficzny przedniej i lewej: Sensor uszkodzony (eror weryfikacyjny)
+00AB22	Sensor ultrasonograficzny przedni w środku na lewo, przewodnik sygnałowy: krótki przełączenie do Plus
+00AB23	Sensor ultrasonograficzny przedni w środku, lewo, przewodnik sygnału: krótki zakres po masie lub przerwie
+00AB24	Sensor ultrasonograficzny przedni, środkowy lewo: Sensor uszkodzony (czas wybuchu)
+00AB25	Sensor ultrasonograficzny przedni w środku na lewo: uszkodzony (odbiór odbioru)
+00AB26	Sensor ultrasonograficzny vorn Mitte linki: Sensor antwortet nicht
+00AB27	Sensor ultrasonograficzny przedni w środku na lewo: Sensor uszkodzony (eror weryfikacyjny)
+00AB28	Sensor ultrasonograficzny przedni w środku prawej strony, przewodnik sygnału: krótki kontakt do plus
+00AB29	Sensor ultrasonograficzny przedni w środku prawej strony, przewodnik sygnału: krótki zakres po masie lub przerwie
+00AB2A	Sensor ultrasonograficzny przedni w środku prawej strony: Sensor uszkodzony (czas wygaszenia)
+00AB2B	Sensor ultrasonograficzny przedni w środku prawej strony: Sensor uszkodzony (odbiór odbioru)
+00AB2C	Sensor ultrasonograficzny vorn Mitte rechts: Sensor antwortet nicht
+00AB2D	Sensor ultrasonograficzny przedni w środku prawej strony: Sensor uszkodzony (eror weryfikacyjny)
+00AB2E	Sensor ultrasonograficzny przedniej, zewnętrznej prawej, przewodnik sygnałowy: krótki kontakt do Plus
+00AB2F	Sensor ultrasonograficzny z przodu na prawo, przewodnik sygnałowy: krótki wstrzyknięcie po masie lub przerwie
+00AB30	Sensor ultrasonograficzny z przodu na zewnątrz: uszkodzony czujnik (czas wygaszenia)
+00AB31	Sensor ultrasonograficzny przedniej, prawej i zewnętrznej: uszkodzony czujnik (rzędzie odbioru)
+00AB32	Sensor ultrasonograficzny vorn Aussen rechts: Sensor antwortet nicht
+00AB33	Sensor ultrasonograficzny z przodu na zewnątrz: uszkodzony czujnik (błąd weryfikacyjny)
+00AB34	Sensor ultrasonograficzny z przodu na prawej stronie, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+00AB35	Sensor ultrasonograficzny z przodu na prawej stronie, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB36	Sensor ultrasonograficzny z przodu na prawej stronie: Sensor uszkodzony (czas wygaszenia)
+00AB37	Sensor ultrasonograficzny z przodu na prawej stronie: uszkodzony czujnik (odbiór odbioru)
+00AB38	Sensor ultrasonograficzny vorn Seite rechts: Sensor antwortet nicht
+00AB39	Sensor ultrasonograficzny z przodu na prawej stronie: Sensor uszkodzony (eror weryfikacyjny)
+00AB3A	Sensor ultrasonograficzny przedni centralny, przewodnik sygnału: krótki wstrzyknięcie do Plus
+00AB3B	Sensor ultrasonograficzny przedni centralny, przewodnik sygnału: wstrzymanie po masie lub przerwie
+00AB3C	Sensor ultrasonograficzny przedni centralny: czujnik uszkodzony (czas wybuchu)
+00AB3D	Sensor ultrasonograficzny przedni centralny: uszkodzony (odbiór odbioru)
+00AB3E	Sensor ultrasonograficzny vorn Centralny: Sensor antwortet nicht
+00AB3F	Sensor ultrasonograficzny przedni centralny: uszkodzony czujnik (błąd weryfikacyjny)
+00AB40	Sensor ultrasonograficzny z tyłu centralny, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+00AB41	Ultraszykowny czujnik tylny centralny, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+00AB42	Sensor ultrasonograficzny z tyłu centralnego: Sensor uszkodzony (czas wycisku)
+00AB43	Sensor ultrasonograficzny z tyłu centralny: uszkodzony (odbiór odbioru)
+00AB44	Sensor ultrasonograficzny wskazuje centralny:
+00AB45	Sensor ultrasonograficzny z tyłu centralny: Sensor uszkodzony (błąd weryfikacyjny)
+00AB46	/Nie ma możliwości awaryjności akustycznej
+00AB47	TOP VIEW nie jest dostępny
+00AB48	REAR VIEW nie jest dostępny
+00AB49	Nie dostępny asystent parkingowy
+00AB4A	PDC aktywny bez aktywacji
+00AB4B	TOP VIEW aktywny bez aktywacji
+00AB4C	REAR VIEW aktywny bez aktywacji
+00AB4D	Aktywny bez aktywacji asystent parkingu
+00AB4E	Przekaz napięcia czujników ultrasonograficznych na przodu: krótki przełączenie między plusem a minusem
+00AB4F	Wpływ czujników ultrasonograficznych z tyłu: krótkość między plusem a minusem
+00E207	Autobuz wyłączony
+00E214	Przesłanie (130h, status przyczepy): Wypadek
+00E215	Wiadomość (317h, obsługa_taster_parking aid): Wypadek
+00E216	Wiadomość (330h, odległość km/obszar): Wypadek
+00E217	Wiadomość (310h, temperatura zewnętrzna/czas względny): Wypadek
+00E218	Wiadomość (379h, Status_Qualifier_Top-View): Wypadek
+00E219	Wiadomość (37Ah, Status_Qualifier_Rear-View): Wypadek
+00E21A	Wiadomość (BAh, dane napędowe): Wypadek
+00E21B	Wiadomość (3B0h, Status_Gang_Ruckwarts): Wypadek
+00E21C	Wiadomość (1A6h, odcinek): Wypadek
+00E21D	Wiadomość (2E4h, Status_Annex): Wyłączenie
+00E21E	Wiadomość (1A0h, speed_PT-CAN): Wypadek
+00E21F	Wiadomość (379h, Status_Qualifier_Top-View): błędy w liczniku
+00E220	Wiadomość (37Ah, status_qualifier_rear-view): błędy w liczniku
+00E221	Wiadomość (379h, Status_Qualifier_Top-View): błędy w podsumowaniu prób
+00E222	Wiadomość (37Ah, status_qualifier_rear-view): błędy w testowaniu
+00E223	Sygnał (1A0h) nieprawidłowy: status_pojazd_państwo jazdy
+00E224	Sygnał (3AEh) ungaltig empfangen: Anfrage_Aktivierung_Funktion_Parken
+00E225	Sygnał (330h) impfangen ungultig: Wegstrecke_Kilometer
+00E226	Sygnał (1A6h) impfangen ungultig: Wegstrecke
+00E227	Sygnał (317h) impfangen ungultig: Bedienung_Taster_PDC
+00E228	Sygnał (37Ah) ungultig empfangen: Qualifier_Funktion_Rear-View
+00E229	Sygnał (379h) impfangen: Qualifier_Funktion_Top-View
+00E22A	Sygnał (3B0h) impfangen ungultig: Status_Gang_Ruckwarts
+00E22B	Sygnał (BAh) ungultig empfangen: Status_Gang_Getriebe
+00E22C	Sygnał (130h) ungultig empfangen: Status_Klemme_15
+00E22D	Sygnał (2E4h) impfangen ungultig: Status_Anhanger
+00E22E	Sygnał (310h) nieprzyjmujący: temperatura_zachodnia
+00E22F	Sygnał (1A0h) nieprawidłowy: prędkość_pojazd
+00E230	Sygnał (3A0h) nieprawidłowy: Status_Sperre_errormemory_FZM
+00E231	Sygnał (379h) impfangen: Alive_Status_Qualifier_Top-View
+00E232	Sygnał (37Ah) ungaltig empfangen: Alive_Status_Qualifier_Rear-View
+00E233	Signal (3AEh) ungultig empfangen: Anzeige_Menu
+00E234	Sygnał (38Ah) ungaltig empfangen: Status_Anzeige_PDC_Akustisch
+00E235	Sygnał (2E4h) impfangen ungultig: Status_Position_AHV
+00FFFF	nieznane miejsce błędu

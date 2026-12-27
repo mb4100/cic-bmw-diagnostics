@@ -1,0 +1,26 @@
+00A748	Przyciski (one/out), nadpłyn lub podpłyn
+00A749	Połączenie wideo ECU
+00A74A	Wypadek inteligentnego przełącznika
+00A74B	Ochrona przed kradzieżą
+00A74C	Modu oszczędności energii
+00A74D	Elektryczne źródło prądu ECU
+00A74E	LIN Komunikacja ECU
+00A74F	EEPROM - Błąd w kodujących danych Autoliv
+00A750	EEPROM - błędy w kodzie danych BMW
+00A751	CAN: Przesunięcie w trybie Panning disable
+00A752	CAN: Wypadek w kółku napędu
+00A753	CAN: Wypadek status włączenia Telegram
+00A754	CAN: Wypadek prędkości telegramu
+00A755	CAN: Wypadek prędkości pojazdu
+00A756	CAN: Wypadek wysyłania telegramów temperatura zewnętrzna
+00A757	CAN: Wypadek status telegramów
+00A758	CAN: Wypadek telegram Kilometry / zasięg
+00A759	CAN: Wypadek telegram stanu lampy
+00A75E	CAN: Przyznanie
+00A760	CAN: Sygnał nieprzyjemny
+00A761	CAN: Wypadek status telegramu
+00A762	CAN: CAN No ID
+00A763	Mikrokontrolery
+00DEC4	Ograniczenie płatności
+00DEC7	CAN BUS OFF lub dual ported RAM
+00FFFF	nieznane miejsce błędu

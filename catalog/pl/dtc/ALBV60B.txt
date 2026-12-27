@@ -1,0 +1,32 @@
+00A768	Pod napięciem lub nadmiarem
+00A769	Aktywator błędy Links
+00A76A	SG błędy
+00A76B	Sygnał stanu Klemmen
+00A76C	Sygnał Bediennung Sitz
+00A76D	Bediennung LBV Aktiv Signal
+00A76E	Sygnał pamięci Bedienung Sitz
+00A76F	Sygnał temperatury zewnętrznej
+00A770	Sygnał czasu
+00A771	Winkel Fahrpedal Signal
+00A772	Szybkość pojazdu
+00A773	Sygnał Laengsbeschleunigung
+00A774	Sygnał przechylenia
+00A775	Sygnał żargowy
+00A776	Sygnał od kilometra
+00A777	Sygnał Lenkradwinkel
+00A778	Sygnał szybkości Lenkradwinkel
+00A779	Sygnał wycofania silnika
+00A77A	Sygnał FA Gutkontakt
+00A77B	Sygnał Gurtkontakt BF
+00A77C	Sygnał Gewichtsklasse
+00A77D	Status Modus Memory Speichern BF Signal
+00A77F	Sygnał Fahrertur
+00A780	Sygnał Beifahrertur
+00A781	Otwarte linki
+00A782	Prawa motoryzacyjne
+00A783	Aktuator błędy prawa
+00A784	Ofset LWS
+00A785	Ofset AYS
+00A787	Aktywny sposób oszczędności energii
+00DF87	Autobus błędy komunikacyjne Pt-CAN
+00FFFF	nieznane miejsce błędu

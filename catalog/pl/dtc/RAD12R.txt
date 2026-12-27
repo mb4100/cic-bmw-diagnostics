@@ -1,0 +1,31 @@
+00A168	Aktywny sposób oszczędności energii
+00C508	Połączenie jednostki głównej do różnorodności: przerwanie przewodu
+00C509	Połączenie jednostki głównej do różnorodności: krótkie zakończenie po Plus
+00C50A	Połączenie jednostki głównej do różnorodności: krótkość według masy
+00C50B	Połączenie Head Unit do różnorodności: niewłaściwa antena lub różnorodność podłączona
+00C50C	Połączenie różnorodność anten: przerwanie przewodów
+00C540	Wypływy głośnika przodu do lewej: przerwanie przewodu
+00C541	Wykładnik wyjściowy głośnika z przodu na lewo: krótki odcinek do Plus
+00C542	Przewody wyjściowe głośnika przedniej lewej: krótki wstrzyknięcie według masy
+00C543	Wypływy głośnika przednie lewo: krótkie przełączenie między dwoma przewodami
+00C544	Przejście głośnika przed prawicem: przerwanie przewodu
+00C545	Przejście głośnika w przód do prawej strony: krótkie zakończenie po Plus
+00C546	Wykładnik wyjściowy głośnika w przód do prawej strony: krótki wstrzyknięcie według masy
+00C547	Wypływy głośnika w przód do prawej strony: krótkie przełączenie między dwoma przewodami
+00C548	Głosówka wyjściowa tylnie w lewo: przerwanie przewodu
+00C549	Głosówka wyjściowa w tylnej lewej części: skrót do Plus
+00C54A	Wypływy głośnika tylne w lewo: krótki wstrzyknięcie według masy
+00C54B	Głosówka wyjściowa w tylnej lewej części: krótkie przełączenie między dwoma przewodami
+00C54C	Głośne wyjściowe węgiel od tyłu po prawej stronie: przełącznik
+00C54D	Głosówka wyjściowa w prawo: krótki termin po Plus
+00C54E	Głosówki wyjściowe w tylnej prawej części: krótkie po masie
+00C54F	Wypływy głośnikowe z tyłu w prawo: krótkie przełączenie między dwoma liniami
+00C568	RAD ON przewód: krótki kurs po plus
+00C569	RAD ON węgiel: krótki zakres po masie
+00C589	Wpływ nadprzedziałów zewnętrznych
+00C5B6	CD dysk hardware błędy
+00C5B7	Media błędy w dysku CD
+00C5B8	ATC test negatywny: dysk CD uszkodzony
+00E1C4	K-CAN błędy w przewodzie
+00E1C7	K-CAN błędy komunikacyjne
+00FFFF	nieznane miejsce błędu

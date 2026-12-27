@@ -1,0 +1,122 @@
+026D00	Aktywny sposób oszczędności energii
+02FF6D	DM_TEST_APPL, DTC dla zabezpieczenia funkcja Diagnosemaster (wprowadzana przez Telegram, nigdy przez oprogramowanie funkcjonalne)
+802980	Górnik SLV: krótki kurs po minusie
+802981	Główny łącznik SLV: krótki po plusie lub przerwie
+802982	Główny nadawca SHV: Krótki termin po minus
+802983	Wyróżniki SHV: krótki po plusie lub przerwie
+802984	Główny podmiot LNV: krótki termin po minusie
+802985	Właściciele LNV: krótki okres po przekroczeniu lub przerwie
+802986	Wyróżniki SNV: krótki termin po minusie
+802987	Wyróżniki SNV: krótki okres po przekroczeniu lub przerwie
+802988	KHV: Krótki kurs w pozycji minus
+802989	Przekaźnik KHV: krótki termin po przekroczeniu lub przerwie
+80298C	STV: Krótki kurs do minus
+80298D	STV: krótki po plusie lub przerwie
+80298E	LBV: krótki kurs po minusie
+80298F	LBV: krótki termin po przekroczeniu lub przerwie
+802990	LKV: krótki okres po minusie
+802991	Podmiot LKV: krótki okres po przekroczeniu lub przerwie
+802992	Silnik SLV: nadciśnienie lub przełączenie silnika lub przełączenia krótkiego niskiej strony po plusie lub przełączeń krótkich wysokiej strony po minusie
+802993	Silnik SLV: krótki przełącznik na niską stronę po minusie lub przerwie
+802994	Silnik SHV: nadciśnienie lub skrócenie silnika lub skrócenia niskiej strony po plusie lub skrócie wysokiej strony po minusie
+802995	Silnik SHV: krótki zakres nisko-strona po minusie lub przerwie
+802996	Silnik LNV: nadciśnienie lub skrócenie silnika lub skrócenia niskiej strony po plusie lub skrócie wysokiej strony po minusie
+802997	Silnik LNV: krótki zakres nisko-strona po minusie lub przerwie
+802998	Silnik SNV: nadciśnienie lub skrócenie silnika lub skrócenia niskiej strony po plusie lub skróty wysokiej strony po minusie
+802999	Silnik SNV: krótki zakres nisko-strona po minusie lub przerwie
+80299A	silnik KHV: nadciśnienie lub skrócenie silnika lub skrócenia niskiego boku po plusie lub skróty wysokiego boku po minusie
+80299B	silnik KHV: krótki zakres nisko-strona po minusie lub przerwie
+80299C	Silnik FEH: nadciśnienie lub skrócenie silnika lub skrócenia niskiej strony po plusie lub skrócie wysokiej strony po minusie
+80299D	Silnik FEH: krótki zakres w dół po minusie lub przerwie
+80299E	Silnik STV: nadciśnienie lub silnik krótkotrwałego lub krótkottrwałego niskiego boku po plusie lub krótkiej strony wysokiego boku po minusie
+80299F	Silnik STV: krótki przełącznik low-side po minusie lub przerwie
+8029A0	Silnik LBV: nadciśnienie lub skrócenie silnika lub skrócenia niskiej strony po plusie lub skróty wysokiej strony po minusie
+8029A1	Silnik LBV: krótki zakres nisko-strona po minusie lub przerwie
+8029A2	Silnik LKV: nadciśnienie lub skrócenie silnika lub skrócenia niskiej strony po plusie lub skróty wysokiej strony po minusie
+8029A3	Silnik LKV: krótki zakres nisko-strona po minusie lub przerwie
+8029A4	Poduszki pod kątem ciepła: krótki wstrzyknięcie po plus
+8029A5	Temperaturowe poduszki ogrzewające pole: przerwanie lub krótkie zamknięcie po minusie
+8029A6	Poduszki oświetleniowe: uszkodzony.
+8029A7	Temperaturowy czujnik Heizfeld Lehne: krótki wstrzyknięcie do plus
+8029A8	Temperaturowy czujnik Heatfield Lehne: przerwanie lub przełączenie w pozycji minus
+8029A9	Temperaturowy czujnik Heizfeld Lehne: wypełniacz uszkodzony
+8029AA	Poduszki do ciepła: krótkie po plusie lub przeciążeniu
+8029AB	Poduszki ciepłowe: krótko zamknięte po minusie lub przerwie
+8029AC	Heizfeld Lehne: krótki okres po plusie lub przeciążeniu
+8029AD	Węgiel cieplny: krótki okres po minusie lub przerwie
+8029AF	Osiedle klimatyczne: krótki okres po minusie lub przeciążeniu
+8029B0	Zapewnienie klimatu siedzenia: krótki okres po plusie lub przerwie
+8029B1	Kierowanie klimatu siedzenia poduszki: krótkość po minus lub przerwę
+8029B2	Kontrola klimatu siedzenia poduszki: krótkość po plus
+8029B3	Kontrola klimatu siedzenia poduszki: co najmniej jeden powietrznik w stanie alarmu
+8029B4	Kontrola klimatu siedzący: krótki okres po minus lub przerwie
+8029B5	Kontrola klimatu siedzenia
+8029B6	Kontrola klimatu siedzenia: co najmniej jeden powietrznik w stanie alarmu
+8029B7	Silnik aktywny: silnik płytkowy wstrzymaną lub przerwaną, przełącznik płytkowski wstrzymanie lub przerwanie
+8029B8	Siedziba aktywna magnetyczna: krótka po minusie lub przeciążeniu
+8029B9	Magnet aktywny: krótki wstrzyknięcie po plusie lub przerwie
+8029BA	Węzełowy blok wspierający ładunek: krótki okres po minusie lub przeciążeniu
+8029BB	Blok dylipowy: krótko zamknięty po plusie lub nie zakładany.
+8029BC	Pompy z pomocą ładunkową: krótkie po minusie lub przeciążeniu
+8029BD	Pompy podnoszące się: krótkie zamknięcie po przekroczeniu lub przerwie
+8029BE	Przełącznik SVS: krótki wstrzyknięcie do minus
+8029BF	Przełącznik SVS: Przesłanie krótkie po przekroczeniu lub przerwie
+8029C0	/Switcher SVS: /Switch jest włączony
+8029C1	Przełącznik FEH: obopólny krótki wstrzyknięcie do minus
+8029C2	Wykładnik FEH: Wykładniki są włączone
+8029C3	Przełącznik LVK: przełączenie krótkie po minusie
+8029C4	Przełącznik LVK: krótki przełącznik po przekroczeniu lub przerwie
+8029C5	Przełącznik LVK: Niewłaściwy
+8029C6	Włączanie lin: włączenie jest włączone
+8029C7	UKB: Rozszerzenie zakresu adaptacji w przypadku zmiany
+8029C8	UKB: Rozszerzenie przedziału adaptacji w przypadku odwrotu
+8029CA	Przekazywanie pozycji siedzącej Kobieta/Mężczyzna: Nieprzekazywanie posiadania siedzącego z powodu braku lub nieprawidłowej kalibracji (SLV przedniej)
+8029CE	Relaje napięcia zasilania (30s): krótki przewlek po minus lub uszkodzenie sterownika
+8029CF	Relaje napięcia zasilania (30 s): krótki wstrzyknięcie po plus
+8029D3	Wykryto nadpłynność
+8029D4	Wykryte pod napięciem
+8029D5	Wykładnik LIN: błędy przeciążenie PWM (oświetlenie)
+8029D6	Wykładnik LIN: błędy w EEPROM
+802A00	Kodowanie: Urządzenie podatkowe nie kodowane
+802A01	Kodowanie: wystąpiły błędy w kodowaniu
+802A02	Kodyzacja: nielegalne podpisywanie danych
+802A03	Kodowanie: Kodowanie nie pasuje do pojazdu
+802A04	Kodowanie: nieprawdopodobne dane podczas transakcji
+802A05	UKB: Wyłączenie UKB z powodu braku kalibracji (SLV od tyłu)
+802A06	Poziom powietrza siedzącego: ograniczona zmiana ze względu na brak kalibracji (SLV z tyłu i/lub SNV z góry)
+802A07	Wykładnik LIN: fałszywy identyfikator wariantów
+802A08	PIA: Ograniczone porwanie z powodu braku kalibracji
+802A09	Masaż rozdzielczy ciśnienia: krótki czas po minusie lub przeciążeniu
+802A10	Masaż rozdzielczy ciśnienia: krótki po plusie lub przerwie
+802A11	Masaż rozdzielczy ciśnienia: wymóg pompy nie został opublikowany
+802A12	Przegląd temperatury płyty: wyłączenie, przemieszczenie siedzenia z powodu nadtemperatury
+802A13	Monitoring temperatury płyty: wyłączenie ogrzewania siedzenia z powodu nadtemperatury
+802A14	Wewnętrzne błędy w klasie podatkowej: defekt EEPROM
+802A15	Władze wewnętrzne urządzeń sterujących: napięcie zasilania (U12s lub U12h)
+802A16	Wewnętrzne błędy w urzędzie podatkowym: błędy we zakresie danych UKB
+802A17	Wewnętrzne błędy urządzeń kontrolnych: nieprawdopodobna wartość pomiaru prądu dla UKB
+802A18	Ogrzewanie: wyłączanie z powodu ograniczenia mocy ogrzewania w poduszce
+802A19	Ogrzewanie: wyłączone z powodu ograniczenia mocy ciepła w łonie
+802A1A	Wykładnik linii lin: włączony
+802A1B	Lin: błędy przeciążenie PWM (oświetlenie)
+802A1C	Lin: błędy w EEPROM
+802A1D	Lin: fałszywy identyfikator wariantu
+802A1F	F07 Szybko-poziomowe siedzisko wielofunkcyjne: ograniczone przemieszczanie z powodu braku kalibracji (SLV w przodu i/lub LNV w tylnej części)
+802A20	Silnik SLV: wyłączenie przez ograniczenie czasu ustawienia silnika
+802A21	Silnik SHV: Wyłączenie przez ograniczenie czasu ustawienia silnika
+802A22	Silnik LNV: wyłączenie przez ograniczenie czasu ustawienia silnika
+802A23	Silnik SNV: wyłączenie przez ograniczenie czasu ustawienia silnika
+802A24	Silnik KHV: Wyłączenie przez ograniczenie czasu ustawienia silnika
+802A25	Silnik FEH: wyłączenie przez ograniczenie czasu ustawienia silnika
+802A26	Silnik STV: Wyłączenie przez ograniczenie czasu ustawienia silnika
+802A27	Silnik LBV: wyłączenie przez ograniczenie czasu ustawienia silnika
+802A28	Silnik LKV: wyłączenie przez ograniczenie czasu ustawienia silnika
+802A29	Oznaczające pole podłogowe: ograniczone przemieszczanie z powodu braku kalibracji (SLV z tyłu i/lub SHV poniżej i/lub KHV poniżej)
+802A2A	Pole oznaczenia KHV: ograniczone przekształcenie z powodu braku kalibracji (SHV w dole i/lub LNV przedniej i/lub KHV w dole)
+E4440B	K-CAN Bus: wykryto wadę
+E44414	K-CAN: Autobus modułu sterowania wyłączony
+E44BFF	DM_TEST_COM, DTC dla zabezpieczenia Funkcja Diagnosemaster (wprowadzana przez Telegram, nigdy przez oprogramowanie funkcjonalne)
+E44C1E	Lin-bus: Nie odpowiada na poleczenie
+E44C1F	Lin-bus: nie odpowiada.
+E46C00	Sygnał (0x23A) niewłaściwy: Nummer_Schlussel_Personalisierung_Aktuell
+FFFFFF	nieznane miejsce błędu

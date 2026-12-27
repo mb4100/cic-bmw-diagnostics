@@ -1,0 +1,33 @@
+00A3E8	Antenna GPS nie jest podłączona.
+00A3E9	Antenna GPS podłączona.
+00A3EA	Odbiornik GPS jest uszkodzony.
+00A3EB	GYRO jest zepsute.
+00A3EC	Sygnał Kein Speed Pulse.
+00A3ED	SDRAM nie działa.
+00A3F2	CF karta nie działa
+00A3F4	HDD dysk uszkodzony
+00A3F5	EEPROM z większości procesorów jest uszkodzony.
+00A3F6	EEPROM z centralnego serwisu CNS jest uszkodzony.
+00A3F7	Pamięć flash jest uszkodzona.
+00A3F8	Nie udało się sprawdzić łączności VICS FM
+00A4F0	Nie istnieje nadajnik
+00A4F1	Nawigacyjna baza danych istnieje, ale błędnie
+00A4F2	Brak świadectwa FSC-root
+00A4F3	Nieprawidłowy certyfikat FSCS
+00A4F4	Brak aktywności FSC
+00A4F5	FSC-Enabler istnieje, ale podpisy przeglądu nie udało się
+00A4F6	Istnieją sterowniki FSC, ale nie udało się sprawdzić warunków gojeniowych.
+00A4F7	FSC-enabler istnieje, ale VIN Check nie działa
+00A4F8	FSC-enablery istnieją, ale są błędne SWID
+00A4F9	Brak FSC-Short
+00A4FA	FSC-Short Vorhanden aber Signatur Sprawdź schlug fehl
+00A4FB	FSC-Short vorhanden aber die Ueberpruefung der Gultigkeitsbedingungen schlug fehl
+00A4FC	FSC-Short vorhanden aber VIN Sprawdź schlug fehl
+00A4FD	FSC-Short Vorhanden aber falsche SWID
+00A4FE	brakujące WIN
+00A4FF	przechowywany VIN jest błędny
+00D7CE	Wyrzucono włączenie, ale światło nie wyłączyło się.
+00D7D0	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00D7D1	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00D7D2	Urządzenie wyłączyło się z powodu nadtemperatury (error_temp_shutdown).
+00FFFF	Nieznane miejsce błędu

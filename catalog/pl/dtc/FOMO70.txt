@@ -1,0 +1,15 @@
+00A488	Żadnego sygnału LVDS
+00A489	EEPROM błędy w testowaniu
+00A48B	Energetyka
+00A48C	Aktywny sposób oszczędności energii
+00A48D	Odresetowanie jednostki głowicowej (bez wad)
+00A48E	Nieprawidłowy czujnik światła
+00A490	Wypłaty czujnika temperatury PCB
+00A491	Przekaz elektryczny 3V3sw
+00A493	Przekazywanie energii elektrycznej 3V3
+00A494	Przekazanie energii elektrycznej 5Vs
+00A495	Błąd zębów CCFL
+00A496	EEPROM nie istnieje
+00E604	K-CAN błędy w przewodzie
+00E607	K-CAN błędy, autobus wyłączony
+00FFFF	nieznane miejsce błędu

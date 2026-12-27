@@ -1,0 +1,7 @@
+00A128	czujnik deszczowy A128
+00A129	nie ma możliwości inicjalizacji optycznej A129
+00A12A	wzrost temperatury A12A
+00A12B	nadmiernego napięcia A12B
+00A12D	hardware error photosensor A12D
+00A12E	kalibracja błędu fotosensor A12E
+00FFFF	Nieznana lokalizacja błędu

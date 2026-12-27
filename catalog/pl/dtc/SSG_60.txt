@@ -1,0 +1,82 @@
+004E20	Wybieranie sprzętu zaworu proporcjonalnego EV1
+004E21	Wybieranie biegów zaworu proporcjonalnego EV2
+004E26	Wymaganie złączenia zawodowego
+004E8E	error Shiftlock
+004E90	Węzeł osobowy węzłowy
+004E91	Pompa hydrauliczna
+004E92	Światło kontrolowania odwrotu
+004EF4	ścieżka wyboru czujnika
+004EF5	czujnik Waehlwinkel
+004EF6	podróż złącza czujnika
+004EF7	Sensor ciśnienia hydraulicznego
+004EF8	Prędkość silnika
+004EF9	Prędkość łączenia czujnika
+004EFA	Sensor Waehlwinkel: osiągnięte ograniczenie zużycia
+004F6C	Error gear / clutch
+004F6D	Overspaczność
+004F6E	Za niskie ciśnienie hydrauliczne
+004F6F	Pompa hydrauliczna
+004F72	błąd clutch
+004F73	Niewykonanie rozłączenia urządzenia przesyłowego z błędem
+004F74	Wyrządzone urządzenie przejściowe w przypadku błędu nieświadomego
+004F75	Wyłączenie biegów, zaangażowanie biegów / przełącznik niewłaściwy lub niewykonalny
+004F76	Złączenie błędu, prędkość zbyt wysoka
+004FB0	ROM błędu wewnętrznego
+004FB1	Wewnętrzny błąd EEPROM
+004FB2	błędy w procesorze monitoringu
+004FB3	Wewnętrzna błęd RAM
+004FB4	Error Main processor: nadzór bezpieczeństwa
+004FB5	Główny procesor: AD converter
+004FB6	Terminal zasilania prądem z nieprawidłowości 30
+005014	napięcie akumulatora
+005016	Czujniki zasilania
+005017	Pętla selektoru zasilania
+005018	masy selektorów wątroby
+005019	Masy podatkowe
+00507E	Analogne linie numer 0 selektorów.
+00507F	Analogiczne linie numer 1 selektorów.
+005080	Analog linia nr 2 wybierka.
+005081	Linie analogiczne nr 3
+005082	Włączanie biegów
+005083	Digital line selector lever
+005084	Hall sensors select lever error
+005085	Selektor czujników Hall lever wiele błędów
+005086	Rozpoczęcie uruchomienia błędu sygnału
+0050DE	Sygnał prędkości silnika z podwójną wadą
+005140	DME CAN Timeout
+005141	ASC / DSC CAN Timeout
+005142	Kombi CAN Timeout
+0051A5	Tork silnika CAN
+0051A7	CAN szybkość silnika
+0051A8	Pedał akcelerator CAN
+0051A9	CAN silnik o temperaturze węgla
+0051AD	prędkości koła
+0051AE	CAN brake light switch
+0051B0	Prędkości przedniej koła
+0051B1	Prędkości tylnych kół
+0051B2	CAN wirtualny akcelerator
+0051B3	Temperatura oleju silnika CAN
+0051B4	Temperatura zewnętrzna CAN
+0051B5	Sygnał hamulcowy CAN niezgodny z sygnałem przewodnim
+0051B6	Interwencja silnika z wadą CAN
+0051B7	Sygnał CAN nieważny
+0051B8	Status sygnału CAN DSC nieważny
+0051B9	Wymaganie momentu obrotowego ACC nieważne
+0051BA	Nieprawidłowy kontakt drzwi
+0051BB	Status sygnału CAN KL_15 nieważny
+0051BC	Sygnał CAN przycisk Sport nieważny
+00CF07	Error CAN controller
+00CF14	CAN message of DME: Torque 1
+00CF15	CAN message of DME: Torque 2
+00CF16	CAN message of DME: Torque 3
+00CF17	CAN message of DME: Motor Data
+00CF19	CAN message of DSC: wheel speed PT-CAN
+00CF1A	CAN message of DSC: Status DSC PT-CAN
+00CF1C	CAN message of DSC: torque requirement
+00CF20	CAN message from the CAS: ZV and door status
+00CF21	Powiadomienie CAN połączenia: temperatura zewnętrzna względny czas
+00CF26	Wiadomość CAN z Active Cruise Control (ACC): wymóg momentu obrotowego
+00CF27	Wiadomość CAN z klastera przełącznika kolumny kierowniczej (SZL): Selektor biegów operacyjnych
+00CF29	Wiadomość CAN z modułu przyczepy: Status obserwatorów
+00CF2A	Wiadomość CAN przełącznika centralnej konsoli (traktoru): tryb pojazdu
+00FFFF	nieznana wina

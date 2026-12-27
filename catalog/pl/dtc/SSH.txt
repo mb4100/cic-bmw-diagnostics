@@ -1,0 +1,110 @@
+009A28	Wojskowy reset UP
+009A29	Połączenie z systemem monitorowania zegara
+009A2A	Nielegalny opcode UP
+009A2B	nieprawidłowy numer ciała
+009A2C	Wady w czasie systemu
+009A2D	Identyfikator czasu wyjścia 01H (STVL)
+009A2E	Identyfikator czasu wyjścia 02H
+009A2F	Identyfikator czasu 03H (STVR)
+009A30	Timeout ID 04H
+009A31	Działalność w zakresie:
+009A32	Timeout ID 06H (SASL)
+009A33	Identyfikator czasu 07H (SBSR)
+009A34	Działania w zakresie bezpieczeństwa i bezpieczeństwa
+009A35	Timeout ID 09H (SFZ)
+009A36	Identyfikator Timeout ID 0AH (SIM)
+009A37	Timeout ID 0BH (SASL)
+009A38	Działalność w zakresie:
+009A39	Timeout ID 0DH (SFZ)
+009A3A	Identyfikator Timeout
+009A3B	Timeout ID 0FH
+009A3C	Działania w zakresie bezpieczeństwa i bezpieczeństwa
+009A3D	Działalność w zakresie przewozu
+009A3E	Timeout ID 22H (SSH)
+009A3F	Timeout ID 71H (SIM)
+009A40	Kodowanie danych błąd
+009A41	Stack overflow
+009A42	Pre-Drive-Check_3 : to few telegrams
+009A43	Pre-Drive-Check_3 : błęd danych w telegramach
+009A44	Pre-Drive-Check_3: błąd w przesyłce
+009A45	nieprawdopodobna ciężkość awarii
+009A46	Wykres krótkotrwałości lub przerwy obwodu detonacyjnego H/L-Side-Switch1
+009A47	Okres detonacyjny krótkotrwałkowy1 do ziemi
+009A48	Okres detonacyjny krótkotrwałkowy1 do Plus
+009A49	Resistor detonation pill detonation circuit1 to few
+009A4A	Resistor detonation pill detonation circuit1 to big
+009A4B	Okres detonacji pigułek detonacyjnych opornych1 nie mierzony
+009A4C	Okres wybuchu przerwania1
+009A4D	Obwod tensowy do detonacji1 niepołączony
+009A4E	Okres detonacyjny z możliwością wybuchu1 niepowołany
+009A4F	Kodowanie/konfiguracja detonacja circuit1 dysonant
+009A50	Przerwanie obwód wyładowy obwód detonacyjny1
+009A51	Obwod oddziaływania H/L-Side-Switch2
+009A52	Krótkowy obwód detonacyjny2 do ziemi
+009A53	Krótkociągnięcie obwodu detonacyjnego2 do Plus
+009A54	Resistor detonation pill detonation circuit2 to few
+009A55	Resistor detonation pill detonation circuit2 to big
+009A56	Okres detonacji pigułek do detonacji opornych2 nie mierzony
+009A57	Okres wybuchu przerwania2
+009A58	Obwodów eksploatacji napięcia2 niezależne
+009A59	Capacity detonacji obwód detonacyjny2 niepowołany
+009A5A	Kodujące/konfiguracyjne detonation circuit2 dissonant
+009A5B	Przerwanie obwód wyładowy obwód detonacyjny2
+009A5C	Okres detonacji H/L-Side-Switch3
+009A5D	Krótkociągnięcie obwodu detonacyjnego3 do ziemi
+009A5E	Krótkociągnięty obwód detonacyjny3 do Plus
+009A5F	Resistor detonation pill detonation circuit3 to few
+009A60	Pill detonation circuit3 to big
+009A61	Okres detonacji pigułek do detonacji opornych3 nie mierzony
+009A62	Okres wybuchu przerwania3
+009A63	Obwod tensowy detonacyjny3 niepołączony
+009A64	Częstość detonacyjna obwód detonacyjny3
+009A65	Kodowanie/konfiguracja detonacja circuit3 dysonant
+009A66	Przerwanie obwód wyładowy obwód detonacyjny3
+009A67	Wykorkowanie lub przerwanie obwodu detonacyjnego H/L-Side-Switch4
+009A68	Krótkowy obwód detonacyjny4 do ziemi
+009A69	Krótkociągnięty obwód detonacyjny4 do Plus
+009A6A	Resistor detonation pill detonation circuit4 to few
+009A6B	Resistor detonation pill detonation circuit4 to big
+009A6C	Okres detonacji pigułek do detonacji opornych4 nie mierzony
+009A6D	Okres wybuchu przerwania4
+009A6E	Wpływ detonacyjny napięcia4 niepołączony
+009A6F	Capacity detonacyjna obwód detonacyjny4 niepowołany
+009A70	Kodowanie/konfiguracja detonacja circuit4 dysonant
+009A71	Przerwanie obwód wyładowy obwód detonacyjny4
+009A72	Error w trasach alarmu
+009A73	Overload Head rest adjustment left
+009A74	Nadmiar przeciążenia Ustawienie spoczynku głowy
+009A75	Interruption Head rest adjustment left
+009A76	Przerwanie prawo ustawienia spoczynku głowy
+009A77	zamek pasa: krótki odcinek w lewo
+009A78	zamek pasa: nieprawdopodobna wartość pozostała
+009A79	belt lock:interruption left
+009A7A	Szybko odcięte prawo
+009A7B	zamek pasa: nieprawdopodobne prawo wartości
+009A7C	zamek pasów: prawo przerwy
+009A7D	Protocol error SBE1 left
+009A7E	Protocol error SBE1 right
+009A7F	Interruption SBE1 left
+009A80	SBE1 skrót w lewo
+009A81	Błąd komunikacyjny SBE1 lewy
+009A82	Prawo przerwania SBE1
+009A83	SBE1 skrót w prawo
+009A84	Błąd komunikacyjny SBE1
+009A85	Algorytm niezgodny z parametrami
+009A86	EAM parametry niespójne
+009A87	Aktywowana detonacja
+009A88	COP-Watchdog fałszywy
+009A9B	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego1
+009A9C	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+009A9D	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+009A9E	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+009A9F	Przecinek krótki lub przerwa obwód detonacyjny przyłącza bocznego niskiego poziomu3
+009AA0	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego3
+009AA1	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego w dół4
+009AA2	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego4
+009AA3	Komunikacja z detonacją - IC zaburzona
+009AA4	Modu oszczędzania energii aktywny
+009AA5	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+009AA6	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009AA7	Kodowanie niepełne

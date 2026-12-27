@@ -1,0 +1,16 @@
+00A4A8	Żadnego sygnału LVDS
+00A4A9	EEPROM błędy w testowaniu
+00A4AB	Energetyka
+00A4AC	Aktywny sposób oszczędności energii
+00A4AD	Odresetowanie jednostki głowicowej (bez wad)
+00A4AE	Nieprawidłowy czujnik światła
+00A4B0	Wypłaty czujnika temperatury PCB
+00A4B1	Przekaz elektryczny 3V3sw
+00A4B3	Przekazywanie energii elektrycznej 3V3
+00A4B4	Przekazywanie energii elektrycznej 5Vs
+00A4B5	Inwerter kontroler
+00A4B6	EEPROM nie istnieje
+00A4B7	Błąd zębów CCFL
+00E644	K-CAN błędy w przewodzie
+00E647	K-CAN błędy, autobus wyłączony
+00FFFF	nieznane miejsce błędu

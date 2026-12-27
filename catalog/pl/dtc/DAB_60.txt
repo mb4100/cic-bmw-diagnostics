@@ -1,0 +1,12 @@
+00A528	Error_Micro/Memory_Failure.
+00A529	Error_Band_L_Antenna_Open_Circuit
+00A52A	Error_Band_L_Antenna_Short_Circuit
+00A52B	Error_band_III_antenna_open_circuit.
+00A52C	Error_Band_III_Antenna_Short_Circuit
+00A52D	Error_TI_Chip_Set_Failure.
+00A52E	Error_Oasis_Chip_Interrupt_Malfunction.
+00DFCE	Chociaż wyłączenie było wysłane światło nie było.
+00DFD0	Wykonano diagnozę złamania pierścienia (Error_Ring_Diagnose).
+00DFD1	Długie lub częste odblokowania (Error_Unlock_Long).
+00DFD2	Urządzenie wyłączyło się z powodu nadmiernej temperatury (Error_Temp_Shutdown).
+00FFFF	nieznane miejsce błędu

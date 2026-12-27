@@ -1,0 +1,93 @@
+027900	Aktywny sposób oszczędności energii
+02FF79	Aplikacja funkcji debugowania
+801000	Moduł PTC: krótki przełączenie po przekroczeniu przewodu PWM lub przerwanie masy w module PTC na lewo
+801001	Moduł PTC: nadtemperatura płytki na lewo
+801002	Moduł PTC: krótki przełączenie po plusie przewodu PWM lub przerwanie masy w module PTC na prawej stronie
+801003	Moduł PTC: nadtemperatura płytki na prawej stronie
+801004	Moduł PTC: pod napięciem lub pod napięciami w modułie PTC po lewej stronie
+801005	Moduł PTC: nadpłyn lub podpłyn na moduł PTC po prawej
+801006	Moduł PTC: Przerwa po minusie lub przerwie ModułPTC po lewej stronie
+801007	Moduł PTC: Krótki wstrzyknięcie po minusie lub przerwie ModułPTC po prawej
+801008	Moduł PTC: Szybki po Plus lub wewnętrznych błędach PTC na lewo
+801009	Sygnał PWM, PTC w lewo od tyłu: krótki zakres po masie lub przerwie
+80100A	Moduł PTC: Szybki po plusie lub wewnętrznych błędach PTC po prawej stronie
+80100B	Sygnał PWM, PTC po prawej stronie tylnej: krótki zakres po masie lub przerwie
+80100C	Sygnał PWM, stopnia końcowa od tyłu: krótki koniec po Plus
+80100D	Sygnał PWM, stopnia końcowa od tyłu: krótki zakres po masie lub przerwie
+80100E	Temperatura wnętrza wypełniacza: krótki po przełączeniu lub przerwie
+80100F	Temperatura wnętrza wypełniacza: krótki zakres według masy
+801010	Temperatura wypełnienia powietrza w lewo tylnej części: krótki przejście po plusie lub przerwie
+801011	Temperatura wypełnienia powietrza w lewo, z tyłu: krótki zakres według masy
+801012	Wypłynnik temperatury powietrza w prawej części tylnej: krótki po plusie lub przerwie
+801013	Temperatura powietrza wypełniacza w prawej części tylnej: krótki zakres według masy
+801014	Wypełnienie podnóża tylnej lewej strony: krótko po plusie lub przerwie
+801015	Fuhler stopień w tylnej lewej części: krótki zakres według masy
+801016	Wypełniacz na tylnej prawej stronie: krótki po plusie lub przerwie
+801017	Posiadłość w tylnej prawej części: krótki zakres według masy
+801018	Potencjalem warstwa po prawej stronie: krótki wpis po plusie lub przerwie
+801019	Potencjometr warstwa po lewej stronie: krótki termin według masy
+80101A	Potencjalem warstwa po prawej stronie tylnej: krótki koniec po plusie lub przerwie
+80101B	Potencjalem warstwa po prawej stronie tylnej: krótki zakres według masy
+80101C	Monitor konwerterów DC/DC: krótki wstrzyknięcie po przekroczeniu lub przerwie
+80101E	5 voltów zewnętrznych: napięcie powyżej 8 voltów
+80101F	5 voltów zewnętrznych: napięcie poniżej 2 voltów
+801020	Wypłynnik: blokada silnika
+801021	Błąd wewnętrzny w urzędzie podatkowym
+801022	Wykryte pod napięciem
+801023	Wykryto nadpłynność
+801024	/Przewodnik nie został zakodowany /po przełomowaniu.
+801025	Dane przesyłane w trakcie transakcji w kodzie danych są nieprawdopodobne
+801026	Sygnacja na danych sieciowych jest nieważna
+801027	Urządzenie sterujące nie jest kodowane dla pojazdu, w którym jest zainstalowane
+801028	błędy wystąpione podczas transakcji w kodzie danych
+801029	Diski dyskowe: nie można rozpoznać wersji sprzętu
+80102A	System ogrzewania / klimatyzacji: zmniejszona wydajność ze względu na zmniejszenie konsumenta
+80102B	Moduł PTC z tyłu na lewo: krótki przełączenie po plusie przewodu PWM
+80102C	Moduł PTC z tyłu na lewo: nadtemperatura płyty
+80102D	Moduł PTC z tyłu na prawej stronie: krótki przewód po plusie przewodu PWM
+80102E	Moduł PTC z tyłu w prawo: nadtemperatura płyty
+80102F	Moduł PTC z tyłu: brak sterowania ze względu na pod napięcie
+801030	Moduł PTC z tyłu na lewo: błędy w przełączeniu lub wewnętrzne błędy PTC
+801031	Sygnał PWM, PTC z tyłu na lewo: krótki wstrzyknięcie po masie lub przerwie
+801032	Moduł PTC z tyłu po prawej stronie: błędy wewnętrzne lub błędy w PTC
+801033	Sygnał PWM, PTC od tyłu po prawej stronie: Przesłonięcie po masie lub przerwie
+E7440B	K-CAN Bus: wykryto wadę
+E74414	K-CAN: Autobus modułu sterowania wyłączony
+E74BFF	Debug funkcji sieci
+E75400	/Mówienie (0x2CA, temperatura zewnętrzna): Wypadek
+E75401	Przesłanie (0x3F8, Fundusz Kontroli Klimatu): Wypadek
+E75402	0x202, zmarszczka: Wypadek
+E75403	Wiadomość (0x3F9, dane linii napędowej 2): Wypadek
+E75404	Powiadomienie (0x330, odległość / zasięg): Wypadek
+E75405	Wiadomość (0x12F, przyczepy): Wypadek
+E75406	Wiadomość (0x393, regulacja jasności LCD): Wypadek
+E75407	Przesłanie (0x3B3, Power Management, Consumer Control): Wypadek
+E75408	Informacja (0x22E, status BFSH): Wypadek
+E75409	Przesłanie (0x236, status FASH): Wypadek
+E7540A	Przesłanie (0x242, Status Front klimatyczny): Wypadek
+E7540B	Przekaz (0x2EA, Status klimatu
+E7540C	Przesłanie (0x2E6, Status Klimatyka
+E7540D	Sygnał (temperatura na zewnątrz w 0x2CA): nieprzyjemny
+E7540E	Sygnał (Steuerung_Motor_Geblase_Fond w 0x3F8):
+E7540F	Sygnał (temperatura_soll_podstawy_FAH w 0x3F8): nieprzyjemny
+E75410	Sygnał (temperatura_soll_podstawy_BFH w 0x3F8): nieprzyjemny
+E75411	Sygnał (Steuerung_Beleuchtung_Schalter w 0x202):
+E75412	Sygnał (status_propulsion_vehicle w 0x3F9): nieprawidłowo przyjmowany
+E75413	Sygnał (temperatura_motora_napędu w 0x3F9): nieprzyjemny
+E75414	Sygnał (Status_Klemme w 0x12F): impfangen ungultig
+E75415	Sygnał (Ziel_LCD_Leuchtdichte w 0x393): impfangen ungultig
+E75416	Sygnał (Dampfung_LCD_Leuchtdichte w 0x393): impfangen ungultig
+E75417	Sygnał (Steuerung_Leistung_Verbraucher w 0x3B3): impfangen ungultig
+E75418	Sygnał (Status_Sitzklima_BFH w 0x22E): impfangen
+E75419	Sygnał (Status_Sitzheizung_BFH w 0x22E):
+E7541A	Sygnał (Status_Sitzklima_FAH w 0x236): impfangen ungultig
+E7541B	Sygnał (Status_Sitzheizung_FAH w 0x236): impfangen ungultig
+E7541C	Sygnał (temperatura_Soll_FA w 0x242): nieprzyjemny
+E7541D	Sygnał (temperatura_Soll_BF w 0x242): nieprzyjemny
+E7541E	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E7541F	Przesłanie (0x247, Status Klimatyczny Fundusz Rozdziału powietrza): Wypadek
+E75420	Sygnał (Status_Luftverteilung_Unten_FAH w 0x247): impfangen ungultig
+E75421	Sygnał (Status_Luftverteilung_Unten_BFH w 0x247): impfangen ungultig
+E75422	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+E75423	Sygnał (prędkość_pojazd_głośność w 0x1A1): nieprawidłowo przyjmowany
+FFFFFF	nieznane miejsce błędu

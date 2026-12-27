@@ -1,0 +1,16 @@
+006291	Moc silnika jest zbyt wysoka
+006292	Moc silnika zbyt niska
+006293	Prąd silnika zbyt wysoki
+006294	Prędkość silnika zbyt niska
+006295	Brakuje prądu silnika.
+006296	Brakuje prędkości.
+006297	Wysoka prędkość
+006298	Prędkość zbyt niska
+006299	Wysokiej temperatury kierowcy wysokiej strony
+00629A	Wysokiej temperatury kierowcy wysokiej strony
+00629C	CRC błędy w EEPROM
+00629D	Default coding data
+00629E	Wstrzymanie baterii
+00CEC7	CAN bus off
+00CED4	Timeout CAN-message 0xAA (TORQUE_3)
+00FFFF	nieznane miejsce

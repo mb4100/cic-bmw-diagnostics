@@ -1,0 +1,106 @@
+009CA8	wewnętrzne błędy LM-II
+009CA9	Przyczepka 30A łącze błędne
+009CAA	Przyczepka 30B niewłaściwy łącz
+009CAB	Brakuje piętnaście szczotków.
+009CAC	Brak przełącznika
+009CAD	LWR-Poti uszkodzony
+009CAE	Nieprawidłowe funkcjonowanie
+009CAF	Wyłączenie światła 1 uszkodzony
+009CB0	Wypłynność światła 2 uszkodzona
+009CB1	Dymer-Poti uszkodzony
+009CB2	Sensor wysokiej pozycji przedniej uszkodzony
+009CB3	Sensor wysokiego poziomu z tyłu uszkodzony
+009CB4	Aktywny sposób oszczędności energii
+009CB5	Niespójność: wersja oprogramowania i indeks kodu
+009CB6	Wyrzuty z kolei
+009CB7	Wyrzuty kierowcy LWR
+009CB8	Błąd w terminie krótkim
+009CB9	Bateria niskiej ładowania
+009CBA	Niskiej ochronie od ładowania baterii: wyłączenie światła stałego
+009CBB	Środki ochrony baterii: wyłączanie światła parkingowego
+009CBC	Komunikacja z StepperMoterBox została zakłócona
+009CBD	Komunikacja z StepperMoterBox jest zakłócona po prawej stronie
+009CBE	Uwaga: Elektronika w lewym reflektorze (SMC) zgłasza błędy
+009CBF	Uwaga: Elektronika w prawej reflektorze (SMC) zgłasza błędy
+009CC0	Porównanie numer jazdy ALC z SMC w lewo różne
+009CC1	Porównanie numer jazdy ALC z SMC po prawej stronie
+009CC2	Brak sterowania sprzętem do SZL
+009CC3	RLS: LinPhysicalBusError
+009CC4	RLS: LinprotocolError
+009CC5	RLS: NoResponse
+009CC6	Brak sygnału ALC
+009CC7	Światło dzienne aktywne
+009CC8	Moduł głównej oświetlenia LED (LHM) na lewo: błędy wewnętrzne urządzenia sterowania
+009CC9	Moduł LED (LHM) na prawo: błędy wewnętrzne urządzenia sterowania
+009CCA	Moduł głównej oświetlenia LED (LHM) po lewej stronie: uszkodzony światło reflektorne LED
+009CCB	Moduł głównej oświetlenia LED (LHM) po prawej stronie: uszkodzony światło reflektorne LED
+009CCC	Moduł głównej oświetlenia LED (LHM) po lewej stronie: uszkodzony światło odległe
+009CCD	Moduł głównej oświetlenia LED (LHM) po prawej stronie: uszkodzony światło odległe
+009CCE	Moduł światła LED (LHM) po lewej stronie: błędy w kodowaniu sprzętu
+009CCF	Moduł światła LED (LHM) w prawo: błędy w kodowaniu sprzętu
+009CD0	Moduł LED (LHM) po lewej stronie: błędy w komunikacji
+009CD1	Moduł LED (LHM) po prawej stronie: błędy w komunikacji
+009CD2	Moduł światła LED (LHM) po lewej stronie: nadtemperatura reflektorów po lewej
+009CD3	Moduł światła LED (LHM) po prawej stronie: nadtemperatura reflektorów po prawej
+009CD4	Moduł głównej oświetlenia LED (LHM) na lewo: Defekt powietrza 1
+009CD5	Moduł głównej oświetlenia LED (LHM) po prawej stronie: Defekt powietrza 1
+009CD6	Moduł głównej oświetlenia LED (LHM) na lewo: Defekt powietrza 2
+009CD7	Moduł światła LED (LHM) po prawej stronie: Defekt powietrza 2
+009CD8	Moduł światła LED (LHM) po lewej stronie: uszkodzony czujnik temperatury
+009CD9	Moduł światła LED (LHM) po prawej stronie: Sensor temperatury uszkodzony
+009CDA	Moduł światła LED (LHM) na lewo: pod napięciem LHM na lewo
+009CDB	Moduł światła LED (LHM) na prawo: pod napięciem LHM na prawo
+009CDC	Moduł głównej oświetlenia LED (LHM) na lewo: błąd w godzinie 30b w LHM na lewo
+009CDD	Moduł LED (LHM) po prawej stronie: błąd w godzinie 30b w prawej stronie LHM
+009CDE	Timeout LINStatus message LED Moduł głównego światła (LHM)
+009CDF	Timeout LINStatus wiadomość LED Moduł głównego światła (LHM) w prawo
+009CE0	Moduł LED (LHM) po lewej stronie: nadpływ LHM po lewej
+009CE1	Moduł LED (LHM) na lewo: nadpływ LHM na prawo
+009CE2	TMS po lewej stronie zgłasza błędy
+009CE3	TMS po prawej stronie zgłasza błędy
+00A8A8	Dalsze światło lub lewo obrócone światło jest uszkodzone
+00A8A9	Dalsze światło lub skręcanie na prawej stronie uszkodzone
+00A8AA	Światło oświetleniowe lewo uszkodzone
+00A8AB	Światło z prawej strony jest uszkodzone
+00A8AC	E60-xenon do 03/07 i E60-halogen od 03/07, E65, RR01: Światło ograniczające na lewo uszkodzone; E60-halogeny do 03/07: Światlo ograniczające w lewo zewnętrznym uszkodzonym; E63, E64 od 09/07, RR02: Światł dodatkowego wskaźnika orientacyjnego na lewej stronie uszkodzony
+00A8AD	E60-xenon do 03/07 i E60-halogen od 03/07, E65, RR01: Światło ograniczające na prawej stronie uszkodzone; E60-halogeny do 03/07: Światlo ograniczające w prawej stronie zewnętrznej uszkodzony; E63, E64 od 09/07, RR02: Światła dodatkowe wskaźnika jazdy na prawej części uszkodzona
+00A8AE	Światło ciemne po lewej stronie; RR02: Przełączanie kombinacji światła przedniego po lewej części
+00A8AF	Światła mgłowe po prawej stronie są uszkodzone; RR02: Przełączenie kombinacji światła przedniego po prawej części jest uszkodzona
+00A8B0	Wyświetlacz kierunku jazdy z lewej przodu 1 uszkodzony
+00A8B1	Wyświetlacz kierunku jazdy w prawej części przedniej 1 uszkodzenie
+00A8B2	Wyświetlacz kierunku jazdy po lewej stronie jest uszkodzony
+00A8B3	Wyświetlacz kierunku jazdy w prawej części tylnej uszkodzony
+00A8B4	Niewłaściwe światło do oznakowania stron
+00A8B5	Zniknięcie lewego światła hamowania
+00A8B6	Światło hamulcowe na prawej stronie uszkodzone
+00A8B7	Brakujące światło
+00A8B8	Światło końcowe/światło hamulcowe lewo uszkodzone
+00A8B9	Światło końcowe/światło hamulcowe prawe uszkodzone
+00A8BA	E65, RR: Światło końcowe lewo uszkodzone; E60-halogen do 03/07: Światlo ograniczające lewo w środku uszkodzony; E61 od 03/08: Światł końcowy lewo wnętrzu uszkodzonym; E63/E64 od 09/07: Przekazanie napięcia Blinker przodu lewo
+00A8BB	E65, RR: Światło końcowe w prawej części, uszkodzone; E60-halogen do 03/07: Światlo ograniczające w prawej stronie wewnętrznej uszkodzenia; E61 od 03/08: Światłe końcowe wewnętrznie uszkodzonie; E63/E64 od 09/07: Przekazanie napięcia Blinker przednio prawej
+00A8BC	W lewo uszkodzone światło oznakowania
+00A8BD	Światło oznaczania prawej strony jest uszkodzone
+00A8BE	Nie w USA, CDN: błękitne światło na lewo uszkodzone; US, CDN - Break-Force Display na lewo
+00A8BF	Nie w USA, CDN: błękitne światło na prawej stronie; USA, CD N: pokaz siły rozbicia na prawej
+00A8C0	Zniszczony lewy światło od tyłu
+00A8C1	Światło od tyłu po prawej stronie nie działa
+00A8C2	E63/E64 do 09/07, E65: wskaźnik kierunku jazdy na lewo przedniej 2 uszkodzenia; E60/E61 od 03/07: Światło hamulcowe w środku jest uszkodzone; RR US: pokaźnik kierunek jazdy na lewej tylnej stronie 2 uszkadzenia
+00A8C3	E63/E64 do 09/07, E65: wskaźnik kierunku jazdy w prawej stronie przedniej 2 uszkodzenia; E60/E61 od 03/07: Światło hamulcowe w prawej części wnętrza uszkodzone; RR US: wskaźniki kierunku jazdu w prawej i tylnej części 2 uszkadzenia
+00A8C4	Światło dzienne po lewej stronie jest uszkodzone; RR02: Światlo ograniczające po lewej strony jest uszkadzone
+00A8C5	Światło dzienne po prawej stronie jest uszkodzone; RR02: Światlo graniczne po prawej
+00A8C6	58 g wadliwy
+00A8C7	Wypłata bi-ksenowa
+00E504	Autobus błędy w przewodzie K-CAN
+00E507	Autobus błędy komunikacyjne K-CAN
+00E50B	Autobus błędy w komunikacji PT-CAN
+00E514	Telegrama wąska Timeout
+00E515	Telegram Status-AHM Timeout
+00E516	Funkcja telegramów
+00E517	Status telegramów DSC Timeout
+00E518	Telegram Status Światło Timeout
+00E519	Szybkość wysyłki
+00E51A	Telegram Gierrate Timeout
+00E51B	Telegraf włącza status Timeout
+00E51C	Telegrama asystent światła dalekiego Timeout
+00E51D	Telegrama w kącie kierowniczym Timeout PT-CAN
+00FFFF	nieznane miejsce błędu

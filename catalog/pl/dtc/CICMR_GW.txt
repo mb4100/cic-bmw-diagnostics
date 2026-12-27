@@ -1,0 +1,2 @@
+00A168	Aktywny tryb oszczędności energii
+00FFFF	Nieznana wina

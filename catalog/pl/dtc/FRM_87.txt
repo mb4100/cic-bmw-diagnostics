@@ -1,0 +1,53 @@
+009CA8	Wewnętrzny błąd
+009CA9	30A Nieprawidłowe połączenie końcowe
+009CAA	Nieprawidłowe połączenie terminalu 30B
+009CAB	Brak terminalu 15.
+009CAC	Wypłynny przełącznik światła hamulcowego
+009CAD	Z zakłóceniem komunikacji AHM
+009CAE	Błąd panelu
+009CAF	Nieprawidłowa pozycja przełącznika światła 1
+009CB0	Wykładnik światła pozycja 2 jest nieprawidłowy
+009CB1	Wadyczny potencjometr osłabiający
+009CB2	LWR Poti defekt
+009CB3	Wysokość czujnika stacji wadliwej przedniej
+009CB4	Poziom wysokości czujnika, z tyłu wadliwy
+009CB5	Modu energetycznego aktywnego
+009CB6	Zburzenie świsk LWR
+009CB7	LWR driver error
+009CB8	nieprawidłowy SPI (EEPROM, LWR)
+009CB9	Brak kręgu krótkiego 4
+009CBA	Wypłata obwodu krótkiego 3
+009CBB	Brak obwodu krótkiego 2
+009CBC	Brak obwodu krótkiego 1
+009CBD	zakłócona komunikacja z StepperMotorBox
+009CBE	Komunikacja z StepperMotorBox zakłócona prawica
+009CBF	defective SMC left
+009CC0	SMC prawy wadliwy
+009CC1	Nieprawidłowa komunikacja ze strony kierowcy w lustrze
+009CC2	Komunikacja z lusterką pasażera została zakłócona
+009CC3	Lustra Wypłynona wadka boczna kierowcy
+009CC4	Ogrzewane lusterki boczne z pasażera
+009CC5	Senzor Hall uszkodzony FH Fahrertuer
+009CC6	Wykluczona czujnik Hall FH Beifahrertuer
+009CC7	Time windows FH ruch kierowcy
+009CC8	Time windows FH ruch pasażerów
+009CC9	FH EEPROM zaburzony
+009CCA	Relay FH - nieprawidłowy
+009CCB	Niewłaściwe urządzenie do przewozu
+009CCC	Głębokie ochrona akumulatora: Wyłącz światło parkingowe
+009CCD	Głębokie ochrona akumulatora: Wyłącz światło parkingowe
+009CCE	bateria głęboko rozładowana
+009CCF	Zburzenie komunikacji z panelem LIN
+009CD0	Drive mirror defective driver's side
+009CD1	Drive passenger side mirror broken
+009CD2	Napęd złożony w lustrze, uszkodzenie boku kierowcy
+009CD3	Napęd złożony w lustrze z wadą boku pasażera
+009CD4	Nieprawidłowa komunikacja ze strony kierowcy
+009CD5	Nieprawidłowa komunikacja z pasażerską stroną pasażera
+00E584	Niski poziom błędów fizycznych
+00E585	Wysoka, krótkotrwała VB
+00E586	Zmiana ziemi na wysokość
+00E587	Kontroler K-CAN, wyłącz bus
+00E588	Kontrolator PT-CAN, autobus wyłączony
+00E58B	Kontrolator PT-CAN, autobus wyłączony
+00FFFF	nieznana wina

@@ -1,0 +1,37 @@
+00A688	otwarta wadka w górnej klapie Hall Senor
+00A689	Error on Hall Senor main pillar forward
+00A68A	stored error at the Hall Senor główna kolumna
+00A68B	Rozciągnięty błąd w Hall Senor przyczepienie wsparcie
+00A68C	set error at Hall senor clamping bracket
+00A68D	Error on Hall Senor clamping bracket w pozycji magazynowania
+00A68E	błędy zamknięte na płaszczyźnie Hall Senor
+00A68F	Niezablokowany błąd na płaszczyźnie Hall Senor
+00A690	@@
+00A691	@@
+00A692	łącze zasilania z czujnikami Hall A
+00A693	łącze zasilania z czujnikami Hall C
+00A694	Supply rotary encoder
+00A695	Przyciski sterowania Otwórz
+00A696	Przyciski sterowania Zamknij
+00A697	@@
+00A698	Czujnik temperatury pompy ciśnieniowej
+00A699	@@
+00A69A	Maszyny kołowe
+00A69B	węzeł V1
+00A69C	węzeł V2
+00A69D	węzeł V3
+00A69E	Pompa relay RP1
+00A69F	Pompę relajową RP2
+00A6A0	@@
+00A6A1	@@
+00A6A2	Wewnętrzny błąd procesora
+00A6A3	Błędy w danych kodujących
+00A6A4	the speeding
+00A6A7	Modu energetycznego aktywnego
+00D204	K-CAN fizyczny błąd autobusu
+00D205	K-CAN bus off
+00D206	Timeout message Atemp
+00D207	Szybkość przesłania
+00D208	Timeout message TERMINAL STATUS
+00D209	Wiadomość z wygaśnięciem
+00FFFF	nieznana wina

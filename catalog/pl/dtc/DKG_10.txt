@@ -1,0 +1,191 @@
+021800	Aktywny sposób oszczędności energii
+02FF18	Testy diagnostyczne
+40D001	Prężny czujnik łącza 1: zawiesza
+40D002	Szencer ciśnienia łącze 1: Offset
+40D004	Szencer ciśnienia łącznik 1: krótki zakład
+40D008	Szencer ciśnienia łącze 1: rozłamanie kabli
+40D108	Moment odniesienia łącze 1: zbyt wysokie
+40D201	Szencer ciśnienia łącznik 2: wstrzymuje
+40D202	Szencer ciśnienia łącze 2: Offset
+40D204	Szencer ciśnienia łącze 2: krótki przełącznik
+40D208	Szencer ciśnienia łącznik 2: rozbicie kablu
+40D304	Prężenie porównania łącza 1: Prężenie zbyt niskie
+40D308	Porównanie ciśnienia łącza 1: zbyt wysokie ciśnienie
+40D404	Prężenie porównania łącza 2: Prężenie zbyt niskie
+40D408	Porównanie ciśnienia łącznik 2: Ciśnienie zbyt wysokie
+40D502	Węzeł regulacyjny PV1: końcowy wstrzyknięcie krótkoterminowe
+40D504	Węzeł PV1: rozpad kablowy
+40D508	Węzeł regulacyjny PV1: krótki zakład
+40D602	Przełącznik PV2: końcowy węzeł krótki
+40D604	Węzeł regulacyjny PV2: rozpad kablu
+40D608	Węzeł PV2 węzeł regulacyjny
+40D702	Węzeł PV3 - końcowy węzeł krótki
+40D704	Węzeł PV3: rozpad kablowy
+40D708	Węzeł regulacyjny PV3: włączenie krótkie
+40D802	Węzeł regulacyjny PV4: końcowy węzeł krótki
+40D804	Węzeł regulacyjny PV4: rozpad kablu
+40D808	Węzeł PV4 - włączenie krótkie
+40D902	Węzeł regulacyjny PV6: końcowy węzeł krótki
+40D904	Węzeł PV6: Rozpad kablowy
+40D908	Węzeł PV6 - krótki zakres
+40DA02	Węzeł regulacyjny PV7: końcowy węzeł krótki
+40DA04	Węzeł PV7: rozpad kablowy
+40DA08	Węzeł regulacyjny PV7: włączenie krótkie
+40DB01	Płynność: bez pęcherza lub pęcherzy
+40DC01	Sensor temperatury kupy: Default (model +5C)
+40DE01	Temperatura łączenia: fase czerwona
+40DF01	Temperatura łączenia: czarna faza
+40E001	Sensor temperatury kupy: naruszenie obszaru (Model+5C)
+40E002	Sensor temperatury kupy: obserwacja stopniowa (Model+5C)
+40E101	Wykluczona ścieżka 1 uszkodzona: przyciskana w pozycji 1
+40E201	Wypłata 2 uszkodzona: przyczepiona w pozycji 1
+40E301	Przełącznik PV7: przyciska się w nieznanej pozycji (Hot Mode II)
+40E402	Przełącznik SV1: końcowy węzeł krótki
+40E408	Węzeł SV1: krótki przełącznik
+40E502	Węzeł SV2: końcowy wstrzyknięcie
+40E508	Węzeł SV2: krótki przełącznik
+40E602	Władza SV3: końcowy zakres krótkoterminowy
+40E608	Węzeł SV3: krótki przełącznik
+40E702	Węzeł SV4: końcowy wstrzyknięcie krótki
+40E708	Węzeł SV4: krótki przełącznik
+40EB04	Adaptacja podłącza PV6: uszkodzona granica dolna
+40EB08	Adaptacja PV6: uszkodzona górna granica
+40EC02	Działalny łącze 1
+40ED02	Działalny łącze 2
+40EE08	Moment referencyjny łącze 2: zbyt wysokie
+40F001	Przełącznik 1 - 3
+40F002	Wykładnik 1-3: błędy źródłowe
+40F101	Przełącznik 2-R
+40F102	Przełącznik 2-R: błędy źródłowe
+40F201	Wykładnik 6-4
+40F202	Wykładnik 6-4: błędy źródłowe
+40F301	Przełącznik 5 - 7
+40F302	Wykładnik 5-7: błędy źródłowe
+40F401	Sensor prętów 6-4: poniżej progu
+40F402	Sensor 6-4: nad progą
+40F501	Szencer od 5 do 7 stopni: poniżej progu
+40F502	Czujnik węża od 5 do 7: nad progą
+40F601	Sensor 2-R: poniżej progu
+40F602	Sensor pręta 2-R: nad progą
+40F701	Czujnik prętów 1-3: poniżej progu
+40F702	Sensor prętówki 1-3: nad progą
+40FA01	Wykładnik 1-3: błędy przepływu
+40FB01	Przełącznik 2-R: błędy przepływu
+40FC01	Przełącznik 5-7: błędy przepływu
+40FD01	Wykładnik 6-4: błędy przepływu
+40FF01	Czujnik temperatury 1: Wartość temperatury powyżej dopuszczalnej granicy
+40FF02	Czujnik temperatury 1: Wartość temperatury poniżej dopuszczalnej granicy
+40FF08	Czujnik temperatury 1: wartość nie do wiedzy
+410001	Czujnik temperatury 2: Wartość temperatury powyżej dopuszczalnej granicy
+410002	Czujnik temperatury 2: Wartość temperatury poniżej dopuszczalnej granicy
+410008	Czujnik temperatury 2: wartość nie do wiedzy
+410101	Lokalne napięcie zasilania nadpłynność
+410102	Lokalne napięcie zasilania
+410308	Sensor prędkości TG1: wartość nie jest wiarygodna
+410408	Sensor prędkości TG2: wartość nie jest wiarygodna
+410501	Wprowadzenie czasu zabezpieczenia: przejścia wprowadzania nad PS_1
+410502	Wprowadzenie czasu zabezpieczenia: przejścia wprowadzenia na PS_2
+410701	Sensor bloku parkingowego
+410804	Wykład czasów bezpieczeństwa: przewyższenia w wykładzie
+410A01	Parkowanie: wykładanie niepożądanych ruchów
+410C01	Parking lock switch 1: zawieszony
+410C02	Parking lock switch 2: zawieszony
+410D01	Węzeł zaparkowania: nie zawieszony w przyczepie
+410E01	N-faza zatrzymania: wyłączona na badaniu
+410F01	Przetrzymałość UH2_7V4: ponad progu
+410F02	Przetłumaczenie UH2_7V4: poniżej progu
+411001	Internalne napięcie 5V: powyżej progu
+411002	wewnętrzne napięcie 5V: poniżej progu
+411101	Przekaz czujnika SV1_5V: ponad progu
+411102	Przekazywanie czujnika SV1_5V: poniżej progu
+411201	Przekaz czujników SV2_5V: ponad progu
+411202	Przekaz czujników SV2_5V: poniżej progu
+411408	DKG napędowe sterowanie: błędy wewnętrzne
+411508	DKG kontrola napędowa: błędy wewnętrzne (prywatura miejsca działania TC 1766 nie jest wiarygodna)
+411608	DKG napęd: błędy wewnętrzne (dane EEPROM, blok A, B)
+411702	Stopień końcowy 1: napięcie napędu węzłowego grupy 1 poniżej dopuszczalnej granicy
+411802	Stopień 2: napięcie napędowe węzła grupy 2 poniżej dopuszczalnej granicy
+411902	Stopień końcowy 3: napięcie napędu węzłowego grupy 3 poniżej dopuszczalnej granicy
+411A08	Przesunięcie: odłączenie ciepła
+411C08	Sensor prędkości napędu: wartość nie jest wiarygodna
+412301	Magnet zaparkowania: może nie być już możliwe
+412501	DKG sterowanie napędem: błędy wewnętrzne (poziom 2, cele ochrony 13, 14, 16, 19, Temic)
+412601	DKG kontrola napędu: błędy wewnętrzne (poziom 2, cele ochrony 3, 4a, 6)
+412701	DKG kontrola napędu: błędy wewnętrzne (poziom 2, cele ochrony 1, 10)
+412801	DKG kontrola napędu: błędy wewnętrzne (poziom 2, cele ochrony 9a, 9b)
+412901	DKG sterowanie napędem: błędy wewnętrzne (poziom 2)
+412B01	Wykręcenie: odcięcie
+412D04	Parking: wpadły
+412F08	EWS: Wniosek kierowcy odrzucony
+CF040A	DKG, FA-CAN: błędy w komunikacji
+CF0486	DKG, A-CAN: błędy w komunikacji
+CF0BFF	DM-trigger NW
+CF1401	Nie ma wiadomości (status GWS, 0x0197 A-CAN), odbiorca DKG, nadawca GWS
+CF1402	Powiadomienie (status GWS, 0x0197 A CAN) nie aktualne, odbiorca DKG, nadawca GWS
+CF1404	Powiadomienie (status GWS, 0x0197 A CAN) Kłamna kwota dowodu, odbiorca DKG, nadawca GWS
+CF1501	Brakuje wiadomości (status GWS, 0x0197 FA CAN), odbiorca DKG, nadawca GWS
+CF1502	Powiadomienie (status GWS, 0x0197 FA CAN) nie aktualne, odbiorca DKG, nadawca GWS
+CF1504	Powiadomienie (status GWS, 0x0197 FA CAN) Kłamna suma dowodu, odbiorca DKG, nadawca GWS
+CF1601	Przesłanie (prędkość skręcenia 1, 0x00A5) brakuje, odbiorca DKG, nadawca sterowanie silnikiem
+CF1602	Przesłanie (prędkość skręcenia 1, 0x00A5) nie aktualna, odbiorca DKG, nadawca sterowanie silnikiem
+CF1604	Przesłanie (tlenik torówki 1, 0x00A5) Kłamna suma próby, odbiorca DKG, nadawca sterowanie silnikiem
+CF1701	Przesłanie (prędkość torówki 2, 0x00A6) brakuje, odbiorca DKG, nadawca sterowanie silnikiem
+CF1702	Przesłanie (prędkość skręcenia 2, 0x00A6) nie aktualna, odbiorca DKG, nadawca sterowanie silnikiem
+CF1704	Przesłanie (tlenek torówki 2, 0x00A6) Kłamne wyniki próby, odbiorca DKG, nadawca sterowanie silnikiem
+CF1801	Przesłanie (prędkość skrętu 3, 0x00A7) brakuje, odbiorca DKG, nadawca sterowanie silnikiem
+CF1802	Przesłanie (prędkość skręcenia 3, 0x00A7) nie aktualna, odbiorca DKG, nadawca sterowanie silnikiem
+CF1804	Przesłanie (przewody torów 3, 0x00A7) Kłamne wyniki próby, odbiorca DKG, nadawca sterowanie silnikiem
+CF1901	Brakuje wiadomości (status przyczep, 0x012F), odbiorca DKG, nadawca CAS
+CF1902	Powiadomienie (statysowe przyczepy, 0x012F) nie aktualne, odbiorca DKG, nadawca CAS
+CF1904	Przekaz (Status przyczep, 0x012F) Kłamne wyniki dowodu, odbiorca DKG, nadawca CAS
+CF1A01	Przesłanie (danych napędu, 0x03FB) brakuje, odbiorca DKG, nadawca sterowanie silnikiem
+CF1B01	Wiadomość (niepewność obrotu koła, 0x0254) brakuje, odbiorca DKG, nadawca DSC
+CF1C01	Posłaniec (status kontaktowy, 0x0297) brakuje, odbiorca DKG, nadawca ACSM
+CF1C02	Przesłanie (status paszportu, 0x0297) nie aktualne, odbiorca DKG, nadawca ACSM
+CF1C04	Powiadomienie (status paszportu kontaktowego, 0x0297) Kłamna kwota dowodu, odbiorca DKG, nadawca ACSM
+CF1D01	Przesłanie (status załącznika, 0x02E4) nie ma, odbiorca DKG, nadawca AHM
+CF1E01	Przesłanie (status stabilizacji, 0x0173) brakuje, odbiorca DKG, nadawca DSC
+CF1E02	Powiadomienie (status stabilizacji, 0x0173) nie aktualne, odbiorca DKG, nadawca DSC
+CF1E04	Powiadomienie (status stabilizacji, 0x0173) Kładka dowodu fałszywa, odbiorca DKG, nadawca DSC
+CF1F01	Przesłanie (status czujników torsowych, 0x01E1) brakuje, odbiorca DKG, nadawca FRMFA
+CF1F02	Przesłanie (status czujników torsowych, 0x01E1) nie aktualne, odbiorca DKG, nadawca FRMFA
+CF1F04	Wiadomość (status czujników torsowych, 0x01E1) Fałszywe wyniki dowodu, odbiorca DKG, nadawca FRMFA
+CF2001	Przesłanie (diagnoza OBD, 0x0397) brakuje, odbiorca DKG, nadawca sterowanie silnikiem
+CF2201	Przesłanie (operujące skręt, 0x0207) nie ma, odbiorca DKG, nadawca SZL
+CF2202	Przesłanie (przetwarzanie przełączników, 0x0207) nie aktualne, odbiorca DKG, nadawca SZL
+CF2204	Wiadomość (operująca przełącznik, 0x0207) Kłamna kwota dowodu, odbiorca DKG, nadawca SZL
+CF2301	Brak wiadomości (Sumowanie momentu hamulcowego, 0x00EF), odbiorca DKG, nadawca DSC
+CF2302	Przekaz (Ist-Brake Moment Sum, 0x00EF) nie aktualny, odbiorca DKG, nadawca DSC
+CF2304	Wiadomość (Sumowanie momentu hamulcowego jest, 0x00EF) Kłamna suma próby, odbiorca DKG, nadawca DSC
+CF2401	Przesłanie (poświetlenie długoterminowe, 0x0199) brakuje, odbiorca DKG, nadawca ICM_QL
+CF2402	Przesłanie (świat pośrednio, 0x0199) nie aktualne, odbiorca DKG, nadawca ICM_QL
+CF2404	Przesłanie (poświetlenie długoterminowe, 0x0199) Kłamna suma dowodu, odbiorca DKG, nadawca ICM_QL
+CF2501	Przesłanie (świat pośredni, 0x019A) brakuje, odbiorca DKG, nadawca ICM_QL
+CF2502	Przesłanie (świat pośrednio, 0x019A) nie aktualne, odbiorca DKG, nadawca ICM_QL
+CF2504	Przesłanie (świat pośredni, 0x019A) Kłamna suma dowodu, odbiorca DKG, nadawca ICM_QL
+CF2601	Przesłanie (piedalu kątowego, 0x00D9) brakuje, odbiorca DKG, nadawca sterowanie silnikiem
+CF2602	Przesłanie (pod kątem pedalu, 0x00D9) nie aktualne, odbiorca DKG, nadawca sterowanie silnikiem
+CF2604	Przesłanie (pod kątem pedalu jazdy, 0x00D9) Kłamna suma dowodu, odbiorca DKG, nadawca sterowanie silnikiem
+CF2801	Przesłanie (stan pojazdu, 0x03A0) brakuje, odbiorca DKG, nadawca JBBF
+CF2C08	Interfejs DSC (ID 0x254): Numer obrotu VL niezależny
+CF2D08	Interfejs DSC (ID 0x254): Wielkość obrotu VR niezależna
+CF2E08	Interfejs DSC (ID 0x254): liczba kół HL niezależna
+CF2F08	Interfejs DSC (ID 0x254): liczba kolów HR niezależna
+CF3008	Interfejs sterujący silnikiem (ID 0xA4): Ist-Tremor torówka torówka sterująca silnikiem nieprzyzwoity
+CF3108	Interfejs sterujący silnikiem (ID 0xA4): Ist-moment torek nieprzekraczający
+CF3208	Interfejs sterowania silnikiem (ID 0xA7): Ist-moment torce skręcania Wymaganie kierowcy Nie dopuszczalne
+CF3308	Interfejs sterowania silnikiem (ID 0xA4): Prędkość ruchu silnika niezależna
+CF3408	Interfejs sterowania silnikiem (ID 0x3FB): Prędkość torów bezprzewodowych nieważna
+CF3508	Interfejs sterowania silnikiem (ID 0xD9): Węgło pedalu nieważne
+CF3608	Interfejs DSC (ID 0x173): Brak kierowcy nieprzyjemny
+CF3708	Interfejs DSC (ID 0x173): kwalifikacja funkcja ABS nieważna
+CF3808	Interfejs CAS (ID 0x12F): Status klem nieważny
+CF3908	Interfejs CAS (ID 0x12F): Status przełącznik valid nieważny
+CF3A08	Interfejs FRMFA (ID 0x1E1): Status Kontakt tworków FAT nieważny
+CF3B08	Interfejs ACSM (ID 0x297): Węzeł FA Status nieważny
+CF3C08	Interfejs ACSM (ID 0x297): Status rezerwacji siedzących FA nieważny
+CF3D08	Interfejs GWS (ID 0x197): Sygnały nieważne
+CF3E08	Interfejs DSC (ID 0x254): wszystkie cztery prędkości kolei nie są dopuszczalne
+CF3F08	Wiadomości GWS (ID 0x197): brak wyborów
+CF4008	Interfejs DSC (ID 0x173): Funkcja kwalifikacyjna FDR niezależna
+FFFFFF	nieznane miejsce błędu

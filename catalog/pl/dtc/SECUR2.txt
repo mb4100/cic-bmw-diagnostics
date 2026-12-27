@@ -1,0 +1,20 @@
+00A248	Przyciski WSA
+00A249	Główną klawisę WSA
+00A24A	Przycisk wypowiedź WSA
+00A24B	Klawisze ECE/Yelp
+00A24C	Głosówki "Wel"
+00A24D	Głosówki HiLo
+00A24E	Przyciski oświetlenia
+00A24F	Przyciski Hupe -> sekwencja dźwięków
+00A250	Przyciski oświetleniowe
+00A251	Przycisk nadfalkalarm
+00A252	Przyciski odresetowanie alarmu
+00A253	Głównie funkcjonalny
+00A254	Głównika Funk2 Włączanie/wyłączenie
+00A255	Wsparcie radiowe
+00A256	Wydatki radiowe2
+00A257	Przyciski Stiller Alarm 1
+00A258	Przyciski Stiller Alarm 2
+00A259	Tłucznik przeciw porwaniu
+00A25A	Wykorzystanie światła w opakowaniu
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,144 @@
+025600	Aktywny sposób oszczędności energii
+02FF56	Diagnostyczny mistrz Test DTC aplikacja
+030200	SHD, otwieranie relaju, brak napięcia wyjściowego: klej lub zabezpieczenie relaju uszkodzone lub krótkie po masie
+030201	SHD, zamknięcia relażowe, bez napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie uszkodzone lub krótkie po masie
+030202	SHD, otwieranie relaja: krótki przejście do ubatt lub kleju relajowego
+030203	SHD, zamknięcia relajowe: krótkie zamknięcie do ubatt lub kleju relajowego
+030205	SHD, halogen A: Halogen uszkodzony lub przerwany
+030206	SHD, halogen B: uszkodzony halogen lub przerwana przewód
+030207	SHD, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+030209	SHD, elementy halogeniczne A i B: uszkodzony krótki przewód między przewodem lub jednostką silnikową
+03020A	SHD, halogen A: krótki zakres masy
+03020B	SHD, halogen B: krótki zakres masy
+03020C	SHD, Halle element A: Krótki termin do Ubatt
+03020D	SHD, Hallelement B: Krótki termin do Ubatt
+03020E	SHD, halogen A: Przerwa przewodów
+03020F	SHD, halogen B: przerwanie przewodów
+030210	SHD, pierwiastki pokazujące fałszywe kierunek obrotu: poleracja włącza lub drzewa kablowego
+030212	SHD: Kontrola czasowa, brak identyfikacji bloku
+030213	SHD: Nieprawidłowe pozycja, utrata norm
+030215	SHD: nieważny linię identyfikacyjną, brak normy
+030216	SHD: Nie uruchomienie silnika z powodu nadtemperatury
+030217	SHD: Przerwanie pracy silnika z powodu nadtemperatury
+030218	SHD: Nie uruchomienie silnika z powodu nadpłynności/niedupłynności
+03021C	SHD: Brak inicjalizacji ze względu na nieprawidłowe warunki randkowe
+03021D	SHD: Wyłączenie zasilania z powodu nadpłynności
+03021E	SHD: Nie można sterować silnikiem, nie ma napięcia na wejściu relea
+030280	ESH, otwieranie relaju, brak napięcia wyjściowego: klej lub zabezpieczenie rełego defektem lub krótkim zamknięciem według masy
+030281	ESH, zamknięcia relażów, brak napięcia wyjściowego: przyczepki relażowe lub zabezpieczenia defektywne lub krótkie po masie
+030282	ESH, otwieranie relaja: krótki przejście do ubatt lub kleju relay
+030283	ESH, zamknięcia relaje: krótkie zamknięcie po ubatt lub kleju relajowego
+030285	ESH, Hallelement A: uszkodzony lub przerwany przewod
+030286	ESH, Hallelement B: uszkodzenie hallementu lub przerwanie przewodów
+030287	ESH, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+030289	ESH, elementy A i B: uszkodzenie przełączenia między przewodem lub jednostką silnikową
+03028A	ESH, Halle element A: Krótkość według masy
+03028B	ESH, halogen B: krótkość według masy
+03028C	ESH, element A: krótki kurs do Ubatt
+03028D	ESH, element B: krótki kurs do Ubatt
+03028E	ESH, element A: Przerwa przewodów
+03028F	ESH, element B: Przerwa przewodów
+030290	ESH, elementy węzłowe pokazujące niewłaściwą kierunek obrotu: polerowanie włącza lub druku kablowego
+030292	ESH: Kontrola czasowa, brak identyfikacji bloku
+030293	ESH: Nieprawidłowe pozycje, utrata norm
+030295	ESH: nieważny linię identyfikacyjną, brak normy
+030296	ESH: Nie uruchomienie silnika z powodu nadtemperatury
+030297	ESH: Przerwanie pracy silnika z powodu nadtemperatury
+030298	ESH: Nie uruchomienie silnika z powodu nadpłynności/niedupłynności
+03029C	ESH: Brak inicjalizacji ze względu na nieprawidłowe warunki randkowe
+801A00	System alarmowy do kradzieży, czujnik ultrasonograficzny: uszkodzony jeden lub dwa kanały
+801A01	System ostrzegania przed kradzieżą: LED lub węgiel LED
+801A02	Dane kodujące: Urządzenie sterowania nie jest kodowane
+801A03	Wykładnik: nie dopuszczalne połączenie wejściowych włączników
+801A04	Dane kodujące: błędy w badaniu
+801A05	Dane kodujące: wystąpiły błędy podczas transakcji z danymi kodującymi
+801A06	Dane kodowane: nieważne podpisywanie danych kodowanych netto
+801A07	Dane kodujące: urządzenie sterowania nie jest kodowane dla pojazdu, w którym jest umieszczone
+801A08	Dane zakodowane: dane przesyłane podczas transakcji z danymi zakodowanymi są niewiarygodne
+801A0A	EEPROM: Błędy w pisaniu
+801A0B	EEPROM: Błędy w czytaniu
+801A0C	EEPROM: Błąd kontroli przepływu
+801A0D	EEPROM: Wyróżnienia
+801A0E	EEPROM: Błędy w pisaniu wszystkich bloków
+801A0F	EEPROM: Błąd w odczytaniu
+801A10	EEPROM: Id niegodne
+801A22	Światło do czytania w przodu po prawej stronie: krótki zakres według masy
+801A24	Światło do czytania w przodu lewo: krótki zakres według masy
+801A26	Światło do czytania w tylnej prawej części: krótkość według masy
+801A27	Światło odczytujące w tyłach prawych: uszkodzenie przewodu lub uszkodzony światło
+801A28	Światło do odczytu wstecz: złamane przewody lub uszkodzone światło
+801A29	Światło do odczytu w tylnej lewej części: krótkość według masy
+801A2A	Światło makijażu w przód i prawej stronie: krótkość po masie
+801A2C	Oświetlenie makijażu przedniej lewej: krótko zakończone według masy
+801A2E	Oświetlenie makijażu w tylnej prawej części: krótki zakres po masie
+801A30	Oświetlenie makijażu w tylnej lewej części: krótki zakres po masie
+801A32	Wyślizg - wyciąg - dach, przełącznik: klawiszek jest włączony
+801A33	Światło do czytania w przodku lewej: klawiaturka jest włączona
+801A34	Światło do czytania w przodku na prawej stronie: klawiszek jest w powietrzu
+801A35	Światło do czytania w tylnej lewej części: klawiszek zawieszony
+801A36	Światło do czytania w tylnej prawej części: klawiszek zawieszony
+801A37	Przechowywanie programów: błędy w testowaniu
+801A38	Pod napięciem
+801A39	Nadpłynność
+801A3A	DWA alarm, szczegóły w pamięci alarmowej
+801A4A	Deaktywacja IRS i incydentów przez funkcję klienta
+801A4B	SINE: Wypłata zewnętrzna Pod napięciem
+801A4C	SINE: Wspieranie wewnętrzne
+801A4D	SINE: EEPROM błędny
+801A4E	SINE: Aktywna ochrona błędna
+801A4F	SINE: Nieprawidłowy czas budzenia
+801A50	SINE: Sirena jest uszkodzona
+801A51	SINE: Defekt nadajnika skłonności
+801A52	SINE: Kodowane dane błędy w pisanie
+801A53	SINE: Kodowane dane błędy
+801A54	DWA-LED: Przesłanie krótko po masie
+801A55	Wyłączenie obciążenia z powodu nadtemperatury
+801A56	Sensor temperatury 1 uszkodzony
+801A57	/Sensor temperatury 2 jest uszkodzony
+801A58	Lin-bus krótkotrwałe według masy
+801A59	Światło do czytania w przodku lewej:
+801A5A	Światło do czytania w przodku na prawej stronie:
+801A5B	Światło odczytu w tylnej lewej stronie:
+801A5C	Światło do czytania w tylnej prawej części:
+801A5D	CAN sygnał wejściowy ST_STSR_ENB przebudowany przez diagnostykę
+801A5E	SHD: Zniszczona gotowość do spania w wyniku diagnozy
+801A5F	SHD: Ograniczenie zabezpieczenia termicznego przez diagnostykę
+801A60	ESH: Ograniczenie zabezpieczenia termicznego przez diagnostykę
+801A61	SHD: Wyjaśnięcie trybu paniki przez wykrywanie choroby
+801A62	SHD: Wstrzymanie zabezpieczenia przez diagnostykę wyłączone
+801A63	ESH: Wstrzymanie zabezpieczenia przez diagnostykę wyłączone
+DE8468	Moduł sterowania ciałem-CAN Autobus wyłączony
+DE8BFF	Diagnostyczny mistrz testy sieć DTC
+DE8C5E	LIN Sine, błędy w komunikacji
+DE9400	Wiadomość (2CA, temperatura zewnętrzna): Wypadek
+DE9403	Wiadomość (256, Challenge Passive Access): Wypadek
+DE9406	Wiadomość (3F9, dane linii napędowej 2): Wypadek
+DE9409	/Mówienie (202, Dimmung): Wypadek
+DE940C	Wiadomość (388, rodzaj pojazdu): Wypadek
+DE940F	Wiadomość (3A0, stan pojazdu): Wypadek
+DE9412	Wiadomość (1A1, prędkość pojazdu): Wypadek
+DE9415	12F: Wypadek
+DE9418	Wiadomość (3D6, konfiguracja DWA CKM): Wypadek
+DE941B	Wiadomość (3AC, czas przejścia 30 błędnie sterowany): Wypadek
+DE941E	Wiadomość (3B8, pozycja dźwigniora widłowego BFT): Wypadek
+DE9421	Wiadomość (3B9, pozycja podnosząca linie BFTH): Wypadek
+DE9424	Wiadomość (3B6, pozycja podnosząca tłuszcz FAT): Wypadek
+DE9427	Informacja (3B7, pozycja Fenterheber FATH): Wypadek
+DE942A	Wiadomość (226, czujnik deszczu, prędkość węgla): Wypadek
+DE942D	Przesłanie (328, czas względny):
+DE9430	DEM nie mógł zostać zainicjowany (nie otrzymał czasu systemu)
+DE9433	/Mówienie (23A, status podsłuchów radiowych):
+DE9436	Przesłanie (32E, Status Klima Intern Regelinfo): Wypadek
+DE9439	Wiadomość (2F0, status klimatu funkcja stacjonarna): Wypadek
+DE943C	Przesłanie (0F2, status centralnego zamknięcia): Brak
+DE943F	Przesłanie (284, sterowanie zdalnym startem pojazdu bezpieczeństwa): awaria
+DE9442	Wiadomość (26E, sterowanie FH/SHD centralne (komfort)
+DE9445	Wiadomość (2F6, sterowanie światłem): Wypadek
+DE9448	Wiadomość (2F8, godzina/data): Wyłączenie
+DE944B	Wiadomość (2FC, ZV i stanie złożenia): Wypadek
+DE944C	Przesłanie (242, Status Front klimatyczny): Wypadek
+DE944E	/Mówienie (97, Status Precrash Master): /Nie działa
+DE9450	Wiadomość (97, CRC error in Status Precrash Master): Wypadek
+DE9451	Przekaz (19B, Status Control Crash): Wypadek
+DE9453	Wiadomość (19B, CRC error in control crash): Wypadek
+FFFFFF	nieznane miejsce błędu

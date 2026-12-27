@@ -1,0 +1,97 @@
+009E48	No hall pulse SLV
+009E49	No hall pulse SHV
+009E4A	No hall pulse LNV
+009E4B	No hall pulse SNV
+009E4C	no hall pulse KHV
+009E4D	No hall pulse FEH
+009E4E	error engine SLV
+009E4F	error engine SHV
+009E50	error engine LNV
+009E51	error engine SNV
+009E52	error engine KHV
+009E53	error engine FEH
+009E54	błąd w obszarze ogrzewania NTC
+009E55	błędna poduszka oświetleniowa
+009E56	error heating area back
+009E57	napięcie zasilania błędów wewnętrznych U12s lub U12h
+009E58	Grzew krótkotrwałego obwodów lub napięcie napędowe wewnętrzne błędu Kl30s
+009E59	wewnętrzny błęd EEPROM
+009E5A	Aktywny tryb oszczędności energii
+009E5B	error switch SVS
+009E5C	error switch FEH
+009E5D	error switch LVK
+009EA8	No hall pulse SLV
+009EA9	No hall pulse SHV
+009EAA	No hall pulse LNV
+009EAB	No hall pulse SNV
+009EAC	no hall pulse KHV
+009EAD	No hall pulse FEH
+009EAE	error engine SLV
+009EAF	error engine SHV
+009EB0	error engine LNV
+009EB1	error engine SNV
+009EB2	error engine KHV
+009EB3	error engine FEH
+009EB4	błąd w obszarze ogrzewania NTC
+009EB5	błędna poduszka oświetleniowa
+009EB6	error heating area back
+009EB7	napięcie zasilania błędu wewnętrznego U12s
+009EB8	Grzew krótkotrwałego obwodów lub napięcie napędowe wewnętrzne błędu Kl30s
+009EB9	wewnętrzny błęd EEPROM
+009EBA	Aktywny tryb oszczędności energii
+009EBB	error switch SVS
+009EBC	error switch FEH
+009EBD	error switch LVK
+009F08	No hall pulse SLV
+009F09	No hall pulse SHV
+009F0A	No hall pulse LNV
+009F0B	No hall pulse SNV
+009F0C	no hall pulse KHV
+009F0D	No hall pulse FEH
+009F0E	error engine SLV
+009F0F	error engine SHV
+009F10	error engine LNV
+009F11	error engine SNV
+009F12	error engine KHV
+009F13	error engine FEH
+009F14	błąd w obszarze ogrzewania NTC
+009F15	błędna poduszka oświetleniowa
+009F16	error heating area back
+009F17	napięcie zasilania błędu wewnętrznego U12s
+009F18	Grzew krótkotrwałego obwodów lub napięcie napędowe wewnętrzne błędu Kl30s
+009F19	wewnętrzny błęd EEPROM
+009F1A	Aktywny tryb oszczędności energii
+009F1B	error switch SVS
+009F1C	error switch FEH
+009F1D	error switch LVK
+009F68	No hall pulse SLV
+009F69	No hall pulse SHV
+009F6A	No hall pulse LNV
+009F6B	No hall pulse SNV
+009F6C	no hall pulse KHV
+009F6D	No hall pulse FEH
+009F6E	error engine SLV
+009F6F	error engine SHV
+009F70	error engine LNV
+009F71	error engine SNV
+009F72	error engine KHV
+009F73	error engine FEH
+009F74	błąd w obszarze ogrzewania NTC
+009F75	błędna poduszka oświetleniowa
+009F76	error heating area back
+009F77	napięcie zasilania błędu wewnętrznego U12s
+009F78	Grzew krótkotrwałego obwodów lub napięcie napędowe wewnętrzne błędu Kl30s
+009F79	wewnętrzny błęd EEPROM
+009F7A	Aktywny tryb oszczędności energii
+009F7B	error switch SVS
+009F7C	error switch FEH
+009F7D	error switch LVK
+00E344	Wykres niedoboru CAN, błęd fizyczny
+00E347	Kontrolator, autobus wyłączony
+00E384	Wykres niedoboru CAN, błęd fizyczny
+00E387	Kontrolator, autobus wyłączony
+00E444	Wykres niedoboru CAN, błęd fizyczny
+00E447	Kontrolator, autobus wyłączony
+00E484	Wykres niedoboru CAN, błęd fizyczny
+00E487	Kontrolator, autobus wyłączony
+00FFFF	Nieznana lokalizacja błędu

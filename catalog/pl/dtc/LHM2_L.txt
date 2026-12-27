@@ -1,0 +1,52 @@
+024300	Aktywny sposób oszczędności energii
+024308	Kodowanie: urządzenie sterowania nie jest kodowane
+024309	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02430A	Kodowanie: podpis danych kodujących nieważne
+02430B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02430C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF43	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805980	Wady światła reflektornego
+805981	Niewłaściwe światło
+805982	Wykrętowy defekt
+805983	Dniające światło jest uszkodzone
+80599E	Wypadek czujnika temperatury wewnętrznego
+80599F	Wypadek czujnika temperatury 1
+8059A0	Wypadek czujnika temperatury 2
+8059A1	Wypadek czujnika temperatury 3
+8059A2	Wypadek czujnika temperatury 4
+8059A3	Nadtemperatura
+8059A4	Wyłączenie światła osłaniającego nadtemperaturę
+8059A9	Wyrzut 1 jest uszkodzony
+8059AA	Wyrzut 2 jest uszkodzony.
+8059C6	Niewykonanie rozpoznawania prawej i lewej strony
+8059C7	Błąd w kodowaniu sprzętu LED Binning 1
+8059C8	wewnętrzne błędy w systemie podatkowym
+8059C9	Pod napięciem
+8059CA	Nadpłynność
+8059CB	Dane kodujące nie pasują do miejsca produkcji (strona kierowcy / pasażera)
+8059CC	Błąd w kodowaniu sprzętu LED Binning 3
+8059CD	Błąd w kodowaniu sprzętu LED Binning 4
+8059CE	Błąd w kodowaniu sprzętu LED Binning 5
+8059CF	błędy w kodowaniu sprzętu LED Binning 6
+8059D0	Błąd w kodowaniu sprzętu LED Binning 7
+8059D1	Danych kodujących błędy CRC
+8059D2	Błąd w kodowaniu sprzętu LED Binning 2
+D9C50B	B2-CAN Fizyczne błędy autobusowe
+D9CBFF	Wykrywanie błędów w sieci tylko do celów testowych
+D9D400	Wiadomość 0x1E4 (CTR_LP_EX_2)
+D9D401	Wiadomość 0x1E4 (CTR_LP_EX_2) - błęd CRC
+D9D402	Wiadomość 0x1E4 (CTR_LP_EX_2) - błąd live-counter
+D9D403	Wiadomość 0x2EB (CTR_LP_EX)
+D9D406	Botschaft 0x1E4 (CTR_LP_EX_2) - Sygnał CTR_FN_DIPB_LH ungultig
+D9D407	Botschaft 0x1E4 (CTR_LP_EX_2) - Sygnał CTR_LDSTR_LOWB_LH ungultig
+D9D408	/Mysł 0x1A1 (V_VEH) - Timeout
+D9D409	Wiadomość 0x1A1 (V_VEH) - błęd CRC
+D9D40A	Wiadomość 0x1A1 (V_VEH) - błąd live counter
+D9D40B	Botschaft 0x1A1 (V_VEH) - Signal V_VEH_COG ungultig
+D9D40C	0x12F (KLEMEN) - Timeout
+D9D40D	Wiadomość 0x12F (KLEMEN) - błęd CRC
+D9D40E	Wiadomość 0x12F - błęd Alive-Counter
+D9D40F	Botschaft 0x12F (KLEMMEN) - Sygnał ST_KL ungultig
+D9D410	Wiadomość 0x1AE (ST_OP_LP_EX)
+D9D411	Botschaft 0x1AE (ST_OP_LP_EX) - Sygnał ST_LP_SW ungultig
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,72 @@
+023800	Aktywny sposób oszczędności energii
+02FF38	DM_TEST_APPL
+380DD4	Władze kontrolne wewnętrzne , błędy w przeglądzie EEPROM
+380DD5	System sterowania błędem wewnętrznym , błędami w zestawieniu płatności
+380DD6	Kontroler wewnętrzny błędy , błędy w przeglądarce RAM
+382001	NVM_E_Write_failed
+382002	NVM_E_Read_failed
+382003	NVM_E_Control_failed
+382004	NVM_E_Erase_failed
+382006	NVM_E_Write_All_failed
+382007	NVM_E_Read_All_failed
+382010	NVM_E_Wrong_Config_failed
+383000	FLS_E_ERASE_FAILED
+383001	FLS_E_WRITE_FAILED
+383002	FLS_E_READ_FAILED
+383003	FLS_E_COMPARE_FAILED
+38D700	DM_EVENT_przesłanie_Timeout
+38D701	DM_Queue_DELETED
+38D702	DM_Queue_FULL
+38D703	Timeout, bus wiadomość stan pojazdu
+480D80	Sensor z tyłu w lewo, napięcie czujnika większe niż obszar operacyjny, łącze krótkie do UBat
+480D81	Sensor tylny w lewo, napięcie czujnika mniejsze niż obszar operacyjny, krótki przełączenie przed GND lub przerwą przewodu
+480D82	Sensor z tyłu w prawo, napięcie czujnika większe niż obszar operacyjny, łącze krótkie do UBat
+480D83	Sensor z tyłu na prawo, napięcie czujnika mniejsze niż obszar operacyjny, krótki przełączenie przed GND lub przerwą w przewodzie
+480D84	Wpływ zasilania czujnika z tyłu na lewo większy niż obszar operacyjny, krótki kontakt do UBat
+480D85	Spłyn zasilania czujnika na lewo, mniejszy niż obszar eksploatacyjny, krótki przejście przed GND lub przerwą w przewodzie
+480D86	Sensor, napędy zasilające na prawej stronie tylnej większe niż obszar operacyjny, krótki kontakt do UBat
+480D87	Spłyn czujników z prawej strony, mniejszy niż obszar eksploatacyjny, krótki odcinek przed GND lub przełamaniem przewodu
+480D88	Aktywność czujników wskazuje na linki, nieśmiertelne sygnały
+480D89	Sensoryzacja wskazuje na prawo, niewinne sygnały
+480D90	Wypłyn magnetyczny z tyłu na lewo, wstrzymanie do UBat lub przerwanie przewodu
+480D91	Kłopot magnetyczny z tyłu na lewo, krótki w stosunku do GND
+480D92	Wypłyn magnetyczny z tyłu na prawej stronie, krótko zamknięcie do UBat lub przepływ drudu
+480D93	Kłopot magnetyczny z tyłu na prawej stronie, krótki w stosunku do GND
+480DA0	Wypuszczalny wentylator, krótko zamknięty do UBat lub przełom
+480DA1	Węzeł odpływający , krótki przełącznik w stosunku do GND
+480DA5	Kompresorów, krótkoterminowych do UBat lub przepływów
+480DA6	Kompresororrelais, krótki wstrzyknięcie do GND
+480DB0	Podnoszenie czasu regularnego
+480DB1	Zmniejszenie czasu regularnego
+480DB2	Czas regularny podnoszenie jednostronnie wstecz w lewo
+480DB3	Czas regularny podnieść jednostronnie wstecz w prawo
+480DB4	Czas regularny spadnie jednostronnie wstecz na lewo
+480DB5	Czas regularny spadnie jednostronnie wstecz w prawo
+480DC0	Władze wewnętrzne urządzenia kontrolnego
+480DC6	Wpływ obniżony
+480DC7	Obciążenie nad napięciem
+480DC8	Obciążenie operacyjne poniżej dopuszczalnego zakresu
+480DD1	Urządzenie sterowania nie jest kodowane lub obsługuje domyślne dane kodowe
+480DD2	Błąd w czasie transakcji kodujących danych
+480DD3	Nieważne podpisywanie danych w sieci.
+480DD4	Urządzenie sterowania nie jest kodowane dla pojazdu, w którym jest zainstalowane.
+480DD5	Dane przesyłane podczas transakcji kodującej nie są wiarygodne
+D7040B	Autobus K-CAN
+D70414	Autobus modułu sterowania K-CAN
+D70468	Moduł sterowania BODY-CAN
+D70BFF	DM_TEST_COM
+D70DA0	Timeout , bus wiadomość STAT_ZV_KLAPPEN
+D70DA1	Sygnał niezależności , bus Botschaft STAT_ZV_KLAPPEN
+D70DA2	Timeout , bus wiadomość ENGINE_1
+D70DA3	Sygnał niewinny , autobus Botschaft ENGINE_1
+D70DA4	Timeout , przesyłka autobusowa szybkość
+D70DA5	Sygnał niewinnych , Autobus Botschaft Geschwindigkeit
+D70DA6	Timeout , wiadomość busów
+D70DA7	Sygnał niewinnych , bus Botschaft Klemmenstatus
+D70DB0	Timeout , wiadomość autobusu
+D70DB1	Sygnał niewinnych , Autobus Botschaft Querbeschleunigung
+D71400	Timeout , wiadomość autobusu Sensory wysokości
+D71401	Sygnał nieprzyjaciół , autobus Botschaft HohenstandsSensoren
+D71402	Sygnał niezależności , czujnik autobusu Botschaft wskazuje linki
+D71403	Sygnał niewinnych , czujnik autobusowy .
+FFFFFF	nieznane miejsce błędu

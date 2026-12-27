@@ -1,0 +1,42 @@
+023600	Aktywny sposób oszczędności energii
+02FF36	Wpis błędu w zakresie błędów składników tylko do celów testowych
+B7F180	Odresetowanie oprogramowania
+B7F181	Mikrofon 1: krótki odcinek po plus
+B7F182	Mikrofon 2: Krótko po Plus
+B7F183	Antenna Bluetooth: Przesłonięcie do Plus
+B7F184	Połączenie AUX po prawej stronie: Krótki termin po Plus
+B7F185	Połączenie AUX po lewej stronie: Krótki kontakt do Plus
+B7F186	Połączenie AUX po lewej stronie: Krótki przełączenie według masy
+B7F187	Połączenie AUX po prawej stronie: Krótko zakończone według masy
+B7F188	Mikrofon 1: krótkość po masie
+B7F189	Mikrofon 2: Krótkość po masie
+B7F18A	Podłączenie USB: wyłączone z powodu przeciążenia
+B7F18B	Wykręcenie włączenia włącza (USB)
+B7F191	Mikrofon 2: Przerwanie
+B7F192	Mikrofon 1: Przerwa
+B7F193	Antenna Bluetooth: Przerwanie
+B7F1A0	wewnętrzne błędy urządzenia sterującego (ERROR RAM)
+B7F1A1	wewnętrzne błędy urządzenia sterowania (flash memory)
+B7F1A2	wewnętrzne błędy w urządzeniach sterowania (kod PCIC)
+B7F1A3	wewnętrzne błędy urządzenia sterowania (DRM chip)
+B7F1A4	wewnętrzne błędy urządzenia sterującego (chip USB)
+B7F1A5	wewnętrzne błędy urządzenia sterowania (chip Ethernet)
+B7F1A6	wewnętrzne błędy w układzie kontrolnym (FPGA)
+B7F1A7	wewnętrzne błędy urządzenia sterującego (Bluecore chip)
+B7F1B0	Kodowanie: urządzenie sterowania nie jest kodowane
+B7F1B1	Kodowanie: wystąpiły błędy w kodowaniu
+B7F1B2	Kodyzacja: nielegalne podpisywanie danych
+B7F1B3	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F1B4	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F1B5	Nadpłynność
+B7F1B6	nieprawidłowy adres Bluetooth
+B7F2E0	KISU Uszkodzenie pamięci lub systemu plików
+B7F2E1	KISU Niespójny stan systemu
+B7F2E3	Zresetowanie sprzętu
+B7F2E4	KISU System Monitor: Deinstallacja po dalszym odbudowie
+B7F2EF	KISU Niespecyfikowany błąd systemu lub niekonsekwentny stan systemu
+D6843F	MOST: Odbiorca nie odebrał wiadomości
+D68442	Wyłączenie nadtemperatury
+D68445	MOST: Odresetowanie
+D68BFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

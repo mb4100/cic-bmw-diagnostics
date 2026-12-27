@@ -1,0 +1,76 @@
+021400	Aktywny sposób oszczędności energii
+021408	Kodowanie: Urządzenie sterowania nie jest kodowane
+021409	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02140A	Kodowanie: podpis danych kodujących nieważne
+02140B	Kodowanie: dane kodujące nie pasują do pojazdu
+02140C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02140D	Kodyzacja: Kodyzacje nie wykwalifikowane
+02FF14	Wykres błędów w zakresie błędów składników tylko do celów testowych
+21E600	Podłączenie ładowania: wykryto gwałtowne oddzielenie się węża ładowania
+21E601	Przerwanie ładowania - Brak komunikacji
+21E602	Elektronika ładowania: samodzielność z wyjątkiem
+21E605	Aktywny tryb montażu
+21E606	Elektronika ładowania: wykrycie błędów w sprzęcie
+21E60B	Elektronika ładowania: błędy w oprogramowaniu
+21E615	Elektronika ładowania: nadpłynność na podłączeniu DC
+21E616	Elektronika ładowania: nadpłynność przy podłączeniu AC
+21E617	Elektronika ładowania: pod napięciem włącza prądowego
+21E618	Elektronika ładowania: pod napięciem włącza AC
+21E619	Przerwanie ładowania - przekroczenie temperatury
+21E61A	Przerwanie ładowania - spadek temperatury
+21E61D	Elektronika ładowania: podpłynność do 12V
+21E61E	Elektronika ładowania: nadpłynność do 12V
+21E629	Wykluczenie 15_WUP nie do wiedzy
+21E680	Ładowanie prądu DC, pudełko relajowe: otwarcie notatek w zabezpieczeniu zasilania
+21E681	Ładunki AC: wykrywanie włącza ładowania jest nieprawdopodobne
+21E682	Podłączenie do ładowania: zamykanie podłącza ładowania, krótkie zamknięcie na masę
+21E683	Podłączenie do ładowania: zamykanie podłącza ładowania, krótkie zamknięcie po Plus
+21E684	Podłączenie ładowania: zamykanie węża ładowania, przerwanie przewodów
+21E685	Ładowarka: zamknięcie, zamknięcie krótkie po masie
+21E686	Ładowanie: zamykanie, krótkie zamknięcie po Plus
+21E687	Ładowanie: zamykanie, przerwanie przewodów
+21E688	Wymaganie węża ładowania (typ 1): trwałe zatwierdzenie
+21E689	Podłączenie do ładowania: zamykanie podłącza ładowania, stan nieprawdopodobny
+21E68C	Oświadczenie o statusie sklepu: sterowanie, skrócenie według masy
+21E68D	Status widoczny sklep: kontrola, krótki termin po plus
+21E68E	Oświadczenie o statusie sklepu: sterowanie, przerwanie przewodu
+21E68F	Oświetlenie wyszukiwarki podłączenie do ładowania: sterowanie, przełączenie krótkie według masy
+21E690	Światło wyszukiwarki podłączenie ładowania: sterowanie, skrót do Plus
+21E691	Ładowarka i ładowarka: status niewygodny
+21E692	PLC przewód danych, błędy w komunikacji
+21E693	AC-Laden: PWM-Signal, Frequenz ausserhalb Sollbereich
+21E694	AC-Laden: PWM-Signal, Pegel ausserhalb Sollbereich
+21E695	AC-Laden: PWM-Signal, Pegel mniejszy niż 1 Volt, Ladestrom unterbrochen
+21E696	AC-Laden: PWM-Signal, Tastverhaltnis ausserhalb Sollbereich
+21E697	Ładowarka, czujnik holu: krótki przełączenie po Plus
+21E698	Podłączenie do ładowania: czujnik zamykania węzła ładowania, krótki po Plus
+21E699	Światło wyszukiwania podłączenie ładowania: sterowanie, przerwanie przewodu
+21E69A	Podłączenie do ładowania: czujnik zamykania podłącza ładowania, skróty po masie
+21E69B	Ładowarka, czujnik holu: łączność krótkotrwała według masy
+21E69C	Ładunki AC: sygnał PWM, krótki przejście po Plus
+21E69D	Ładowanie AC: nie wykryto włącza do ładowania, chociaż włączenie włącza jest aktywne
+21E69E	Ładunki AC nie podłączone do urządzenia sterującego
+21E69F	Ładowanie AC: wykryto niespodziewane napięcie w urządzeniach ładowania
+80557F	Ładunki AC, wykryte w stanie awaryjnym
+CE0401	FA-CAN Fizyczne błędy autobusowe
+CE0402	Wydajność autobusów FA-CAN
+CE0403	Autobus FA-CAN (+) Otwarty
+CE0404	Autobus FA-CAN
+CE0405	Autobus FA-CAN (+) High
+CE0406	Autobus FA-CAN (-) otwarty
+CE0407	Autobus FA-CAN (-) Low
+CE0408	Autobus FA-CAN (-) High
+CE0409	Autobus FA-CAN (-) shorted to bus (+)
+CE040A	Wykluczenie modułu sterowania FA-CAN
+CE047D	A-CAN Fizyczne błędy autobusowe
+CE047E	A-CAN Bus Performance
+CE047F	Autobus A-CAN (+) Otwarty
+CE0480	A-CAN Bus(+) Niski
+CE0481	A-CAN Bus (+) High
+CE0482	Autobus A-CAN (-) otwarty
+CE0483	A-CAN bus (-) Low
+CE0484	A-CAN Bus (-) High
+CE0485	A-CAN bus (-) shorted to bus (+)
+CE0486	Autobuz odłączony
+CE0BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+FFFFFF	nieznane miejsce błędu

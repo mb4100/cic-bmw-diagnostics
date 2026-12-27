@@ -1,0 +1,195 @@
+000001	Nieprawidłowe parametry
+000837	FI_BSDGLOB - błędy w komunikacji globalnej
+000839	FI_TOENS - Stan ropy
+00083A	FI_H2KRNOT - H2 Dzwonić na urzędowy bieg
+00083B	FI_AKR - Wypływ gazu
+00083C	FI_BSD_4 - Kanal BSD
+00083D	FI_ASK - Właszczyzna węgla
+00083E	FI_RAV - Węzeł obrotowy
+00083F	FI_KFKE - Oznaczający termostat końcowy
+000840	FI_H2DRE - H2 Stopień końcowy regulatory ciśnienia
+000841	FI_EBOXL - E-box ventilator końcowy
+000842	FI_BH2E - Stopień końcowy B/H2
+000843	FI_FST - Wypłynność benzyny
+002715	FI_HSV2 - Wypalanie sondy lambda przed katalyzatorem bank 2
+00271A	FI_LSV - Sonda Lambda przed Katem
+00271D	FI_HSV - Wykorzystanie energii elektrycznej
+002722	FI_LSV2 - Lambda sondy przed Kat Bank 2
+002731	FI_ENWS - Nieprawidłowe sterowanie pętlami
+002737	FI_EWS - EWS komunikacja
+002753	FI_ZKU1 - Środki ochrony okręgowej cel 1
+002754	FI_ZKU5 - Kontrola okręgowa cel 5
+002755	FI_ZKU3 - Śledztwo okręgowe cel 3
+002756	FI_ZKU6 - Śledztwo obwodowe cel 6
+002757	FI_ZKU2 - Śledztwo okręgowe cel 2
+002758	FI_ZKU4 - Kontrola okręgowa cel 4
+002759	FI_ZKU7 - Kontrola obwodowa cel 7
+00275A	FI_ZKU11 - Kontrola okręgowa cel 11
+00275B	FI_ZKU9 - Kontrola okręgowa cel 9
+00275C	FI_ZKU12 - Kontrola obwodowa cel 12
+00275D	FI_ZKU8 - Wykonanie kontroli obwodowej cel 8
+00275E	FI_ZKU10 - Wykorzystanie energii elektrycznej
+002760	FI_PH0_PER - Okres błędu
+002761	FI_PH1_PER - Okres błędu
+002762	FI_PH0_PSN - Pozycja błędu
+002769	FI_DKAD_FOE - DK adaptacja pióra otwierająca
+00276C	FI_PH1_PSN - Pozycja błędu
+002774	FI_T_SYS - Błąd czasu systemu z modułu moczu
+00277D	FI_UB - Elektryczne napędy
+00277F	FI_NKW - Przekaźnik zwrotny
+002780	FI_BM - Błąd znaku odniesienia (przekazujący pojazd)
+002781	FI_PHE - Wpływ węglowodanów
+002782	FI_PHA - Wypuszczalnik
+002783	FI_HFM - Mierniki masy powietrza
+002785	FI_DK - Wykluczalny podłoga podrostu Poti1 lub Poti2
+002786	FI_DKPOT1 - Wykładnik do przechowywania
+002787	FI_DKPOT2 - Głośnik podkręgowy
+002788	FI_VFZG - Prędkość pojazdu
+002789	FI_CAN_SWE - Niewłaściwe wykrywanie
+00278A	FI_TUMG - Błąd temperatury otoczenia
+00278B	FI_TMOT - Temperatura silnika
+00278C	FI_TANS - Czujnik napięcia temperatury powietrza przyjmującego
+00278D	FI_TKA - Nieprawidłowy termometryczny wynik pęcherza
+00278E	FI_DPSR - Sensor rozdzielczości ciśnienia
+002792	FI_DKPOS - Główne kryteria:
+002793	FI_DKST_REGB - DK-Steller zakres reguły
+002794	FI_DKST_ANST - DK-Steller kontrola
+002795	FI_DKAD_FS - DK-adapcja kończąca wiersz
+002796	FI_DKAD_UMA - DK adaptacja pod wpływem ataku
+002797	FI_DKAD_GAIN - DK-Steller błędy w porównaniu przewoźników
+002798	FI_DKAD_NLP - DK-adaptacja pozycji awaryjnej
+002799	FI_DKAD_UWBD - Zrzucenie DK adaptacja z powodu warunków środowiskowych
+00279A	FI_DKST_UMA - DK-Steller odstawienie UMA Nowi
+00279D	FI_ELUEE - E-Lueft Final Stage
+0027A4	FI_DWA - Wykład EWS
+0027B4	FI_PUS - Środowiskowy czujnik ciśnienia
+0027B5	FI_ENWSE - Wykonanie wprowadzenia w terminie
+0027BB	FI_ANWS - Błąd w układzie układu pływającego
+0027BD	FI_ANWSE - Wykonanie wprowadzenia w terminie
+0027C1	FI_PHM - Wyróżniający się węglowodą - węgiel węgły
+0027C2	FI_KOSE - Kompresor klimatyczny - końcowy etap
+0027DA	FI_GEN - Generacja błędów
+0027DC	FI_WCA - EWS pamięci
+0027EA	FI_CAN_H2BOX - Błąd CAN-H2Box
+0027EC	FI_EGS - błędy Can wiadomość przechowywanie automatyczne
+0027ED	FI_ASC - Wiadomość błędu ASC
+0027EE	FI_CAN_KOMBI - Błąd CAN komunikaty kombi
+0027F2	FI_TANK_B - Możliwość wypełnienia stanu paliwa
+0027F3	FI_VVTLC - Wiadomość LoCan VVT
+0027F7	FI_PWG1 - Wartość pedalu Poti 1
+0027F8	FI_PWG2 - Wartość pedalu Poti 2
+002819	FI_CAN_DME - Błąd CAN-DME
+002828	FI_CAN_ARS - Błąd CAN-ARS
+002829	FI_CAN_CAS - Błąd CAN-CAS
+00282A	FI_INS - błędy w wiadomościach IHKA
+00282B	FI_CAN_PM - Działalność modułu zasilania
+00282C	FI_CAN_SZL - Błąd CAN-SZL
+00283A	FI_QLT - O jakości
+00283E	FI_VVTE - Główny poziom
+00284F	FI_V_FZG - Prędkość pojazdu z komby
+002850	FI_VVTFFS - Środki i środki ochrony zdrowia
+002852	FI_VVTFRS - Środki i urządzenia do przechowywania
+002854	FI_VVTPLA - Środki te mogą być wykorzystywane w celu zapewnienia bezpieczeństwa i bezpieczeństwa.
+002856	FI_VVTUSE - VVT - Sensor napięcia zasilania
+002858	FI_VVTLRN - VVT - atak funkcji uczenia się
+00285C	FI_CAN_VVT - Powiadomienie o błędzie VVT
+00285E	FI_VVTFSG - Władze wewnętrzne w systemie VVT
+002862	FI_VVTULV - Przekazywanie usług VVT
+002865	FI_DVPMN - Ograniczenie świadczeń VVT
+002866	FI_VVTAN - VVT zarzutów nauczyć się konieczne
+002867	FI_VVTOVL - Obciążenie systemów VVT
+00286D	FI_EVZ9 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+00286E	FI_EVZ12 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+00286F	FI_EVZ8 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002870	FI_EVZ10 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002871	FI_EVHKS7 - Węzeł do wstrzyknięcia Highside Short Lock7
+002872	FI_EVHKS11 - Węzeł do wstrzyknięcia Highside Short Lock11
+002873	FI_EVHKS9 - Węzeł do wstrzyknięcia Highside Short Lock9
+002874	FI_EVHKS12 - Węzeł do wstrzyknięcia Highside Short Lock12
+002875	FI_EVHKS8 - Węzeł do wstrzyknięcia Highside Short Lock8
+002876	FI_EVHKS10 - Węzeł do wstrzyknięcia Highside Short Lock10
+002877	FI_ESVLB7 - Węzeł do wstrzyknięcia:
+002878	FI_ESVLB11 - Węzeł do wstrzyknięcia Lowside Benzin 11
+00287A	FI_ESVLB9 - Węzeł do wstrzyknięcia: benzyny 9
+00287D	FI_ESVLB12 - Węzeł do wstrzyknięcia Lowside Benzin 12
+00287E	FI_ESVLB8 - Węzeł do wstrzyknięcia lub benzyny 8
+00287F	FI_ESVLB10 - Węzeł do wstrzyknięcia lub benzyny 10
+002896	FI_PH0_PLA - Błąd plawilizacja
+002897	FI_PH1_PLA - Błąd plawilizacja
+0028D7	FI_BSD - błędy w komunikacji
+00290F	FI_DSKV - Sensor prądu benzynowego
+002913	FI_EVZ1 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002914	FI_EVZ5 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002915	FI_EVZ3 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002916	FI_EVZ6 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002917	FI_EVZ2 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002918	FI_EVZ4 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+002919	FI_EVZ7 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+00291A	FI_EVZ11 - Diagnozowanie końcowego etapu sterowanie wentylacją H2Box
+00291B	FI_EVHKS1 - Węzeł do wstrzyknięcia Highside Short Lock1
+00291C	FI_EVHKS5 - Węzeł do wstrzyknięcia Highside Short Lock5
+00291D	FI_EVHKS3 - Węzeł do wstrzyknięcia Highside Short Lock3
+00291E	FI_EVHKS6 - Węzeł do wstrzyknięcia Highside Short Lock6
+00291F	FI_H2BDEF - H2Box
+002920	FI_ESVLB1 - Węzeł do wstrzyknięcia lub benzyny 1
+002921	FI_ESVLB5 - Węzeł do wstrzyknięcia lub benzyny 5
+002922	FI_ESVLB3 - Węzeł do wstrzyknięcia lub benzyny 3
+002923	FI_ESVLB6 - Węzeł do wstrzyknięcia Lowside Benzin 6
+002924	FI_HDR - Wykorzystywane w rodzaju:
+002932	FI_MSVE - Działalność zestawu
+002940	FI_EVHKS2 - Węzeł do wstrzyknięcia Highside Short Lock2
+002941	FI_EVHKS4 - Węzeł do wstrzyknięcia Highside Short Lock4
+002942	FI_ESVLB2 - Węzeł do wstrzyknięcia:
+002943	FI_ESVLB4 - Węzeł do wstrzyknięcia:
+002944	FI_CAN_DME_K - Wykładnik włączony do urządzenia
+003001	FI_H2RT_NOT - Temperatura H2-Rail
+003002	FI_H2RT - Temperatura H2-Rail
+003003	FI_H2RP_NOT - Ciśnienie H2-Rail
+003004	FI_H2RP - Ciśnienie H2-Rail
+003005	FI_CAN_NOX - Działalność czujnika CAN-Nox
+003007	FI_CAN_CESG - Błąd w systemie CAN-CE
+003008	FI_CANNOX - CAN NOX H2Box
+003021	FI_EBVLH1 - Wypłynka z obszaru obszaru H2 Zyl 1
+003022	FI_EBVLH10 - Wypłynówka z obszaru węgla H2 Zyl 10
+003023	FI_EBVLH11 - Wypłynka węzłowa H2 Zyl 11
+003024	FI_EBVLH12 - Wykluczalny zawór obszaru H2 Zyl 12
+003025	FI_EBVLH2 - Wypłynówka z obszaru H2 Zyl 2
+003026	FI_EBVLH3 - Wypłynka węglowa H2 Zyl 3
+003027	FI_EBVLH4 - Wypłynka węglowa H2 Zyl 4
+003028	FI_EBVLH5 - Wypłynówka z obszaru węgla H2 Zyl 5
+003029	FI_EBVLH6 - Wypłynówka z obszaru węgla H2 Zyl 6
+003030	FI_EBVLH7 - Wypłynówka z obszaru obszaru H2 Zyl 7
+003031	FI_EBVLH8 - Wypłynówka z obszaru węgla H2 Zyl 8
+003032	FI_EBVLH9 - Wypłynówka z obszaru obszaru H2 Zyl 9
+003033	FI_H2BBOOST - H2Box końcowy poziom Boost Timeout
+003034	FI_H2BSEG - Wpływ segmentu H2Box
+003035	FI_H2BSYS - H2Box błędy systemu
+003036	FI_H2BUB - Wpływ operacyjny H2Box
+003037	FI_H2BUSENS - Szacuje się, że urządzenie to może być wykorzystywane w systemie H2Box.
+003038	FI_EVHS1 - Węzeł do wstrzyknięcia Highside 1
+003039	FI_EVHS2 - Węzeł do wstrzyknięcia Highside 2
+003040	FI_EVHS3 - Węzeł do wstrzyknięcia Highside 3
+003041	FI_EVHS4 - Wypuszczalnik Highside 4
+003042	FI_EVHS5 - Węzeł do wstrzyknięcia Highside 5
+003043	FI_EVHS6 - Węzeł do wstrzyknięcia Highside 6
+003044	FI_EVHS7 - Węzeł do wstrzyknięcia Highside 7
+003045	FI_EVHS8 - Węzeł do wstrzyknięcia Highside 8
+003046	FI_EVHS9 - Węzeł do wstrzyknięcia Highside 9
+003047	FI_EVHS10 - Węzeł do wstrzyknięcia Highside 10
+003048	FI_EVHS11 - Węzeł do wstrzyknięcia Highside 11
+003049	FI_EVHS12 - Wypuszczalnik Highside 12
+00304A	FI_OELD - Przesunięcie ciśnienia oleju
+00304B	FI_USENS_DK - Wykład czujników
+00304C	FI_USENS_PWG - Dodatek czujników Poti
+00304D	FI_USENS_HFM - Przekazywanie czujników HFM
+00304E	FI_H2_AGA - Diagnoza końcowa MSV
+00304F	FI_DKPOT12 - Wykładnik węgla do drukowania:
+003050	FI_H2BMODE - H2Box mode wprowadzający rodzaj paliwa
+003051	FI_CAN_DSC - DSC błęd CAN
+003052	FI_DKAD_OMA - DKK adaptacja wyższego ataku
+003053	FI_DKAD - Błąd sumy
+003054	FI_TKASIG - Nieprawidłowy TKA
+003055	FI_TKAPL - Płaska. błędy TKA
+00CD87	FI_CAN_PT - Działalność wysyłająca
+00CD8B	FI_CAN_LO - Wiadomości wysyłane przez LO-CAN
+00FFFF	Nieznane miejsce błędu

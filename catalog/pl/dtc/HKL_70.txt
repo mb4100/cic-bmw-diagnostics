@@ -1,0 +1,27 @@
+00A2A9	Wykładnik kontaktowy z tylnej części w dół: skróty po Plus
+00A2AA	Wewnętrzne błędy w układzie podatkowym
+00A2AB	Niewłaściwe zasilanie czujnika holu
+00A2AC	Fizyczny klawiszek: defekt lub krótki wstrzymanie po plus
+00A2AD	Wykrycie pod napięciem lub nad napięciem
+00A2AF	Aktywna ochrona gier
+00A2B0	Aktywny sposób oszczędności energii
+00A2B1	silnik HKL po lewej stronie: krótki wstrzyknięcie do Plus
+00A2B2	silnik HKL na lewo: krótki wstrzyknięcie do minus
+00A2B3	Silnik HKL po lewej stronie: przerwanie
+00A2B4	Motor HKL po prawej stronie: Przesłanie do Plus
+00A2B5	Motor HKL po prawej stronie: krótki odcinek do minus
+00A2B6	Węglowodany silnik w prawo: Przerwanie
+00A2B7	Sensor Hall 1 po lewej stronie: Przesłanie krótkie po minusie lub przerwie
+00A2B8	Hallsensor 1 po lewej stronie: Przesłanie do Plus
+00A2B9	Szencer Hall 2 po lewej stronie: Przesłonięcie po minusie lub przerwie
+00A2BA	Sensor Hall 2 po lewej stronie: krótki wstrzyknięcie do Plus
+00A2BB	Hallsensor 1 po prawej stronie: krótki wstrzyknięcie po minusie lub przerwie
+00A2BC	Hallsensor 1 po prawej stronie: krótki wstrzyknięcie do Plus
+00A2BD	Hallsensor 2 po prawej stronie: krótki wstrzyknięcie po minusie lub przerwie
+00A2BE	Hallsensor 2 po prawej stronie: krótki kurs do Plus
+00A2C5	Gotowe klawisze HKL w oświetleniu: krótki wstrzyknięcie do minus
+00A2C6	Klawisze HKL w oświetleniu: krótki odcinek po Plus
+00A2C7	Główna klawiatura w oświetleniu: Przerwanie
+00E3C4	Fizyczne błędy autobusu
+00E3C7	Autobus błędy komunikacyjne
+00FFFF	nieznane miejsce błędu

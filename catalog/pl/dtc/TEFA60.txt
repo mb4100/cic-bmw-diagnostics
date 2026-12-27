@@ -1,0 +1,98 @@
+009628	Wojskowy reset UP
+009629	Połączenie z systemem monitorowania zegara
+00962A	Nielegalny opcode UP
+00962B	nieprawidłowy numer ciała
+00962C	System time error
+00962D	Time out ID 01H
+00962E	Id 02H
+00962F	Time out ID 03H
+009630	Time out ID 04H
+009631	Time out ID 05H
+009632	Id 06H
+009633	Id 07H
+009634	Id 08H
+009635	Time out ID 09H
+009636	Time out ID 0AH
+009637	Time out ID 0BH
+009638	Time out ID 0CH
+009639	Time out ID 0DH
+00963A	Time out ID 0EH
+00963B	Time out ID 0FH
+00963C	Time out ID 20H
+00963D	Time out ID 21H
+00963E	Time out ID 22H
+00963F	Time out ID 71H
+009640	Kodujące dane
+009642	Pre-Drive-Check_3: to little telegram
+009643	Pre-Drive-Check_3 : data error at telegram
+009644	Pre-Drive-Check_3: błąd komunikacyjny
+009645	nieprawdopodobna ciężkość awarii
+009646	krótki lub (przewodniczący) przerw obwodu detonacyjnego H/L-Side-Switch1
+009647	krótki obwód detonacji1 po ziemi
+009648	krótki obwód detonacyjny1 po Plus
+009649	resistor detonation pill detonation circuit1 to small
+00964A	Resistor detonation pill detonation circuit1 to big
+00964B	obwód detonacyjny pigułki detonacyjnej opornego1 nie mierzony
+00964C	(przewodnictwo) przerwanie obwodu detonacyjnego1
+00964D	Obwod tensowy do detonacji1 niepołączony
+00964E	urządzenia do podnoszenia energii elektrycznej
+00964F	Kodowanie/konfiguracja detonacja circuit1 dysonant
+009650	(przewodnictwo) przerwanie obwodu wyładowania obwodu detonacyjnego1
+009651	krótki lub (przewodniczący) przerw obwodu detonacyjnego H/L-Side-Switch2
+009652	krótkie obwody detonacyjne2 po ziemi
+009653	krótki obwód detonacyjny2 po Plus
+009654	resistor detonation pill detonation circuit2 to small
+009655	Resistor detonation pill detonation circuit2 to big
+009656	obwód detonacji pigułki detonacyjnej rezystorów2 nie mierzony
+009657	(przewodnictwo) przerwanie obwodu detonacyjnego2
+009658	Obwodów eksploatacji napięcia2 niezależne
+009659	urządzenia do poddawania się wybuchowi
+00965A	Kodujące/konfiguracyjne detonation circuit2 dissonant
+00965B	(przewodnictwo) przerwanie obwodu wyładowania obwodu detonacyjnego2
+00965C	rezerwowane 3
+00965D	Error at alarm path
+00965E	Algo-parametry niezgodne
+00965F	EAM parametry niespójne
+009660	Aktywowana detonacja
+009661	b) błędy w parności czujnika ciśnienia
+009662	czujnik ciśnienia błędy zegarka SRDY
+009663	czujnik ciśnienia Obszar danych błęd oscylacyjny początkowy
+009664	czujnik ciśnienia EEPROM niezgodny
+009665	czujnik ciśnienia samokontrola czas wyłączenia
+009666	błąd filtra czujnika ciśnienia
+009667	COP-Watchdog fałszywy
+009672	czujnik ciśnienia Obszar danych nieprawdopodobny
+009673	czujnik ciśnienia, delta ciśnienia nieprawdopodobne
+009674	czujnik ciśnienia
+009675	czujnik ciśnienia
+009676	czujnik ciśnienia błędy SIORX przewyższenie
+009677	Modu oszczędzania energii aktywny
+009678	komunikacja z Detonation-IC zaburzona
+009679	krótkie lub (przewodnicze) przerwanie obwodu detonacyjnego w niskich kontaktach bocznych1
+00967A	krótki lub (przewodniczący) przełomowy obwód detonacyjny kontaktorów wysokich stron1
+00967B	krótki lub (przewodniczący) przełomowy obwód detonacyjny z niskich kontaktów bocznych2
+00967C	krótki lub (przewodniczący) wyłamanie obwodu detonacyjnego kontaktorów wysokiej strony2
+00967D	Nadzór napięcia ASE niższa wartość graniczna spada poniżej
+00967E	Nadzór napięcia ASE Większa wartość graniczna przekracza
+00967F	Brak przyczepki 30
+009B48	Ambient light defect
+009B49	pozycja lustra czujnik poti 1 defekt
+009B4A	odczuwarka pozycji lustra 2 defekt
+009B4B	odczuwarka pozycji lustra
+009B4C	defekt świetlny w pudle
+009B4D	blok przełącznika Wypłata
+009B4E	okna zasilania Hall
+009B4F	zakłócenie komunikacji bloku przełącznika
+009B52	Władza okna Hall Sensor
+009B53	okna zasilania
+009B54	power window EEPROM przeprowadzenie błędu
+009B55	Eksteryjne lustrzne silniki 1 defekt
+009B56	Eksteryjne lustro silnika 2 defekt
+009B57	Flap-engine defect
+009B58	external mirror Error Common-cable
+009B59	błąd bloku
+009B5A	Oprogramowanie w trybie kontrolnym
+009B5B	centralne zamknięcie silnika z zamkiem
+009B5C	centralne zamknięcie, zapasowe silnik
+009B5D	centralne zamykanie Wady kablowe
+009B5E	oświetlenie wejściowe

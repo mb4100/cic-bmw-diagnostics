@@ -1,0 +1,35 @@
+00A688	Błąd w przechowywaniu pamięci
+00A689	Szencer Hall VSW1.1
+00A68A	Szenadnik Hall VSW1.2
+00A68B	Szencer Hall VSW2.3
+00A68C	Szencer Hall VSW2.4
+00A68D	Szencer Hall VSW2.5
+00A68E	Szenadnik Hall VSW4.1
+00A68F	Szencer Hall VSW4.2
+00A690	Szencer Hall VSW5.1
+00A691	Szencer Hall VSW5.2
+00A692	Sensor Hall VSW5.3
+00A693	Szenadło Hall Sensor VSW6.1
+00A694	Szencer Hall VSW8
+00A695	Wykrywacz VSW9
+00A696	Wykrywacz węgla VSW7.3
+00A697	Płytek na dachu 2 otwarty
+00A698	Otwarte górne okrycie
+00A699	/Przerwanie w terminalu 30
+00A69A	Węzeł V1
+00A69B	Węzeł V2
+00A69C	Węzeł V3
+00A69D	Węzeł V4
+00A69E	5 = speed too high
+00A69F	Relay RPUMPEA
+00A6A0	Wyrzuty i odtwarzania
+00A6A1	Silnik blokujący (gdy objaw nie ma sygnału wewnętrznego protokołu silnika)
+00A6A2	Error request of SCA
+00A6A3	Sensor temperatury
+00A6A4	Operator przycisku
+00A6A5	Czujniki pozycji końcowej dostaw
+00A6A6	Sensory pozycji dostaw
+00A6A7	Aktywny tryb oszczędności energii
+00D204	Physical bus error
+00D207	Autobusy
+00FFFF	nieznana lokalizacja błędu

@@ -1,0 +1,55 @@
+00A828	Nieprawidłowe oznaczenie funkcji
+00A829	Nieprawidłowe oświetlenie
+00A82A	Nieprawidłowe znaczniki parków
+00A82B	Nieprawidłowe odblokowanie
+00A82C	Blok A błędny
+00A82D	Blok B błędny
+00A82E	Blokowanie E błędne
+00A82F	Blok C błędny
+00A830	Nieprawidłowy system zwrotny
+00A831	Aktywny sposób oszczędności energii
+00A832	Wykrywanie wpisów
+00A833	Parametry kodujące nieważne
+00A834	Sensory Hall błędy proste
+00A835	Dwa błędy z czujnikami Hall
+00A836	SBC V2 pod napięciem
+00A837	SBC V2 ostrzeżenie o temperaturze
+00A838	Ochrona gier Aktywne blokady
+00A839	System obrony przed grą aktywny
+00A83A	Lever nieważna pozycja
+00A83B	Pod napięciem
+00A83C	Nadmiar napięcia
+00A83D	Nieprawidłowy procesor
+00A83E	P Magnet nie działa
+00A848	tylko do 07-03-450 nieprawidłowe oznaczenie funkcji
+00A849	tylko do 07-03-450 błędne oświetlenie wyszukiwania
+00A84A	tylko do 07-03-450 nieprawidłowe płytacze
+00A84B	tylko do 07-03-450 klawisze niewłaściwe
+00A84C	tylko do 07-03-450 blokada A błędna
+00A84D	tylko do 07-03-450 blokada B błędna
+00A84E	tylko do 07-03-450 blokada E błędna
+00A84F	tylko do 07-03-450 blok C błędny
+00A850	tylko do 07-03-450 system odbicia niewłaściwy
+00A851	tylko do 07-03-450 aktywny w trybie oszczędności energii
+00A852	tylko do 07-03-450 błędów w kodowaniu
+00A853	tylko do 07-03-450 parametrów kodujących nieważne
+00A854	tylko do 07-03-450 Hall czujniki błędy proste
+00A855	tylko do 07-03-450 Hall czujniki
+00A856	SBC V2 tylko do 07-03-450 pod napięciem
+00A857	SBC V2 tylko do 07-03-450
+00A858	Tylko do 07-03-450 zabezpieczenie gry
+00A859	tylko do 07-03-450 system ochrony przed grami aktywny
+00A85A	tylko do 07-03-450 dźwigni pozycja nieważna
+00A85B	tylko do 07-03-450 pod napięciem
+00A85C	tylko do 07-03-450 nadmiar napięcia
+00A85D	tylko do 07-03-450 procesor błędny
+00E087	Autobus błędy komunikacyjne CAN
+00E088	Autobus błędy komunikacyjne LIN
+00E094	Wiadomość wyświetlanie danych napędowych CAN
+00E095	Wiadomość wyświetlanie danych napędowych LIN
+00E096	Powiadomienie o statusie zatłoczenia
+00E097	/Sprawiedliwość
+00E098	Wiadomość LCD gęstość światła
+00E099	Przesłanie programem
+00E09A	Przesłanie szybkość
+00FFFF	nieznane miejsce błędu

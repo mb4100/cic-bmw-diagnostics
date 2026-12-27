@@ -1,0 +1,20 @@
+023500	Aktywny sposób oszczędności energii
+023508	Kodowanie: urządzenie sterowania nie jest kodowane
+023509	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02350A	Kodyzacja: nieważne podpisywanie danych kodujących
+02350B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02350C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF35	Wpis błędu w zakresie błędów składników tylko do celów testowych
+806180	Błąd wewnętrzny w urzędzie podatkowym
+806181	Wykryte nadpłynność
+806182	Wykryte pod napięciem
+806184	Niewłaściwy język HeadUnit
+806185	Wewnętrzne błędy urządzenia sterowania: błęd RAM
+806186	Wewnętrzne błędy urządzenia sterowania: ROM Error
+D64415	IuK-CAN Fizyczne błędy autobusowe
+D6441E	Autobusz modułu sterowania IuK-CAN
+D6445F	BODY-CAN Fizyczne błędy autobusowe
+D64468	Moduł sterowania BODY-CAN
+D64BFF	Wykrywanie błędów w sieci tylko do celów testowych
+D65404	Informacja (0x3C, CON_VEH): Wypadek (nie nadaje nadawcy ZGW)
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,77 @@
+009628	Wojskowy reset UP
+009629	Połączenie z systemem monitorowania czasu
+00962A	Nielegalny opcode UP
+00962B	nieprawidłowy numer ciała
+00962C	Wady w czasie systemu
+00962D	Time out ID 01H (STVL)
+00962E	Id 02H
+00962F	Time out ID 03H (STVR)
+009630	Time out ID 04H
+009631	Time out ID 05H (SBSL)
+009632	Time out ID 06H (SASL)
+009633	Time out ID 07H (SBSR)
+009634	Time out ID 08H (SASR)
+009635	Time out ID 09H (SFZ)
+009636	Time out ID 0AH (SIM)
+009637	Time out ID 0BH (SASL)
+009638	Time out ID 0CH (SASR)
+009639	Time out ID 0DH (SFZ)
+00963A	Time out ID 0EH
+00963B	Time out ID 0FH
+00963C	Time out ID 20H (SSFA)
+00963D	Time out ID 21H (SSBF)
+00963E	Time out ID 22H (SSH)
+00963F	Time out ID 71H (SIM)
+009640	Kodowanie danych błąd
+009641	Stack overflow
+009642	Pre-Drive-Check_3 : to few telegrams
+009643	Pre-Drive-Check_3 : błęd danych w telegramach
+009644	Pre-Drive-Check_3: błąd przenoszenia
+009645	nieprawdopodobna ciężkość awarii
+009646	Wykres krótkotrwałości lub przerwy obwodu detonacyjnego H/L-Side-Switch1
+009647	Okres detonacji krótkotrwałej1 do ziemi
+009648	Okres detonacji krótkociągnięta1 do Plus
+009649	Resistor detonation pill detonation circuit1 to few
+00964A	Resistor detonation pill detonation circuit1 to big
+00964B	Okres detonacji pigułek do detonacji opornych1 nie mierzony
+00964C	Okres wybuchu przerwania1
+00964D	Obwod tensowy do detonacji1 N.O.
+00964E	Okres detonacyjny z możliwością wybuchu1 niepowołany
+00964F	Kodowanie/konfiguracja detonacja circuit1 dysonant
+009650	Przerwanie obwód wyładowy obwód detonacyjny1
+009651	Obwod oddziaływania H/L-Side-Switch2
+009652	Krótkowy obwód detonacyjny2 do ziemi
+009653	Krótkociągnięcie obwodu detonacyjnego2 do Plus
+009654	Resistor detonation pill detonation circuit2 to few
+009655	Resistor detonation pill detonation circuit2 to big
+009656	Okres detonacji pigułek do detonacji opornych2 nie mierzony
+009657	Okres wybuchu przerwania2
+009658	Obwodów eksploatacji napięcia2 niezależne
+009659	Capacity detonacji obwód detonacyjny2 niepowołany
+00965A	Kodujące/konfiguracyjne detonacja circuit2 dysonant
+00965B	Przerwanie obwód wyładowy obwód detonacyjny2
+00965D	Error w trasach alarmu
+00965E	Algorytmowe parametry niezgodne
+00965F	EAM parametry niespójne
+009660	Aktywowana detonacja
+009661	b) błędy w parności czujnika ciśnienia
+009662	czujnik ciśnienia błędy zegarka SRDY
+009663	czujnik ciśnienia Obszar danych błędy początkowej oscylatyny
+009664	czujnik ciśnienia EEPROM niezgodny
+009665	czujnik ciśnienia samokontrola czas wyłączenia
+009666	błąd filtra czujnika ciśnienia
+009667	COP-Watchdog błędny
+009672	czujnik ciśnienia Obszar danych nie jest wiarygodny
+009673	czujnik ciśnienia ciśnienie delta nieprawdopodobne
+009674	czujnik ciśnienia
+009675	czujnik ciśnienia
+009676	czujnik ciśnienia błędy SIORX przewyższenie
+009677	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego1
+009678	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+009679	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+00967A	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+00967B	Komunikacja z detonacją - IC zaburzona
+00967C	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+00967D	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+00967E	Modu oszczędzania energii aktywny
+00967F	Kodowanie niepełne

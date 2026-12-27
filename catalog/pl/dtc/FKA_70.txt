@@ -1,0 +1,31 @@
+00A1E8	PTC po lewej
+00A1E9	PTC po prawej
+00A1EB	Stopień przeczytania
+00A1EC	Ogrzewanie siedzenia po lewej stronie
+00A1ED	Ogrzewanie siedzenia w prawo
+00A1EF	Płynnik temperatury wewnętrznej
+00A1F0	Posiadłość na lewo
+00A1F1	Posiadłość na prawo
+00A1F2	Fuhrer powietrza na lewo
+00A1F3	Fuhrer powietrza w prawo
+00A1F4	Poziom skierowany w lewo
+00A1F5	Pozycja składowa po prawej
+00A1F6	wewnętrzne zasilanie kierowców
+00A1F7	Wydatki na pokrycie
+00A1FC	Wnętrza węglowa
+00A207	Aktywny sposób oszczędności energii
+00E744	K-Can fizyczne błędy autobusowe
+00E747	Kontrolator CAN, wyłączony
+00E754	Wiadomość (KCAN: Powermanagement Battery voltage, 3B4)
+00E755	Powiadomienie (KCAN: Kilometrowa wysokość / zasięg, 330)
+00E756	Przesłanie (KCAN: Powermanagement Konsumpcja, 3B3)
+00E757	Przesłanie (KCAN:Status Klima Front, 242)
+00E758	Przesłanie (KCAN: Relatywny czas, 328)
+00E759	/ KCAN: Kontrola Klimatu Funduszu , 3F8)
+00E75A	Wiadomość (KCAN: Data silnika, 1D0)
+00E75B	Powiadomienie (KCAN: Status Klimatyka FA, 2E6)
+00E75C	Wskazówka (KCAN: Status przyczep, 130)
+00E75D	/Wydział (KCAN: temperatura zewnętrzna, 2CA)
+00E75E	/Przepowiadanie (KCAN: Dimmung, 202)
+00E75F	Przesłanie (KCAN:LCD), 2C0)
+00FFFF	nieznane miejsce błędu

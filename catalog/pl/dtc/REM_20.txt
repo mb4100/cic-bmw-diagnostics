@@ -1,0 +1,400 @@
+027200	Aktywny sposób oszczędności energii
+02FF72	Wpis błędu w zakresie błędów składników tylko do celów testowych
+030100	FH FAH, otwarcie relaju, brak napięcia wyjściowego: klej relajowy lub zabezpieczenie uszkodzone lub krótkie po masie
+030101	FH FAH, zamknięcia relażowe, bez napięcia wyjściowego: klej lub zabezpieczenie relażowe uszkodzone lub krótkie po masie
+030102	FH FAH, otwierające relaje: krótkie zakończenie do ubatt lub przyczepki relajowej
+030103	FH FAH, zamknięcia relajowe: krótkie zamknięcie po ubatt lub kleju relajowego
+030105	FH FAH, halogen A: Halogen uszkodzony lub przerwany
+030106	FH FAH, halogen B: Halogen uszkodzony lub przerwany
+030107	FH FAH, halogen A i halogen B: Halogen uszkodzony lub przerwany
+03010A	FH FAH: Hallelement A: Krótki koniec po masie
+03010B	FH FAH, halogen B: krótkość według masy
+03010C	FH FAH, element A: krótki termin do Ubatt
+03010D	FH FAH, hallelement B: krótki termin do Ubatt
+03010E	FH FAH, halogen A: Przerwa przewodów
+03010F	FH FAH, halogen B: przerwanie przewodów
+030110	FH FAH, elementy węglowe pokazujące niewłaściwą kierunek obrotu: polerowanie włącza lub drzewa kablowego
+030112	FH FAH: Timeout, nie wykrywanie bloków
+030114	FH FAH: nieprawidłowe pozycje, utrata norm
+030115	FH FAH: nieprawidłowa linia identyfikacyjna, brak norm
+030116	FH FAH: Temperatura silnika przekroczyła 90 procent progu
+030117	FH FAH: Przerwanie jazdy przez nadtemperaturę
+030118	FH FAH: brak uruchomienia silnika z powodu nadpędności/podpędności
+030119	FH FAH: nieprawdziwe kodowanie
+03011C	FH FAH: brak inicjalizacji ze względu na niejasne warunki randkowe
+03011D	FH FAH: Wstrzymanie zasilania przez nadpłynność
+03011E	FH FAH: brak napięcia wejściowego na relajach: uszkodzone zabezpieczenie lub krótki zakres w zależności od masy
+030120	FH FAH: System nie jest standardowany
+030130	Kierowcy z tyłu, przyciski: krótko po masie
+030131	Kierowca z tyłu, klawiaturka: klawiaturki wisią
+030180	FH BFH, otwarcie relaju, brak napięcia wyjściowego: klej relajowy lub zabezpieczenie uszkodzone lub krótkie po masie
+030181	FH BFH, zamknięcia relażowe, bez napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie defektem lub krótkim zamknięciem według masy
+030182	FH BFH, otwierające relaje: krótkie zakończenie do ubattów lub klejnotów relajowych
+030183	FH BFH, zamknięcia relasowe: zamknięcie krótkie do ubatt lub kleju relasowego
+030185	FH BFH, halogen A: Halogen uszkodzony lub przerwany
+030186	FH BFH, halogen B: falą lub przerwą przewodów
+030187	FH BFH, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03018A	FH BFH: Halle element A: krótki zakres według masy
+03018B	FH BFH, halogen B: krótkość według masy
+03018C	FH BFH, Hallelement A: Krótki kurs do Ubatt
+03018D	FH BFH, hallelement B: krótki kurs do Ubatt
+03018E	FH BFH, halogen A: przerwanie przewodów
+03018F	FH BFH, halogen B: przerwanie przewodów
+030190	FH BFH, elementy z niewłaściwym kierunkiem obrotu: podłącze lub drutka kablowa
+030192	FH BFH: Timeout, bez wykrywania bloków
+030194	FH BFH: nieprawidłowe pozycje, utrata norm
+030195	FH BFH: nieprawidłowa linia identyfikacyjna, brak normy
+030196	FH BFH: temperatura silnika przekroczyła 90 procent progu
+030197	FH BFH: Przerwanie jazdy z powodu nadtemperatury
+030198	FH BFH: brak uruchomienia silnika ze względu na nadpędność/podpędność
+030199	FH BFH: nieprawdziwe kodowanie
+03019C	FH BFH: brak inicjalizacji ze względu na nieodpowiednie warunki randkowe
+03019D	FH BFH: Wstrzymanie zasilania z powodu nadpłynności
+03019E	FH BFH: brak napięcia wejściowego na relajach: uszkodzone zabezpieczenie lub krótki zakres w zależności od masy
+0301A0	FH BFH: System nie jest standardowany
+0301B0	Podnoszący okna pasażerski z tyłu, przyciski: krótkie zamknięcie według masy
+0301B1	Podnoszący okna, pasażerowie z tyłu, klawiszek: klawisze wiszące
+803190	Wewnętrzne błędy urządzeń kontrolnych: błędy ASIC
+8031D2	Nadniskie napięcie zasilania czujnika
+8031D3	Nadmiernie wysokie napięcie zasilania czujnika
+8031D4	Wpływ zasilania czujnika: krótki wstrzyknięcie do minus
+8031D5	Wpływ zasilania czujnika: krótki przejście po plus
+8031D6	Wewnętrzne błędy urządzeń kontrolnych: SPI błędna komunikacja z ASIC
+8031D7	Wewnętrzne błędy urządzenia sterowania SPI komunikacja procesor ASIC nieprawidłowy
+8031D8	Wewnętrzne błędy REM (połączenie cykliczne nie w zdefiniowanej siatce czasowej)
+8031D9	Wpływ na pokładzie jest zbyt niski
+8031DA	Nadmiar napięcia
+803209	Sensor ultrasonograficzny z tyłu, zewnętrzny w lewo, przewodnik sygnałowy: krótki kontakt do Plus
+80320B	Sensor ultrasonograficzny z tyłu, z lewej strony: zbyt krótki czas wybuchu
+80320D	Sensor ultrasonograficzny wskazuje linky Aussen: Sensor antwortet nicht
+80320E	Ultraszykowny czujnik z tyłu na zewnątrz: błędne programowanie
+80320F	Sensor ultrasonograficzny w środku do lewej strony, przewód sygnałowy: krótki wstrzyknięcie do Plus
+803211	Sensor ultrasonograficzny w środku do lewej strony: czas zanieczyszczenia jest zbyt krótki
+803213	Sensor ultrasonograficzny wskazuje linky Mitte:
+803214	Sensor ultrasonograficzny w środku do lewej strony: błędne programowanie
+803215	Sensor ultrasonograficzny w tył, środkowy prawy, przewodnik sygnałowy: krótki przewód do plus
+803217	Sensor ultrasonograficzny w środku prawej strony: czas wybuchu jest zbyt krótki
+803219	Sensor ultrasonograficzny wskazuje Mitte rechts:
+80321A	Sensor ultrasonograficzny w środku prawej strony: błędne programowanie
+80321B	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+80321D	Sensor ultrasonograficzny z tyłu, z prawej strony: czas wycisku jest zbyt krótki
+80321F	Sensor ultrasonograficzny wskazuje Aussen rechts: Sensor antwortet nicht
+803220	Sensor ultrasonograficzny z tyłu, z prawej strony: błędne programowanie
+80322D	Sensor ultrasonograficzny przedniej, zewnętrznej lewej, przewodnik sygnału: krótki kontakt do Plus
+80322F	Sensor ultraszykowy przedniej, lewo: czas wycisku jest zbyt krótki
+803231	Odpowiedź czujnika ultrasonograficznego
+803232	Sensor ultraszykowy przedniej i lewej: błędne programowanie
+803233	Sensor ultrasonograficzny przedni w środku na lewo, przewodnik sygnałowy: krótki kontakt do plus
+803235	Sensor ultrasonograficzny przedni w środku na lewo: czas wyciszenia jest zbyt krótki
+803237	Sensor ultrasonograficzny vorn Mitte linki: Sensor antwortet nicht
+803238	Sensor ultraszykowy przedni w środku lewej: błędne programowanie
+803239	Sensor ultrasonograficzny przedni w środku prawej strony, przewodnik sygnału: krótki kontakt do plus
+80323B	Sensor ultraszykowy przedni w środku prawej strony: czas wybuchu jest zbyt krótki
+80323D	Sensor ultrasonograficzny vorn Mitte rechts: Sensor antwortet nicht
+80323E	Sensor ultrasonograficzny przedni w środku na prawej stronie: błędne programowanie
+80323F	Sensor ultrasonograficzny przedniej, z prawej strony, przewodnik sygnałowy: krótki kontakt do Plus
+803241	Sensor ultrasonograficzny przedniej, z prawej strony: czas wycisku jest zbyt krótki
+803243	Sensor ultrasonograficzny vorn Aussen rechts: Sensor antwortet nicht
+803244	Sensor ultrasonograficzny przedniej, z prawej strony: błędne programowanie
+803271	Nie można ostrzec się o odległości akustycznej
+803280	PDC nie może być aktywowany
+803281	Nie można aktywować TVC
+803282	RVC nie może być aktywowany
+803283	PMA nie może być aktywowany
+803294	PDC aktywny bez aktywacji
+803295	TVC aktywny bez aktywacji
+803296	RVC aktywny bez aktywacji
+803297	PMA aktywny bez aktywacji
+8032B0	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo, przewód: przerwanie
+8032B1	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo, przewodnik sygnałowy: krótki wstrzyknięcie do minus
+8032B2	Sensor ultrasonograficzny z tyłu, z lewej strony: zbyt długi czas wybuchu
+8032B3	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: wewnętrzna regulacja czujnika nie jest możliwa
+8032B4	Sensor ultrasonograficzny z tyłu na zewnątrz: niewłaściwy rodzaj czujnika
+8032B5	Sensor ultrasonograficzny z tyłu, z lewej strony: zakłócenie akustyczne lub elektromagnetyczne
+8032B6	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: podłączony do przewodu danych (poziom sygnału n,i.O.)
+8032B8	Sensor ultrasonograficzny w tylnej części, środkowo lewo, przewód: przerwanie
+8032B9	Sensor ultrasonograficzny w środku do lewej strony, przewodnik sygnału: krótki wstrzyknięcie do minus
+8032BA	Sensor ultraszykowy w środku do lewej strony: zbyt długi czas wyciszenia
+8032BB	Sensor ultrasonograficzny w środku do lewej strony: nie jest możliwy wewnętrzny zestawienie czujnika
+8032BC	Sensor ultrasonograficzny w środku do lewej strony: niewłaściwy rodzaj czujnika
+8032BD	Sensor ultrasonograficzny w środku do lewej strony: zakłócenie akustyczne lub elektromagnetyczne
+8032BE	Sensor ultrasonograficzny z tyłu, w środku do lewej strony: obudowa przewodu danych (poziom sygnału niezależnie od normy)
+8032C0	Sensor ultrasonograficzny z tyłu, w środku prawej strony, przewodnik: Przerwanie
+8032C1	Sensor ultrasonograficzny w tylnej części środkowej prawej, przewodnik sygnału: krótki wstrzyknięcie do minus
+8032C2	Sensor ultrasonograficzny w środku prawej strony: zbyt długi czas zanieczyszczenia
+8032C3	Sensor ultrasonograficzny z tyłu w środku prawej strony: nie jest możliwa internalizacja czujnika
+8032C4	Sensor ultrasonograficzny w środku prawej strony: niewłaściwy rodzaj czujnika
+8032C5	Sensor ultrasonograficzny z tyłu, w środku prawo: zakłócenie akustyczne lub elektromagnetyczne
+8032C6	Senzor ultrasonograficzny w środku prawej strony: obudowa przewodu danych (poziom sygnału niezależnie od normy)
+8032C8	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik: Przerwanie
+8032C9	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik sygnałowy: krótki wstrzyknięcie do minus
+8032CA	Sensor ultrasonograficzny z tyłu, z prawej strony: zbyt długi czas wybuchu
+8032CB	Sensor ultrasonograficzny z tyłu, zewnętrzny prawy: wewnętrzna regulacja czujnika nie jest możliwa
+8032CC	Sensor ultrasonograficzny z tyłu, z prawej strony: niewłaściwy rodzaj czujnika
+8032CD	Sensor ultrasonograficzny z tyłu, z prawej strony: zakłócenie akustyczne lub elektromagnetyczne
+8032CE	Sensor ultrasonograficzny z tyłu, z prawej strony: podłączony do przewodzenia danych (poziom sygnału niezależnie od normy)
+8032D0	Sensor ultraszykowy przedniej, zewnętrznej lewej, przewodnik: przerwanie
+8032D1	Sensor ultraszykowy przedniej, zewnętrznej lewej, przewodnik sygnału: krótki wstrzyknięcie do minus
+8032D2	Sensor ultrasonograficzny przedniej i lewej: zbyt długi czas wycisku
+8032D3	Sensor ultraszykowy przedniej, zewnętrznej lewej: nie można złączyć wewnętrznego czujnika
+8032D4	Sensor ultrasonograficzny przedniej i lewej: niewłaściwy rodzaj czujnika
+8032D5	Sensor ultraszykowy przednie i lewo: zakłócenie akustyczne lub elektromagnetyczne
+8032D6	Sensor ultrasonograficzny przedniej, zewnętrznej lewej: podłączony do przewodzenia danych (poziom sygnału niezależnie od normy)
+8032D8	Sensor ultraszykowy przedni w środku lewej, przewodnik: przerwanie
+8032D9	Sensor ultrasonograficzny przedni w środku lewej, przewodnik sygnałowy: krótki wstrzyknięcie do minus
+8032DA	Sensor ultrasonograficzny przedni w środku na lewo: zbyt długi czas wybuchu
+8032DB	Sensor ultrasonograficzny przedni w środku na lewo: nie można zróżnicować wewnętrznego czujnika
+8032DC	Sensor ultrasonograficzny przedni w środku na lewo: niewłaściwy rodzaj czujnika
+8032DD	Sensor ultraszykowy przedni, środek lewy: zakłócenie akustyczne lub elektromagnetyczne
+8032DE	Sensor ultrasonograficzny przedni, środkowy lewo: podłączony do przewodzenia danych (poziom sygnału niezależnie od normy)
+8032E0	Sensor ultrasonograficzny przedni w środku prawej strony, przewodnik: Przerwa
+8032E1	Sensor ultrasonograficzny przedni w środku prawej strony, przewodnik sygnału: krótki wstrzyknięcie do minus
+8032E2	Sensor ultraszykowy przedni w środku na prawo: zbyt długi czas zanurzenia
+8032E3	Sensor ultrasonograficzny przedni w środku prawej strony: nie jest możliwa internalizacja czujnika
+8032E4	Sensor ultrasonograficzny przedni w środku na prawej stronie: niewłaściwy rodzaj czujnika
+8032E5	Sensor ultraszyczny przedni w środku prawej strony: zakłócenie akustyczne lub elektromagnetyczne
+8032E6	Sensor ultrasonograficzny przedni w środku na prawej stronie: obudowa przepływu danych (poziom sygnału niezależnie od normy)
+8032E8	Sensor ultraszykowy z przodu na zewnątrz w prawo, przewodnik: przerwanie
+8032E9	Sensor ultrasonograficzny z przodu na zewnątrz w prawo, przewodnik sygnałowy: krótki zakres do minus
+8032EA	Sensor ultrasonograficzny przedniej, z prawej strony: zbyt długi czas wybuchu
+8032EB	Sensor ultrasonograficzny z przodu na zewnętrznej prawej stronie: nie jest możliwy wewnętrzny zestawienie czujnika
+8032EC	Sensor ultrasonograficzny przedniej, z prawej strony: niewłaściwy typ czujnika
+8032ED	Sensor ultrasonograficzny przedniej, z prawej strony: zakłócenie akustyczne lub elektromagnetyczne
+8032EE	Sensor ultrasonograficzny z przodu na zewnątrz, w prawo: obudowa przewodu danych (poziom sygnału niezależnie od normy)
+804805	Oprogramowanie do wprowadzenia błędów wewnętrznych
+804811	Pod napięciem 8V5
+804812	Przekaz napięcia 16V5
+804813	Nie ma napięcia napędu napędowego
+804814	Węzeł napędowy zasilania brakuje 30L2
+804815	SBC Przeprowadzenie kursów po GND lub Vcc
+804816	SBC Ostrzeżenie o temperaturze
+804817	SBC zasilanie napięcia VCC2 nadtemperatura
+804819	SBC napędowa prąd VCC3
+80481B	LIN1 Krótki kurs po Vbat lub GND lub Timeout
+80481C	LIN2 Szybkość po Vbat lub GND lub Timeout
+804820	CPU główna uszkodzona
+80482E	Niewłaściwa wersja HW
+804833	ZSG Ochrona gier: zamknięte wejścia do budowy
+804840	ZV napęd tylna klapa (MERHK): uszkodzony kontakt z tylną klapem
+804841	ZV napęd tylnej płyty (MERHS): zniekształcony kontakt z tylną płytą
+804842	Przechowy kontakt (VRK) automatyki do zamknięcia miękkiego (SCA): krótki przełączenie napięcia baterii lub przerwania przewodów lub automatyka do zamknięć miękkiej przycisku lub uszkodzenie kontaktu z tylną skrzypką
+804843	ZV napęd tylny (MERHK): krótki zakład według masy
+804844	ZV napęd tylny przełącznik (MERHK): przerwa przewodów lub krótki przełączenie po napięciu baterii
+804845	ZV napęd tylny (MERHS): krótki zakład według masy
+804846	ZV napęd tylny dysk (MERHS): przerwanie przewodów lub krótki przewód po napięciu baterii
+804849	ZV napędowa tylna klapa (MERHK) lub tylna płytka (MERHS): trwałe wyłączenie z powodu maksymalnej liczby krótkich zamknięć w stosunku do masy
+80484A	T_HKL_S: Długo naciskające
+80484B	Tłumaczenie z tyłu (TOEHS): Długotrwałe podkreślenie
+80484C	Przechowy kontakt (VRK) automatyki do zamknięcia miękkiego (SCA): masa krótkotrwałej lub automatyka do zamykania miękkiej (soft-close) jest zatwierdzona lub kontakt z tylną przełącznikiem jest uszkodzony
+804860	Wyjście BFD_L ma krótki koniec
+804861	Wynik BFD_R ma krótki zakończenie
+804862	Wyjście BL_L ma krótki zakres
+804863	Wyjście BL_M ma krótki zakres
+804864	Wyjście BL_R ma krótki zakres
+804865	Wynik FRA_H_L ma krótki zakończenie
+804866	Wynik FRA_H_R ma krótki zakończenie
+804867	Wyjście KZL ma krótki termin
+804868	Wyjście NSL_L ma skróty
+804869	Wyjście NSL_R ma krótki zakres
+80486A	Wynik RFS_L ma skróty
+80486B	Wynik RFS_R ma krótki zakończenie
+80486C	Wyjście SL_L ma krótki zakres
+80486D	Wyjście SL_2_L ma krótki zakres
+80486E	Wyjście SL_R ma krótki zakres
+80486F	Wynik SL_2_R ma krótki zakończenie
+804870	Wynik BFD_L uszkodzony
+804871	Wynik BFD_R uszkodzony
+804872	Wynik BL_L uszkodzony
+804873	Wynik BL_M uszkodzony
+804874	Wychod BL_R uszkodzony
+804875	Jeden lub więcej wyjściów przekroczyło liczbę dopuszczalnych krótkotrwałych cykli (kodujących)
+804876	Wynik FRA_H_L uszkodzony
+804877	Wynik FRA_H_R uszkodzony
+804878	Wypływ KZL uszkodzony
+80487F	Wynik NSL_L uszkodzony
+804880	Wynik NSL_R uszkodzony
+804881	Wynik RFS_L jest uszkodzony
+804882	Wynik RFS_R nie działa
+804883	Wyjście SL_L uszkodzone
+804884	Wynik SL_2_L uszkodzony
+804885	Wynik SL_R uszkodzony
+804886	Wynik SL_2_R uszkodzony
+804887	Światła ochrona przed napięciem aktywna
+804890	Nie udało się uzyskać blinker plausbilizacji: funkcja wyłączona
+804892	Informacja o przełączniku hamulcowym nie jest wiarygodna
+80489B	Kodyzacja: parametry zabezpieczenia przed nadpłynem nie do wiedzy
+80489C	Kodyzacja: Parametry DualWspannie nie do zrozumienia
+80489D	Kodyzacja: lampy nie są wiarygodne
+80489E	Kodyzacja: parametry wygaszenia lampy nie do zrozumienia
+80489F	Kodyzacja: nie udało się zrobić lampy
+8048A0	Szybkość węża, rełej: nie uruchamia się krótkotrwałe po masie lub rełej
+8048A1	Węgiel, relaje: klejnot relajowy
+8048A3	Wykręty tylny wioszek lub węża kontakt z tyłu nie włącza się (blokowany tylny wiosk)
+8048C0	Ogrzewanie z tyłu, relaje: krótki zakres po masie lub uszkodzenie zabezpieczenia
+8048C1	Ogrzewanie pleców, relaje: przewody do relaju przerwane lub krótkie po plus
+8048C2	Gotowanie z tyłu: zmniejszenie zużycia lub wyłączenie z powodu nadtemperatury
+8048D2	Szybkie ogrzewanie włączone do środkowej komory tylnej lewej (LIN): EEPROM błędy
+8048D4	Szybkie ogrzewanie centralne (LIN): przeciążenie PWM
+8048D5	Szybki rozgrzewczy centralny komórka w tylnej lewej części (LIN): klawiszek zawieszony
+8048DA	Szybkie ogrzewanie, przełącznik centralny, tylne prawo (LIN): EEPROM błędy
+8048DC	Szybkie ogrzewanie centralne z tyłu na prawo (LIN): przeciążenie PWM
+8048DD	Szybkie ogrzewanie, przełącznik na środkowej konsoli w tylnej prawej części (LIN): klawiszek jest zawieszony
+8048E0	Ogrzewanie siedzenia BF od tyłu (LIN), poduszki do ogrzewania: krótko zamknięte według masy
+8048E1	Ogrzewanie siedzące BF tylne (LIN), poduszki do ogrzewania: przełomowe lub krótkie po plus
+8048E2	Ogrzewanie siedzenia BF od tyłu (LIN), maty do ogrzewania: krótki zakres według masy
+8048E3	Ogrzewanie siedzenia BF od tyłu (LIN), maty do ogrzewania: przełomowe lub krótkie po plus
+8048E4	Ogrzewanie siedzenia BF od tyłu (LIN), płytka o temperaturze: zbyt wysoka
+8048E5	Ogrzewanie siedzenia BF tylne (LIN), czujnik temperatury poduszki krótko zamknięte
+8048E6	Ogrzewanie siedzenia BF od tyłu (LIN), czujnik temperatury poduszki przełomowe
+8048E7	Ogrzewanie siedzące BF z tyłu (LIN), czujnik temperatury poduszki niewiarygodny sygnał
+8048E8	Ogrzewanie siedzenia BF tylne (LIN), czujnik temperatury leży krótko zamknięte
+8048E9	Ogrzewanie siedzenia BF od tyłu (LIN), czujnik temperatury
+8048EA	Szybkie ogrzewanie BF (LIN), czujnik temperatury
+8048EB	Ogrzewanie siedziby BF od tyłu (LIN): wykryto nadpłynność
+8048EC	Ogrzewanie siedziby BF od tyłu (LIN): wykryte pod napięciem
+8048ED	Ogrzewanie siedziska BF tylne (LIN): błędy wewnętrzne urządzeń sterujących
+8048EE	Ogrzewanie siedzenia BF tylne (LIN): krótko zamknięte przyczepione do plusu lub relaju
+8048EF	Ogrzewanie siedziby BF od tyłu (LIN): Płyta temperatury: pomiar uszkodzony
+8048F0	Ogrzewanie siedzenia FA tylne (LIN), poduszki do ogrzewania: krótko zamknięte według masy
+8048F1	Ogrzewka siedząca z tyłu FA (LIN), poduszki do ogrzewania: przełomowe lub krótkie po plus
+8048F2	Ogrzewanie siedzenia FA tylne (LIN), maty ogrzewające Leno: krótkie po masie
+8048F3	Ogrzewanie siedzenia FA tylne (LIN), maty do ogrzewania: przełomowe lub krótkie po Plus
+8048F4	Ogrzewanie siedzenia FA tylne (LIN), płytka o temperaturze: temperatura zbyt wysoka
+8048F5	Ogrzewanie siedzenia FA z tyłu (LIN), czujnik temperatury poduszki
+8048F6	Ogrzewanie siedzenia FA z tyłu (LIN), czujnik temperatury poduszki przełomowe
+8048F7	Ogrzewanie siedzące z tyłu (LIN), czujnik temperatury poduszki niewiarygodny sygnał
+8048F8	Ogrzewanie siedziby FA w tylnej części (LIN), czujnik temperatury
+8048F9	Ogrzewanie siedziby FA z tyłu (LIN), czujnik temperatury
+8048FA	Ogrzewanie siedziby FA z tyłu (LIN), czujnik temperatury podłoga niewiarygodny sygnał
+8048FB	Ogrzewanie siedzące z tyłu (LIN): wykryto nadpłynność
+8048FC	Ogrzewanie siedzenia z tyłu (LIN): wykryte pod napięciem
+8048FD	Ogrzewanie siedzące z tyłu FA (LIN): błędy wewnętrzne urządzeń sterujących
+8048FE	Ogrzewanie siedzącego z tyłu FA (LIN): krótko zamknięte przyczepione do plusu lub relaju
+8048FF	Ogrzewanie siedzące FA tylne (LIN): Płyta temperatury: pomiar wadliwy
+804900	Szybkie ogrzewanie BF (LIN), poduszki do ogrzewania: krótko zamknięte według masy
+804901	Szybkie ogrzewanie BF (LIN), poduszki do ogrzewania: przełom lub krótki przewód w plus
+804902	Ogrzewanie siedzenia BF (LIN), maty do ogrzewania Ławnika: krótki zakres według masy
+804903	Ogrzewanie siedzenia BF (LIN), maty do ogrzewania: przełomowe lub krótkie po Plus
+804904	Ogrzewanie siedzenia BF (LIN), płytka o temperaturze: zbyt wysoka temperatura
+804905	Ogrzewanie siedzenia BF (LIN), czujnik temperatury poduszki
+804906	Ogrzewanie siedzenia BF (LIN), czujnik temperatury poduszki
+804907	Ogrzewanie siedzenia BF (LIN), czujnik temperatury poduszki niewiarygodny sygnał
+804908	Ogrzewanie siedzenia BF (LIN), czujnik temperatury
+804909	BF (LIN), czujnik temperatury
+80490A	Ogrzewanie siedzenia BF (LIN), czujnik temperatury podłogi niewiarygodny sygnał
+80490B	BF (LIN): wykryto nadpłynność
+80490C	BF (LIN) ogrzewania siedzenia: wykryto pod napięciem
+80490D	BF (LIN): błędy wewnętrzne urządzeń sterujących
+80490E	Ogrzewanie siedzenia BF (LIN): krótko zamknięte na plus lub przyczepione na relaj
+80490F	BF (LIN): Temperatura płytki: pomiar jest uszkodzony
+804910	Ogrzewanie siedzenia FA (LIN), poduszki do ogrzewania: krótkie po masie
+804911	Ogrzewanie siedzenia FA (LIN), poduszki do ogrzewania: przełomowe lub krótkie po plus
+804912	Ogrzewanie siedzące FA (LIN), maty do ogrzewania Łącznik: krótki zakład według masy
+804913	Ogrzewanie siedzenia FA (LIN), maty do ogrzewania: przepływ lub krótki przewód po plus
+804914	Ogrzewanie siedzenia FA (LIN), płytka o temperaturze zbyt wysokiej
+804915	Ogrzewanie siedzenia FA (LIN), czujnik temperatury poduszki
+804916	Ogrzewanie siedzenia FA (LIN), czujnik temperatury poduszki
+804917	Ogrzewanie siedzenia FA (LIN), czujnik temperatury poduszki niewiarygodny sygnał
+804918	Ogrzewanie siedziby FA (LIN), czujnik temperatury
+804919	Ogrzewanie siedzenia FA (LIN), czujnik temperatury
+80491A	Ogrzewanie siedzenia FA (LIN), czujnik temperatury podłogi niewiarygodny sygnał
+80491B	Ogrzewanie siedzeń FA (LIN): wykryto nadpłynność
+80491C	Ogrzewanie siedzenia FA (LIN): wykryte pod napięciem
+80491D	Ogrzewanie siedzenia FA (LIN): błędy wewnętrzne urządzeń sterujących
+80491E	Ogrzewanie siedzenia FA (LIN): krótko zamknięte na plus lub przyczepione do relaju
+80491F	Ogrzewanie siedzenia FA (LIN): temperatura płytki: pomiar jest uszkodzony
+804943	Słoneczne koło, tył: przerwanie przewodów
+804945	Słoneczne koło relaje: Relaje przyczepione
+804947	Słoneczne koło, tylne przewody na: krótki zakres po masie lub uszkodzenie zabezpieczenia
+804948	Słoneczne koło, tylne przewody do: krótki zakres po masie lub uszkodzenie zabezpieczenia
+804949	Słoneczne koło, tylne przewody na górę: przeciążenie
+80494A	Słoneczna rola, w kierunku tylnej linii: przeciążenie
+804950	Czujnik czołgu na lewo: krótki zakres w masie
+804951	Czujnik czołgu na lewo: krótki przełącznik po przełączeniu lub przerwaniu przewodów
+804952	Linki czujników zbiornika: Signal ungultig
+804953	Czujnik czołgu w prawo: krótki zakres masy
+804954	Czujnik czołgu w prawo: krótki przełączenie po przerwie przewodów lub przełączeniu
+804955	Tanksensor rechts: Signal ungultig
+804970	Gurtzubringer (LIN), FA: wykryto pod napięciem
+804971	Gurtzubringer (LIN), FA: wykryto nadpłynność
+804972	Wyrzutni (LIN), FA: uszkodzony silnik
+804973	Gurtzubringer (LIN), FA: Ograniczenie siły wyłączone
+804974	Gurtzubringer (LIN), FA: EEPROM
+804980	Gurtzubringer (LIN), BF: wykryto pod napięciem
+804981	Gurtzubringer (LIN), BF: wykryto nadpłynność
+804982	Przemyślnik (LIN), BF: uszkodzony silnik
+804983	Gurtzubringer (LIN), BF: Ograniczenie siły wyłączone
+804984	Gurtzubringer (LIN), BF: EEPROM błędy
+804988	Gurtzubringer (LIN), BF: uszkodzony czujnik węgla
+804989	Gurtzubringer (LIN), FA: uszkodzony czujnik holu
+80498A	Gurtzubringer (LIN), BF: Wypłynny włącznik końcowy
+80498B	Gurtzubringer (LIN), FA: uszkodzony przełącznik końcowy
+8049E0	Kodowanie: urządzenie sterowania nie jest kodowane
+8049E1	Kodowanie: wystąpiły błędy w kodowaniu
+8049E2	Kodyzacja: nielegalne podpisywanie danych
+8049E3	Kodowanie: Kodowanie nie pasuje do pojazdu
+8049E4	Kodowanie: nieprawdopodobne dane podczas transakcji
+E58468	Moduł sterowania BODY-CAN
+E58BFF	Wykrywanie błędów w sieci tylko do celów testowych
+E58C0C	Gurtzubringer (LIN), BF: Nieoczekiwana niewolnica LIN
+E58C0E	Gurtzubringer (LIN), FA: Nieoczekiwana lin-slave
+E58C10	Gurtzubringer (LIN), BF: Brak lin-slaw
+E58C13	Gurtzubringer (LIN), FA: Brak lin-slaw
+E58C15	Wykładnik ustawiania siedziby BFS (LIN): błędy wewnętrzne
+E58C17	Zmiana zestawu zasięgu BFS (LIN): Brak systemu LIN
+E58C18	Przełącznik do ustawiania siedziby BFS (LIN): nieoczekiwany ładunek LIN
+E58C19	Szybki przełącznik BFS (LIN): klawiszek jest włączony
+E58C1E	LIN Master A: Szkoły
+E58C3E	LIN Master B: Kursowy kurs
+E58C43	Ogrzewanie siedziby BF od tyłu (LIN): Brak ładunku LIN
+E58C44	Ogrzewanie siedziby BF od tyłu (LIN): Nieoczekiwane lin-slave
+E58C45	Ogrzewanie siedzące FA z tyłu (LIN): Brak ładunku LIN
+E58C46	Ogrzewanie siedziby FA z tyłu (LIN): Nieoczekiwane lin-slave
+E58C47	BF (LIN): brakująca lin-slave
+E58C48	BF (LIN): Nieoczekiwana lin-slave
+E58C49	Ogrzewanie siedzenia FA (LIN): brakujące słonecze LIN
+E58C4A	Ogrzewanie siedzenia FA (LIN): Nieoczekiwane podłoże LIN
+E58C4C	Szybkie ogrzewanie, przełącznik na środkową składkę z tyłu na lewo (LIN): Brak słupów LIN
+E58C4D	Szybkie ogrzewanie, przełącznik środkowy, tylne lewe (LIN): Nieoczekiwana lin-slave
+E58C4F	Szybkie ogrzewanie komfortu centralnego, tylne prawo (LIN): Brak lin-slaw
+E58C50	Szybkie ogrzewanie komfortu centralnego, od tyłu na prawej stronie (LIN): Nieoczekiwana lin-slave
+E59402	CAN-message, temperatura zewnętrzna (A_TEMP): brakuje
+E59406	CAN-Message, Parking Control (OP_PUBU_PKG): Brakuje
+E59408	CAN-message, blinking: Brak
+E5940A	CAN-message, blink direction (FLSDIR): Brak lub błęd CRC
+E5940E	CAN-message, data strona napędowa 2 (DT_PT_2): Brakuje
+E59410	CAN-message, blink direction (FLSDIR): żywe
+E59411	CAN-message, dimming (DIMMING): brakuje
+E59419	CAN-Message, Speed Vehicle (V_VEH): Brak lub błęd CRC
+E5941B	/CAN-message, /velocity vehicle (V_VEH): żywe
+E5941C	CAN-message, Speed Vehicle (V_VEH): wartość kwalifikacyjna
+E5941D	CAN-message, kilometry zasięg (KILOMETERSTAND): brakuje
+E5941F	CAN-message, clamps (CLEMMEN): Brak lub błąd CRC
+E59420	CAN-Message, Klemeny (Klemeny): żywe
+E59435	CAN-Message, Power Management (POWERMGMT_CTR_COS): brakuje
+E59437	CAN-Message, Relative Time (RELATIVE TIME): brakuje
+E59439	CAN-message, Status Anhaenger (STAT_ANHAENGER): Brakuje
+E5943D	CAN-message, Status Gang Rueckwaers (STAT_GANG_RUECKWAERTS): Brakuje
+E5943F	CAN-Message, Status Belt Kontaktowe rezerwacje (ST_BLT_CT_SOCCU): Brakuje
+E59441	CAN-Message, Status Climate Front (STAT_KLIMA_CIMIENTE): Brakuje
+E59445	CAN-Message, Status Parking Assistant (ST_PMA): Brakuje
+E59449	CAN-Message, Status Qualifier Rear-View (ST_QU_RV): Brakuje
+E5944D	CAN-message, Status Qualifier Top-View (ST_QU_TVIEW): Brakuje
+E59451	CAN-Message, Status Stabilization DSC (ST_STAB_DSC): Brak lub błąd CRC
+E59453	CAN-Message, Status Stabilization DSC (ST_STAB_DSC): żywe
+E59458	CAN-Message, Control FH SHD Central (Comfort) (CTR_FH_SHD_ZENTRALE): Brakuje
+E5945A	CAN-Message, Control Light Outside (CTR_LP_EX): Brak lub błęd CRC
+E5945C	CAN wiadomość, sterowanie światłem zewnętrznym (CTR_LP_EX):
+E5945D	CAN-message, Control Wiger Reck (CTR_WI_REAR): Brakuje
+E59460	CAN-Message, Control Central Locking (CTR_ZV): Brakuje
+E59464	CAN-Message, Range Vehicle (MILE_VEH): Brakuje
+E59466	CAN-message, ZV and folding state (STAT_ZV_KLAPPEN): Brakuje
+E59469	CAN-Message, Status Cabrio Dach (ST_CABRF): Brakuje
+E59470	CAN-message, Status Qualifier Rear-View (ST_QU_RV); żywe
+E59471	CAN-message, Status Qualifier Rear-View (ST_QU_RV); błędy CRC
+E59473	/CAN-message, Status Qualifier Top-View (ST_QU_TVIEW);
+E59474	/CAN-message, Status Qualifier Top-View (ST_QU_TVIEW); błędy CRC
+E59497	CAN-message, Status Precrash Master (ST_PCSH_MST): Timeout
+E59598	CAN-Message, Status Precrash Master (ST_PCSH_MST): błędy CRC
+E5959B	CAN-Message, Control Crash (CTR_CR): brakuje
+FFFFFF	nieznane miejsce błędu

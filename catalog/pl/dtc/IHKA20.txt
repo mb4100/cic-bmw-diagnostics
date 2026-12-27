@@ -1,0 +1,191 @@
+027800	Aktywny sposób oszczędności energii
+02FF78	Wpis błędu w zakresie błędów składników tylko do celów testowych
+801180	Zmrożenie silnika lub napęd centralny: błędy inicjalizacyjne
+801181	Zmrożenie silnika lub napęd centralny: błędy wewnętrzne silnika
+801182	Zmrożenie silnika lub napęd centralny: blokada
+801186	Silnik powietrze mieszane lub mieszane na lewo: błędy w inicjacji
+801187	Silnik powietrze mieszane lub mieszane na lewo: wewnętrzne błędy silnika
+801188	Silnik powietrze mieszane lub mieszane po lewej stronie: blokada
+801189	Silnik zderza się po prawej stronie: błędy inicjalizacyjne
+80118A	Węzeł napędowy na prawo: błędy wewnętrzne silnika
+80118B	Silnik Droga powietrze: blokowanie
+80118F	Silnik, podniebienie powietrza po lewej stronie: błędy w inicjalizacji
+801190	Silnik, podniebienie powietrza po lewej stronie: wewnętrzne błędy silnika
+801191	Silnik powietrza - podłogę po lewej stronie: blokowanie
+801192	Motor podwieżalny na prawo: błędy w inicjalizacji
+801193	Silnik, nadwozia podnóża w prawo: wewnętrzne błędy silnika
+801194	Silnik, podniebienie powietrza na prawej stronie: blokada
+80119B	Wykład silnika z przodu na lewo: błędy w inicjacji
+80119C	Wykład silnika z przodu na lewo: błędy wewnętrzne silnika
+80119D	Wykład silnika przednie lewo: blokada
+80119E	Wykład silnika w prawej przestrzeni: błędy w inicjacji
+80119F	Wykład silnika z przodu na prawo: błędy wewnętrzne silnika
+8011A0	Silnik przedni prawicowy: blokada
+8011A1	Motor Temperatura powietrza w tylnej części: błędy inicjalizacyjne
+8011A2	Silnik Temperatura powietrza w tylnej części: błędy wewnętrzne silnika
+8011A3	Motoryzacja temperatury powietrza w tylnej części: blokowanie
+8011AA	Przegląd silnika: błędy w inicjacji
+8011AB	Przegląd silnika: błędy wewnętrzne silnika
+8011AC	Przenoszenie powietrza do silnika: blokowanie
+8011AF	Sensor temperatury parowej: krótki wstrzyknięcie po przekroczeniu lub przerwie
+8011B0	Czujnik temperatury pary: krótki wstrzyknięcie do minus
+8011B1	Czujnik lub czujnik temperatury podnóża na lewo: krótki przełączenie po plusie lub przerwie
+8011B2	Sensor temperatury podnóża lub czujnik temperatury podnoża po lewej stronie: krótki wstrzyknięcie do minus
+8011B3	Czujnik temperatury podnóża po prawej stronie: krótki przełącznik po plusie lub przerwie
+8011B4	Czujnik temperatury podnóża po prawej stronie: krótki wstrzyknięcie do minus
+8011B5	Czujnik lub czujnik o temperaturze powietrza na lewo: krótki przełączenie po plusie lub przerwie
+8011B6	Sensor temperatury powietrza lub czujnik temperatury powietrze po lewej stronie: krótki wstrzyknięcie do minus
+8011B7	Sensor temperatury powietrza po prawej stronie: Przesłanie po plusie lub przerwie
+8011B8	Sensor temperatury powietrza po prawej stronie: krótki wstrzyknięcie do minus
+8011B9	Potencjometr warstwy: krótki okres po plusie lub przerwie
+8011BA	Potencjeometr warstwy: krótki termin po minusie
+8011C1	Zewnętrzne pole sterowania FBM i dźwiękiem: wykryte klawisze klawiszowe
+8011C4	Zewnętrzne pole FBM i audio: wykryto błędy wewnętrzne w elektronikach
+8011C6	Zewnętrzne pole sterowania klimatycznym: wykryte klawisze
+8011C9	Zewnętrzne pole sterowania klimatem: uszkodzony czujnik temperatury wewnętrznej
+8011CA	Zewnętrzne pole sterowania klimatycznym: wykryte wewnętrzne błędy w elektronikach
+8011CB	Zewnętrzne pole sterowania klimatycznym: wykryte podpływy lub nadpłynności
+8011F6	Moduł PTC: przełączenie lub przerwanie w linii grzewczej
+8011F7	Moduł PTC: błędy w komunikacji
+8011F8	Moduł PTC: nadtemperatura
+8011F9	Moduł PTC: Redukcja mocy ciepła z powodu zarządzania energią
+8011FA	Moduł PTC: pod napięciem lub nad napięciem
+801204	Stopień końcowy: krótki lub zablokowany
+801205	Stopień przepływu: Aktywne ograniczenie nadtemperatury
+801206	Stopień przepływu: wykryto nadpłynę lub podpłynność
+801207	Stopień przepływu: przerwanie silnika
+801208	Stopień odbioru: aktywne ograniczenie prądu
+801209	Stopień przeczytania: błędy w komunikacji
+80120A	LIN: nie udało się zwrócić na adres
+80120D	Wykryte pod napięciem
+80120E	Wykryto nadpłynność
+80120F	Nie można komunikować się z AC_LIN1
+801218	eKMV: Wyłączenie w związku z nadprzedzeniem lub pod napięciem
+801219	eKMV: nadtemperatura inwerter
+801222	Kompresor: Wyłączone z powodu braku uwalniania DME
+801223	Kompresor: Wyłączone z powodu funkcjonalnych warunków obszaru
+801224	Kompresor: Wyłączanie z powodu nadciśnienia w kręgu chłodniczego
+801225	Kompresor: wyłączanie z powodu niskiego ciśnienia w cyklu chłodniczego
+801228	Zarządzanie energią elektryczną: zmniejszenie wydajności pęcherza
+80122D	Scenario centralny napęd: wykrywanie śladów nie jest możliwe
+80122E	Mikrowy przełącznik centralny napęd: stan włączenia nie jest wiarygodny
+80122F	Wbudowany niewłaściwy odmianę części audio
+801230	Kodowanie: wystąpiły błędy w kodowaniu
+801231	Kodowanie: Kodowanie nie pasuje do pojazdu
+801232	Kodowanie: nieprawdopodobne dane podczas transakcji
+801233	Kodowanie: urządzenie sterowania nie jest kodowane
+801234	Kodyzacja: nielegalne podpisywanie danych
+801235	Mieszaniny
+801236	Mikrofilter: krótki wstrzyknięcie po przekroczeniu lub przerwie
+801237	Gotowe ogrzewanie: zmniejszenie mocy HHS z powodu zarządzania energią
+80124D	eKMV: Wyłączenie z powodu błędów klimatu obróbki w chłodnym środku
+80124E	eKMV: Wyłączenie z powodu błędu w obudowie zapalniczce do przechowywania wysokiej napięcia
+801251	eKMV: Odłączone z powodu problemów z uruchomieniem
+801252	eKMV: błędy wewnętrzne elementów
+801253	eKMV: Redukcja mocy z działalności klimatycznej poprzez zarządzanie energią
+801254	eKMV: Redukcja mocy klimatyzacji stacjonarnej dzięki zarządzaniu energią
+E7040B	K-CAN Fizyczne błędy autobusowe
+E70414	Autobus modułu sterowania K-CAN
+E70BFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+E70C1E	AC-LIN: Defrosting silnika lub centralny napęd nie reaguje
+E70C20	AC-LIN: silnik powietrze mieszane lub mieszane na lewo: nie odpowiada
+E70C21	AC-LIN: silnik nie reaguje
+E70C23	AC-LIN: silnik, podwieźniający podłogę na lewo nie odpowiada
+E70C24	AC-LIN: silnik, podniebienie powietrza, nie odpowiada
+E70C27	AC-LIN: silnik nie reaguje
+E70C28	AC-LIN: silnik przednia prawica nie reaguje
+E70C29	AC-LIN: silnik Temperatura powietrza w tylnej części nie odpowiada
+E70C2B	AC-LIN: silnik nie reaguje na ciśnienie świeżego powietrza
+E70C2C	AC-LIN: silnik nie reaguje
+E70C2D	AC-LIN: Nie odpowiada na poziom odczytu
+E70C30	EKMV nie odpowiada
+E70C31	AC-LIN: Moduł PTC nie odpowiada
+E70C32	K-LIN: Nie odpowiada.
+E70C33	K-LIN: Odbiór słuchu nie odpowiada
+E70C34	K-LIN: Oddział audio lin bus komunikacja została zaburzona (CRC, KOM błąd)
+E70C35	K-LIN: Niewykonała się komunikacja z linbusem klimatycznym.
+E70C36	Przekaz zasilania AC-LIN: skrót do ziemi
+E70C37	Zasilanie AC-LIN: skrót do Ubatt lub otwarty korytarz
+E70C38	eKMV: Odłączone z powodu błędów w komunikacji LIN
+E71401	K-CAN Botschaft (A_TEMP, 0x2CA, FA): nieważny sygnał TEMP_EX
+E71402	K-CAN Botschaft (A_TEMP, 0x2CA, FA): nieważny sygnał TEMP_EX_UNFILT
+E71403	K-CAN Botschaft (BEDIENUNG_KLIMA_SH, 0x1DA, FA): nieważny sygnał OP_HTCL_RMAC
+E71404	K-CAN Botschaft (BEDIENUNG_KLIMA_SH, 0x2A2, FA): nieważny sygnał OP_IVNT
+E71405	K-CAN Botschaft (BEDIENUNG_KLIMA_SH, 0x2A2, FA): nieważny sygnał OP_PFN_AMOD
+E71406	K-CAN wiadomość (DT_PT_2 , 0x3F9, FA): Timeout
+E71407	K-CAN Botschaft (DT_PT_2 , 0x3F9, FA): nieważny sygnał ST_DRV_VEH
+E71408	K-CAN Botschaft (DT_PT_2 , 0x3F9, FA): nieważny sygnał TEMP_ENG_DRV
+E7140C	K-CAN wiadomość (DIMMUNG, 0x202, FA): Timeout
+E7140D	K-CAN Botschaft (DIMMUNG, 0x202, FA), nieważny sygnał CTR_ILUM_SW
+E7140E	K-CAN wiadomość (TORQ_CRSH_1, 0xA5, FA): Timeout
+E71410	K-CAN Botschaft (TORQ_CRSH_1, 0xA5, FA): wartość nieważna AVL_RPM_ENG_CRSS
+E71411	K-CAN wiadomość (jednostki, 0x2F7, FA): Timeout
+E71412	K-CAN Botschaft (EINHEITEN, 0x2F7, FA): wartość UN_TEMP nieważna
+E71414	K-CAN wiadomość (A_TEMP, 0x2CA, FA): Timeout
+E71415	K-CAN wiadomość (FAHRZEUGTYP, 0x388, FA): TYP_STE invalid value
+E71416	K-CAN wiadomość (FZZSTD, 0x3A0, FA): Timeout
+E71418	K-CAN Botschaft (FZZSTD, 0x3A0, FA): nieważny sygnał ST_ILK_ERRM_FZM
+E71419	K-CAN wiadomość (V_VEH, 0x1A1, FA): Timeout
+E7141A	K-CAN Botschaft (V_VEH, 0x1A1, FA): nieważny sygnał V_VEH_COG
+E7141E	K-CAN wiadomość (KLEMMEN, 0x12F, FA): Timeout
+E7141F	K-CAN Botschaft (KLEMMEN, 0x12F, FA): Signal nieważny ST_KL
+E71420	K-CAN Botschaft (KLEMMEN, 0x12F, FA): nieważny sygnał ALIV_COU_KL
+E71421	K-CAN wiadomość (LCD_BRIG_CLCTR, 0x393, FA): Timeout
+E71422	K-CAN Botschaft (LCD_BRIG_CLCTR, 0x393, FA): nieważny sygnał DSTN_LCD_LUM
+E71423	K-CAN Botschaft (LCD_BRIG_CLCTR, 0x393, FA): DMPNG_LCD_LUM nieważny sygnał
+E7142B	K-CAN wiadomość (POWERMGMT_CTR_COS, 0x3B3, FA): Timeout
+E7142C	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): wartość nieważna SLCTN_SPCOS
+E7142D	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): nieważna wartość CTR_PWR_SPCOS
+E7142E	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): nieważna wartość CTR_PWR_COS
+E7142F	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): nieważna wartość CTR_PCOS
+E71430	K-CAN wiadomość (STAT_FOG_UP_FRONT, 0x2D1, FA): Timeout
+E71431	K-CAN Botschaft (STAT_FOG_UP_FRONT, 0x2D1, FA): wartość nieważna DT_FOG _WDW_FT
+E71432	K-CAN Botschaft (STAT_FOG_UP_FRONT, 0x2D1, FA): wartość nieważna DT_TEMP_WDW_FT
+E71433	K-CAN wiadomość (STAT_BFS, 0x22A, FA): Timeout
+E71434	K-CAN Botschaft (STAT_BFS, 0x22A, FA): nieważny sygnał ST_SHTR_PS
+E71435	K-CAN Message (ST_CABRF, 0x342, FA): Timeout
+E71436	K-CAN Botschaft (ST_CABRF, 0x342, FA): nieważny sygnał ST_PO_CABRB
+E71437	K-CAN Botschaft (ST_CABRF, 0x342, FA): nieważny sygnał ST_PO_CABR F_RETRF
+E71438	K-CAN wiadomość (STAT_DRUCK_KAELTE, 0x2D2, FA): Timeout
+E71439	K-CAN Botschaft (STAT_DRUCK_KAELTE, 0x2D2, FA): nieważny sygnał DT_PSEN_RFCI
+E7143A	K-CAN wiadomość (STAT_FAS, 0x232, FA): Timeout
+E7143B	K-CAN Botschaft (STAT_FAS, 0x232, FA): nieważny sygnał ST_SHTR_DR
+E7143C	K-CAN wiadomość (ST_HVSTO_1, 0x1FA, FA): Timeout
+E7143D	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): nieważny sygnał RQ_COOL_HVT
+E7143E	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): nieważny sygnał ST_VA_COOL_HVT
+E7143F	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): nieważny sygnał ST_CSOV_HVT
+E71440	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): nieważny sygnał AVL_TEMP_HV STO
+E71441	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): nieprawidłowy sygnał AVL_TEMP_HTEX_HvSTO
+E71442	K-CAN wiadomość (STAT_ENG_STA_AUTO, 0x30B, FA): Timeout
+E71443	K-CAN Botschaft (STAT_ENG_STA_AUTO, 0x30B, FA): nieważny sygnał ST_FN_MSA
+E71444	K-CAN wiadomość (STAT_SCHULTING_FOND, 0x2D3, FA): Timeout
+E71445	K-CAN Botschaft (STAT_SCHICHTUNG_FOND, 0x2D3, FA): nieważny sygnał DT_STRA_RC_AIC
+E71447	K-CAN wiadomość (STAT_SENSOR_AUC, 0x2D0, FA): Timeout
+E71448	K-CAN Botschaft (STAT_SENSOR_AUC, 0x2D0, FA): nieważny sygnał DT_SEN_AUC
+E71449	K-CAN wiadomość (ST_SOLS, 0x3D3, FA): Timeout
+E7144A	K-CAN Botschaft (ST_SOLS, 0x3D3, FA): nieważny sygnał ST_SOLs_DR
+E7144B	K-CAN Botschaft (ST_SOLS, 0x3D3, FA): nieważny sygnał ST_SOLs_PS
+E7144C	K-CAN wiadomość (ST_VA_HVBTC, 0x389, FA): Timeout
+E7144D	K-CAN Botschaft (ST_VA_HVBTC, 0x389, FA): nieważny sygnał ST_CSOV_AIC
+E7144E	K-CAN wiadomość (STAT_Ventil_Klima, 0x2D6, FA): Timeout
+E7144F	K-CAN Botschaft (STAT_Ventil_Klima, 0x2D6, FA): ST_AIC_CMPR_CLT nieważny sygnał
+E71451	K-CAN wiadomość (DT_PT_1 , 0x3FB, FA): Timeout
+E71452	K-CAN wiadomość (CTR_ACCM, 0x38C, FA): Timeout
+E71453	Sygnał RLS_ACCM nieważny
+E71454	K-CAN Botschaft (CTR_ACCM, 0x38C, FA): nieważny sygnał PWR_ACCM_MAX
+E71455	K-CAN Botschaft (DT_PT_1, 0x3FB, FA): Signal nieważny ST_INFS_DRV
+E71456	K-CAN Botschaft (CTR_SFYC_1, 0x280, FA): nieważny sygnał CTR_AL_SFYc
+E71457	K-CAN Botschaft (CTR_SFYC_1, 0x280, FA): nieważny sygnał CTR_OP_AIC_SFYc
+E71458	K-CAN wiadomość (HT_MGT_ENG_CTR, 0x1B9, FA): Timeout
+E71459	K-CAN Botschaft (HT_MGT_ENG_CTR, 0x1B9, FA): nieważny sygnał LIM_TORQ_CRSH_ACCM
+E7145A	K-CAN Botschaft (HT_MGT_ENG_CTR, 0x1B9, FA): nieważny sygnał RQ_HTFL_DME
+E7145B	K-CAN wiadomość (STAT_ZV_KLAPPEN, 0x2FC, FA): Timeout
+E7145C	K-CAN (STAT_ZV_KLAPPEN, 0x2FC, FA): ST_CLSY
+E71465	K-CAN wiadomość (SU_SW_DRDY_2, 0x3E6, FA): Timeout
+E71466	K-CAN Botschaft (SU_SW_DRDY_2, 0x3E6, FA): nieważny sygnał AVL_MOD_SW_DDY_INTR
+E71467	K-CAN wiadomość (FLLUPT_KLEMME_30G_F, 0x3AC, FA): Timeout
+E71468	K-CAN Botschaft (FLLUPT_KLEMME_30G_F, 0x3AC, FA): nieważny sygnał FLLUPT_ KL_30_ERCTR
+E71469	K-CAN wiadomość (FLLUPT_GPWSUP, 0x3BE, FA): Timeout
+E7146A	K-CAN Botschaft (FLLUPT_KLEMME_30G_F, 0x3BE, FA): nieważny sygnał FLLUPT_GPWSUP
+E7146F	K-CAN Botschaft (STAT_FUNKSCHLUESSEL, 0x23A,FA): nieważny sygnał OP_KEY_BUT_SPFN
+FFFFFF	nieznane miejsce błędu

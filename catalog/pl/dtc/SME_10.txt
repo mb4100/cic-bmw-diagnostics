@@ -1,0 +1,283 @@
+020700	Aktywny sposób oszczędności energii
+020708	Kodowanie: urządzenie sterowania nie jest kodowane
+020709	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02070A	Kodowanie: podpis danych kodujących nieważne
+02070B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02070C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF07	Wpis do pamięci błędów w zakresie komponentów tylko do celów testowych
+21F000	HVS: Główny przełącznik (K2): krótki przełącznik według masy
+21F001	HVS: Przełącznik główny (K2): przełączenie krótkie do Ubatt
+21F002	HVS: Główny przełącznik (K2): przewód otwarty
+21F003	HVS: Główny przełącznik (K1): krótki przełącznik według masy
+21F004	HVS: Główny przełącznik (K1): przełączenie krótkie do Ubatt
+21F005	HVS: Główny przełącznik (K1): przewód otwarty
+21F006	HVS: Główny przełącznik (K3): krótki przełącznik według masy
+21F007	HVS: Przełącznik główny (K3): przełączenie krótkie do Ubatt
+21F008	HVS: Główny przełącznik (K3): przewód otwarty
+21F009	HVS: Główny przełącznik (K2): błędy kierowcy
+21F00A	HVS: Główny przełącznik (K1): błędy kierowcy
+21F00B	HVS: Główny przełącznik (K3): błędy kierowcy
+21F00F	HVS: Główny (słoneczny) przełącznik: krótki przełącznik według masy
+21F011	SME: Dane EEPROM NV mają wartości początkowe
+21F015	SME: Przekaz napięcia wewnętrznego - 5V napięcie zbyt niskie
+21F016	HVS: Przekazywanie energii elektrycznej CSC- - Krótki zakres w masie
+21F017	HVS: CSC- - Krótki przejazd do Ubatt
+21F018	HVS: Przekazywanie energii elektrycznej CSC - otwarta linia
+21F019	HVS: CSC błędy kierowcy
+21F01A	HVS: Przekazanie energii elektrycznej U/i-Sensor - Krótki przełączenie według masy
+21F01B	HVS: Przekazanie energii elektrycznej U/i-Sensor - Krótki kontakt do Ubatt
+21F01C	HVS: Przekaz elektryczny U/i-dysensor - przewód otwarty
+21F01D	SME: Wartości czasu rzeczywistego nie są wiarygodne
+21F01E	SME: Wykonane w błędnym czasie
+21F020	Węzełkowy: krótki zakład według masy
+21F021	Węzeł kułowy: włączenie do Ubatt
+21F022	Węzełkowy: przewodnik otwarty
+21F023	Węzeł kułowy: błędy kierowcy
+21F025	HVS: Czujnik Kuhlung: ausserhalb Bereich (oben)
+21F026	HVS: Temp.-Sensor Kuhlung: ausserhalb Bereich (unten)
+21F027	HVS: Temperaturowy czujnik chłodzenia: krótki zakres według masy
+21F028	HVS: Sensor temp. Chłodzenie: krótki przewód do ubatt lub otwarty przewód
+21F029	SME: EEPROM, NV - błędy w odczytaniu danych
+21F02A	SME: EEPROM, NV - błędy w pisaniu
+21F02B	SME: nieoczekiwany reset
+21F02D	SME: Defekt RAM w fazie inicjacji
+21F02E	SME: Defekt RAM w fazie przejściowej
+21F030	SME: ROM Wady w fazie przejściowej
+21F035	HVS: U/i-Sensor - CRC-Fehler bei Empfang auf Sensor
+21F037	HVS: U/i sensor - CRC błędy pamięci programowej
+21F038	HVS: U/i czujnik - CRC błędy danych kalibracyjnych na głównym kontrolerze
+21F039	HVS: U/i czujnik - błędy zasilania napięcia frontowy element konstrukcyjny
+21F03A	HVS: U/i czujnik - błędy napięcie odniesienia frontowy element konstrukcyjny
+21F03C	HVS: U/i czujnik - błędy danych kalibracyjnych frontowy element końcowy
+21F03D	HVS: U/i czujnik - przepaść przewodu
+21F041	Sensor U/i: błędy w konfiguracji konstrukcji frontowej
+21F042	U/i-Sensor: Uberlauf Strommessung
+21F043	U/i-Sensor: Uberlauf Messung Ubatt
+21F044	U/i-Sensor: Uberlauf Messung Uk2
+21F045	U/i-Sensor: Uberlauf Messung Uq
+21F046	U/i-Sensor: Messbereichsuberschreitung Stromsensor (oben)
+21F047	U/i-Sensor: Messbereichsuberschreitung Stromsensor (unten)
+21F048	U/i-Sensor: Messbereichsuberschreitung Ubatt (oben)
+21F049	U/i-Sensor: Messbereichsuberschreitung Ubatt (unten)
+21F04A	U/i-Sensor: Messbereichsuberschreitung Uk2 (oben)
+21F04B	U/i-Sensor: Messbereichsuberschreitung Uk2 (unten)
+21F04C	U/i-Sensor: Messbereichsuberschreitung Uq (oben)
+21F04D	U/i-Sensor: Messbereichsuberschreitung Uq (unten)
+21F04E	HVS: U/i-Sensor - Steuerungsmodul BUS OFF
+21F04F	HVS: U/i-Sensor Layer - CRC błędy wykryte w MŚP
+21F050	HVS: U/i czujnik - błąd w trybie działania
+21F052	HVS: U/i czujnik - błędy kierowcy
+21F054	Część 30C: wartość poza obszarem górnym
+21F055	Klemme30F: wartość poza obszarem górnym
+21F056	Przyczep 15: wartość poza obszarem górnym
+21F057	HVS: Wyłączenie odruchu dromu HW periferia - nieprawidłowa
+21F058	HVS: Odłączenie trumu odpoczynkowego MŚP - Timeout do wykrywania diagnostyków przebiegu
+21F059	HVS: Odłączenie tramwaju do pracy MŚP - Timeout w następstwie
+21F05E	HVS: U/i czujnik - wewnętrzne błędy czujnika U/i
+21F06E	HVS: CSC CAN: brakuje CSC
+21F080	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 1 poza obszarem (powyżej)
+21F081	HVS: Funkcja CSC: minimum. napięcie komórkowe w modułowi 1 poza obszarem (poniżej)
+21F082	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 2 poza obszarem (powyżej)
+21F083	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 2 poza obszarem (poniżej)
+21F084	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 3 poza obszarem (powyżej)
+21F085	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 3 poza obszarem (poniżej)
+21F086	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 4 poza obszarem (powyżej)
+21F087	HVS: Funkcja CSC: minimum. napięcie komórkowe w modułowi 4 poza obszarem (poniżej)
+21F088	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 5 poza obszarem (powyżej)
+21F089	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 5 poza obszarem (poniżej)
+21F08A	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 6 poza obszarem (powyżej)
+21F08B	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 6 poza obszarem (poniżej)
+21F08C	HVS: Funkcja CSC: minimum napięcie komórkowe w module 7 poza obszarem (powyżej)
+21F08D	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 7 poza obszarem (poniżej)
+21F08E	HVS: Funkcja CSC: minimum. napięcie komórkowe w module 8 poza obszarem (powyżej)
+21F08F	HVS: Funkcja CSC: minimum. napięcie komórkowe w modulu 8 poza obszarem (poniżej)
+21F090	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 1 ausserhalb Bereich (oben)
+21F091	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 1 ausserhalb Bereich (unten)
+21F092	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 2 ausserhalb Bereich (oben)
+21F093	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 2 ausserhalb Bereich (unten)
+21F094	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 3 ausserhalb Bereich (oben)
+21F095	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 3 ausserhalb Bereich (unten)
+21F096	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 4 ausserhalb Bereich (oben)
+21F097	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 4 ausserhalb Bereich (unten)
+21F098	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 5 ausserhalb Bereich (oben)
+21F099	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 5 ausserhalb Bereich (unten)
+21F09A	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 6 ausserhalb Bereich (oben)
+21F09B	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 6 ausserhalb Bereich (unten)
+21F09C	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 7 ausserhalb Bereich (oben)
+21F09D	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 7 ausserhalb Bereich (unten)
+21F09E	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 8 ausserhalb Bereich (oben)
+21F09F	HVS: Funkcja CSC: mind. ein T-Sensor im Modul 8 ausserhalb Bereich (unten)
+21F0A0	HVS: Funkcja CSC: Moduł napięcia 1 poza zasięgiem (High)
+21F0A1	HVS: Funkcja CSC: Moduł napięcia 1 poza zasięgiem (Low)
+21F0A2	HVS: Funkcja CSC: Moduł napięcia 2 poza zasięgiem (High)
+21F0A3	HVS: Funkcja CSC: Moduł napięcia 2 poza zasięgiem (Low)
+21F0A4	HVS: Funkcja CSC: Moduł napięcia 3 poza zasięgiem (High)
+21F0A5	HVS: Funkcja CSC: Moduł napięcia 3 poza zasięgiem (Low)
+21F0A6	HVS: Funkcja CSC: Moduł napięcia 4 poza zasięgiem (High)
+21F0A7	HVS: Funkcja CSC: Moduł napięcia 4 poza zasięgiem (Low)
+21F0A8	HVS: Funkcja CSC: Moduł napięcia 5 poza zasięgiem (High)
+21F0A9	HVS: Funkcja CSC: Moduł napięcia 5 poza zasięgiem (Low)
+21F0AA	HVS: Funkcja CSC: Moduł napięcia 6 poza zasięgiem (High)
+21F0AB	HVS: Funkcja CSC: Moduł napięcia 6 poza zasięgiem (Low)
+21F0AC	HVS: Funkcja CSC: Moduł napięcia 7 poza zasięgiem (High)
+21F0AD	HVS: Funkcja CSC: Moduł napięcia 7 poza zasięgiem (Low)
+21F0AE	HVS: Funkcja CSC: Moduł napięcia 8 poza zasięgiem (High)
+21F0AF	HVS: Funkcja CSC: Moduł napięcia 8 poza zasięgiem (Low)
+21F0B0	HVS: Funkcja CSC: otwarty przewód pomiaru napięcia komórkowego wystąpił
+21F0B1	HVS: Funkcja CSC: uszkodzona jednostka symetryczna
+21F0B3	HVS: Funkcja CSC: wystąpiła odłączenie termiczne
+21F0B4	HVS: Funkcja CSC: Otrzymanie nieprawidłowego zapytania
+21F0B5	HVS: Funkcja CSC: nie można symetryzować, osiągnięto najniższe napięcie symetryczne
+21F0B6	HVS: Funkcja CSC: CSC Wake-Up uszkodzona
+21F0B7	HVS: Funkcja CSC: Komunikacja Frontend/CSC nie działa
+21F0B8	HVS: Funkcja CSC: nieprawdziwy CAN DB
+21F0B9	HVS: Funkcja CSC: CAN wykryte awarie komunikacyjne
+21F0BA	HVS: Funkcja CSC: nie przeszła próby ADC 1 LTC6802
+21F0BB	HVS: Funkcja CSC: nie przeszła próby ADC 2 LTC6802
+21F0BC	HVS: Funkcja CSC: LTC6801 Nie zdał samotestu
+21F0BD	HVS: Funkcja CSC: RAM nie przeszedł testu samodzielnego
+21F0BE	HVS: Funkcja CSC: ROM nie zdał testu samodzielnego
+21F0BF	HVS: Funkcja CSC: otwarty przewód wykonanego pomiaru T
+21F0C0	HVS: Funkcja CSC: błędy w zakresie plazybilności napięcia komórkowego
+21F0C1	HVS: Funkcja CSC: błędy w temperaturze komórki
+21F0C2	HVS: Funkcja CSC: krytyczny błąd sprzętu
+21F100	Serwis odłączony: nie jest włączony
+21F101	Service Disconnect: nieprawdopodobna ocena
+21F102	Krash: Wykryto krash I (ACAN, odwracalny)
+21F103	Zastanawianie: Zastanawienie II (ACAN i KL30C, nieodwracalne)
+21F104	12 V zasilanie (KL 30 F): pod napięciem
+21F105	12 V zasilanie (KL 30 F): nadpłynność
+21F106	Przegląd awarii (KL 30 C): pod napięciem
+21F107	Węzeł kułowy: nie może się zamknąć
+21F108	Węzeł kuchenny: nie otwiera się
+21F10A	HVS: Główny przełącznik: osiągnięty okres trwania życia
+21F10B	HVS: Główny przełącznik: neg.
+21F10C	HVS: Główny przełącznik: neg. Nie można zamknąć zabezpieczeń
+21F10D	Przegląd elektryczny: wykrycie nadprzemiany
+21F10E	HVS: Główny przełącznik: podłączony
+21F10F	HVS: Główne zasłony: nie można zamykać zabezpieczeń
+21F110	Główny przełącznik: wyłączone pod ciężarem
+21F113	Obserwacja prądu: przekroczenie tolerancji poniżej granicy prądu
+21F114	Przegląd prądu: przekroczenie tolerancji górny limit prądu
+21F123	Celem jest ograniczenie napięcia.
+21F124	Tłumienie komórkowe - Przekroczenie tolerancji poniżej granicy napięcia
+21F127	Elektryczne urządzenia:
+21F128	Spinaczka baterii: przekroczenie tolerancji poniżej granicy napięcia
+21F129	HVS: HV-Interlock: kein Signal erzeugt
+21F12A	HV Interlock: otwarty przewód
+21F12B	HV-Interlock: krótki przełącznik w ścieżce
+21F12C	HV-Interlock: krótki przejazd do Ubatt
+21F12D	HV-Interlock: krótko zamknięte według masy
+21F130	Przegląd izolacji - błędy izolacyjne w całym systemie (ochrona zamknięta)
+21F133	Przegląd izolacji - ostrzeżenie o izolacji w całym systemie (ochrona zamknięta)
+21F138	HVS: Przegląd izolacji - wewnętrzne błędy izolacji (ochrona otwarta)
+21F13A	HVS: Praktyka nadzoru izolacji - Odłączona kontrola izolacji
+21F13B	HVS: Przegląd izolacji - wewnętrzne ostrzeżenie o izolacji (zabezpieczenie otwarte)
+21F13E	Przekaz - Przekręcanie prądu
+21F140	Zgłoszenie - zbyt długi czas
+21F141	Zgłoszenie - czas jest za krótki
+21F142	Przedpowiadomienie - wykryte krótkie zakończenie w środkowym kręgu
+21F144	Plausibility Elektryczna wartość - Elektryczna nieprawdopodobna.
+21F146	HVS: Płuszczność napięcia międzyokołowego - napięcie nieprawidłowe, brak wartości zamiennego
+21F147	HVS: Mierzenie napięcia komórkowego - niezależne od jednego lub kilku napięć komórkowych
+21F148	HVS: Płuszczność napięcia akumulatora - pomiar napięcia HV niewłaściwy, wartość zamienną w użyciu
+21F149	HVS: Plausibility Bateria napięcia - pomiar napięcia HV nie jest wiarygodny, brak wartości zamiennego
+21F150	HVS: Plausibility Bateria napięcia - Modułowe napięcie niespodziwne
+21F151	HVS: Płuszczność napięcia baterii - Spłynność komórek nieprzewidywalna
+21F152	HVS: Plausibilność czujników napięcia Moduł 1 - Napęty niewiarygodne
+21F153	HVS: Plausibilność czujników napięcia Moduł 2 - Napęty niewiarygodne
+21F154	HVS: Plausibilność czujników napięcia Moduł 3 - Napęty niewiarygodne
+21F155	HVS: Plausibilność czujników napięcia Moduł 4 - Spannik nieprzewidywalny
+21F156	HVS: Plausibilność czujników napięcia Moduł 5 - Spannik niewiarygodny
+21F157	HVS: Plausibilność czujników napięcia Moduł 6 - Spannik niewiarygodny
+21F158	HVS: Plausibilność czujników napięcia Moduł 7 - Spannik niewiarygodny
+21F159	HVS: Plausibilność czujników napięcia Moduł 8 - Spannik niewiarygodny
+21F15B	HVS: Temperatury komórek - Temperatura modułu 1/8 niewyraźna
+21F15C	HVS: Temperatury komórek - Temperatura modułu 2/8 niewyraźna
+21F15D	HVS: Temperatury komórek - Temperatura modułu 3/8 niewyraźna
+21F15E	HVS: Temperatury komórek - Temperatura modułu 4/8 niewyraźna
+21F15F	HVS: Temperatury komórek - Temperatura modułu 5/8 niewyraźna
+21F160	HVS: Temperatury komórek - Temperatura modułu 6/8 niewyraźna
+21F161	HVS: Temperatury komórek - Temperatura modułu 7/8 niewyraźna
+21F162	HVS: Temperatury komórek - Temperatura modułu 8/8 nie do uznania
+21F163	HVS: Temperatury komórek: zbyt wiele czujników jest niewiarygodne
+21F167	HVS: Temperatury komórki - 1/8 temperatury modułu
+21F168	HVS: Temperatury komórki - niewykonane temperatury modułu 2/8
+21F169	HVS: Temperatura komórki - temperatura modułu 3/8 wygasła
+21F16A	HVS: Temperatura komórki - temperatura modułu 4/8 wygasła
+21F16B	HVS: Temperatury komórek - Moduły 5/8
+21F16C	HVS: Temperatura komórki - temperatura modułu wygasła 6/8
+21F16D	HVS: Temperatury komórek - temperatury modułów 7/8 wygasły
+21F16E	HVS: Temperatury komórki - niewykonanie temperatur modułu 8/8
+21F16F	HVS: Temperatury komórek: wysoka temperatura, ograniczenie mocy aktywne
+21F170	HVS: Temperatura komórki: 1/8 nadtemperatury
+21F171	HVS: Temperatura komórki: 2/8 nadtemperatury
+21F172	HVS: Temperatura komórki: 3/8 nadtemperatury
+21F173	HVS: Temperatura komórki: 4/8 nadtemperatury
+21F174	HVS: Temperatura komórki: 5/8 nadtemperatury
+21F175	HVS: Temperatura komórki: 6/8 nadtemperatury
+21F176	HVS: Temperatura komórki: 7/8 nadtemperatury
+21F177	HVS: Temperatura komórki: 8/8 nadtemperatury
+21F17B	HVS: Zatrudnienia baterii: Niski SOH (graniczny poziom błędu)
+21F180	Stan ładowania: osiągnięcie krytycznego górnego limitu SoC
+21F181	Stan ładunku: osiągnięcie krytycznego dolnego limitu SoC
+21F183	HVS: Obserwacja komórek: komórki są bardzo niezrównoważone
+21F186	HVS: Obserwacja komórek: wykryto defekt komórkowy
+21F187	HVS: Obserwacja komórek: zaobserwowano niską ładowanie
+21F18A	Wyłączenie głównych przełączników po błędach
+21F18C	Zapobieganie podłączeniu - Ochrona przed nadgrzewaniem
+21F18D	Zapobiega przełączeniu - Maksymalna liczba przypadków nieprawidłowych.
+21F18E	Zapobieganie podłączeniu - napięcie międzyokołowe poza dopuszczalnym zakresem
+21F18F	Zabrania się włączenia - Nie spełnione cechy bezpieczeństwa
+21F190	HVS: Nie można przełączyć - wprowadzono bit transportu
+21F191	HVS: Nie można włączyć - Ochrona odładowania jest aktywna, CSC jest gotowa
+21F192	HVS: Zabrania podłączenia - NM nieaktywny
+21F193	HVS: Wyłączenie głównej ochrony - aktywny tryb flash
+21F195	HVS: Nie ma możliwości łączenia, podejrzenie przerwania kontaktu przez zabezpieczenie.
+21F1A0	Koncepcja bezpieczeństwa, poziom 2: bateria o wysokiej mocy, temperatura zbyt wysoka lub nieznana
+21F1A1	Koncepcja bezpieczeństwa, poziom 2: bateria wysokiego napięcia, napięcie zbyt niskie/wysokie lub nieznane
+21F1A2	SME: Koncepcja bezpieczeństwa - Poziom 3 Otwór zabezpieczający po wycofaniu czasu dla przebiegu wątroby
+21F1A3	Koncepcja bezpieczeństwa, poziom 2: akumulator wysokiego napięcia, prąd zbyt niski/wysoki lub nieznany
+21F1A4	SME: Koncepcja bezpieczeństwa - zachowanie 11
+21F1A5	SME: Koncepcja bezpieczeństwa - zachowanie 12
+21F1A6	SME: Koncepcja bezpieczeństwa - zachowanie 13
+21F1A7	Koncepcja bezpieczeństwa, poziom 2: MŚP
+21F1A8	Koncepcja bezpieczeństwa, poziom 2: MŚP, niepowodzenie testowania ścieżki przejścia
+21F1A9	HVS: Poziom1 - Niepowodzenie testowania ścieżki przełączenia K1
+21F1B0	HVS: Poziom1 - Niepowodzenie testowania ścieżki odłączenia K2
+21F1B1	HVS: Poziom1 - Niepowodzenie testowania ścieżki odłączenia K3
+21F1B2	HVS: Poziom 2 - Odładowanie wykryte
+21F1B3	HVS: Poziom 2 - Timeout przełączenie ścieżki testowania komputerów bezpieczeństwa
+21F1B4	SME: Koncepcja bezpieczeństwa - błędy w czasie obserwacji
+21F1B5	SME: Koncepcja bezpieczeństwa - próba procesora nie powiodła się
+21F1B6	Koncepcja bezpieczeństwa, poziom 3: MŚP, reset kalkulatora bezpieczeństwa
+21F1B7	SME: Koncepcja bezpieczeństwa - Reset głównych komputerów przez Watchdog
+21F1B8	SME: Koncepcja bezpieczeństwa - wykrycie niespójnej pamięci RAM
+21F1B9	Koncepcja bezpieczeństwa, poziom 3: MŚP, osiągnięte maksymalne liczba cykli resetów
+21F1BA	SME: Koncepcja bezpieczeństwa - wyłączenie po poziomie2
+21F1BB	SME: Koncepcja bezpieczeństwa - błędy w pamięci ECC
+21F1BC	SME: Koncepcja bezpieczeństwa - niewykonanie przerwy
+21F1BD	SME: Koncepcja bezpieczeństwa - Reset głównych komputerów przez komputery bezpieczeństwa
+21F1BE	SME: Koncepcja bezpieczeństwa - nie można przeprowadzić testu podstawowego
+21F1F4	HVS: Wersja CSC nieważna
+CAC486	A-CAN: moduł sterowania BUS OFF
+CACBFF	Wpis błędów w pamięci sieciowej tylko do celów testowych
+CACC09	HVS: CSC CAN: moduł sterowania BUS OFF
+CAD400	CAN wiadomość nieważna ST_MOT_1
+CAD401	CAN wiadomość nieprawdziwa A_TEMP
+CAD405	CAN wiadomość nieważna DIAG_OBD_ENGMG_EL
+CAD406	CAN wiadomość nieprawdziwa TORQ_CRSH_1
+CAD407	CAN wiadomość nielegalny numer pojazdu
+CAD408	CAN wiadomość nieważne FZZSTD
+CAD409	CAN wiadomość nieważna RLS_COOL_HVSTO
+CAD40A	CAN wiadomość nieważne V_VEH
+CAD40B	CAN-Message nielegalnie Kilometersstand
+CAD40C	CAN przesłanie niegodne klimatyzacja
+CAD40F	CAN wiadomość nieważna ST_DCDC
+CAD410	CAN wiadomość nieważna ST_HYB_2
+CAD411	CAN wiadomość nieprawdziwa CTR_CRASH_SWO_EKP
+CAD413	CAN przesłanie nieważne SPEC_HVSTO
+CAD414	CAN wiadomość nieważna STAT_ZV_KLAPPEN
+CAD416	Sygnał CAN-ungultig RQ_CLO_DCSW_HVSTO
+CAF400	Relacyjny czas (0x328): Wypadek
+FFFFFF	nieznane miejsce błędu

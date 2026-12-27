@@ -1,0 +1,48 @@
+0093A8	Koprocesor błędy w komunikacji
+0093A9	Przyczepka 30A łącze błędne
+0093AA	Przyczepka 30B niewłaściwy łącz
+0093AB	Szybkość węgla
+0093AC	Wykorzystane w rodzaju:
+0093AD	MPM bez świni
+0093AE	Wykorzystając ten urządzenie, włącza się w system.
+0093AF	Wykluczone urządzenie Hallsensor FH
+0093B0	Niewłaściwy zestaw kierowcy
+0093B1	Wykorzystając rełej FH, pasażera jest uszkodzony.
+0093B2	Wypłynęte ogrzewanie i/lub szyba EC
+0093B3	Sprzęt odbicia strona kierowcy uszkodzony
+0093B4	Napęd przyczepki lustra strona kierowcy uszkodzona
+0093B5	Wypłynęte ogrzewanie odbicia i/lub bieżącą stronę szkła EC
+0093B6	Sprzęt odbicia strona pasażera uszkodzony
+0093B7	Napęd przyczepki odbicie strona pasażera uszkodzony
+0093B8	Serwotechnika: Timeout węzłowy telegram
+0093B9	Serwotonika: przyczep 15 nieważny
+0093BA	Servometronika: wyłączenie silnika
+0093BB	Servotronika: status silnika nieważny
+0093BC	Serwo-tronika: DSC Telegrammtimeout
+0093BD	Servo-tronika: prędkość nieważna
+0093BE	Servometronika: brakuje przyczepy 30A
+0093BF	Serwotonika: FDC Timeout
+0093C0	Serwotonika: nieważny FDC
+0093C1	Servo-tronika: uszkodzone sprzęt
+0093C2	Wykładnik: łącze uszkodzone
+0093C3	Centralne zamykanie: przewód krótkotrwały ZV_MER
+0093C4	Centralne zamykanie: przewód krótkotrwały ZV_MVFRT
+0093C5	Centralne zamykanie: przewód krótkotrwały ZV_MVR
+0093C6	Centralne zamykanie: przewód krótkotrwały ZV_MZS
+0093C7	Przyczep 30 Niewłaściwe podłączenie
+0093C8	LCPA błędy czujnika silnika
+0093C9	brak komunikacji LIN do lustra kierowcy
+0093CA	brak komunikacji LIN do odbicia strony pasażera
+0093CB	brak komunikacji LIN do bloku przełącznika
+0093CC	brak komunikacji LIN do LCPA
+0093CD	brak komunikacji LIN do ogrzewania siedziby strony kierowcy
+0093CE	Nie ma komunikacji LIN do ogrzewania siedzenia strona pasażera
+0093CF	Szefowe ogrzewanie kierowcy uszkodzone
+0093D0	Szybkie ogrzewanie siedzącego pasażera
+0093E7	Aktywny sposób oszczędności energii
+00C904	Niski poziom CAN, błędy fizyczne
+00C905	CAN-High, krótki VB
+00C906	Ground Shift, zbyt wysokie
+00C907	Kontrolator K-CAN, wyłączona.
+00C908	Kontrolator PT-CAN, autobus wyłączony
+00FFFF	nieznane miejsce błędu

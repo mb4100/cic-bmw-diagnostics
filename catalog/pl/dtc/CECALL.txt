@@ -1,0 +1,52 @@
+026100	Aktywny sposób oszczędności energii
+02FF61	Wpis błędu w zakresie błędów składników tylko do celów testowych
+B7F301	Kodowanie: urządzenie sterowania nie jest kodowane
+B7F302	Kodowanie: wystąpiły błędy w kodowaniu
+B7F303	Kodyzacja: nielegalne podpisywanie danych
+B7F304	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F305	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F306	Większa liczba błędów w pamięci (NVM_E_WRITE_FAILED)
+B7F307	Większa liczba błędów w pamięci (NVM_E_READ_FAILED)
+B7F308	Większa liczba błędów w pamięci (NVM_E_CONTROL_FAILED)
+B7F309	Większa liczba błędów w pamięci (NVM_E_ERASE_FAILED)
+B7F30A	Większa liczba błędów w pamięci (NVM_E_WRITE_ALL_FAILED)
+B7F30B	Większa liczba danych (NVM_E_WRONG_CONFIG_ID)
+B7F30C	Większość z nich nie jest w pełni zgodna z wymogami określonymi w ust. 2 lit. a) i b).
+B7F30D	Brak komunikacji z odbiorcą GPS
+B7F30F	Brak komunikacji z wewnętrznym modułem odbioru
+B7F311	Brak dostępu do wewnętrznej karty SIM
+B7F313	Karta SIM zamknięta
+B7F314	Karta SIM nie odblokowana
+B7F315	Antenna GPS: Przesłonięcie do Plus
+B7F316	Antenna GPS: Przerwanie
+B7F318	Nieprawidłowe połączenie LED
+B7F319	Klawisze do wezwania do nagłych wypadków: krótki zakres
+B7F31A	Klawisze do wezwania do awarii: przerwanie
+B7F31B	Mikrofon 1: krótki odcinek po plus
+B7F31C	Mikrofon 2: Krótko po Plus
+B7F31D	Antenna backupowa GSM: skrótowy po Plus
+B7F31E	Antenna GSM: Przesłonięcie do Plus
+B7F31F	Antenna GSM: krótki wstrzyknięcie według masy
+B7F320	Zresetowanie sprzętu
+B7F321	Odresetowanie oprogramowania
+B7F322	Alive Signal Airbag brakuje podczas uruchomienia.
+B7F323	Alive Signal Airbag błędny
+B7F324	Głosówki do awaryjnych telefonów: krótkie po Plus
+B7F325	Głosówka do wzywania do awaryjności: przerwa
+B7F326	Głośniki wzywające do awaryjności: krótkie po masie
+B7F327	Mikrofon 1: krótkość po masie
+B7F328	Mikrofon 1: Przerwa
+B7F329	Mikrofon 2: Krótkość po masie
+B7F32A	Mikrofon 2: Przerwanie
+B7F32B	Antenna GSM: Przerwanie
+B7F32C	Antenna GSM-backup: krótki przełączenie według masy
+B7F32D	Antenna backupowa GSM: przerwa
+B7F330	Większa liczba błędów w pamięci (FLS_E_EREASE_FAILED)
+B7F331	Większa liczba błędów w pamięci (FLS_E_WRITE_FAILED)
+B7F332	Większa liczba błędów w pamięci (FLS_E_READ_FAILED)
+B7F333	Większa liczba błędów w pamięci (FLS_E_COMPARE_FAILED)
+B7F334	Początek z nieznanego powodu
+E1445F	BODY-CAN Fizyczne błędy autobusowe
+E14468	Moduł sterowania BODY-CAN
+E14BFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

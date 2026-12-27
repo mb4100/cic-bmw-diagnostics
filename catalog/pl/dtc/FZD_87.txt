@@ -1,0 +1,30 @@
+00A088	Nielegalna kombinacja przycisków SHD 0xA088
+00A08A	Przegląd przeciążenia świetlnego 0xA08A
+00A08D	Kodowanie niespójne 0xA08D
+00A090	SHD_mechanizm trudny do przemieszczania 0xA090
+00A091	SHD_motor/wiring_harness 0xA091
+00A092	Wykorzystanie wzorów sztucznych i sztucznych
+00A668	Prawdziwy błąd w odczytaniu światła 0xA668
+00A669	Front interior light error 0xA669
+00A66A	Błąd w lewym odczycie światła 0xA66A
+00A66C	Wypłata światła odczytu prawego z tyłu 0xA66C
+00A66D	Własny tylny błąd odczytu światła 0xA66D
+00A66E	Rear interior light error 0xA66E
+00A670	b) błędy czujnika mgły 0xA670
+00A671	SHD button stuck 0xA671
+00A672	Front_interior_light_button_stick 0xA672
+00A673	Przednie_lewe_czytanie_światło_button_stick 0xA673
+00A674	Przednie_prawe_czytanie_światło_ przyciski 0xA674
+00A675	Z tyłu_wnętrza_światło_button_stick 0xA675
+00A676	Z tyłu__lewo_czytanie_światło_button_stick 0xA676
+00A677	Z tyłu_prawej_czytania_światła_button_stick 0xA677
+00A678	Przeciążenie sygnału odwracającego 0xA678
+00A679	Sygnał analogowy ES-lustra poza ważnym zakresem 0xA679
+00A687	Modu oszczędzania energii aktywny
+00DE84	CAN Bus CAN LOW error 0xDE84
+00DE85	CAN Bus CAN HIGH error 0xDE85
+00DE87	CAN Bus CAN BUS OFF error 0xDE87
+00DE88	Lin cable error 0xDE88
+00DE8B	Lin error 0xDE8B
+00DE8F	LIN error UGDO 0xDE8F
+00FFFF	Nieznana lokalizacja błędu

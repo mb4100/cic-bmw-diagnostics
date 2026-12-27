@@ -1,0 +1,147 @@
+026400	Aktywny sposób oszczędności energii
+02FF64	DM_TEST_APPL
+803180	CODING_EVENT_NOT_CODED
+803181	CODING_EVENT_TRANSACTION_FAILED
+803182	Właściwie to jest to, że nie ma żadnych informacji.
+803183	CODING_EVENT_WRONG_VEHICLE
+803184	Kodywanie danych
+803190	Wewnętrzne błędy w systemie podatkowym
+8031D2	Wykryte pod napięciem
+8031D3	Wykryto nadpłynność
+803200	Wpływo osłony ultrasonograficzne: przełączenie między plusem a minusem
+803201	Przesłoneczników ultrasonograficznych: przełączenie między plusem a minusem
+803202	Wpływ czujników ultrasonograficznych z tyłu: krótkość między plusem a minusem
+803203	Sensor ultrasonograficzny z tyłu w lewo, przewodnik sygnałowy: krótki kontakt do Plus
+803204	Sensor ultrasonograficzny z tyłu w lewo, przewodnik sygnałowy: Przesłanie po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+803205	Użytkownik oddziaływania w czasie wykonywania działania
+803206	Sensor ultrasonograficzny z tyłu w lewo: Sensor uszkodzony (odbiornik)
+803207	Sensor ultrasonograficzny wskazuje Strona linki: Sensor antwortet nicht
+803208	Sensor ultrasonograficzny tylna lewej stronie: Sensor uszkodzony (eror weryfikacyjny)
+803209	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+80320A	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo, przewodnik sygnałowy: wstrzymanie po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+80320B	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: czujnik uszkodzony (wstrząs czasu)
+80320C	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (filia odbiorcza)
+80320D	Sensor ultrasonograficzny wskazuje linky Aussen: Sensor antwortet nicht
+80320E	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (eror weryfikacyjny)
+80320F	Sensor ultrasonograficzny z tyłu w środku na lewo, przewód sygnałowy: krótki wstrzyknięcie do Plus
+803210	Użytkownik oddziaływania wzdłuż środka do lewej strony, przewodnik sygnału: Przesłanie po masie lub przerwanie przewodnika sygnału lub przerwanie masy
+803211	Senzor ultrasonograficzny z tyłu, w środku na lewo: Sensor uszkodzony (wstrząsający czas)
+803212	Użytkownik oddziaływania w odcinku z prawej strony:
+803213	Sensor ultrasonograficzny wskazuje linky Mitte: Sensor antwortet nicht
+803214	Użytkownik oddziaływania w celu uzyskania informacji na temat danych, które zostały przekazane do użytkownika.
+803215	Sensor ultrasonograficzny z tyłu w środku prawej, przewodnik sygnałowy: krótki kontakt do plus
+803216	Sensor ultrasonograficzny od tyłu, w środku prawo, przewodnik sygnałowy: Przesłanie po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+803217	Użytkownik oddziaływania w odcinku z prawej strony: Sensor uszkodzony
+803218	Użytkownik oddziaływania w odcinku z prawej strony:
+803219	Sensor ultrasonograficzny wskazuje Mitte rechts:
+80321A	Ultraszykowny czujnik w tylnej, środkowej i prawej części: uszkodzony czujnik (erory weryfikacyjne)
+80321B	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+80321C	Sensor ultrasonograficzny od tyłu, z prawej strony, przewodnik sygnałowy: wstrzymanie po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+80321D	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (wstrząsający czas)
+80321E	Sensor ultrasonograficzny z tyłu, zewnętrzny prawy: uszkodzony czujnik (odbiór odbioru)
+80321F	Sensor ultrasonograficzny wskazuje Aussen rechts: Sensor antwortet nicht
+803220	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (eror weryfikacyjny)
+803221	Sensor ultrasonograficzny z tyłu w prawo, przewodnik sygnałowy: krótki kontakt do Plus
+803222	Sensor ultrasonograficzny od tyłu, prawicowy, przewodnik sygnałowy: wstrzymanie po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+803223	Użytkownik oddziaływania w czasie wykonywania wybuchu
+803224	Sensor ultrasonograficzny z tyłu, prawe: Sensor uszkodzony (odbiornik)
+803225	Sensor ultrasonograficzny wskazuje Strona prawna: Sensor antwortet nicht
+803226	Ultraszykowny czujnik z tyłu w prawo: uszkodzony czujnik (eror weryfikacji)
+803227	Sensor ultrasonograficzny z przodu w lewo, przewodnik sygnału: krótki kontakt do Plus
+803228	Sensor ultraszykowy z przodu na lewo, przewodnik sygnału: krótki wstrzyknięcie po masie lub przerwanie przewodnika sygnału lub przerwanie masy
+803229	Sensor ultraszykowy z przodu na lewo: uszkodzony (czas wycisku)
+80322A	Sensor ultrasonograficzny z przodu na lewo: uszkodzony (odbiór odbioru)
+80322B	Sensor ultrasonograficzny vorn Strona linki: Sensor antwortet nicht
+80322C	Sensor ultrasonograficzny z przodu na lewo: Sensor uszkodzony (eror weryfikacyjny)
+80322D	Sensor ultrasonograficzny w przodu, na zewnątrz, na lewo, przewodnik sygnału: krótki kontakt do Plus
+80322E	Sensor ultraszykowy z przodu na lewo, przewodnik sygnałowy: krótki po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+80322F	Sensor ultraszykowy przedniej i lewej: czujnik uszkodzony (wstrząs czasu)
+803230	Sensor ultrasonograficzny przedniej, zewnętrznej lewej: uszkodzony (odbiór odbioru)
+803231	Odpowiedź czujnika ultrasonograficznego
+803232	Sensor ultrasonograficzny przedniej i lewej: uszkodzony czujnik (eror weryfikacyjny)
+803233	Sensor ultrasonograficzny przedni w środku lewej, przewód sygnałowy: krótki kontakt do plus
+803234	Sensor ultraszyczny przedni w środku lewo, przewodnik sygnału: krótki po masie lub przerwanie przewodnika sygnału lub przerwanie masy
+803235	Sensor ultraszykowy z przodu w środku na lewo: uszkodzony (czas wybuchu)
+803236	Sensor ultrasonograficzny z przodu w środku na lewo: uszkodzony (odbiór odbioru)
+803237	Sensor ultrasonograficzny vorn Mitte linki: Sensor antwortet nicht
+803238	Sensor ultrasonograficzny przedni, środkowy lewo: uszkodzony (eror weryfikacyjny)
+803239	Sensor ultrasonograficzny przedni w środku prawej, przewodnik sygnału: krótki kontakt do plus
+80323A	Sensor ultraszyczny przedni w środku prawej, przewodnik sygnałowy: krótki po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+80323B	Sensor ultrasonograficzny przedni w środku na prawej stronie: uszkodzony czujnik (czas wybuchu)
+80323C	Sensor ultrasonograficzny przedni w środku na prawej stronie: uszkodzony czujnik (wyłączenie odbioru)
+80323D	Sensor ultrasonograficzny vorn Mitte rechts: Sensor antwortet nicht
+80323E	Sensor ultrasonograficzny przede w środku na prawej stronie: sensor uszkodzony (eror weryfikacyjny)
+80323F	Sensor ultrasonograficzny przedniej, z prawej strony, przewodnik sygnałowy: krótki kontakt do Plus
+803240	Sensor ultrasonograficzny z przodu na zewnątrz w prawo, przewodnik sygnałowy: krótki po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+803241	Sensor ultrasonograficzny przedniej, z prawej strony: Sensor uszkodzony (czas wycisku)
+803242	Sensor ultraszykowy przedniej, z prawej strony: uszkodzony (odbiór odbioru)
+803243	Sensor ultrasonograficzny vorn Aussen rechts: Sensor antwortet nicht
+803244	Sensor ultrasonograficzny przedniej, z prawej strony: Sensor uszkodzony (eror weryfikacyjny)
+803245	Sensor ultrasonograficzny w przodu na prawej stronie, przewodnik sygnałowy: krótki kontakt do Plus
+803246	Sensor ultrasonograficzny z przodu na prawej stronie, przewodnik sygnału: krótki po masie lub przerwanie przewodnika sygnału lub przerwanie masy
+803247	Sensor ultrasonograficzny z przodu na prawej stronie: uszkodzony czujnik (czas wycisku)
+803248	Sensor ultrasonograficzny z przodu na prawej stronie: uszkodzony (odbiornik)
+803249	Ultraszalski czujnik vorn Seite rechts: Sensor antwortet nicht
+80324A	Sensor ultrasonograficzny z przodu na prawo: Sensor uszkodzony (eror weryfikacyjny)
+80325B	Sensor ultraszyczny przedni centralny, przewodnik sygnału: krótki wstrzyknięcie do Plus
+80325C	Sensor ultraszyczny przedni centralny, przewodnik sygnałowy: krótki wstrzyknięcie po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+80325D	Sensor ultraszyczny przedni centralny: czujnik uszkodzony (czas wybuchu)
+80325E	Sensor ultraszyczny przedni centralny: czujnik uszkodzony (wyłączenie odbioru)
+80325F	Sensor ultrasonograficzny vorn Central: Sensor antwortet nicht
+803260	Sensor ultraszyczny przedni centralny: uszkodzony (eror weryfikacyjny)
+803261	Sensor ultrasonograficzny z tyłu centralny, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+803262	Ultraszyczny czujnik tylny centralny, przewodnik sygnałowy: krótki po masie lub przerwanie przewodnika sygnałowego lub przerwanie masy
+803263	Sensor ultrasonograficzny z tyłu centralnego: czujnik uszkodzony (czas wycisku)
+803264	Sensor ultrasonograficzny z tyłu centralny: uszkodzony (odbiór odbioru)
+803265	Sensor ultrasonograficzny wskazuje centralny:
+803266	Sensor ultrasonograficzny z tyłu centralny: uszkodzony czujnik (erory weryfikacyjne)
+803271	Nie można ostrzec się o odległości akustycznej
+803281	TOP VIEW nie jest dostępny
+803282	REAR VIEW nie dostępny
+803283	Nie dostępny asystent parkingowy
+803294	PDC aktywny bez aktywacji
+803295	TOP VIEW aktywny bez aktywacji
+803296	REAR VIEW aktywny bez aktywacji
+803297	Aktywny bez aktywacji asystent parkingu
+E20468	Moduł sterowania systemem CAN
+E20BFF	DM_TEST_COM
+E21400	Wiadomość (12Fh, przyczepy):
+E21401	Wiadomość (30Ah, klawiszek parkingowy): Wypadek
+E21402	Przesłanie (330h, odległość km/obszar): Wypadek
+E21403	Wiadomość (2CAh, temperatura zewnętrzna): Wypadek
+E21404	Wiadomość (379h, Status Qualifier Top-View): Wypadek
+E21405	Wiadomość (37Ah, status kwalifikacji - widok): Wypadek
+E21406	Wiadomość (378h, status asystenta parkingowego):
+E21407	Wiadomość (3F9h, dane linii napędowej 2): Wypadek
+E21408	Wiadomość (3B0h, Status Gang Ruckwarts): Wypadek
+E21409	Wiadomość (2BBh, odległość pojazdu): Wypadek
+E2140A	Wiadomość (2E4h, status załącznika): Wyłączenie
+E2140B	Wiadomość (1A1h, prędkość pojazdu): Wypadek
+E21500	Wiadomość (378h, status asystenta parkingowego):
+E21501	Wiadomość (379h, Status Qualifier Top-View): błędy w liczniku
+E21502	Wiadomość (37Ah, status kwalifikacji: błędy w liczniku żywego
+E21600	Wiadomość (378h, status asystenta parkingowego): błędy w badaniu
+E21601	Wiadomość (379h, Status Qualifier Top-View): błędy w badaniu
+E21602	Wiadomość (37Ah, status qualifier Rear-View): błędy w badaniu
+E21700	Sygnał (1A1h) nieprawidłowy: State_vehicle
+E21701	Sygnał (3AEh) nieprzyjemny: Anfrage_Aktivierung_Funktion_Parken
+E21702	Sygnał (330h) impfangen ungultig: Wegstrecke_Kilometer
+E21703	Nieprawidłowy odbiór sygnału (2BBh): trasa_pojazd
+E21704	Sygnał (30Ah) unultig empfangen: Bedienung_Taster_Parken
+E21705	Sygnał (378h) impfangen ungultig: Qualifier_Funktion_Parkassistent
+E21706	Sygnał (37Ah) ungaltig empfangen: Qualifier_Funktion_Rear-View
+E21707	Sygnał (379h) impfangen: Qualifier_Funktion_Top-View
+E21708	Sygnał (3B0h) impfangen: Status_Gang_Ruckwarts
+E21709	Sygnał (3F9h) impfangen ungultig: Status_Gangwahl_Antrieb
+E2170A	Sygnał (12Fh) impfangen ungultig: Status_Klemme
+E2170B	Sygnał (2E4h) impfangen ungultig: Status_Anhanger
+E2170C	Sygnał (2CAh) niedopuszczalny: Temperatura_za zewnątrz
+E2170D	Sygnał (1A1h) nieprawidłowy: prędkość_pojazd_głośność
+E2170F	Sygnał (3A0h) nieprawidłowy: Status_Sperre_errormemory_FZM
+E21710	Sygnał (378h) nieprzyzwoity: żywy_Status_Parkassistent
+E21711	Sygnał (379h) impfangen: Alive_Status_Top-View
+E21712	Sygnał (37Ah) ungaltig empfangen: żywy_Status_Rear-View
+E21716	Sygnał (3AEh) ungaltig empfangen: Anzeige_Menu
+E21717	Sygnał (38Ah) ungaltig empfangen: Status_MMI-Funktion_PDC
+E21718	Sygnał (2E4h) impfangen ungultig: Status_Position_AHV
+FFFFFF	nieznane miejsce błędu

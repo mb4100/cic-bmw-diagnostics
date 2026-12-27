@@ -1,0 +1,45 @@
+009DE8	AHM SG_FEHLER
+009DE9	AHM power saving mode active
+009DEA	AHM trwałe krótkoterminowe
+009DEB	W odniesieniu do tego rodzaju systemów, w tym:
+009DEC	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy podkreślić:
+009DED	W odniesieniu do tego rodzaju systemów, w przypadku których:
+009DEE	W odniesieniu do tego rodzaju systemów, w tym:
+009DEF	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje odpowiednia opcja:
+009DF0	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy podkreślić:
+009DF1	W odniesieniu do tego rodzaju systemów, w tym:
+009DF2	W odniesieniu do tego rodzaju systemów, w tym:
+009DF3	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje odpowiednia opcja:
+009DF4	W odniesieniu do tego rodzaju systemów, w tym:
+009DF5	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje odpowiednia opcja:
+009DF6	W odniesieniu do tego rodzaju systemów, w tym:
+009DF7	AHM hardware stoplight
+009DF8	Brak wprowadzania AHM z OASI SG
+009DF9	Brak sygnału wejściowego AHM
+009DFA	AHM zaopatrzenie_KL_30_2
+009DFB	Właściwe organy i organy
+009DFC	W odniesieniu do tego rodzaju systemów, w tym:
+009DFD	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje odpowiednia opcja:
+009DFE	W odniesieniu do tego rodzaju systemów, w przypadku których:
+009DFF	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje odpowiednia opcja:
+009E00	W odniesieniu do tego rodzaju systemów, w przypadku których:
+009E01	W odniesieniu do tego rodzaju systemów, w tym:
+009E02	W odniesieniu do tego rodzaju systemów, w tym:
+009E03	W odniesieniu do tego rodzaju systemów wprowadzonych do obrotu w Unii Europejskiej, należy uwzględnić:
+009E04	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje wymóg:
+009E05	W odniesieniu do tego rodzaju systemów, w których określono:
+009E06	W odniesieniu do tego rodzaju systemów, w przypadku których nie istnieje odpowiednia opcja:
+009E07	W odniesieniu do tego rodzaju systemów, w przypadku których system ten jest wykorzystywany do celów określonych w art. 2 ust. 1 lit. a) i (ii).
+00E544	K_CAN_Wypłaty w przewodzie
+00E545	K_CAN_Wypłaty w przewodzie
+00E546	Główna zmiana
+00E547	Wykonawcy
+00E57C	Używanie wartości błędnej
+00E57D	Nieprawdopodobne_sygnały
+00E57E	Telegramm_Timeout_beim_reach
+00E57F	only relevant for development - error_beim_reception_NM_message
+00E580	Wyróżnienie_ wysłane
+00E581	Niewiarygodne_Signal1
+00E582	Telegramm_Timeout_beim_sending
+00E583	only relevant for development - error_beim_sending_NM_message
+00FFFF	nieznana wina

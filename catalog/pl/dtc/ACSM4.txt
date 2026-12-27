@@ -1,3 +1,685 @@
 020100	Aktywny tryb oszczędzania energii
 02FF01	Testowy wpis pamięci błędów komponentów
+930900	Sprzęt Airbag 1. poziom: dane kodujące nie pasują do wyposażenia
+930901	Kierowca Airbag 1. poziom: krótki kurs do minus
+930902	Kierowca Airbag 1. poziom: krótki po Plus
+930903	Kierowca Airbag 1. poziom: odporność jest zbyt mała
+930904	Kierowca Airbag 1. poziom: zbyt duży odporność
+930905	Kierowca sprzętu lotniczego 1. poziom: przewód podłączony
+930906	Sprzedawca Airbag 2. poziom: dane kodujące nie pasują do wyposażenia
+930907	Kierowca Airbag 2. poziom: krótki po minus
+930908	Kierowca Airbag 2. poziom: krótki po Plus
+930909	Kierowca Airbag 2. poziom: zbyt mały odporność
+93090A	Kierowca Airbag 2. poziom: zbyt duży odporność
+93090B	Kierowca sprzętu lotniczego 2. poziom: przewód podłączony
+93090C	Wentila kierowcy Airbag: dane kodujące nie pasują do wyposażenia
+93090D	Węzeł kierowcy Airbag: krótki wstrzyknięcie do minus
+93090E	Wentila kierowcy Airbag: wstrzymanie do Plus
+93090F	Wentila kierowcy Airbag: odporność jest zbyt mała
+930910	Wentila kierowcy Airbag: opór jest zbyt duży
+930911	Wentila kierowcy Airbag: przewód podłączony
+930912	Airbag pasażerów 1. poziom: dane kodujące nie są zgodne z wyposażeniem
+930913	Airbag pasażera 1. poziom: krótki wstrzyknięcie do minus
+930914	Airbag pasażera 1. poziom: krótki po Plus
+930915	Stacja 1. Przeciwność przejazdnika Airbag
+930916	Stacja 1: Przeciwdziałanie zbyt duże
+930917	Airbag pasażera 1. poziom: przewód podłączony
+930918	Airbag pasażerów 2. poziom: dane kodujące nie pasują do wyposażenia
+930919	Airbag pasażera 2. stopnia: krótki wstrzyknięcie do minus
+93091A	Airbag pasażera 2. poziom: krótki po Plus
+93091B	Przejazdnik Airbag 2. poziom: odporność jest zbyt mała
+93091C	Stacja 2: Przeciwdziałanie zbyt duże
+93091D	Airbag pasażera 2. poziom: przewód podłączony
+93091E	Airbag passenger valve: dane kodujące nie są zgodne z wyposażeniem
+93091F	Węzeł pasażera Airbag: krótki wstrzyknięcie do minus
+930920	Wentila pasażera Airbag: krótko zamknięta po Plus
+930921	Węzeł pasażera Airbag: odporność jest zbyt mała
+930922	Wentila pasażera Airbag: opór jest zbyt duży
+930923	Airbag passenger valve: przewód podłączony
+930924	Kierowcy pasów: dane kodujące nie są zgodne z wyposażeniem
+930925	Kierowcy pasów pasmowych: krótki kurs do minus
+930926	Kierowcy pasów pasmowych: krótko po Plus
+930927	Kierowcy pasów: opór jest zbyt mały
+930928	Kierowcy pasów: zbyt duże opór
+930929	Kierowcy pasów pasażowych: linia podłączona
+93092A	Kolejny strzał kierowcy: dane kodujące nie pasują do wyposażenia
+93092B	Kierowcy końcowych strumieni: krótkość do minus
+93092C	Kierowcy końcowych strumieni: krótko po Plus
+93092D	Kierowcy końcowych strumieni: opór jest zbyt mały
+93092E	Kierowca: zbyt duży opór
+93092F	Kierowca: przewód podłączony
+930930	Kierowcy z ograniczoną wytrzymałością: dane kodujące nie są zgodne z wyposażeniem
+930931	Kierowcy z ograniczoną siłą sterującą: krótki kurs do minus
+930932	Kierowcy z ograniczoną wytrzymałością: krótki kurs po Plus
+930933	Kierowcy z ograniczoną odpornością: zbyt mało odporności
+930934	Kierowcy z ograniczoną odpornością: zbyt duże opór
+930935	Kierowcy z ograniczoną wytrzymałością: podłączone.
+930936	Paszporty pasażerów: dane kodujące nie są zgodne z wyposażeniem
+930937	Pasujący pasażerowie: krótki termin do minus
+930938	Pasażerowie pasażerskich pasów pasujących do pasażera
+930939	Przewodnik pasażera: opór jest zbyt mały
+93093A	Przewodnik pasażera: zbyt duże opór
+93093B	Pasujący pasażerowie: linia podłączona
+93093C	Ostatni zespół pasażerów: dane kodujące nie są zgodne z wyposażeniem
+93093D	Ostatni tramp pasażerów: krótki termin po minusie
+93093E	Przejazdnik końcowy: krótki termin po Plus
+93093F	Ostatni tramp pasażerów: opór jest zbyt mały
+930940	Ostatni tramp pasażerów: zbyt duże opór
+930941	Przewód włączony
+930942	Ograniczenia siły pasażerów: dane kodujące nie są zgodne z wyposażeniem
+930943	Ograniczona siła pasażerów: krótkość do minus
+930944	Ograniczona siła pasażerów: krótki termin po Plus
+930945	Ograniczona siła pasażerów: opór jest zbyt mały
+930946	Ograniczona siła pasażerów: zbyt duże opór
+930947	Ograniczenia mocy pasażerów: linia podłączona
+930948	Kierowcy Knieairbag: dane kodujące nie pasują do wyposażenia
+930949	Kierowcy knee-airbagów: krótki kurs do minus
+93094A	Kierowcy z odruchem kolanowym: krótko po Plus
+93094B	Kierowcy z odruchem kolanowym: opór jest zbyt mały
+93094C	Kierowcy z poduszkiem kolanowym: zbyt duże opór
+93094D	Kierowca z knee-airbagem: przewód podłączony
+93094E	Knieairbag pasażerów: dane kodujące nie pasują do wyposażenia
+93094F	Przejazdnik z knee-airbagem: krótkość do minus
+930950	Przejazdnik z knee-airbagem: krótko po Plus
+930951	Przewódź przewoźnika z knee-airbagem: zbyt mała
+930952	Przewódź przewoźników z knee-airbagem: zbyt duża
+930953	Knieairbag pasażera: przewód podłączony
+930954	Aktywne uderzenia głowy kierowcy: dane kodujące nie są zgodne z wyposażeniem
+930955	Aktywne odchylenia głowy kierowców: krótki okres po minusie
+930956	Aktywne uderzenia głowy kierowców: krótki po Plus
+930957	Aktywne uderzenia głowy kierowcy: zbyt małe odporność
+930958	Aktywne uderzenia głowy kierowcy: zbyt duże opór
+930959	Aktywne głowice kierowcy: podłączone
+93095A	Aktywne uderzenia głowy pasażerów: dane kodujące nie są zgodne z wyposażeniem
+93095B	Aktywne uderzenia głowy pasażerów: krótki wstrzyknięcie do minus
+93095C	Aktywne uderzenia głowy pasażerów: krótki okres po Plus
+93095D	Aktywne uderzenia głowy pasażerów: opór jest zbyt mały
+93095E	Aktywne uderzenia głowy pasażerów: zbyt duża odporność
+93095F	Aktywne głowice pasażerów: podłączone.
+930960	Zespół pasujący do tyłu: dane kodujące nie pasują do wyposażenia
+930961	Pasy biegów tylne w lewo: krótki koniec do minus
+930962	Pasy biegów tylne w lewo: krótki koniec po Plus
+930963	Pasy z tyłu na lewo: opór jest zbyt mały
+930964	Pasy z tyłu na lewo: zbyt duże opór
+930965	Poniższe linie pasmowe na lewo: przewody podłączone
+930966	Płaszcz wsteczny po prawej stronie: dane kodujące nie pasują do wyposażenia
+930967	Płaszczyzna pasów z tyłu po prawej stronie: krótki koniec do minus
+930968	Pasy biegów w tyłach po prawej stronie: krótko po Plus
+930969	Pasy z tyłu na prawej stronie: zbyt małe opór
+93096A	Pasy z tyłu na prawej stronie: zbyt duże opór
+93096B	Płaszczyzna z tyłu na prawej stronie: przewód podłączony
+93096C	Wentila kierowcy: dane kodujące nie pasują do wyposażenia
+93096D	Skrzydełkowy zawór kierowcy: krótki wstrzyknięcie do minus
+93096E	Skrzydełkowy zawór kierowcy: krótkie zamknięcie po Plus
+93096F	Węzeł kierowcy obok: zbyt małe odporność
+930970	Węzeł kierowcy z boku: zbyt duży opór
+930971	Węzeł napędowy kierowcy: przewód podłączony
+930972	Wentila pasażera: dane kodujące nie pasują do wyposażenia
+930973	Węzeł pasażera z boku: krótki zakład do minus
+930974	Skrzydełkowy zawór pasażera: krótki wstrzyknięcie po Plus
+930975	Węzeł pasażerski: odporność jest zbyt mała
+930976	Węzeł pasażerski: zbyt duży odporność
+930977	Węzeł pasażerski: przewód podłączony
+930978	Sprzęt: niezgodne z wyposażeniem dane kodujące
+930979	Kierowcy z obszaru tylnego: krótki kurs do minus
+93097A	Kierowcy z boku: krótki kurs po Plus
+93097B	Kierowcy z tyłu: opór jest zbyt mały
+93097C	Kierowca z tyłu: zbyt duży opór
+93097D	Kierowca z tyłu: linia podłączona
+93097E	Strona powietrza pasażerów: dane kodujące nie są zgodne z wyposażeniem
+93097F	Przywóz pasażerów: krótki kurs do minus
+930980	Szybko przejażdżający pasażer: krótki odcinek po Plus
+930981	Przewódź pasażerów: zbyt mała
+930982	Przewódcy z boku: zbyt duży opór
+930983	Szybko-przewodowy pasażer: linia podłączona
+930984	Kopfairbag na lewo: dane kodujące nie pasują do wyposażenia
+930985	Kopfairbag po lewej stronie: krótki wstrzyknięcie do minus
+930986	Kopfairbag po lewej stronie: krótki wpis do Plus
+930987	Kopfairbag po lewej stronie: Odporność jest zbyt mała
+930988	Kopfairbag po lewej stronie: Przeciwność zbyt duża
+930989	Kopfairbag po lewej stronie: przewód podłączony
+93098A	Kopfairbag po prawej stronie: dane kodujące nie pasują do wyposażenia
+93098B	Kopfairbag po prawej stronie: krótki wpis do minus
+93098C	Kopfairbag po prawej stronie: krótki kurs do plus
+93098D	Kopfairbag po prawej stronie: Odporność jest zbyt mała
+93098E	Kopfairbag po prawej stronie: zbyt duży opór
+93098F	Kopfairbag po prawej stronie: przewód podłączony
+930990	Szybkość baterii: dane kodujące nie pasują do wyposażenia
+930991	Przyczepka baterii bezpieczeństwa: krótki wstrzyknięcie do minus
+930992	Przyczepka baterii bezpieczeństwa: krótki wstrzyknięcie po Plus
+930993	Przyczepka baterii zabezpieczającej: odporność jest zbyt mała
+930994	Przyczepka baterii zabezpieczającej: zbyt duża odporność
+930995	Przyczepka baterii zabezpieczająca: przewód podłączony
+930996	Bateria zabezpieczająca 2: dane kodujące nie pasują do wyposażenia
+930997	Przyczepka baterii zabezpieczającej 2: krótki wstrzyknięcie do minus
+930998	Przyczepka baterii zabezpieczająca 2: krótki wstrzyknięcie po plus
+930999	Przyczepka baterii zabezpieczającej 2: Odporność jest zbyt mała
+93099A	Przyczepka baterii zabezpieczającej 2: zbyt duża odporność
+93099B	Przyczepka baterii zabezpieczającej 2: przewód podłączony
+93099C	Bateria zabezpieczająca 3 - Data kodująca nie pasuje do wyposażenia
+93099D	Szybkość baterii: wkrótce po minus
+93099E	Część 3 baterii zabezpieczającej: krótki po plus
+93099F	Przyczepka baterii zabezpieczającej 3: Odporność zbyt mała
+9309A0	Przekręt baterii zabezpieczającej 3: zbyt duża odporność
+9309A1	Przyczepka baterii zabezpieczającej 3: przewód podłączony
+9309A8	System ochrony stóp przed lewem: dane kodujące nie pasują do wyposażenia
+9309A9	System zabezpieczenia stóp przed lewem: krótki wstrzyknięcie do minus
+9309AA	System ochrony stóp przed lewem: krótki wstrzyknięcie do Plus
+9309AB	System ochrony stóp przed lewem: zbyt małe odporność
+9309AC	System ochrony stóp przed lewem: zbyt duże odporność
+9309AD	System zabezpieczenia stóp przed lewem: przewód podłączony
+9309AE	System ochrony stóp przed prawicem: dane kodujące nie pasują do wyposażenia
+9309AF	System ochrony stóp przed prawicem: krótki wstrzyknięcie minus
+9309B0	System ochrony stóp przed prawicem: krótki wstrzyknięcie do Plus
+9309B1	System ochrony stóp przed prawicem: odporność jest zbyt mała
+9309B2	System ochrony stóp przed prawicem: zbyt duży odporność
+9309B3	System ochrony stóp przed prawicem: przewód podłączony
+9309B4	System ochrony stóp w tylnej lewej części: dane kodujące nie pasują do wyposażenia
+9309B5	System ochrony stóp w tylnej lewej części: krótki wstrzyknięcie minus
+9309B6	System ochrony stóp z tyłu na lewo: skrót do Plus
+9309B7	System ochrony stóp z tyłu na lewo: opór jest zbyt mały
+9309B8	System ochrony stóp z tyłu na lewo: zbyt duże odporność
+9309B9	System ochrony stóp z tyłu na lewo: przewód podłączony
+9309BA	System ochrony stóp z tyłu w prawo: dane kodujące nie pasują do wyposażenia
+9309BB	System zabezpieczenia stóp w tyłej prawej części: krótki wstrzyknięcie minus
+9309BC	System ochrony stóp z tyłu w prawo: krótki przejazd po Plus
+9309BD	System ochrony stóp z tyłu na prawo: zbyt małe odporność
+9309BE	System ochrony stóp z tyłu na prawo: zbyt duży odporność
+9309BF	System ochrony stóp z tyłu w prawo: przewód podłączony
+9309C0	Kierowcy: Dane kodujące nie pasują do wyposażenia
+9309C1	Kierowcy z kontaktem z oponami: wartość pomiarowa poza zakresem płynności
+9309C2	Kontakt z kierowcą: krótki kurs do minus
+9309C3	Kierowcy z kontaktem z kołami: krótki kurs po Plus
+9309C4	Kontakt z kierowcą: przerwanie
+9309C5	Kierowca: linia podłączona
+9309C6	Kontak pasażerów: dane kodujące nie pasują do wyposażenia
+9309C7	Kontak pasażerów z paszportem: wartość pomiarowa poza obszarem płynności
+9309C8	Kontakt pasażerów z pasażerem: krótkie zakończenie po minusie
+9309C9	Kontakt pasażerów z pasażerem: krótki termin po Plus
+9309CA	Kontakt pasażera z pasażerem: przerwanie
+9309CB	Kontakt pasażera: linia podłączona
+9309CC	Kontakt z zakładami w tylnej lewej części: dane kodujące nie pasują do wyposażenia
+9309CD	Kontakt z kołami w tylnej lewej części: wartość pomiarowa poza zakresem płynności
+9309CE	Kontakt z zakładami w tylnej lewej części: krótki koniec po minus
+9309CF	Kontakt z zakładami w tylnej lewej części: krótki koniec po Plus
+9309D0	Kontakt z kołami w tylnej lewej części: przerwanie
+9309D1	Kontakt z kołami wstecz: linia podłączona
+9309D2	Kontakt węża z tyłu po prawej stronie: dane kodujące nie pasują do wyposażenia
+9309D3	Kontakt z kołkiem wstecz po prawej stronie: wartość pomiarowa poza zakresem płynności
+9309D4	Kontakt z zakładami wstecz po prawej stronie: krótki koniec do minus
+9309D5	Kontakt z kołkiem w tyłu po prawej stronie: krótki koniec po Plus
+9309D6	Kontakt z zakładami wstecz prawy: Przerwanie
+9309D7	Kontakt węża z tyłu na prawej stronie: przewód podłączony
+9309D8	Kontakt z tyłu w środku: dane kodujące nie pasują do wyposażenia
+9309D9	Kontakt z tylną stroną: wartość pomiarowa poza zakresem płynności
+9309DA	Kontakt z kołami w środku: krótki koniec po minus
+9309DB	Kontakt z kołkiem w środku: krótki koniec po Plus
+9309DC	Kontakt z kołami w środku: przerwanie
+9309DD	Kontakt węża tylnego środka: przewód podłączony
+9309DE	POS: Przełącznik do wyłączenia odcisku pasażerskiego: dane kodujące nie są zgodne z wyposażeniem
+9309DF	POS: Przełącznik do wyłączenia odbioru powietrza pasażera: wartość pomiarowa poza zakresem płynności
+9309E0	POS: Przełącznik do wyłączenia odbioru powietrza pasażera: krótki wstrzyknięcie do minus
+9309E1	POS: Przełącznik do wyłączenia przejazdów pasażerów: krótki wstrzyknięcie po Plus
+9309E2	POS: Przełącznik do wyłączenia odbiornika powietrza pasażera: przerwanie
+9309E3	POS: Przełącznik do odłączenia pasażera:przełączony
+9309E4	Sensor pozycji siedzącej kierowcy: dane kodujące nie pasują do wyposażenia
+9309E5	Sensor pozycji siedzącej kierowcy: wartość pomiarowa poza zakresem wytrzymałości
+9309E6	Sensor pozycji siedzącej kierowcy: krótki wstrzyknięcie do minus
+9309E7	Sensor pozycji siedzącego kierowcy: krótki przebieg po Plus
+9309E8	Sensor pozycji siedzącej kierowcy: przerwanie
+9309E9	Sensor pozycji siedzącej kierowcy: łączone przewody
+9309ED	System ODS: Matka siedząca pasażera: nie została jeszcze uwolniona
+9309F1	Sensor SBR: matę siedząca dla pasażerów: dane kodujące nie pasują do wyposażenia
+9309F2	SBR-Sensor: Sitzbelegungsmatte Beifahrer: Kommunikationsstoerung
+9309F3	Sensor SBR: matkę z siedzeniem pasażera: wysyła błędy wewnętrzne
+9309F4	System ODS: Matka siedząca pasażera: nie mogła zostać uwolniona
+9309F5	Sensor SBR: matę siedząca pasażera: przesyła matę przerwania
+9309F6	Sensor SBR: maty siedzące pasażera: nadaje maty krótkoterminowe
+9309F7	SBR-Sensor: Sitzbelegungsmatte Beifahrer: sendet nicht
+9309FB	Sensor przodu powietrznego na lewo - Przesłonięcie po plusie lub przerwie
+930A02	Szencerz przedniej skrzynki powietrznej po prawej stronie - Przesłonięcie po plusie lub przerwie
+930A06	System ODS: maty siedzące dla pasażerów: dane kodujące nie pasują do wyposażenia
+930A07	ODS-System: Sitzbelegungsmatte Beifahrer: Signal ungueltig
+930A08	System ODS: matkę siedząca pasażera: wysyła błąd czujnik krótkoterminowy
+930A0A	Szenadło powietrzne B-Sale po prawej stronie (w kierunku x-y): krótki wstrzyknięcie po plusie lub przerwie
+930A0B	Przejście do lewej strony - krótki przełączenie po plusie lub przerwie
+930A0C	Prędkość przodu prawej - przełączenie krótkie po przekroczeniu lub przerwie
+930A0D	Środkowy czujnik (rentowność) - krótki przełączenie po przekroczeniu lub przerwie
+930A0E	Środkowy czujnik (w kierunku x-y) - krótki przełącznik po plusie lub przerwie
+930A0F	Środkowy czujnik (rentowność) - krótki przełączenie po przekroczeniu lub przerwie
+930A10	Czujnik zabezpieczający chodźców z przodu do lewej strony - krótki przełączenie po przekroczeniu lub przerwie
+930A11	Środkowy przednie czujnik zabezpieczający chodźców - krótki zakres po plusie lub przerwie
+930A12	System ODS: matę siedząca pasażera: moduł nie przesyła
+930A13	System ODS: maty przechowywania pasażerów: pełny magazyn danych
+930A14	System ODS: matę siedząca pasażera: zakłócenie komunikacji
+930A15	Czujnik zabezpieczający chodźców z przodu na prawo - krótki zakres po plusie lub przerwie
+930A18	SBR-Sensor: Sitzbelegungsmatte Beifahrer: Sygnał nieprzerwany
+930A1B	System ODS: matę siedząca pasażera: wysyła błędy czujnik przerwania
+930A1C	System ODS: matka siedząca pasażera: wysyła błędy czujników z powodu wilgotności
+930A1D	System ODS: maty siedzące pasażera: nadaje nieprawdopodobne wartości pomiarowe
+930A1E	Szałka b-strona lewy (w kierunku x-y) - krótki przełącznik po plusie lub przerwie
+930A21	System ODS: maty do przechowywania pasażerów: przesyłają błędy
+930A22	System ODS: matę z siedzenia pasażera: przesyła nieprawdopodobne wartości pomiarowe podgrzewki
+930A23	System ODS: matkę z siedzenia pasażera: przesyłanie błędów
+930A24	UpFront: czujnik przedniej części powietrza po lewej stronie: niewłaściwy rodzaj czujnika
+930A26	UpFront: czujnik frontu Airbag po lewej stronie: dane kodujące nie pasują do wyposażenia
+930A27	UpFront: czujnik przedniego odrzutowca z lewej strony: wysyła błędy
+930A28	UpFront: czujnik przedniej części powietrza po lewej stronie: zakłócenie komunikacji
+930A2A	UpFront: czujnik przedniego odcisku powietrznego w lewo: skrót do minus
+930A2B	UpFront: czujnik przedniego odrzutowca z lewej strony: skrót do Plus
+930A2C	UpFront: czujnik przedniego odcisku powietrznego po lewej stronie: Przerwanie
+930A2E	UpFront: czujnik przedniego powietrza po prawej stronie: niewłaściwy rodzaj czujnika
+930A30	UpFront: czujnik frontu powietrznego po prawej stronie: dane kodujące nie pasują do wyposażenia
+930A31	UpFront: czujnik przodu powietrza po prawej stronie: wysyła błędy
+930A32	UpFront: czujnik przedniej skrzyni powietrznej po prawej stronie: zakłócenie komunikacji
+930A34	UpFront: czujnik przodu powietrza w prawo: skrót do minus
+930A35	UpFront: czujnik przodu powietrza w prawej części: skrót do Plus
+930A36	UpFront: czujnik linii powietrznej na prawej stronie: przerwanie
+930A38	Sensor Airbag B-Saeule na lewo (w kierunku x-y): dane kodujące nie pasują do wyposażenia
+930A39	Sensor Airbag B-Saul w lewym kierunku (x-y): zakłócenie komunikacji
+930A3B	Sensor Airbag B-Sale na lewo (w kierunku x-y): krótki wstrzyknięcie do minus
+930A3C	Sensor Airbag B-Sale na lewo (w kierunku x-y): skrót do Plus
+930A3D	Szenadnik Airbag B-Sale (w kierunku x-y): Przerwanie
+930A3F	Sensor Airbag B-Sale (lewo (w kierunku x): niewłaściwy rodzaj czujnika
+930A41	Sensor Airbag B-Saul w lewo (w kierunku x): przesyła błędy
+930A42	Czujnik Airbag B-Sale (w kierunku Y): niewłaściwy rodzaj czujnika
+930A44	Sensor Airbag B-Sale w lewo (w kierunku y): wysyła błędy
+930A45	Sensor Airbag B-Saeule w prawo (w kierunku x-y): Dane kodujące nie pasują do wyposażenia
+930A46	Sensor Airbag B-Sale w prawym kierunku (x-y): zakłócenie komunikacji
+930A48	Czujnik Airbag B-Sale po prawej stronie (w kierunku x-y): krótki wstrzyknięcie do minus
+930A49	Sensor Airbag B-Sale po prawej stronie (w kierunku x-y): krótki wstrzyknięcie do Plus
+930A4A	Sensor Airbag B-Sale w prawo (w kierunku x-y): Przerwanie
+930A4C	Czujnik Airbag B-Sale (w kierunku x): niewłaściwy rodzaj czujnika
+930A4E	Airbag-sensor B-spole w prawo (w kierunku x): przesyła błędy
+930A4F	Czujnik Airbag B-Saul w prawo (w kierunku y): niewłaściwy rodzaj czujnika
+930A51	Sensor Airbag B-Saeule w prawo (w kierunku y): przesyła błędy
+930A52	Sprzęt czujnika przedniego lewo: niewłaściwy rodzaj czujnika
+930A53	Przejście do lewej strony: wartość ciśnienia nad granicą
+930A54	Sensor powietrza: przedni lewy: dane kodujące nie pasują do wyposażenia
+930A55	/Sensor powietrza /Przód lewy: wysyła błędy
+930A56	Sprzęt czujnika powietrza przedni lewo: wartości czujnika stale przekraczają wartość offsetową
+930A57	Sensor powietrza Przód lewy: zakłócenie komunikacji
+930A59	Przewód do lewej strony: skrót do minus
+930A5A	Przejście do lewej strony: krótki przejazd do Plus
+930A5B	Przejście przednie lewo: przerwanie
+930A5C	Większa prawica: niewłaściwy rodzaj czujnika
+930A5D	Prędkość przodu do prawej strony: wartość ciśnienia nad granicą
+930A5E	Sensor powietrzny: przedni prawy tor: dane kodujące nie pasują do wyposażenia
+930A5F	Airbag-sensor: przednia prawica: wysyła błędy
+930A60	System ODS: maty do osłonięcia siedzących pasażerów: wysyła błędy siedzące mokre
+930A61	Sensor powietrza Przednia prawica: zakłócenie komunikacji
+930A63	Przejście do prawej strony: krótki wstrzyknięcie do minus
+930A64	Airbag sensor przejście do przodu w prawo: krótki przejście po Plus
+930A65	Przejście do prawej przodu: przerwanie
+930A66	Cluster czujników Airbag (high g x-y direction): dane kodujące nie pasują do wyposażenia
+930A67	Gęstość wzrostu (z wyższą g x-y): zakłócenia komunikacji
+930A69	Kluster czujników airbagów (high g x-y direction): krótki wstrzyknięcie do minus
+930A6A	Cluster czujników airbagów (high g x-y direction): krótki po Plus
+930A6B	Gęstość oddziaływania:
+930A6D	Kluster czujników Airbag (high g x direction): niewłaściwy rodzaj czujnika
+930A6F	Cluster czujników airbagów (high g x-direction): przesyła błędy
+930A70	Cluster czujników airbagów (high g y direction): niewłaściwy rodzaj czujnika
+930A72	Cluster czujników airbagów (w kierunku y high g): wysyła błędy
+930A73	Cluster czujników airbagów (low g rate): dane kodujące nie są zgodne z wyposażeniem
+930A74	Kłuszcze do czujników powietrznych (low g rotation): zakłócenie komunikacji
+930A76	Kłuszcze do czujników powietrznych (low g rotation): krótki wstrzyknięcie po minus
+930A77	Kluster czujników airbagów (low g rotation rate): krótki przejście po Plus
+930A78	Zestaw czujników powietrznych (low g rotation): przerwanie
+930A7A	Kluster czujnika Airbag (low g y direction): niewłaściwy rodzaj czujnika
+930A7C	Kluster czujnika Airbag (low g y direction): przesyła błędy
+930A7D	Kluster czujników Airbag (low g z direction): niewłaściwy rodzaj czujnika
+930A7F	Kluster czujników airbagów (low g z direction): przesyła błędy
+930A80	Cluster czujnika Airbag: niewłaściwy rodzaj czujnika
+930A82	Cluster czujników Airbag: wysyła błędy
+930A84	Czujnik ochrony chodników w przodku po lewej stronie: dane kodujące nie pasują do wyposażenia
+930A85	Czujnik ochrony pieszych w przodu, lewo: wysyła błędy
+930A86	Sensor ochrony stóp przed lewem: niewłaściwy rodzaj czujnika
+930A87	Sensor ochrony chodników przed lewem: zakłócenie komunikacji
+930A89	Sensor ochrony chodników przed lewem: krótki wstrzyknięcie do minus
+930A8A	Sensor ochrony chodników przed lewem: krótki wstrzyknięcie do Plus
+930A8B	Sensor zabezpieczający chodźców przed lewem: przerwanie
+930A8E	Sensor ochrony chodników przed środkiem: dane kodujące nie pasują do wyposażenia
+930A8F	Sensor zabezpieczający chodźców przed środkiem: wysyła błędy
+930A90	Sensor zabezpieczający chodźców przed środkiem: niewłaściwy rodzaj czujnika
+930A91	Środkowy czujnik zabezpieczający chodźców: zakłócenie komunikacji
+930A93	Czujnik zabezpieczający chodźców przed środkiem: krótki wstrzyknięcie do minus
+930A94	Sensor zabezpieczający chodźców przed środkiem: skrót do Plus
+930A95	Sensor zabezpieczający chodźców przed środkiem: przerwanie
+930A98	Czujnik ochrony chodników przed prawicem: dane kodujące nie są zgodne z wyposażeniem
+930A99	Sensor ochrony chodników przed prawicem: wysyła błędy
+930A9A	Czujnik zabezpieczający chodźców przed prawicem: niewłaściwy rodzaj czujnika
+930A9B	Czujnik ochrony chodników przed prawicem: zakłócenie komunikacji
+930A9D	Czujnik zabezpieczający chodźców przed prawicem: krótki wstrzyknięcie do minus
+930A9E	Czujnik zabezpieczający chodźców przed prawicem: skrót do Plus
+930A9F	Sensor zabezpieczający chodźców przed prawicem: przerwanie
+930AA1	Wpływ zasilania: Niskiego napięcia
+930AA2	Wpływ napędu: nad napięciem
+930AA3	Wpływ zasilania: pod napięciem wykryty w testie samodzielnym (PDC)
+930AA4	Wpływ napędu: wykryto nad napięciem w testie samodzielnym (PDC)
+930AA5	System ODS: maty siedzące pasażerów: wysyła błędy elektroniczne wewnętrzne CIS (EEPROM)
+930AA6	Węże zasilające pasażerów: zbyt małe zużycie prądu
+930AA7	Wpływ napędu pasażerów: zbyt duży obciążenie prądem
+930AA8	System ODS: maty z siedzenia pasażerów: wysyła błędy elektroniczne wewnętrzne CIS (COMP)
+930AAE	System ODS: matę siedząca pasażera: przesyła błędy w pamięci CIS elektronika
+930AAF	Zasoby napędowe: zbyt małe zużycie prądu
+930AB0	Osiąg napięcia zasilania: zbyt duże zużycie prądu
+930AB1	POL: Światła kontrolne do wyłączenia odcisku pasażerskiego: dane kodujące nie są zgodne z wyposażeniem
+930AB2	POL: Światła kontrolne dla wyłączania przejazdów pasażerów: krótki zakres po minusie lub przerwie
+930AB3	POL: Światło kontrolne dla wyłączania przejazdów pasażerów: krótki wstrzyknięcie po Plus
+930AB4	Błąd w kodowaniu danych: (bloki CBD: błędy CRC przy pisaniu danych w kodowaniach)
+930AB5	Tempel testowy kod nie pasuje do numeru jazdy
+930AB6	Zapisywane wiadomości z krachem
+930AB7	Trzy krash wiadomości zapisane
+930AB9	Wydatki z tytułu recyklingu zostały przeprowadzone
+930ABC	Niezablokowany system podatkowy
+930ABD	Wewnętrzne błędy w układzie podatkowym
+930ABF	System ODS: matracy pasażera: przesyła błędne dane kodujące CIS
+930AC0	System ODS: matę z siedzenia pasażerów: wysyła błędy algorytmiczne
+930AC4	Wykładnik przeładowy: Deaktywacja obwodu przyczynowego przez funkcję przeładową
+930AC9	System ODS: matkę siedząca pasażera: wysyła błędy elektroniczne wewnętrzne CIS (komparator zewnętrzny)
+930ACA	System ODS: matkę siedząca pasażera: wysyła błędy elektroniczne wewnętrzne w systemie CIS (nieprawidłowości zdolności)
+930ACB	System ochrony stóp: zapisywane wiadomości o wypadku
+930ACC	UpFront: czujnik przedniej części bagażów powietrznych w lewo: skrót do minus lub plus
+930ACD	UpFront: czujnik przedniej skrzynki powietrznej po prawej stronie: krótkość do minus lub plus
+930ACE	Szenadło powietrzne B-Sale (w kierunku x-y): skrót do minus lub plus
+930ACF	Airbag sensor B-strona w prawej (w kierunku x-y): krótki wstrzyknięcie do minus lub plus
+930AD0	Sprzęt do przechowywania węglowodorów
+930AD1	Przejście do przodu w prawo: krótki przejście do minus lub plus
+930AD2	Cluster czujników airbagów (high g x-y direction): krótki po minusie lub plusie
+930AD3	Cluster czujników Airbags (low g rotation): krótki przejście do minus lub plus
+930AD4	Czujnik zabezpieczający chodźców przed lewem: skrót do minus lub plus
+930AD5	Środkowy czujnik zabezpieczający chodźców: skrót do minus lub plus
+930AD6	Czujnik zabezpieczający chodźców przed prawicem: krótki wstrzyknięcie do minus lub plus
+930AD7	System ODS: maty siedzące pasażerów: wysyła błędy CIS zasilanie
+930AD8	Ochrona rollowowa lewica pyrotechniczna: dane kodujące nie pasują do wyposażenia
+930AD9	Ochrona rollowowa w lewo pyrotechniczne: krótki wstrzyknięcie do minus
+930ADA	Ochrona rolówkowa na lewo pyrotechnicznie: krótki koniec po Plus
+930ADB	Ochrona z rolu na lewo pyrotechniczna: zbyt mała odporność
+930ADC	Ochrona przed przewróceniem w lewo pyrotechniczne: zbyt duża odporność
+930ADD	Ochrona rolu na lewo pyrotechniczna: przewód podłączony
+930ADE	Ochrona rolu - prawicowe pyrotechniczne: dane kodujące nie pasują do wyposażenia
+930ADF	Ochrona rolu na prawej stronie pyrotechnicznej: krótki koniec po minus
+930AE0	Ochrona rollowowa na prawej stronie pyrotechnicznej: krótko po Plus
+930AE1	Ochrona rolu na prawej stronie pyrotechnicznej: zbyt mała odporność
+930AE2	Ochrona rolu na prawej stronie pyrotechnicznej: zbyt duża odporność
+930AE3	Ochrona rolu na prawo pyrotechniczne: przewód podłączony
+930AE4	Zasłona z tyłu na lewo: dane kodujące nie pasują do wyposażenia
+930AE5	Zasłona z tyłu na lewo: krótki wpis do minus
+930AE6	Zasłona z tyłu na lewo: krótki kurs po Plus
+930AE7	Zasłona z tyłu na lewo: zbyt mała opórka
+930AE8	Zasłona z tyłu na lewo: Odporność zbyt duża
+930AE9	Zasłona z tyłu w lewo: przewód podłączony
+930AEA	Zasłona z tyłu na prawo: dane kodujące nie pasują do wyposażenia
+930AEB	Zasłona z tyłu na prawo: krótki wstrzyknięcie do minus
+930AEC	Zasłona z tyłu na prawo: krótki kurs po plus
+930AED	Zasłona z tyłu w prawo: zbyt mała opórka
+930AEE	Zasłona z tyłu na prawo: Odporność zbyt duża
+930AEF	Zasłona z tyłu na prawo: przewód podłączony
+930AF0	Niejednoznacznie zakodowana zmienna tabela kręgowa
+930AF1	Nieaktywna funkcja zabezpieczająca stopy
+930AF2	Błędy w identyfikacji algorytmu awarii
+930AF3	Częstość czujnika centralnego: niewiarygodne wartości
+930AF5	UpFront: czujnik przedniej części bagażów powietrznych po lewej stronie: wartości czujnika stale przekraczają wartość offsetową
+930AF6	UpFront: czujnik przedniego zestawu powietrza po prawej stronie: wartości czujnika stale przekraczają wartość offsetu
+930AF7	Sensor Airbag B-Sale (w kierunku x): wartości czujników są stale powyżej wartości offsetowej
+930AF8	Czujnik Airbag Sensor B-Sale (w kierunku y): wartości czujnika stale przekraczają wartość offsetową
+930AF9	Sensor Airbag B-Sale (w kierunku x): wartości czujników są stale powyżej wartości offsetowej
+930AFA	Sensor Airbag B-Sale w prawo (w kierunku y): wartości czujników są stale powyżej wartości offsetowej
+930AFB	Przejście z prawej strony: wartości czujników są stale powyżej wartości offsetowej
+930AFC	Centrala czujnika (w kierunku x): wartości czujnika stale przekraczają wartość offsetową
+930AFD	Szencer centralny (w kierunku y): wartości czujników są stale powyżej wartości offsetowej
+930AFE	Szencer centralny (w kierunku y): wartości czujników są stale powyżej wartości offsetowej
+930AFF	Centrala czujnika (w kierunku z): wartości czujnika stale przekraczają wartość offsetową
+930B01	Czujnik zabezpieczający chodźców przed lewem - wartości czujnika stale przekraczają wartość offsetową
+930B02	Sensor zabezpieczający chodźców przed środkiem - wartości czujników są stale powyżej wartości offsetowej
+930B03	Sensor zabezpieczający chodźców przed prawicem - wartości czujników są stale powyżej wartości offsetowej
+930B04	Automatyczny tramp kierowcy: dane kodujące nie są zgodne z wyposażeniem
+930B05	Kierowca automatycznego hamulca: krótki wstrzyknięcie do minus
+930B06	Kierowcy automatycznych strągów: krótki kurs po Plus
+930B07	Kierowca automatycznego hamulca: opór jest zbyt mały
+930B08	Kierowca automatycznego hamulca: zbyt duży opór
+930B09	Automatyczny drukarz kierowcy: linia podłączona
+930B0A	Automatyczne podsłuchy pasażerów: dane kodujące nie są zgodne z wyposażeniem
+930B0B	Automatyczne tory pasażerskie: krótki wstrzyknięcie do minus
+930B0C	Automatyczny tramwaj dla pasażerów: krótki wstrzyknięcie po Plus
+930B0D	Automatyczne napędy pasażerów: opór jest zbyt mały
+930B0E	Automatyczne napędy pasażerów: zbyt duże opór
+930B0F	Automatyczny trąb pasażera: przewód podłączony
+930B11	FGS_SB Sensor ochrony chodników: Dane kodujące nie pasują do wyposażenia
+930B12	FGS_SB Sensor ochrony chodników: wysyła błędy
+930B13	FGS_SB Sensor ochrony chodników: niewłaściwy rodzaj czujnika
+930B14	FGS_SB Sensor ochrony chodników: zakłócenie komunikacji
+930B15	FGS_SB Sensor ochrony chodników: krótki wstrzyknięcie do minus
+930B16	FGS_SB Sensor ochrony chodźców: krótki wstrzyknięcie do Plus
+930B17	FGS_SB czujnik zabezpieczający chodźców: krótki wstrzyknięcie do minus lub plus
+930B18	FGS_SB czujnik zabezpieczający chodźców: krótki przełączenie po przekroczeniu lub przerwie
+930B19	FGS_SB Sensor ochrony chodźców: Przerwanie
+930B1A	FGS_SB Sensor ochrony chodników: Sensor uszkodzony
+930B1B	Sensor pozycji siedzących pasażerów: dane kodujące nie pasują do wyposażenia
+930B1C	Sensor pozycji siedzących pasażerów: wartość pomiarowa poza zakresem przepływu
+930B1D	Sensor pozycji siedzącej pasażera: krótki wstrzyknięcie do minus
+930B1E	Sensor pozycji siedzących pasażerów: krótki wstrzyknięcie do Plus
+930B1F	Sensor pozycji siedzącej pasażera: przerwanie
+930B20	Sensor pozycji siedzącej pasażera: przewód podłączony
+930B21	C-słoneczny czujnik airbagów w lewo (w kierunku y) - niewłaściwy rodzaj czujnika
+930B22	Airbag sensor C-Saeule w lewo (w kierunku y) - dane kodujące nie pasują do wyposażenia
+930B23	Airbag sensor C-Saeule w lewo (w kierunku y) - przesyła błędy
+930B24	Szenarz Airbag C-Saeule w lewo (w kierunku y) - zakłócenie komunikacji
+930B25	C-Saule do lewej strony (w kierunku y) - krótki wstrzyknięcie minus
+930B26	C-Saule do lewej strony (w kierunku y) - Krótki kontakt do Plus
+930B27	C-strona w lewo (w kierunku y) - krótki przełączenie po plusie lub przerwie
+930B28	Szenadło powietrzne C-Saeule w lewo (w kierunku y) - Przerwanie
+930B29	C-strzałek lewy (w kierunku y) - skrót do minus lub plus
+930B2A	Sensor Airbag C-Saeule w lewo (w kierunku y) - wartości czujników są stale powyżej wartości offsetowej
+930B2B	C-strona w prawo (w kierunku y) - niewłaściwy rodzaj czujnika
+930B2C	Sensor Airbag C-Saeule w prawo (w kierunku y) - dane kodujące nie pasują do wyposażenia
+930B2D	Sensor Airbag C-Saeule w prawo (w kierunku y) - przesyła błędy
+930B2E	Szenadło powietrzne C-Saeule (w kierunku y) - zakłócenie komunikacji
+930B2F	C-strzałek w prawo (w kierunku y) - krótki wstrzyknięcie minus
+930B30	Sensor Airbag C-Saeule w prawej (w kierunku y) - krótki przejście po Plus
+930B31	Szenadło powietrzne C-Saeule w prawo (w kierunku y) - krótki przełączenie po przekroczeniu lub przerwie
+930B32	Szenadło powietrzne C-Saeule w prawo (w kierunku y) - Przerwa
+930B33	C-strzałek w prawo (w kierunku y) - skrót do minus lub plus
+930B34	Sensor Airbag C-Saeule w prawo (w kierunku y) - wartości czujników są stale powyżej wartości offsetowej
+930B4F	Ochrona z lewej strony magnetyczna: dane kodujące nie pasują do wyposażenia
+930B50	Ochrona przed przejściem na lewo magnetyczna: krótki wstrzyknięcie do minus
+930B51	Ochrona przed przejściem na lewo magnetyczna: krótki wstrzyknięcie po Plus
+930B52	Ochrona przed przejściem na lewo magnetyczna: odporność jest zbyt mała
+930B53	Ochrona z lewej strony magnetyczna: opór zbyt duży
+930B54	Ochrona przed przewrotem w lewo magnetycznym: łączenie linii
+930B55	Ochrona rowerowa z prawej strony magnetycznej: dane kodujące nie pasują do wyposażenia
+930B56	Ochrona rowerowa na prawej stronie magnetycznej: krótki wstrzyknięcie do minus
+930B57	Ochrona rowerowa z prawej strony magnetycznej: krótki wstrzyknięcie po plus
+930B58	Ochrona zwrotna na prawo magnetyczne: odporność jest zbyt mała
+930B59	Ochrona zwrotna na prawej stronie magnetycznej: opór zbyt duży
+930B5A	Ochrona rowerowa na prawej stronie magnetycznej: przewód podłączony
+930B64	Błąd plazybilności Podkreślenie Pin A06 - A07 - Dane kodujące nie są zgodne z wyposażeniem
+930B65	Błąd plazybilności obwodu podłączonego Pin A08 - A09 - Dane kodujące nie pasują do wyposażenia
+930B66	Błąd w placyblitości Podkreślenie A11 - A12 - Dane kodujące nie pasują do wyposażenia
+930B67	Błąd plazybilności Podkreślenie Pin A13 - A14 - Dane kodujące nie pasują do wyposażenia
+930B68	Błąd plazybilności obwód podłączony Pin A16 - A17 - Dane kodujące nie pasują do wyposażenia
+930B69	Błąd plazybilności Podkreślenie Pin A18 - A19 - Dane kodujące nie pasują do wyposażenia
+930B6A	B40 - B41 - Dane kodujące nie pasują do wyposażenia
+930B6B	B42-B43 - Niezgodne z wyposażeniem dane kodujące
+930B6C	B59 - B60 - Dane kodujące nie pasują do wyposażenia
+930B6D	B61 - B62 - Niezgodne z wyposażeniem dane kodujące
+930B6E	B63 - B64 - Dane kodujące niezgodne z wyposażeniem
+930B6F	B66 - B67 - Dane kodujące niezgodne z wyposażeniem
+930B70	B68 - B69 - Dane kodujące nie pasują do wyposażenia
+930B71	B70 - B71 - Danych kodujących nie pasuje do wyposażenia
+930B72	B72-B73 - Dane kodujące nie pasują do wyposażenia
+930B73	B74 - B75 - Dane kodujące nie pasują do wyposażenia
+930B74	B76-B77 - Danych kodujących nie pasuje do wyposażenia
+930B75	B79 - B80 - Dane kodujące niezgodne z wyposażeniem
+930B76	B81 - B82 - Danych kodujących nie pasuje do wyposażenia
+930B77	B83 - B84 - Danych kodujących nie pasuje do wyposażenia
+930B78	B85 - B86 - Danych kodujących nie pasuje do wyposażenia
+930B79	B87-B88 - Niezgodne z wyposażeniem dane kodujące
+930B7A	B89 - B90 - Danych kodujących nie pasuje do wyposażenia
+930B7B	B92 - B93 - Danych kodujących nie pasuje do wyposażenia
+930B7C	B94-B95 - Niezgodne z wyposażeniem dane kodujące
+930B7D	B96-B97 - Niezgodnie z danymi kodującymi
+930B7E	B98 - B99 - Danych kodujących nie pasuje do wyposażenia
+930B7F	B100 - B101 - Danych kodujących nie pasuje do wyposażenia
+930B80	B102 - B103 - Danych kodujących nie pasuje do wyposażenia
+930B8A	Przełącznik do wyłączenia przyczepy powietrznej pasażera - wstrzymanie krótkie
+930B8B	Sensor SBR: matę siedząca dla pasażerów: dane kodujące nie pasują do wyposażenia
+930B8C	SBR-Sensor: Sitzbelegungsmatte Beifahrer: Messwert ausserhalb des gultigen Bereiches
+930B8D	Sensor SBR: matę siedząca pasażera: krótki wstrzyknięcie do minus
+930B8E	Sensor SBR: matę siedząca pasażera: krótkość do Plus
+930B8F	SBR-sensor pasażera - Przerwanie
+930B91	Część kontaktowa kierowcy - wartość pomiarowa poza zakresem wytrzymałości
+930B92	Przewódź, w której kierowca ma kontakt z pasażerami - Krótki termin po masie
+930B93	Kierowcy, kontaktowi z pasażerem - krótki kurs po Plus
+930B94	Kontakt z kierowcą - Przerwanie
+930B95	Przewód - podłączony
+930B96	Kontak pasażerów z kołami - wartość pomiarowa poza obszarem wytrzymałości
+930B97	Kontak pasażerów z pasażerem - Krótkie zakończenie według masy
+930B98	Kontak pasażerów z pasażerem - Krótki termin po Plus
+930B99	Kontak pasażera z kolei - przerwanie
+930B9A	Kontakt pasażera - linia podłączona
+930B9B	Matę siedzibą High Side Power Switch: krótki wstrzyknięcie do minus
+930B9C	Szybki przełącznik mocnowy: krótko do plusu
+930B9D	Wysoki bok przełącznika mocy rezerwowy - krótki wstrzyknięcie do minus
+930B9E	High Side Power Switch Reserve - Krótki przełączenie po Plus
+930B9F	Kodowanie: Kodowanie nie pasuje do pojazdu
+930BA0	Kodowanie: podatkowy system nie jest kodowany
+930BA1	Kodowanie: wystąpiły błędy w kodowaniu
+930BA2	Kodyzacja: nielegalne podpisywanie danych
+930BA3	Kodowanie: nieprawdopodobne dane podczas transakcji
+930BA4	Wewnętrzne błędy w układzie podatkowym
+930BA5	Błędy w identyfikacji algorytmu awarii
+930BA6	Sensor Airbag B-Sale (lewo) (w kierunku x-y): przewód podłączony
+930BA7	Szenadło powietrzne B-Sale po prawej stronie (w kierunku x-y) - przewód podłączony
+930BA8	Przejście do lewej strony: przewód podłączony
+930BA9	Przewód w prawo: przewód podłączony
+930BAA	Cluster czujników Airbag (high g x-y direction): przewód podłączony
+930BAB	Cluster czujników Airbag (low g rate): przewód podłączony
+930BAC	Sensor zabezpieczający chodźców przed lewem - podłączony przewod
+930BAD	Sensor zabezpieczający chodźców przed środkiem - przewód podłączony
+930BAE	Sensor zabezpieczający chodźców w przód do prawej strony - podłączone przewody
+930BAF	UpFront: czujnik przodu powietrza w lewo: przewód podłączony
+930BB1	UpFront: czujnik przodu powietrza w prawej części: łączenie przewodu
+930BB2	Szensowa taśma do ochrony chodników: przewód podłączony
+930BB3	Wykrywacz węgla C-Saeule (w kierunku Y) - przewód podłączony
+930BB4	C-strzałek w prawo (w kierunku y) - przewód podłączony
+930BB5	Błędy w konsekwencji danych - Kod programu (błędy w danych)
+930BB6	Błąd w konsekwencji danych: Kodowane dane (błąd danych)
+930BB7	Błędy w konsekwencji danych - Kod programu (błędy w danych)
+930BB8	Błąd w konsekwencji danych: Kodowane dane (błąd danych)
+930BB9	Niewłaściwe zapisy zablokowane
+930BBA	Sekwencja wyzwolenia skrętu jest aktywna.
+930BBB	Kanał czujników Rollover: dane kodujące nie są zgodne z wyposażeniem
+930BBC	SBR-Sensor: Sitzbelegungsmatte Beifahrer: Leitung verkoppelt
+930BBD	Cluster czujników Airbag (głos kopera): niewłaściwy rodzaj czujnika
+930BBE	Cluster czujników powietrznych (głos koperski): wysyła błędy
+930BBF	Cluster czujników Airbag: wartości czujnika stale przekraczają wartość offsetową
+930BC0	Sensory airbagów na przodu: wartości początkowe różne
+930BC6	FGS_System prasowy - Funkcja nie jest dostępna lub jest błędna
+930BC7	Sensor ochrony chodników PTS po lewej stronie: niewłaściwy rodzaj czujnika
+930BC8	Sensor ochrony chodników PTS po lewej stronie: wartość ciśnienia nad granicą
+930BC9	Sensor ochrony chodników PTS po lewej stronie: dane kodujące nie są zgodne z wyposażeniem
+930BCA	Sensor ochrony chodników PTS po lewej stronie: wysyła błędy
+930BCB	Sensor ochrony chodników PTS po lewej stronie: wartości czujnika stale przekraczają wartość offsetową
+930BCC	Sensor ochrony chodników PTS po lewej stronie: zakłócenie komunikacji
+930BCD	Sensor zabezpieczający chodźców PTS po lewej stronie: krótki wstrzyknięcie do minus
+930BCE	Sensor ochrony chodników PTS po lewej stronie: krótki wstrzyknięcie do Plus
+930BCF	Sensor ochrony chodników PTS po lewej stronie: Przerwanie
+930BD0	Sensor ochrony chodników PTS po prawej stronie: niewłaściwy rodzaj czujnika
+930BD1	Sensor ochrony chodników PTS po prawej stronie: wartość ciśnienia nad limitem
+930BD2	Sensor ochrony chodników PTS po prawej stronie: dane kodujące nie są zgodne z wyposażeniem
+930BD3	Sensor ochrony chodników PTS po prawej stronie: wysyła błędy
+930BD4	Sensor ochrony chodników PTS po prawej stronie: wartości czujnika stale przekraczają wartość offsetową
+930BD5	Sensor ochrony chodników PTS po prawej stronie: zakłócenie komunikacji
+930BD6	Sensor ochrony chodników PTS po prawej stronie: krótki wstrzyknięcie do minus
+930BD7	Sensor ochrony chodników PTS po prawej stronie: krótki wstrzyknięcie do Plus
+930BD8	Sensor ochrony chodników PTS po prawej stronie: przerwanie
+930BD9	Trzy wydarzenia wpisane
+930C30	Windowbag: krótki koniec po minus
+930C31	Windowbag: krótki po Plus
+930C32	Windowbag: Odporność jest zbyt mała
+930C33	Windowbag: zbyt duży opór
+930C34	Windowbag: przewód podłączony
+930C35	Wykręcenie skrzyni: krótki koniec do minus
+930C36	Odtwarzanie skrzyni: krótki koniec po plus
+930C37	Wykręcenie skrzyni: zbyt mała odporność
+930C38	Wykręcenie skrzydła: zbyt duża odporność
+930C39	Wykręcenie skrzyni: łączenie linii
+930C44	Windowbag: Dane kodujące nie są zgodne z wyposażeniem
+930C45	Windowbag: Data kodująca nie pasuje do wyposażenia
+C94401	FA-CAN Błędy fizyczne
+C94402	FA-CAN błędy w komunikacji
+C94403	FA-CAN high - Przerwanie
+C94404	FA-CAN high - krótki kurs do minus
+C94405	FA-CAN high - krótki kurs po Plus
+C94406	FA-CAN low - Przerwanie
+C94407	FA-CAN low - krótki kurs do minus
+C94408	FA-CAN low - krótki kurs po plus
+C94409	FA-CAN low - Szybkie przełączenie obu rur CAN
+C9440A	FA-CAN - Autobus modułu sterowania wyłączony
+C94BFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+C94D1E	Lin-bus: błędy w komunikacji
+C94D1F	Lin-bus identyfikacja siedzenia strona pasażera: błędy w komunikacji
+C94D20	Lin-bus identyfikacja siedzenia z tyłu na lewo: błędy w komunikacji
+C94D21	Lin-bus identyfikacja siedzenia w tylnej prawej części: błędy komunikacyjne
+C94D22	Lin-bus timeout spowodowany przez błąd sprzętowy
+C94D23	LIN_S: Bus Error Slave6
+C94D24	LIN_S: Bus Error Slave 7
+C94D25	LIN_S: Bus Error Slave 8
+C94D26	LIN_S: Bus Error Slave 9
+C94D27	LIN_S: Bus Error Slave 10
+C94D28	LIN_S: Bus Error Slave 11
+C94D29	LIN_S: Bus Error Slave 12
+C94D2A	LIN_S: Bus Error Slave 13
+C94D2B	LIN_S: Autobus Error Slave 14
+C94D2C	LIN_S: Bus Error Slave 15
+C94D2D	LIN_S: Bus Error Slave 16
+C94D2E	LIN_S: Bus Error Slave 17
+C94D2F	LIN_S: Bus Error Slave 18
+C94D30	LIN_S: Bus Error Slave 19
+C94D31	LIN_S: Bus Error Slave 20
+C94D32	LIN_S: Bus Error Slave 21
+C94D33	LIN_S: Bus Error Slave 22
+C94D34	LIN_S: Bus Error Slave 23
+C94D35	LIN_S: Autobus Error Slave 24
+C94D36	LIN_S: Bus Error Slave 25
+C94D37	LIN_S: Autobus Error Slave 26
+C94D38	LIN_S: Bus Error Slave 27
+C94D39	LIN_S: Autobus Error Slave 28
+C94D3A	LIN_S: Autobus Error Slave 29
+C94D3B	LIN_S: Bus Error Slave 30
+C94D3C	LIN_S: Bus Error Slave 31
+C94D3D	LIN_S: Bus Error Slave 32
+C95400	Przełącznik przypadkowy: Moduł nie nadaje
+C95401	Przełączniki napędowe: zakłócenie komunikacji
+C95403	Gęstość światła LCD: moduł nie nadaje
+C95404	Gęstość światła LCD: błędy w sygnale żywym
+C95405	Prędkość: moduł nie nadaje
+C95406	Prędkość: zakłócenie komunikacji
+C95407	Prędkość: błędy w próbce
+C95409	Moduł siedzący kierowcy (Sitzmemory): Moduł nie przesyła
+C9540A	Moduł siedzący kierowcy (siedział pamięci): zakłócenie komunikacji
+C9540B	Moduł siedzenia pasażera (Sitzmemory): Moduł nie przesyła
+C9540C	Moduł siedzenia pasażera (siedziba pamięci): zakłócenie komunikacji
+C95417	(stan pojazdu, 0x3A0) brakuje, odbiorca ACSM (FA-CAN), nadawca JBE (K-CAN2)
+C95418	DME: Moduł nie przesyła
+C95419	DME: Moduł zakłócenia komunikacji
+C95420	DME: Signal Gangwahl Antrieb oder Signal Antrieb Fahrzeug ungueltig
+C95421	ICM: Efektywny kąt jazdy przedniej osi - moduł nie przesyła
+C95422	ICM: Moduł Dysfunkcja komunikacyjna - Wiadomość kąt jazdy przedniej osi skutecznie
+C95423	ICM: Lenkwinkel Vorderachse effektiv - Signal ungultig
+C95424	ICM: Pojazd dynamika danych - Moduł nie przesyła
+C95425	ICM: Moduł Nieprawidłowy system komunikacji - wiadomość
+C95426	ICM: Schwimmwinkel - Sygnał nieprzyjemny
+C95428	Prędkość: Moduł prędkości - nie nadaje
+C95429	Prędkość pojazdu - zakłócenie komunikacji / błędy żywe
+C9542A	Prędkość pojazdu - błędy w testach
+C9542C	Prędkość pojazdu - Sygnał nieważny
+C9542D	Prędkość pojazdu - Sygnał nieważny
+C9542E	LCD-Helligkeit-Regelung - Nieprzyjemność sygnału
+C9542F	Status Ueberfallfunktion - Sygnał nieprzystosowany
+C95430	Sitzmodul Fahrer (Sitzmemory), (Sitzlehnenverriegelung), Nachricht Status
+C95431	Sitzmodul Beifahrer (Sitzmemory), (Sitzlehnenverriegelung), Nachricht Status
+C95432	Moduł siedzenia kierowcy (Sitzmemory), (Seat Locking), wiadomość Status Sitting Locking: Error Standardization
+C95433	Moduł siedzenia pasażera (siedziba pamięci), wiadomość Status siedzenia: błędy Standardowanie
 FFFFFF	Nieznane miejsce usterki

@@ -1,0 +1,193 @@
+0055F1	Kontrola ciśnienia Solenoid A (ciśnienie linii) - krótko do ziemi
+0055F2	Kontrola ciśnienia Solenoid A (ciśnienie linii) - otwarty lub krótki na akumulator
+0055F3	Kontrola ciśnienia Solenoid A (ciśnienie linii) - niewłaściwe ciśnienie
+0055F4	Kontrola ciśnienia Solenoid B (C35R) - krótko do ziemi
+0055F5	Kontrola ciśnienia Solenoid B (C35R) - otwarta lub krótka bateria
+0055F6	Kontrola ciśnienia Solenoid B (C35R) - niewłaściwy ciśnienie
+0055F7	Kontrola ciśnienia Solenoid C (CBR1/C456) - krótko do ziemi
+0055F8	Kontrola ciśnienia Solenoid C (CBR1/C456) - otwarta lub krótka bateria
+0055F9	Kontrola ciśnienia Solenoid C (CBR1/C456) - niewłaściwy ciśnienie
+0055FA	Kontrola ciśnienia Solenoid D (CB26) - otwarty lub krótki do baterii
+0055FB	Kontrola ciśnienia Solenoid D (CB26) - krótko do ziemi
+0055FC	Kontrola ciśnienia Solenoid D (CB26) - niewłaściwy ciśnienie
+0055FD	Kontrola ciśnienia Solenoid E (C1234) - otwarta lub krótka bateria
+0055FE	Kontrola ciśnienia Solenoid E (C1234) - krótko do ziemi
+0055FF	Kontrola ciśnienia Solenoid E (C1234) - niewłaściwy ciśnienie
+005600	Przetwarzacz momentów złącza sterowanie ciśnieniem Solenoid - krótki do ziemi
+005601	Przetwarzacz momentu i sprzęg sterowania ciśnieniem Solenoid - otwarty lub krótki do baterii
+005602	Przetwarzacz momentów złącza Kontrola ciśnienia Solenoid - niewłaściwy ciśnienie
+005603	Zmiana solenoidu A - krótko do ziemi
+005604	Zmiana solenoidu A - otwarty lub krótki do baterii
+005605	Zmiana solenoidu B - krótko do ziemi
+005606	Zmiana solenoidu B - otwarty lub krótki do baterii
+005607	Solenoid z zakładką do zmiany - Krótko do ziemi
+005608	Słonecznik śmigłowy - otwarty lub krótki do akumulacji
+005609	Światło oświetleniowe odwrotne
+00560A	Światło oświetleniowe odwrotne
+005654	Sensor prędkości wejściowej - zasięg / wydajność obwodu
+005655	Sensor prędkości wprowadzania - obwod bez sygnału
+005656	Sensor prędkości wyjściowej - obwod bez sygnału
+005657	Sensor prędkości wyjściowej - zasięg / wydajność obwodu
+005658	Czujnik zasięgu przesyłania - awaria obwodu
+005659	Przełącznik ciśnienia prądu A - niskie wejście
+00565A	Przełącznik ciśnienia przenoszenia płynu A - wysoki wejście
+00565B	Przełącznik ciśnienia prądu przenoszącego B - niskie wejście
+00565C	Przełącznik ciśnienia prądu przenoszącego B - wysoki wejście
+00565D	Przełącznik ciśnienia płynu transmisyjny C - niskie wejście
+00565E	Przełącznik ciśnienia prądu w przewodzie C - wysoki wejście
+00565F	Przełącznik ciśnienia prądu D - niskie wejście
+005660	Przełącznik ciśnienia płynu przenoszenia D - wysoki wejście
+005661	Przełącznik ciśnienia przenoszenia płynu E - niskie wejście
+005662	Przełącznik ciśnienia przenoszenia płynu E - wysoki wejście
+005663	Steptronic - obwód w górę
+005664	Steptronic - obwód w dół
+005665	Wykład ruchowy
+005672	Analowe podłoże krótko do ziemi
+005673	Analowe pedały krótkie do mocy
+0056B8	Nieprawidłowy stosunek biegów R
+0056B9	Sprzęt złącza 3, 5 i R - Wykaz niepowodzony
+0056BA	Sprzęt sprzężeniowy 3, 5 i R - próba związania nie powiodła się
+0056BB	Sprzęt złącza 1,4,5,6 i R - Wykaz niepowodzony w badaniu neutralnym
+0056BC	Sprzęty sprzężeniowe 1,4,5,6 i R - próba związania nie powiodła się
+0056BD	Sprzęt sprzężeniowy 2 i 6 - Wykaz niepowodzony w badaniu neutralnym
+0056BE	Sprzęty sprzężeniowe 2 i 6 - Nie udało się przeprowadzić badania związania
+0056BF	Sprzęty sprzężeniowe 1, 2, 3 i 4 - Wykaz niepowodzony w badaniu neutralnym
+0056C0	Sprzęty sprzężeniowe 1, 2, 3 i 4 - niepowodzone badanie związania
+0056C1	Wykluczanie złącza torku
+0056C2	Przesłania torku - włączenie
+0056C3	Szybkość lub nieprzejemność
+0056C4	Szybkie odcinkowe
+0056C5	Szybko odłączyć.
+0056C6	Szybko odłączyć się
+0056C7	Szybkość
+0056C8	Przekręcanie biegów
+00571C	Napędy baterii - Niskie napięcie
+00571D	Napędy baterii - wysokie napięcie
+00571E	Wewnętrzna awaria TCU: Kontrola ciśnienia
+00571F	Wewnętrzna awaria TCU: Kontrola ciśnienia
+005720	Wypływ zewnętrznych solenoidów - niski obwod
+005721	Wypływ zewnętrznych solenoidów - wysoka wartość obwodu
+005722	Wewnętrzna wadka TCU - błąd zestawu funkcji Flash ROM
+005723	Nieprawidłowość wewnętrznego TCU - nieprawidłowości odczytu EEPROM
+005724	Wewnętrzna nieprawidłowość TCU - błęd RAM
+005725	Nieprawidłowość wewnętrznego TCU - nieprawidłowy zapis EEPROM
+005726	Wewnętrzne awarię TCU - usterka procesora lub usterka warstwy 3
+005728	Kontrolator transmisji nieprzestane
+005729	Kontrolator przesyłowy z niskim napięciem
+00572A	Pojęcie zabezpieczenia kontrolera przesyłowego
+00572B	Błąd programowania modułu sterowania
+005780	Przekaz płynów gorących
+005781	Sensor temperatury płynu przesyłowego - zakres obwodów / wydajność
+005782	Czujnik temperatury przenoszenia płynów - obwod niski
+005783	Sensor temperatury przenoszenia płynów - wysoki zasięg obwodu
+005785	Czujnik temperatury wewnętrznej - wydajność
+005786	Czujnik temperatury wewnętrznej - obwód niski
+005787	Czujnik temperatury wewnętrznej - obwod wysokiego wejścia
+005788	Wstrzymanie hot mode
+005789	Hot Mode Message 1
+00578A	Hot Mode Message 2
+00578B	Sensor temperatury przenoszenia płynu - wiarygodność
+00578C	Czujnik temperatury zasilacza wewnętrznego - wiarygodność
+00578D	Czujnik temperatury podłoża wewnętrznego - wiarygodność
+00578E	Płyn przesyłowy pogorszył się
+00578F	Czujnik temperatury zasilacza wewnętrznego - wydajność
+0057B3	Utrata komunikacji z Torque1
+0057B5	Zagubiona komunikacja z Torque3
+0057B6	/Zgubiła się komunikacja z silnikiem1
+0057B9	Strata komunikacji z Geschwindigkeit
+0057BA	Utrata komunikacji z Status DSC
+0057BB	Strata komunikacji z Radgeschwindigkeit
+0057BC	Strata komunikacji z Kilometerstand/Reichweite (Kombi)
+0057C0	Strata komunikacji z temperaturą zewnętrzną Relacyjny czas
+0057C1	Utrata komunikacji z porównaniem tolerancji koła
+0057C2	Tracona komunikacja z statusem paczki instrumentów
+0057C3	Tracona komunikacja z kontrolą prędkości
+0057C5	Tracona komunikacja z DSC żądania momentu obrotowego
+0057C7	Zgubiła się komunikacja z Torque2
+0057C8	Utrata komunikacji z DSC w kącie kierownicy
+0057C9	Utrata komunikacji z DSC koła ciśnienia hamulca
+0057CA	Tracona komunikacja z danymi akceleracji
+0057CB	Utrata komunikacji z DSC Drehmomentanforderung
+0057CC	Zgubiła się komunikacja z Engine2
+0057D0	Utrata komunikacji z automatyczną kontrolą stabilności 1
+0057D1	Utrata komunikacji z automatyczną kontrolą stabilności 2
+0057D2	Utrata komunikacji z automatyczną kontrolą stabilności 3
+0057D3	Utrata komunikacji z automatyczną kontrolą stabilności 4
+0057D4	Utrata komunikacji z DME1
+0057D5	Utrata komunikacji z DME2
+0057D6	Utrata komunikacji z DME3
+0057D7	Strata komunikacji z Instrumentation 2
+0057D8	Utrata komunikacji z Instrumentation 3
+0057D9	Utrata komunikacji z DME4
+0057DB	Tracona komunikacja z napędem napędowym ruchu 2.
+0057DE	Utrata komunikacji z silnikiem danych OBD (CAN11h)
+0057DF	Utrata komunikacji z silnikiem danych OBD (BN2000)
+0057E0	Utrata komunikacji z automatyczną kontrolą stabilności 5
+0057E4	Nieważne dane otrzymane z momentu obrotowego1
+0057E6	Nieważne dane otrzymane z momentu obrotowego3
+0057E7	Nieprawidłowe dane otrzymane od Engine1
+0057EA	Nieprawidłowe dane otrzymane z Geschwindigkeit
+0057EB	Nieprawidłowe dane otrzymane z Status DSC
+0057EC	Nieważne dane otrzymane od DSC Drehmomentanforderung
+0057EF	Nieważne dane otrzymane z momentu obrotowego2
+0057F0	Przesłania wiadomości Torque 1
+0057F1	Większość zwrotów
+0057F4	Status monitorowania wiadomości DSC
+0057F6	Przegląd prędkości
+0057FA	Nieprawidłowe dane otrzymane z danych o przyspieszeniu
+0057FB	Monitoring Torque 2 błąd
+0057FC	Message Monitoring Żądanie momentu obrotowego DSC Check sum Error
+005800	Przegląd wiadomości Dane przyspieszenia
+005816	Błąd modułu sterowania silnikiem: sygnał momentu obrotowego CAN
+005817	Błąd modułu sterowania silnikiem: zmniejszenie momentu obrotowego CAN
+00581A	Dynamic Stability Control Error: CAN Lewa prędkość przedniego koła
+00581B	Dynamic Stability Control Error: CAN Prawa prędkość przedniego koła
+00581C	Dynamic Stability Control Error: CAN Lewa prędkość tylnego koła
+00581D	Dynamic Stability Control Error: CAN Prawa prędkość tylnego koła
+00581E	błąd modułu sterowania silnikiem:
+00581F	Błąd systemu dostępu do samochodu: sygnał CAN Terminal 15
+005820	Prędkość koła CAN Porównanie z prędkością wyjściową przesyłki
+005821	Błąd modułu sterowania silnikiem: sygnał przełącznika hamulca CAN
+005822	Błąd modułu sterowania silnikiem: sygnał temperatury silnika CAN
+005823	Błąd modułu sterowania silnikiem: sygnał pedału przyspiesznika CAN
+005838	Sensor temperatury przenoszenia płynów niskiego zakresu - wydajność
+005848	Sensor temperatury przenoszenia płynu średni zakres - wydajność
+005858	Sensor temperatury przenoszenia płynów Wysoki zakres - wydajność
+005868	Sensor temperatury zasilacza wewnętrznego Niski zakres - wydajność
+005878	Średni zakres czujnika temperatury zasilacza wewnętrznego - wydajność
+005888	Wnętrze czujnika temperatury napędowej Wysoki zakres - wydajność
+005898	Czujnik temperatury wewnętrznej Niski zakres - wydajność
+0058A8	Środkowy zakres czujnika temperatury wewnętrznej - wydajność
+0058B8	Sensor temperatury wewnętrznej Wysoki zakres - wydajność
+0058C2	Czujnik temperatury wewnętrznego napędu - obwod niski wnik
+0058D1	Czujnik temperatury wewnętrznego zasilacza - wysoki wejście obwodu
+00CF07	CAN Bus Monitoring
+00CF14	Strata komunikacji z systemem dostępu do samochodu: Klemmenstatus
+00CF15	Strata komunikacji z Drehmomentanforderung ACC
+00CF16	Strata komunikacji z Bedienung Getriebewahlschalter
+00CF17	Tracona komunikacja z Gateway: Mod pojazdu
+00CF18	Strata komunikacji z statusem modułu przyczepy
+00CF19	Utrata komunikacji z Longitudinal Dynamics Management: Zwróć się o moment obrotowy koła silnika
+00CF1A	Tracona komunikacja z systemem dostępu do samochodu: Status systemu zamykania drzwi
+00CF1B	Utrata komunikacji z przełącznikiem hamulcowym
+00CF1C	Utrata komunikacji z DME
+00CF1D	Utrata komunikacji z DSC
+00CF1E	Utrata komunikacji z KOMBI
+00CF1F	Nieprawidłowe dane otrzymane z systemu dostępu do samochodu: Klemmenstatus
+00CF20	Nieważne dane otrzymane od Drehmomentanforderung ACC
+00CF21	Nieważne dane otrzymane od Bedienung Getriebewahlschalter
+00CF22	Nieprawidłowe dane otrzymane z wejścia: Modu pojazdu
+00CF23	Nieprawidłowe dane otrzymane z statusu pakietu instrumentów
+00CF24	Nieprawidłowe dane otrzymane z zarządzania dynamiką długoterminową: żądanie momentu obrotowego koła silnika
+00CF25	Nieprawidłowe dane otrzymane od kontrolera silnika
+00CF26	Nieważne dane otrzymane od administratora DSC
+00CF27	System dostępu do samochodu: Status przechowywania
+00CF28	Monitoring wiadomości wymagania biegów ACC
+00CF29	Brama monitorowania wiadomości: błąd w modusze pojazdu
+00CF2A	Sprawozdanie Monitoring Instrument Pack Status Checksum Error
+00CF2B	Monitorujące wiadomości: Zarządzanie dynamiką długościową: Zwróć się o błędy w kontrolnym układzie obrotowym koła silnika
+00CF2C	Kontroler silnika monitorowania wiadomości
+00CF2D	Monitoring wiadomości DSC controller
+00CF2E	Nieważne dane otrzymane z automatycznej kontroli stabilności 5
+00CF2F	Automatyczna kontrola stabilności 5
+00FFFF	nieznane miejsce błędu

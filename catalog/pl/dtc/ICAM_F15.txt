@@ -1,0 +1,68 @@
+020600	Aktywny sposób oszczędności energii
+020608	Kodowanie: Urządzenie sterowania nie jest kodowane
+020609	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02060A	Kodowanie: podpis danych kodujących nieważne
+02060B	Kodowanie: dane kodujące nie pasują do pojazdu
+02060C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF06	Wykres błędów w zakresie błędów składników tylko do celów testowych
+800B80	Najwyższa kamera po prawej stronie: wykryto błędy kalibracyjne lub ustawione
+800B81	Najwyższa kamera po lewej stronie: wykryto błędy kalibracyjne lub ustawione
+800B82	Najwyższa kamera po prawej stronie: błędy łączności
+800B83	Najwyższy widok lewej kamery: błędy łączenia
+800B86	Kamera z perspektywy wstecznej: błędy łączenia
+800B96	Rear View Camera: wykrycie błędów kalibracyjnych lub regulacyjnych
+800B9A	Wewnętrzne błędy w systemie podatkowym
+800B9E	Wykryto nadpłynność
+800B9F	Wykryte pod napięciem
+800BA1	Najwyższa kamera po prawej stronie: błędy wewnętrzne
+800BA2	Najwyższy widok po lewej stronie: wewnętrzne błędy
+800BA5	Rear View Camera: błędy wewnętrzne
+800BA9	Wyjście FBAS 1: Wyjście błędne
+800BAF	Kamera z tyłu: czujnik rozpoznaje ślepotę
+800BD0	Wewnętrzne błędy w oprogramowaniu
+800BDD	Top View kamera po lewej: Kamera nie uczę się
+800BDE	Najwyższa kamera po prawej stronie: Kamera nie nauczyła się
+800BE1	Rear View Camera: Kamera nie uczę się
+800BE2	Kamera z widoku przedniego: błędy łączenia
+800BE4	Kamera z przedniego widoku: czujnik rozpoznaje ślepotę
+800BE5	Kamera z przedniej perspektywy: wykrycie błędów kalibracyjnych lub dostosowania
+800BE6	Front View Camera: Kamera nie uczę się
+800BE9	Front View: wewnętrzne błędy
+CA8468	Autobusz z modułu sterowania BODY-CAN
+CA8514	B2-CAN Moduł sterowania Autobus OFF
+CA8BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+CA9400	Przesłanie (328h, czas względny): Timeout
+CA9401	Wiadomość (330h, odległość, zasięg): Timeout
+CA9402	Wiadomość (1A1h, prędkość pojazdu): Timeout
+CA9405	Wiadomość (387h, obsługa przycisku SideView): Timeout
+CA9406	Wiadomość (302h, IST kąt jazdy CAN): Timeout
+CA9407	Wiadomość (12Fh, przyczepy): Timeout
+CA9408	Wiadomość (2E4h, status załącznika): Timeout
+CA9409	Wiadomość (314h, status świateł): Timeout
+CA940A	Wiadomość (3F9h, dane napędu 2): Timeout
+CA940D	Wiadomość (2FCh, ZV i klapa): Timeout
+CA9422	Przesłanie (36Dh, odległość PDC): Timeout
+CA9427	Wiadomość (2C1h, status aktywacji funkcji parkowania2): Timeout
+CA9428	Wiadomość (377h, status funkcji PDC): Timeout
+CA9429	Wiadomość (3B0h, status Gang Rueckwaerts): Timeout
+CA942A	Wiadomość (199h, długotrwałe przyspieszenie): Timeout
+CA942C	Wiadomość (34Ah, NAV_GPS1): Timeout
+CA942D	Wiadomość (34Ch, NAV_GPS2): Timeout
+CAAC00	Sygnał (328h, Sekundenzahler SysFkt): Ungultig
+CAAC01	Sygnał (330 h, Stand Kilometrowy/Reichweite): Ungultig
+CAAC02	Sygnał (1A1h, prędkość pojazdu): Nieważny
+CAAC05	Sygnał (387h, Bedienung Taster SideView):
+CAAC06	Sygnał (302h, IST Lenkwinkel CAN): Ungultig
+CAAC07	Sygnał (12Fh, Klemmen): Ungultig
+CAAC08	Sygnał (2E4h, Status Anhanger):
+CAAC09	Sygnał (Fahrlicht, 0x314) nieprzekraczający, nadawca BDC
+CAAC0A	Sygnał (3F9h, Daten Antriebsstrang):
+CAAC0D	Sygnał (2FCh, ZV und Klappenzustand): Niewykorzystany
+CAAC0E	Sygnał (36Dh, odległość PDC): nieprzystosowany
+CAAC12	Sygnał (3B0h, Status Gang Rueckwaerts): Ungultig
+CAAC13	Sygnał (2C1h, Status Aktivierung Funktion Parken2): Nieprzyjemny
+CAAC14	Sygnał (377h, funkcja statusowa PDC): Nieprzyzwoity
+CAAC15	Sygnał (199h, Langbeschleunigung Schwerpunkt): Unultig
+CAAC17	Sygnał (34Ah, NAV_GPS1): Nieprzyzwoity
+CAAC18	Sygnał (34Ch, NAV_GPS2): Nieprzyzwoity
+FFFFFF	nieznane miejsce błędu

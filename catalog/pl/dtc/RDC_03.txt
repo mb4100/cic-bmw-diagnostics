@@ -1,0 +1,61 @@
+022000	Aktywny sposób oszczędności energii
+02FF20	DM_TEST_APPL
+481F80	RDC w trybie pasmowym
+481F81	Nieprawidłowy system sterowania (eror EEPROM)
+481F84	Nie można wykryć ruchów
+481F86	Przekaźnik RDC z przodu na lewo przesyłanie danych zakłócone
+481F87	Przekaźnik RDC w przód i prawicy zniekształcony
+481F88	RDC nadajnik z tyłu w lewo przesyłanie danych zakłócone
+481F89	RDC nadajnik z tyłu w prawo przesyłanie danych zakłócone
+481F8A	Antenna RDC zakłóciła przenoszenie danych
+481F8B	Elektronika rowerowa przed lewo bez odbioru
+481F8C	Elektronika rowerowa przed prawicem bez recepcji
+481F8D	Elektronika rowerowa w tylnej lewej stronie nie ma odbioru
+481F8E	Elektronika rowerowa z tyłu na prawej stronie bez recepcji
+481F94	Niewłaściwa antena RDC (złe funkcje RAM)
+481F99	Dysponujący anteną RDC (eror ROM)
+481F9E	Antenna RDC niewłaściwa część
+481F9F	Działalność anteny RDC (CRC)
+481FA0	Elektronika kołowa, przednie lewo uszkodzona
+481FA1	Elektronika przednia prawica defekt
+481FA2	Elektronika kołowa z tyłu na lewo uszkodzona
+481FA3	Elektronika kołowa z tyłu na prawo uszkodzona
+481FA4	Elektronika kołowa (pozycja nieznana) uszkodzona
+481FA5	Pod napięciem KL30
+481FA6	Niewłaściwe urządzenie sterujące (niewykorzystanie napięcia)
+481FA7	Przekręt KL30 (wyłączony układ zabezpieczający)
+481FA8	Nieprawidłowy system sterowania (eror ROM)
+481FA9	Właściwe urządzenie do przechowywania danych (eror RAM)
+481FAA	Przetłumaczenie KL30
+481FB0	Przednie lewo odcinkowy przewodnik RDC
+481FB1	Przekaźnik RDC w przód i prawy przełącznik
+481FB2	RDC nadajnik z tyłu w lewo przerwanie przewodu
+481FB3	RDC nadajnik z tyłu w prawo przerwanie przewodu
+481FB4	Przesłanie anteny RDC
+481FB5	Przekaźnik RDC przedni lewo krótki
+481FB6	Przekaźnik RDC przedni prawicowy
+481FB7	RDC nadajnik z tyłu na lewo
+481FB8	Połączenie radiowe z RDC w prawej części
+481FB9	Antenna RDC
+481FBA	Wypłynęła przednia i lewa nadajnika RDC (połączenie LF)
+481FBB	Wykładnik RDC z przodu do prawej strony jest uszkodzony (połączenie LF)
+481FBC	Wypłynęły z tyłu do lewej strony nadajnik RDC (spoil LF-trigger)
+481FBD	Wypłynęła od tyłu prawicy nadajnika RDC (połączenie LF-trigger)
+481FBE	Przesłania radiowe zakłócone przez wpływ obcych
+481FC0	Sygnacja danych w sieci jest nieważna.
+481FC1	Wykładnik nie jest kodowany dla pojazdu, w którym jest montowany
+481FC2	Urządzenie podatkowe nie jest zakodowane
+481FC3	Błąd w czasie transakcji kodujących danych
+481FC4	Dane przesyłane w trakcie transakcji z kodami danych są nie do wiedzy
+D1040B	Autobus K-CAN
+D10414	Wykluczenie modułu kontroli K-CAN
+D10BFF	DM_TEST_COM
+D11400	Przesłanie brakuje, odbiorca RDC (K-CAN), nadawca CAS (FlexRay)
+D11401	Brakuje wiadomości (temperatura zewnętrzna, 0x2CA), odbiorca RDC (K-CAN), nadawca KOMBI (FlexRay)
+D11402	Przesłanie (km, 0x330) brakuje, odbiorca RDC (K-CAN), nadawca KOMBI (FlexRay)
+D11403	Przesłanie (danych linii napędowej, 0x3F9) brakuje, odbiorca RDC (K-CAN), nadawca DME1 (FlexRay)
+D11404	Przesłanie (godzina/data, 0x2F8) nie ma, odbiorca RDC (K-CAN), nadawca KOMBI (FlexRay)
+D11405	Przesłanie (prędkość pojazdu, 0x1A1) brakuje, odbiorca RDC (K-CAN), nadawca ICM_QL (FlexRay)
+D11406	Brak wiadomości (jednostki, 0x2F7), odbiorca RDC (K-CAN), nadawca KOMBI (FlexRay)
+D14302	CZAN Przekazywanie czasu
+FFFFFF	nieznane miejsce błędu

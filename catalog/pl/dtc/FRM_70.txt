@@ -1,0 +1,145 @@
+009CA8	Wewnętrzny błąd
+009CA9	30A Włączenie końcowe jest wadliwe
+009CAA	Nieprawidłowe połączenie terminalu 30B
+009CAB	Brak terminalu 15.
+009CAC	Wypłynny przełącznik światła hamulcowego
+009CAD	Modus energetyczny aktywny
+009CAE	Włączenie koloru nie działa
+009CAF	Nieprawidłowa pozycja przełącznika światła 1
+009CB0	Wykładnik światła 2 jest wadliwy
+009CB1	Niewłaściwy potencjometr osłabnika
+009CB2	LWR Poti wadliwy
+009CB3	Wysokość czujnika stacji wadliwej przedniej
+009CB4	Poziom wysokości czujnika, z tyłu wadliwy
+009CB5	bateria głęboko rozładowana
+009CB6	Zburzenie świsk LWR
+009CB7	LWR driver error
+009CB8	Głębokie ochrona akumulatora: Wyłącz światło parkingowe
+009CB9	Głębokie ochrona akumulatora: Wyłącz światło parkingowe
+009CBA	/Z zakłóconą komunikacją z panelem LIN
+009CBB	Brak krótkotruki
+009CBC	Krótki lub otwarty front Tuerkontakte
+009CBD	Krótki lub otwarty Tuerkontakte
+009CBE	Panel błędu
+009CBF	zakłócenie komunikacji z StepperMotorBox
+009CC0	Komunikacja z StepperMotorBox zaburzona prawicowo
+009CC1	Uwaga: elektronika w lewym świetle przednim (SMC) zgłasza błędy
+009CC2	Ostrzeżenie: elektronika w prawej latarni (SMC) zgłasza błędy
+009CC3	Nieprawidłowa komunikacja ze strony kierowcy w lustrze
+009CC4	Komunikacja z lusterką pasażera została zaburzona
+009CC5	Lustra Wypalone wady boczne kierowcy
+009CC6	Ogrzewane lusterki boczne
+009CC7	Senzor Hall uszkodzony FH Fahrertuer
+009CC8	Niewłaściwy czujnik Hall FH Beifahrertuer
+009CC9	Okna czasowe FH ruch kierowcy
+009CCA	Time windows FH ruch pasażerów
+009CCB	Relay FH - nieprawidłowy
+009CCC	Niewłaściwe urządzenie pasażera
+009CCD	Drive mirror defective driver's side
+009CCE	Drive passenger side mirror broken
+009CCF	Napęd złożony w lustrze uszkodzenia boku kierowcy
+009CD0	Napęd złożony w lustrze z boku pasażera wadliwy
+009CD1	Porównuj różne VIN ALC z SMC w lewo
+009CD2	Porównuj VIN ALC różne z SMC prawo
+009CD3	Niespójność: wersja oprogramowania i indeks kodu
+009CD4	Nieprawidłowa komunikacja z boku kierowcy
+009CD5	Nieprawidłowa komunikacja z pasażerską stroną pasów
+009CD6	Silnik paszczy feeder driver's side defective
+009CD7	Silnik paszporty paszenger side defective
+009CD8	Właszczyzna napędowa pasów napędowych
+009CD9	Wypływ pasażera z boku pasów napędowych
+009CDA	Terminal 30A Terminal windows błędy
+009CDB	b) błędy w terminalu 30B łączącym okna
+009CDC	PL3 - Kierowca FH niepołączony silnik lub złamane połączenie
+009CDD	PL3 - silnik pasażera FH niepołączony lub przerwany
+009CDE	Światła w ciągu dnia są aktywne
+009CDF	fizyczny Hall sensor wadliwy FH-1 Fahrertuer
+009CE0	fizyczny czujnik Hall wadliwy 2 FH-Fahrertuer
+009CE1	fizyczny falny czujnik Hall FH-1 Beifahrertuer
+009CE2	fizyczny czujnik Hall wadliwy 2 FH-Beifahrertuer
+00A8A8	Nieprawidłowy wiązek główny lub zakręcenie w lewej stronie
+00A8A9	High beam and cornering broken right
+00A8AA	lewy błędny niską wiązkę
+00A8AB	Low beam broken right
+00A8AC	Światło zaparkowania po lewej stronie nie działa
+00A8AD	Światło parkowanie prawe wadliwe
+00A8AE	uszkodzone światło hamulcowe Po lewej stronie: Niebieska lewa, E90 M3: Światła bieżące w ciągu dnia pozostały uszkodzony, PL3 od 07/14 i (SA5A1 lub SA896)
+00A8AF	Prawe światło mgły, E90 M3: prawe działanie w ciągu dnia wadliwe, PL3 od 07/14 i (SA5A1 lub SA896): Światło hamulcowe złamane prawe
+00A8B0	Wskaźniki kierunkowe złamane z lewej przodu
+00A8B1	Wskaźniki kierunkowe rozbione z przodu na prawo
+00A8B2	Wskaźniki kierunkowe złamane w lewym tyłku
+00A8B3	Wskaźniki kierunkowe złamane z prawej tyłu
+00A8B4	PL3: Przełącznik kolorowy Orange wadliwy, E84: osłony oświetlenia otoczenia Orange, w przeciwnym razie: wskaźnik sygnału pomocniczego zwrócenia LED lewy wadliwy
+00A8B5	PL3: Zmniejszenie koloru niebieski, E84: oświetlenie środowiskowe i białe z wadą, w przeciwnym razie: wskaźnik sygnału zwrotnego LED z prawej strony jest z wadą
+00A8B6	Lewe światło hamulcowe jest wadliwe, światło PL3 z 07.14 i SA5A1: rozbity światło LED w ciągu dnia, światła PL3 z07.14 i SA896: światło Halogen pozostawione jest wadliwe
+00A8B7	Światło zatrzymujące jest niewłaściwe, PL3 z 07.14 i SA5A1: światła mgły LED niewłaściwy, PL3 od 07.14 i Sa896: światła dzienne Halogen prawe niewłaściwie
+00A8B8	Wykluczone centrum oświetlenia
+00A8B9	Tail light broken left 1
+00A8BA	Tail light broken right 1
+00A8BB	Poniżej lewej 2, R56: Światła boczne, z przodu w lewo, z tyłu w prawo, wadliwe, E84: Wady światła tylnego/światła hamulcowe w lewo
+00A8BC	Poniższa prawica 2, R56: oświetlenie boczne, prawica przednia, lewa tylna uszkodzona, E84: uszkodzony światło tylne / światło hamulcowe prawica
+00A8BD	Niewłaściwe światło na płytce
+00A8BE	Światło wewnętrzne jest wadliwe.
+00A8BF	Światło mgły w tylnej części, USA: wyświetlacz siły rozbicia pozostał wadliwy
+00A8C0	Światło w mgle z tyłu, USA: wyświetlacz siły rozbijania prawy jest wadliwy
+00A8C1	Światło od tyłu left defective
+00A8C2	Światło od tyłu right defective
+00A8C3	Wyświetlacz braku siły, lewy, E92 / E93 or US: 2.Światło hamulcowe left defective, E84: Defective bottom left
+00A8C4	Wyświetlacz braku siły, E92 / E93 or US: 2.Światło hamulcowe
+00A8C5	Światła w ciągu dnia pozostawione niewłaściwe
+00A8C6	W ciągu dnia bieganie prawidłowe wadliwe
+00A8C7	Terminal 58g jest wadliwy
+00A8C8	Dodatkowy wskaźnik sygnału zwrotnego pozostały wadliwy
+00A8C9	Dodatkowy wskaźnik sygnału zwrotnego po prawej stronie wadliwy
+00A8CA	Niewłaściwe światło w przejściu
+00A8D0	Elektronika kierownicy (LRE), wiadomość awarii ST_LRE
+00A8D1	Elektronika kierownicy (LRE), wiadomość awarii ERR_LRE
+00A8D2	Elektronika kierownicy (LRE), wibracja kierownicy: zasilanie
+00A8D3	Elektronika kierownicy (LRE), wibracja kierownicy: nadtemperatura
+00A8D4	Elektronika kierownicy (LRE), wibracja kierownicy: przekroczono dopuszczalne zużycie prądu
+00A8D5	Elektronika kierownicza (LRE), kierownictwo wibracje: napięcie poza ważnym zakresem
+00A8D6	Elektronika kierownicy (LRE), wibracja kierownicy: blokada
+00A8D7	Elektronika kierownicy (LRE), ogrzewanie kierownicy: błędy wewnętrzne
+00A8D8	Elektronika kierownicza (LRE), podgrzewane kierownictwo: krótkie
+00A8D9	Elektronika kierownicy (LRE), ogrzewanie kierownicy NTC Kontakt: błęd wewnętrzny
+00A8DA	Elektronika kierownicza (LRE), podgrzewane kierownictwo: napięcie pod napięciem
+00A8DB	Elektronika kierownicza (LRE), podgrzewane kierownictwo: nad napięcie
+00A8DC	Elektronika kierownicy (LRE), obciążenie ogrzewaniem kierownicy: błędy wewnętrzne
+00AD08	Moduł światła LED (LHM) lewej: jednostki kontroli błędów Intern
+00AD09	Moduł oświetlenia LED (LHM) po prawej stronie: urządzenia sterowania błędami Intern
+00AD0A	Moduł oświetlenia głowy LED (LHM) lewej: wadę światła LED niskiego promienia
+00AD0B	Moduł oświetlenia LED (LHM) po prawej stronie: usterka światła LED z niskim promieniem
+00AD0C	Moduł oświetlenia głowy LED (LHM) lewej: wadę LED Wysoka wiązka
+00AD0D	Moduł oświetlenia LED (LHM) po prawej stronie: usterka LED Wysoka wiązka
+00AD0E	LED Head Light Module (LHM) w lewo: błąd Hardware Encoding LED binning
+00AD0F	LED Head Light Module (LHM) po prawej stronie: błędowe kodywanie sprzętowe
+00AD10	Moduł głównego światła LED (LHM) lewej: zarządzanie termicznym błędów komunikacyjnych
+00AD11	Moduł LED Head Light (LHM) w prawo: błąd komunikacyjny Zarządzanie termicznym
+00AD12	Moduł oświetlenia głowy LED (LHM) lewej: przecieplny lewy reflektor
+00AD13	Moduł oświetlenia LED (LHM) po prawej stronie: nadtemperatura prawy reflektor
+00AD14	Moduł oświetlenia głowy LED (LHM) w lewej stronie: defekt wentylatora 1
+00AD15	Moduł oświetlenia głowy LED (LHM) po prawej stronie: wadliwy wentylator 1
+00AD16	Moduł świetlny LED (LHM) lewej: defekt wentylatora 2
+00AD17	Moduł oświetlenia głowy LED (LHM) po prawej stronie: wadliwy wentylator 2
+00AD18	Moduł oświetlenia głowy LED (LHM) lewej: czujnik temperatury wad
+00AD19	Moduł oświetlenia LED (LHM) po prawej stronie: wadliwy czujnik temperatury
+00AD1A	Moduł głównego światła LED (LHM) lewej: pod napięciem lewej LHM
+00AD1B	Moduł światła LED (LHM) w prawo: pod napięciem LHM w prawo
+00AD1C	Moduł oświetlenia LED (LHM).
+00AD1D	Moduł oświetlenia LED (LHM) Po prawej stronie: błędy Cl 30b w prawnej stronie LHM
+00AD1E	LinStatusbotschaft Moduł głównego światła LED (LHM) w lewo
+00AD1F	LinStatusbotschaft Modul światła LED (LHM) w prawo
+00AD20	Moduł głównego światła LED (LHM) lewej: nad napięcie lewej LHM
+00AD21	Moduł oświetlenia głowy LED (LHM) lewej: LHM w prawo
+00E584	K-CAN przepaść linii autobusowej
+00E587	Błąd komunikacji autobusowej K-CAN
+00E594	Wstrzyknięcie czasu w kącie kierownictwa Telegram
+00E595	Telegram status AHM timeout
+00E596	Telegram beam asystent timeout
+00E597	Telegram status DSC timeout
+00E598	Okres rozruchu reflektorów
+00E599	Telegram speed timeout
+00E59A	Telegram yaw rate timeout
+00E59B	Telegramowy terminal Status Timeout
+00E59C	Telegram PT-CAN w kącie kierowniczym
+00FFFF	nieznana wina

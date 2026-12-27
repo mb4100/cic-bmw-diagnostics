@@ -1,0 +1,238 @@
+022C00	Aktywny sposób oszczędności energii
+022C08	Kodowanie: Urządzenie sterowania nie jest kodowane
+022C09	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+022C0A	Kodowanie: podpis danych kodujących nieważne
+022C0B	Kodowanie: dane kodujące nie pasują do pojazdu
+022C0C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF2C	Wykres błędów w zakresie błędów składników tylko do celów testowych
+803201	Przesłoneczników ultrasonograficznych: przełączenie między plusem a minusem
+803202	Wpływ czujników ultrasonograficznych z tyłu: krótkość między plusem a minusem
+803209	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+80320A	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+80320B	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: czujnik uszkodzony (wstrząs czasu)
+80320C	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (filia odbiorcza)
+80320D	Sensor ultrasonograficzny wskazuje linky Aussen: Sensor antwortet nicht
+80320E	Sensor ultrasonograficzny z tyłu, zewnętrzny lewo: Sensor uszkodzony (eror weryfikacyjny)
+80320F	Sensor ultrasonograficzny z tyłu w środku na lewo, przewód sygnałowy: krótki wstrzyknięcie do Plus
+803210	Sensor ultrasonograficzny z tyłu w środku do lewej strony, przewodnik sygnału: krótki po masie lub przerwie
+803211	Senzor ultrasonograficzny z tyłu, w środku na lewo: Sensor uszkodzony (wstrząsający czas)
+803212	Użytkownik oddziaływania w odcinku z prawej strony:
+803213	Sensor ultrasonograficzny wskazuje linky Mitte: Sensor antwortet nicht
+803214	Użytkownik oddziaływania w celu uzyskania informacji na temat danych, które zostały przekazane do użytkownika.
+803215	Sensor ultrasonograficzny z tyłu w środku prawej, przewodnik sygnałowy: krótki kontakt do plus
+803216	Sensor ultrasonograficzny z tyłu w środku prawej, przewodnik sygnałowy: krótki po masie lub przerwie
+803217	Użytkownik oddziaływania w odcinku z prawej strony: Sensor uszkodzony
+803218	Użytkownik oddziaływania w odcinku z prawej strony:
+803219	Sensor ultrasonograficzny wskazuje Mitte rechts:
+80321A	Ultraszykowny czujnik w tylnej, środkowej i prawej części: uszkodzony czujnik (erory weryfikacyjne)
+80321B	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik sygnałowy: krótki wstrzyknięcie do Plus
+80321C	Sensor ultrasonograficzny z tyłu, z prawej strony, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+80321D	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (wstrząsający czas)
+80321E	Sensor ultrasonograficzny z tyłu, zewnętrzny prawy: uszkodzony czujnik (odbiór odbioru)
+80321F	Sensor ultrasonograficzny wskazuje Aussen rechts: Sensor antwortet nicht
+803220	Sensor ultrasonograficzny z tyłu, z prawej strony: Sensor uszkodzony (eror weryfikacyjny)
+80322D	Sensor ultrasonograficzny w przodu, na zewnątrz, na lewo, przewodnik sygnału: krótki kontakt do Plus
+80322E	Sensor ultrasonograficzny z przodu na lewo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+80322F	Sensor ultraszykowy przedniej i lewej: czujnik uszkodzony (wstrząs czasu)
+803230	Sensor ultrasonograficzny przedniej, zewnętrznej lewej: uszkodzony (odbiór odbioru)
+803231	Odpowiedź czujnika ultrasonograficznego
+803232	Sensor ultrasonograficzny przedniej i lewej: uszkodzony czujnik (eror weryfikacyjny)
+803233	Sensor ultrasonograficzny przedni w środku lewej, przewód sygnałowy: krótki kontakt do plus
+803234	Sensor ultraszykowy przedni w środku na lewo, przewodnik sygnałowy: krótki po masie lub przerwie
+803235	Sensor ultraszykowy z przodu w środku na lewo: uszkodzony (czas wybuchu)
+803236	Sensor ultrasonograficzny z przodu w środku na lewo: uszkodzony (odbiór odbioru)
+803237	Sensor ultrasonograficzny vorn Mitte linki: Sensor antwortet nicht
+803238	Sensor ultrasonograficzny przedni, środkowy lewo: uszkodzony (eror weryfikacyjny)
+803239	Sensor ultrasonograficzny przedni w środku prawej, przewodnik sygnału: krótki kontakt do plus
+80323A	Sensor ultraszyczny przedni w środku prawej, przewodnik sygnału: krótki po masie lub przerwie
+80323B	Sensor ultrasonograficzny przedni w środku na prawej stronie: uszkodzony czujnik (czas wybuchu)
+80323C	Sensor ultrasonograficzny przedni w środku na prawej stronie: uszkodzony czujnik (wyłączenie odbioru)
+80323D	Sensor ultrasonograficzny vorn Mitte rechts: Sensor antwortet nicht
+80323E	Sensor ultrasonograficzny przede w środku na prawej stronie: sensor uszkodzony (eror weryfikacyjny)
+80323F	Sensor ultrasonograficzny przedniej, z prawej strony, przewodnik sygnałowy: krótki kontakt do Plus
+803240	Sensor ultrasonograficzny z przodu na prawo, przewodnik sygnałowy: krótki zakres po masie lub przerwie
+803241	Sensor ultrasonograficzny przedniej, z prawej strony: Sensor uszkodzony (czas wycisku)
+803242	Sensor ultraszykowy przedniej, z prawej strony: uszkodzony (odbiór odbioru)
+803243	Sensor ultrasonograficzny vorn Aussen rechts: Sensor antwortet nicht
+803244	Sensor ultrasonograficzny przedniej, z prawej strony: Sensor uszkodzony (eror weryfikacyjny)
+80324B	Sensor ultrasonograficzny przed PMA po lewej stronie, przewodnik sygnału: krótki kontakt do Plus
+80324C	Sensor ultrasonograficzny przed PMA po lewej stronie, przewodnik sygnału: krótki zakres po masie lub przerwie
+80324D	Sensor ultrasonograficzny przed PMA w lewo: uszkodzony czujnik (wstrząsający czas)
+80324E	Sensor ultrasonograficzny przed PMA po lewej stronie: Sensor uszkodzony (odbiornik)
+80324F	Włączenia PMA: Sensor antwortet nicht
+803250	Sensor ultrasonograficzny przed PMA po lewej stronie: Sensor uszkodzony (eror weryfikacyjny)
+803251	Sensor ultrasonograficzny przed PMA po prawej stronie, przewodnik sygnałowy: krótki kontakt do Plus
+803252	Sensor ultrasonograficzny przed PMA po prawej stronie, przewodnik sygnału: krótki zakres po masie lub przerwie
+803253	Sensor ultrasonograficzny przed PMA po prawej stronie: Sensor uszkodzony (wstrząsający czas)
+803254	Sensor ultrasonograficzny przed PMA po prawej stronie: Sensor uszkodzony (odbiornik)
+803255	Sensor ultrasonograficzny vorn PMA rechts: Sensor antwortet nicht
+803256	Sensor ultrasonograficzny przed PMA po prawej stronie: Sensor uszkodzony (eror weryfikacyjny)
+803271	Nie jest możliwe ostrzeżenie odległości akustycznej
+803281	Nie można aktywować TVC
+803282	RVC nie może być aktywowany
+80328A	Sensory ultraszykowe przede wszystkim: sporadyczny sztorm
+80328B	Sensory ultrasonograficzne za każdym razem: sporadyczny sztorm
+803329	Sensory ultrasonograficzne przede wszystkim: ciągły sztorm
+80332A	Sensory ultrasonograficzne w tylnej części: ciągły sztorm
+80332B	aPDC - Nieprawidłowe działanie - Brak nieprzekręcony
+80332C	aPDC - Nieprawidłowe funkcjonowanie - Niewłaściwa obsługa
+80332D	aPDC - Nieprawidłowe funkcjonowanie - osiągnięcie granicy systemu
+80332E	aPDC - Nieprawidłowe funkcjonowanie - Nieprawdopodobne interpretacje środowiska
+80332F	aPDC - Nieprawidłowe funkcjonowanie - Nieprawdopodobne przejazdy
+803337	Sensor ultrasonograficzny wskazuje linky Aussen: Sensor blind
+803338	Sensor ultrasonograficzny wskazuje linki Mitte: Sensor blind
+803339	Sensor ultrasonograficzny wskazuje Mitte rechts: Sensor blind
+80333A	Ultraszalski czujnik sugeruje Aussen rechts: Sensor blind
+80333D	Połączenia z wirusem Aussen: Sensor Blind
+80333E	Sensor ultrasonograficzny vorn Mitte link: Sensor blind
+80333F	Sensor ultrasonograficzny vorn Mitte rechts: Sensor blind
+803340	Sensor ultrasonograficzny vorn Aussen rechts: Sensor blind
+803342	Połączenia PMA z czujnikami ultrasonograficznymi: ślepy czujnik
+803343	Szencer ultrasonograficzny vorn PMA rechts: Sensor blind
+803348	PMA funkcja przerwana przez niewłaściwą obsługę
+803349	PMA funkcja przekroczona system limit
+803370	Urząd podatkowy wewnętrzny - ADC
+803371	Urząd zarządzający wewnętrznie - ROM
+803372	Urządzenie sterowania wewnętrzne - RAM
+803373	Urządzenie sterowania wewnętrzne - RAM-APP
+80337A	Przekazywanie napięcia Globalne pod napięcie wewnętrzne
+80337B	Przekazywanie napięcia Globalne nadpłynność wewnętrzna
+80337C	Przekazywanie napięcia Globalne pod napięcie zewnętrzne
+80337D	Przekazywanie napięcia Globalne nadpłynność zewnętrzna
+80337E	Przekazywanie napięcia Lokalne pod napięciem
+80337F	Przekazywanie napięcia Nadpłynność lokalna
+D40468	Autobusz z modułu sterowania BODY-CAN
+D40BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+D41428	Większa liczba błędów w wiadomościach (temperatura zewnętrzna, ID: A_TEMP) - Timeout
+D4142C	Nieprawidłowy - nieprawidłowe
+D4144E	Błąd sygnału (numer jazdy, ID: Numer jazdy) - Nieprawidłowy
+D41450	Nieprawidłowy - nieprawidłowe
+D41451	Blinky, ID: Blinken - Timeout
+D41473	Błąd w wiadomości (jest skrócony kąt przedniej osi, ID: AVL_STEA_FTAX_RED) - Timeout
+D41475	Błąd w wiadomości (jest skrócony kąt przedniej osi, ID: AVL_STEA_FTAX_RED) - żywe
+D41477	Błąd sygnałowy (jest skrócony kąt przedniej osi, ID: AVL_STEA_FTAX_RED) - nieprawidłowy
+D4147B	Wiadomość o błędzie sygnałowym (jest to zredukowany kąt jazdy przedniej osi, ID: AVL_STEA_FTAX_RED) - Nie zdefiniowana
+D4147C	Błąd sygnałowy (Jeśli skrzyżowanie przedniej osi jest zmniejszone, ID: AVL_STEA_FTAX_RED) - kwalifikacja
+D4149C	Właściwe informacje o niewykonaniu danych
+D4149D	Niewłaściwe sygnały (status elektrycznej kierownicy przedniej osi, ID: ST_EST) - kwalifikacja
+D414A6	Błąd w wiadomości (klawis parkowania, ID: OP_PUBU_PKG) - Timeout
+D414A7	Nieprawidłowy - nieprawidłowe
+D414A8	Wyróżnienia w systemie "parking" (Id: OP_PUBU_PKG) - nie zdefiniowane
+D414A9	Większość danych przekazywanych w systemie komunikacyjnym (niewłaściwy pamięci pokładowej) - Timeout
+D414AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) - Timeout
+D414AD	Nieprawidłowy - nieprawidłowe
+D414AE	Wyróżnienie (status MMI funkcja PDC, ID: ST_MMI_FN_PDC) - Nie zdefiniowane
+D414B0	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) - Nieważne
+D414B3	W przypadku pojazdów o charakterystycznym znaczeniu niewyraźnym, w przypadku pojazdu o charakterystycznych charakterystycznych znacznościach pojazdów, należy podać następujące informacje:
+D414B4	Wiadomość (status qualifier rear-view, ID: ST_QU_RV) - Timeout
+D414B8	Wiadomości błędne (prędkość pojazdu, ID: V_VEH) - Timeout
+D414B9	Błąd w przesyłce (prędkość pojazdu, ID: V_VEH) - kwotę sprawdzoną
+D414BA	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) - żywa
+D414BD	Wyróżnienie w przypadku, w którym system jest używany do wykonywania wymogów określonych w art. 3 ust. 1 lit. b) niniejszego rozporządzenia
+D414BE	Nieprawidłowy - nieprawidłowe
+D414BF	Działalność sygnałowa (prędkość pojazdu, ID: V_VEH) - Nie zdefiniowana
+D414C0	Większość z nich nie może być wykorzystana w celu zapewnienia zgodności z wymogami niniejszego rozporządzenia.
+D414C2	Błąd w wiadomości (prędkość pojazdu, ID: VYAW_VEH) - Timeout
+D414C4	Większa liczba błędów w komunikacie (przyjazd, ID: VYAW_VEH) - żywe
+D414C5	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. a) i b).
+D414C6	Wiadomości błędne (Status Qualifier Top-View, ID: ST_QU_TVIEW) - Timeout
+D414C8	Działalność sygnałowa (przyjazd, ID: VYAW_VEH) - Nieprawidłowe
+D414C9	Działalność sygnałowa (prędkość pojazdu, ID: VYAW_VEH) - Nie zdefiniowana
+D414CB	Wyróżnienia w systemie transmisyjnym - nieprawidłowe
+D414CF	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 5 ust. 1 lit. b) niniejszego artykułu.
+D414D2	Wiadomość o błędach w sygnałach (Status Qualifier Top-View, ID: ST_QU_TVIEW) - Kwalifikator
+D414D3	Błąd w wiadomości (odległość pojazdu, ID: MILE_VEH) - Timeout
+D414D4	Działalność sygnałowa (distancja pojazdu, ID: MILE_VEH) - Nieprawidłowa
+D414D9	Błąd w wiadomości (odległość koła tylnej osi, ID: MILE_WHL_BAX) - Timeout
+D414DA	Błąd sygnałowy (rozciąg kolejowy tylnej osi, ID: MILE_WHL_BAX) - nieprawidłowy
+D414DB	Działalność sygnałowa (odległość koła tylnej osi, ID: MILE_WHL_BAX) - Nie zdefiniowana
+D414E1	Błąd sygnałowy (odległość koła wzdłuż osi, ID: MILE_WHL_BAX) - Kwalifikacja
+D414E2	Błąd w wiadomości (odległość koła przedniej osi, ID: MILE_WHL_FTAX) - Timeout
+D414E3	Działalność sygnałowa (rozbieżność koła przedniej osi, ID: MILE_WHL_FTAX) - nieprawidłowa
+D414E4	Działalność sygnałowa (odległość koła przedniej osi, ID: MILE_WHL_FTAX) - Nie zdefiniowana
+D414E6	Błąd sygnału (rozbieżność koła przedniej osi, ID: MILE_WHL_FTAX) - kwalifikacja
+D414F2	Błąd w przesyłce (km / zasięg, ID: KILOMETERSTAND) - Timeout
+D414F6	Wypłaty sygnału (km/droga, ID: KILOMETERSTAND) - Nieprawidłowe
+D414F8	Błąd w przesyłce (przytyki, ID: KLEMMEN) - Timeout
+D414FA	Błąd w przesyłce (klemeny, ID: KLEMEN) - Alive
+D414FC	Działalność w zakresie sygnałów (klemy, ID: KLMEN) - Nieprawidłowe
+D414FD	Wyrzuty sygnałowe (klemy, ID: KLMEN) - Nie zdefiniowane
+D41501	Błąd w wiadomości (jest to kwalifikacja biegów, ID: AVL_RPM_WHL_QU) Sumę sprawdzoną
+D4151C	Nieprawidłowy - nieprawidłowe
+D4151D	Wyrzuty sygnałowe (zdolność przyśpieszenia, ID: ACLNX_MASSCNTR) - Nie zdefiniowane
+D41542	Większa liczba błędów w przesyłaniu (zastosowanie skrzyżowego przyspieszenia, ID: ACLNY_MASSCNTR) - Timeout
+D41544	Większa liczba błędów w przesyłaniu (zastosowanie skrzyżowego przyspieszenia, ID: ACLNY_MASSCNTR) - Alive
+D41548	Niewłaściwe informacje - nieprawidłowe
+D41549	Wyróżnienie w przypadku pojazdu - niewypełnione
+D41566	Wiadomość błędna (jest biegówka koła, ID: AVL_RPM_WHL_QU)
+D41570	Większa liczba błędów w wiadomości (Radmoment Drive 4, ID: WMOM_DRV_4) - Timeout
+D4157A	Dyspektywa wprowadzająca w życie dyrektywy 2003/87/WE:
+D4157B	Działalność sygnałowa (prędkość czwartego momentu ruchu, ID: WMOM_DRV_4) - Nie zdefiniowana
+D4158C	Większość osób, które zgłaszały błędy w komunikacie (względny czas BN2020, ID: RELATIVE TIME) - Timeout
+D41590	Działalność w odniesieniu do danych osobowych i danych osobowości
+D415A0	Błąd w wiadomości (status załącznika, ID: STAT_ANHAENGER) - Timeout
+D415A4	Nieprawidłowy - nieprawidłowe
+D415A5	Wyróżnienia w sygnałach (status załącznika, ID: STAT_ANHAENGER) - Nie zdefiniowane
+D415BC	Wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC) - Timeout
+D415C2	Nieprawidłowy - nieprawidłowe
+D415C3	Wyróżnienia w zakresie systemów sterujących (dostateczny status stabilizacji DSC, ID: ST_STAB_DSC) - Nie zdefiniowane
+D415C4	Błąd w wiadomości (status elektrycznej kierownictwa przedniej osi, ID: ST_EST) - Timeout
+D415C6	Wiadomość błędna (statysowy elektryczny napęd przedniej osi, ID: ST_EST) - żywe
+D415C8	Nieprawidłowy - nieprawidłowe
+D415C9	Działalność sygnałowa (statystyka przedniej osi elektrycznej, ID: ST_EST) - niewypełniona
+D4160D	Wiadomość błędna (jest biegówka koła, ID: AVL_RPM_WHL_QU) Timeout
+D4160F	Błąd w wiadomości (Jeśli nie jest zabezpieczona prędkość koła, ID: AVL_RPMWHL_UPRT) Timeout
+D4161C	Błąd w przesyłce (koła tolerancyjna, ID: TOMA_WHL) - Timeout
+D41620	Nieprawidłowy - nieprawidłowe
+D41621	Wyróżnienia w sygnałach - Nie zdefiniowane
+D41652	Błąd w wiadomościach (ZV i zatłoczenie, ID: STAT_ZV_KLAPPEN) - Timeout
+D41656	Wyrzuty sygnałów (ZV i stan zapału, ID: STAT_ZV_KLAPPEN) - Nieprawidłowe
+D41657	Wyrzuty sygnału (ZV i stan zapału, ID: STAT_ZV_KLAPPEN) - Nie zdefiniowane
+D4165F	Błąd sygnałowy (jest niepewna prędkość koła, ID: AVL_RPMWHL_UPRT) Nieprawidłowy
+D41670	Błąd sygnałowy (jest kwalifikacja biegów, ID: AVL_RPM_WHL_QU) Nieprawidłowy
+D4167B	Wiadomość błędna (powiadanie aktywacja funkcji Parken 2, ID: RQ_ACTVN_FN_PKG_2) - Timeout
+D4167C	Wiadomość błędna (wykorzystanie przycisku Parking Duration, ID: OP_PUBU_PKG_DUR) - Timeout
+D4167D	Błąd w przesyłce ( jednostki BN2020, ID: UNITES_BN2020) Timeout
+D41686	Większość z nich nie jest w stanie osiągnąć wyników.
+D41696	Wiadomość błędna (status asystenta parkingowego 2, ID:ST_PMA_2) - Timeout
+D416B8	Błąd w wiadomości (wykorzystanie przycisku Parking Duration, ID: OP_PUBU_PKG_DUR) - kwotę czekową
+D416C2	Błąd w przesyłce (parki przewozowe, ID: PKG_LNG) - kwotę czekową
+D416CE	Błąd w wiadomości (status asystenta parkingowego 2, ID:ST_PMA_2) - kwotę czekową
+D4170C	Wiadomość błędna (wykorzystanie przycisku Parking Duration, ID: OP_PUBU_PKG_DUR) - Alive
+D4170F	Wiadomość błędna (zawiadomienie aktywacja funkcji Parken 2, ID: RQ_ACTVN_FN_PKG_2) - Alive
+D41711	Nieprawidłowy - nieprawidłowe
+D41712	Działalność w systemie "Signal Error (operating Button Parking Duration, ID: OP_PUBU_PKG_DUR) - nieprawidłowe
+D41713	Nieważne w przypadku, gdy urządzenie jest niewłaściwe.
+D4171C	Wyróżnienia w zakresie sygnalizacji (parki przepływowe, ID: PKG_LNG) - Nieprawidłowe
+D41727	Wiadomość błędna (status asystenta parkingowego 2, ID:ST_PMA_2) - żywe
+D41744	Wiadomości błędne (danych linii napędowej 2, ID: DT_PT_2) - Timeout
+D41756	Błąd w wiadomości (odległość koła tylnej osi, ID: MILE_WHL_BAX) Alive
+D4175A	Błąd w wiadomości (odległość koła przedniej osi, ID: MILE_WHL_FTAX)
+D4176A	Większość z nich nie jest w stanie osiągnąć wyników.
+D41779	Nieprawidłowy - nieprawidłowe
+D417BF	Działalność w zakresie energii elektrycznej
+D417D6	Właściwe informacje dotyczące danych osobowych, o których mowa w ust. 1 niniejszego artykułu
+D4180D	Większość z nich nie jest w stanie osiągnąć połączenia.
+D4180E	Wiadomość zwrotna - niezaznaczona.
+D4181C	Działalność sygnałowa (parki przewozowe, ID: PKG_LNG) - Nie zdefiniowana
+D41825	Wyróżnienia w sygnałach (status parkingowy 2, ID:ST_PMA_2) - Nie zdefiniowane
+D41888	Wyróżnienie sygnału (jest to kwalifikacja biegów, ID: AVL_RPM_WHL_QU)
+D418C4	Błąd sygnałowy (jest biegówka koła kwalifikacja, ID: AVL_RPM_WHL_QU) kwalifikacja
+D41932	Większość informacji przekazywanych w wiadomościach (czas/data, ID: CZYTA_DATUM) - Timeout
+D41936	Wyróżnienie w przypadku, w którym pojazd jest niewykrywany
+D41937	Działalność sygnałowa (czas/data, ID: WORK_DATUM) - Nie zdefiniowana
+D419AB	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) - nieprawidłowa
+D41A3E	Działalność w zakresie bezpieczeństwa i bezpieczeństwa
+D41A3F	Działalność w przypadku pojazdów o prędkości wyższej, ID: VYAW_VEH
+D41A57	Wyróżnienia w zakresie zrównoważonego przyspieszenia, identyfikacja: ACLNX_MASSCNTR - Kwalifikacja
+D41A62	Niewłaściwe sygnały (świat przechodniego przyspieszenia, ID: ACLNY_MASSCNTR) - Kwalifikacja
+D41A84	Wypłaty sygnałowe (koła tolerancyjna, ID: TOMA_WHL) - Kwalifikacja
+D41B2C	Błąd w wiadomości (pośpieszenie długoterminowe, ID: ACLNX_MASSCNTR) - Timeout
+D41B2F	Wiadomość błędna (pośpieszczenie długoterminowe, ID: ACLNX_MASSCNTR) - Alive
+D41C1C	Wiadomości błędne (statysowy stan ruchu, ID: STAT_GANG_RUECKWAERTS) - Timeout
+D42C0A	Wypłaty sygnałowe (Blink, ID: Blink) - Nie zdefiniowane
+D42C0D	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) - Nie zdefiniowana
+D42C49	Wyróżnienia w systemie sygnalizacji (status ruchu, ID: STAT_GANG_RUECKWAERTS) - Nieprawidłowe
+D42C4A	Wyróżnienia w systemie sygnałowym (status ruchu, ID: STAT_GANG_RUECKWAERTS) - Nie zdefiniowane
+D42C67	W przypadku gdy system jest nieodpowiedni, należy określić odpowiednie parametry.
+FFFFFF	nieznane miejsce błędu

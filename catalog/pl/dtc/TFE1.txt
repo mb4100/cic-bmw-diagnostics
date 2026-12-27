@@ -1,0 +1,36 @@
+00652C	FDLM: Krótkoterminowe rozpoznanie jednego/obydwu przewodów dostawy przeciwko Ubatt
+00652D	FDLM: Wykrywanie przedziału obwodu obciążenia
+00652E	FTIV: Krótkoterminowe rozpoznanie jednego/obydwu przewodów dostawy przeciwko Ubatt
+00652F	FTIV: Przerwanie wykrywania okręgu obciążenia lub krótkotrwałe wykrywanie przewodu napędowego w stosunku do GND
+006530	FRQK: Krótkoterminowe rozpoznanie jednego/obydwu przewodów dostawy przeciwko Ubatt
+006531	FRQK: Przerwanie obwodu sygnałowego
+006532	FDLS: Średnie wykrywanie obwodu sygnałowego lub przewodnik sygnałowy do Ubatt
+006533	FDLS: Przerwanie obwodu sygnałowego lub rozpoznanie krótkotrwałej linii sygnałowej w stosunku do GND
+006534	PT-S: LIN-P-Signal w unzul.
+006535	PT-S: LIN-cluster supply short-circuit detection High Side w stosunku do Ubatt
+006536	PT-S: Lin-cluster supply short-circuit detection HighSide Ltg. w stosunku do GND
+006537	PT-S: Timeout LIN Komunikacja
+006538	ECU: CRC błędy danych kodujących
+006539	FDLM: Środki krótkoterminowe: jedno/obie linie dostawy w stosunku do GND
+00653C	FTIV: Środki zwiększające poziom energii elektrycznej
+00653D	FDLS: Krótkotrwałe wykrywanie pozytywnego przepływu dostaw wobec Ubatt
+00653E	FDLS: Krótkotrwałe wykrywanie pozytywnego przepływu dostaw w stosunku do GND
+006540	FNCT: Wykrycie gwałtownej spadku ciśnienia
+006541	FRQK: Przyciśnięcie zapotrzebowania na zasilanie
+006542	FNCT: Nie można obniżyć ciśnienia po otwarciu wentylacji
+006543	FNCT: Płuszczalny status zapału tankowego nie udało się
+006544	FRQK: Status użycia klawisza nieokreślony
+006550	FDLS: Wartość sygnału out of range
+006551	FRQK: Środek wykrywania kręgu sygnałowego lub środka wykrywania wysokiej strony przewodu zasilania przeciw GND
+006552	FRQK: Wartość sygnału out of range
+006553	PT-S: przekroczenie maksymalnego zasilacza
+006557	PT-S: Typ lub wywóz nie odpowiada docelowemu określeniu
+006560	FNCT: System czołgów zaburzony
+006561	FNCT: Zniszczony system tankowy (napędowanie w nagłych wypadkach)
+006566	PT-S: błędy w formatowaniu LIN
+006567	PT-S: LIN-T-Signal w unzul.
+00656A	FTIV: Krótkie zamknięcie okręgu obciążenia
+00656B	FDLM: Krótkie zamknięcie okręgu obciążenia
+00D047	CAN: Bus Off błędy
+00D054	CAN: timout - monitorowanie CAN - Signal
+00FFFF	nieznane miejsce błędu

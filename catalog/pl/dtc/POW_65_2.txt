@@ -1,0 +1,29 @@
+00A148	Error ECU wewnętrzny
+00A149	Terminal włączenia błędu15
+00A14A	Error baterii
+00A14B	Błąd kontakt ekscentryczny
+00A14C	Sensor temperatury akumulatora
+00A14D	Error driver terminal30
+00A14E	Error driver HHS
+00A14F	Error driver IB
+00A150	Error driver terminal15
+00A151	TerminalR
+00A152	Error driver
+00A153	Error driver VA-roof
+00A154	Error z napędowym silnikiem
+00A155	Error tailgate motor
+00A156	Error tailgate contact
+00A157	Error SCA engine
+00A158	Sleep current error
+00A159	Błąd separacji baterii (Imax)
+00A15A	Błąd separacji akumulatora (krótki obwód)
+00A15B	Error driver LM
+00A15C	Modu oszczędzania energii aktywny
+00A15D	Wypłata baterii głęboko
+00A15E	Moduł światła błędu
+00A15F	Modu wystawy
+00A160	Większości błędu
+00A161	Błąd separacji akumulatora (przemiany prądu)
+00D9C4	Wypłata autobusu fizycznego
+00D9C7	Kontrolator, autobus wyłączony
+00FFFF	Nieznana lokalizacja błędu

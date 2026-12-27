@@ -1,0 +1,20 @@
+023700	Aktywny sposób oszczędności energii
+02FF37	Wpis błędu w zakresie błędów komponentów tylko do celów testowych
+B7F481	Kodowanie: Urządzenie podatkowe nie kodowane
+B7F482	Kodowanie: wystąpiły błędy w kodowaniu
+B7F483	Kodyzacja: nielegalne podpisywanie danych
+B7F484	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F485	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F490	Właściwe urządzenia sterowania
+B7F491	Wewnętrzne błędy urządzeń sterowania Hardware
+B7F492	Nieprawidłowe dane kodujące
+B7F4A0	Sprzęt urządzeń: temperatura przekracza krytyczny progi
+B7F4E0	Logiczny element: wykryto pod napięciem
+B7F4E1	Część obciążenia: wykryto pod napięciem
+B7F4E2	Logiczny element: wykryto nadpłynność
+B7F4E3	Część obciążenia: wykryto nadpływ
+D6C43F	Węzły odbiorcze: nie odebrały wiadomości; wypełniony bufer
+D6C440	Włączone systemy monitorowania wywołały reset
+D6C442	Podstawowy element nadawcy-przejmujący (FOT): Temperatura przekracza krytyczny progi
+D6CBFF	Wpis błędu w obszarze błędów sieciowych tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

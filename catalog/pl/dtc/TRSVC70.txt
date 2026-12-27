@@ -1,0 +1,79 @@
+00AB68	złożone krótkie obwody wyjściowe lub otwarta linia
+00AB69	błąd w zasilaniu ECU
+00AB70	Heater rear view camera
+00AB71	Aktywne zapisy
+00AB72	nieustosowany TV_r
+00AB73	nieustosowany TV_l
+00AB74	niezaktualizowana kamera RV
+00AB75	transmisja danych TV_r
+00AB76	transmisja danych TV_l
+00AB77	przenoszenie danych SV_r
+00AB78	Przekazanie danych SV_l
+00AB79	przenoszenie danych RV
+00AB7A	błąd pikselów czujnika, TV_r
+00AB7B	błąd pikselów czujnika, TV_l
+00AB7C	błędy pikselów czujnika SV_r
+00AB7D	błąd pikselów czujnika, SV_l
+00AB7E	sensor piksel błędu RV
+00AB7F	uszkodzenie zasilania, TV_r
+00AB80	Wypłaty prądu, TV_l
+00AB81	awaria mocy, SV_r
+00AB82	uszkodzenie mocy, SV_l
+00AB83	uszkodzenie zasilania, RV
+00AB84	Wykorzystane w postaci sztucznych
+00AB85	TV_R CAM
+00AB86	termiczne SV_L CAM
+00AB87	termiczne SV_R CAM
+00AB88	nad temperaturą RV CAM
+00AB89	TV_R nie kalibrowany
+00AB8A	TV_L nie kalibrowany
+00AB8B	Nie kalibrowany RV
+00AB8C	ECU: DSP SDRAM defect
+00AB8D	ECU: DSP błędy w programowaniu
+00AB8E	ECU: Moduł flash DSP nie pasuje
+00AB8F	Temperatura w ECU
+00AB90	ECU błędu napięcia wewnętrznego
+00AB91	ECU host RAM defekt
+00AB92	camera error, TV_R
+00AB93	kamera error, TV_L
+00AB94	kamera error, SV_R
+00AB95	kamera error, SV_L
+00AB96	kamera error, RV
+00AB97	top view right dirty camera
+00AB98	top view left dirty camera
+00AB99	Po prawej stronie widok kamery brudny
+00AB9A	Side View left dirty camera
+00AB9B	Brzydki rear view camera
+00AB9C	Kamera TV_R nie rozpoznawana
+00AB9D	Kamera TV_L nie rozpoznawana
+00AB9E	Kamera SV_R nie rozpoznawana
+00AB9F	Kamera SV_L nie rozpoznawana
+00ABA0	Kamera RV nie rozpoznawana
+00CA84	CAN-bus line error
+00CA87	Błąd komunikacji CAN-bus
+00CA94	Lin bus error, TV_r
+00CA95	Lin bus error, TV_L
+00CA96	Lin bus error, SV_r
+00CA97	Lin bus error, SV_l
+00CA98	Lin bus error, RV
+00CA9A	K-CAN 328 h (relacyjny czas)
+00CA9B	K-CAN 330 h (mileage/reach)
+00CA9C	K-CAN 1A0h (speed vehicle)
+00CA9D	K-CAN 3A0h (status pojazdu)
+00CA9E	K-CAN 21Ah (status lampy)
+00CA9F	K-CAN ID 387 h (wyłącznik operacyjny SideView)
+00CAA0	K-CAN C4h (steering angle K-CANN)
+00CAA1	K-CAN 130Ah (terminals)
+00CAA2	K-CAN 2E4h (status trailer)
+00CAA3	K-CAN 314 h (status lampy)
+00CAA4	K-CAN 304 h (state power)
+00CAA5	K-CAN 1A6h (pojazd drogi)
+00CAA6	K-CAN 2FCh (ZV and fold out condition)
+00CAA7	K-CAN 36Dh PDC pomiaru odległości
+00CAA8	Temperatura zewnętrzna K-CAN 2CAh
+00CAA9	K-CAN 3B4h wartość napięcia zasilania pokładowego
+00CAAA	K-can ID 306h skłonność pojazdu
+00CAAB	Funkcja aktywacji stanu K-CAN 3AFh parking
+00CAAC	K-CAN 377h status function PDC
+00CAAD	K-can ID 3B0h status speed backwards
+00FFFF	nieznane miejsce

@@ -1,0 +1,52 @@
+026300	Aktywny sposób oszczędności energii
+026303	Nie spełnione warunki zaproszenia zewnętrznego SWT
+026304	Nie udało się wewnętrznego testu SWT.
+02FF63	Wpis błędu w zakresie błędów składników tylko do celów testowych
+B7F805	Połączenie Head Unit do DAB L-Band antenowej stopy: przerwanie przewodu
+B7F807	Połączenie Head-Unit do DAB L-Band antenowego podnóża: krótki
+B7F809	Połączenie głównej jednostki do DAB Band III podnóża anten: przerwanie przewodów
+B7F80B	Połączenie Head Unit do DAB Band III Antenna: krótki
+B7F81D	łączność głowicy do skrzynki Aux-In: przerwanie przewodu
+B7F821	Wypływy głośnika przodu do lewej: przerwanie przewodu
+B7F822	Wykładnik wyjściowy głośnika z przodu na lewo: krótki odcinek do Plus
+B7F823	Przewody wyjściowe głośnika przedniej lewej: krótki wstrzyknięcie według masy
+B7F824	Wypływy głośnika przednie lewo: krótkie przełączenie między dwoma przewodami
+B7F825	Przejście głośnika przed prawicem: przerwanie przewodu
+B7F826	Przejście głośnika w przód do prawej strony: krótkie zakończenie po Plus
+B7F827	Wykładnik wyjściowy głośnika w przód do prawej strony: krótki wstrzyknięcie według masy
+B7F828	Wypływy głośnika w przód do prawej strony: krótkie przełączenie między dwoma przewodami
+B7F829	Głosówka wyjściowa tylnie w lewo: przerwanie przewodu
+B7F82A	Głosówka wyjściowa w tylnej lewej części: skrót do Plus
+B7F82B	Wypływy głośnika tylne w lewo: krótki wstrzyknięcie według masy
+B7F82C	Głosówka wyjściowa w tylnej lewej części: krótkie przełączenie między dwoma przewodami
+B7F82D	Głośne wyjściowe węgiel od tyłu po prawej stronie: przełącznik
+B7F82E	Głosówka wyjściowa w prawo: krótki termin po Plus
+B7F82F	Głosówki wyjściowe w tylnej prawej części: krótkie po masie
+B7F830	Wypływy głośnikowe z tyłu w prawo: krótkie przełączenie między dwoma liniami
+B7F84A	RAD ON węgiel: krótki zakres po masie
+B7F84D	Połączenie głowicy do mikrofonu 1: przerwanie przewodu
+B7F84F	Połączenie głowicy do mikrofonu 1: krótkie po masie
+B7F85A	łączność HU z wzmacniaczem anten - przerwanie przewodów FM1 antenna
+B7F85B	Połączenie wzmacniacza anteny z anteną - Przerwanie przewodów FM1 antenę
+B7F85C	Połączenie HU z wzmacniaczem anten - Przesłanie krótkie po masie anteny FM1
+B7F86B	Pod napięciem zewnętrznym
+B7F86C	Wpływ nadprzedziałów zewnętrznych
+B7F881	Kodowanie: urządzenie sterowania nie jest kodowane
+B7F882	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F883	Główny płytek hardware błędy
+B7F8A9	Kodowanie: wystąpiły błędy w kodowaniu
+B7F8AA	Kodyzacja: nielegalne podpisywanie danych
+B7F8AB	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F8AF	łączność USB-VBUS łączność głowica do interfejsu użytkownika USB: łączenie krótkie według masy
+B7F8B4	łączność głowicy do podnóża anteny SDARS: przerwanie przewodu
+B7F8B5	łączność głowicy do podnóża anten SDARS: krótki przełączenie
+B7F8DC	Moduł SDARS nie działa
+B7F8DE	Błąd sprzętowy: błędy komunikacyjne zIN
+B7F8DF	Błąd sprzętowy: błędy wewnętrzne ZIN
+B7F8E0	Błąd sprzętowy: błędy CRC
+B7F8E1	Błąd sprzętowy: ZIN Dummy 1
+B7F8E2	Błąd sprzętowy: ZIN Dummy 2
+E1C415	IuK-CAN Fizyczne błędy autobusowe
+E1C41E	Autobusz modułu sterowania IuK-CAN
+E1CBFF	Wykrywanie błędów w sieci tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,93 @@
+025D00	Aktywny sposób oszczędności energii
+02FF5D	Wpis błędu w zakresie błędów składników tylko do celów testowych
+800A07	Aktywator zniszczony
+800A20	Wykorzystanie wrażliwości
+800A22	Błąd wewnętrzny w urzędzie podatkowym
+800A23	Wewnętrzne błędy w układzie sterowania: numer kierowcy nie pasuje do pojazdu
+800AB1	Kodowanie: urządzenie sterowania nie jest kodowane
+800AB2	Kodowanie: wystąpiły błędy w kodowaniu
+800AB3	Kodyzacja: nielegalne podpisywanie danych
+800AB4	Kodowanie: Kodowanie nie pasuje do pojazdu
+800AB5	Kodowanie: nieprawdopodobne dane podczas transakcji
+800AB8	Wykryte nadpłynność
+800AB9	Wykryte pod napięciem
+800ABA	Kamera KAFAS: błędy wewnętrzne
+800ABB	LVDS błędy w komunikacji Kamera - urządzenie sterujące
+800ABC	Kamera KAFAS: nie pasuje do typu pojazdu
+800ABD	Błędy w obrazowaniu
+800ABE	Kamery KAFAS: ślepoty
+800ABF	Kamery KAFAS: błędy kalibracyjne online
+800AC0	Kamera KAFAS: Wyłączona z powodu nadtemperatury
+800AC1	iBrake wyświetlacz w kombowie jest uszkodzony
+800AC2	iBrake ostrzeżenie akustyczne nie możliwe
+800AC3	iBrake ostrzeżenie w kombowie nie jest zakodowane
+800AC4	Brak kalibracji kamer
+800AC5	Gotowe ogrzewanie KAFAS: krótki przejście po przekroczeniu lub przerwie
+800AC7	Wymaganie płyt KAFAS: krótki czas do minus
+E0440A	Autobus wyłączony z modułu kontroli FA-CAN
+E04BFF	Wykrywanie błędów w sieci tylko do celów testowych
+E04C00	Wykluczanie ruchu autobusowego modułu sterowania SF-CAN
+E04C01	Wiadomość (70Ah, czas systemu SF-CAN): Wypadek
+E04C02	Sygnał (70Ah): nieprzyzwoity emfangen SF-CAN: Systemzeit SF-CHAN
+E06C00	Sygnał (173h): nieprawidłowy: Alive_Status_Stabilization, status_braking_driver
+E06C01	Sygnał (19Fh): niedopuszczalny: Głupka prędkość pojazdu
+E06C02	Sygnał (1A1h): nieprawidłowy odbiór lub zgłoszenie błędu kwalifikacyjnego: prędkość_pojazd_głośność, stan jazdy_pojazdowy
+E06C03	Sygnał (1EEh): jednoznaczny: Bedienung_Lenkstocktaster
+E06C04	Sygnał (2A6h): jednoznaczny: Bedienung_Wischertaster, Bedienung/Wischerpotentiometer
+E06C05	Sygnał (2CAh): nieprzyjmujący: Temperatura_zachodnia
+E06C07	Sygnał (301h): impfangen ungultig: Ist_Lenkwinkel_Fahrer
+E06C08	Sygnał (330h): impfangen ungultig: Wegstrecke_Kilometer
+E06C0B	Sygnał (34Eh): ungultig empfangen: Status_Betriebszeit_Nawigacja, Status_Version_Protokoll_Nawiгаcja, Status _Version_HW_Nawigaw, Status_version_Hw_Navigation_Hersteller
+E06C0C	Interfejs DSC (jest sumą prędkości hamulcowej, 0xEF) Signal nieważny
+E06C0E	Sygnał (2F8h): impfangen ungultig: Anzeige_Stunde, Anzeige _Minute, Anzege_Sekunde, Anseige_Datum_Tag, Anzeuge_Datum _Wochentag, Anzeege_Datum
+E06C0F	Sygnał (36Ah): ungaltig empfangen: Anzeige_Fernlicht_Assisten, Anforderung_Bedienung_Fernlight_Assistent
+E06C12	Sygnał (27Ah): ungultig empfangen: Status_Anzahl_Pakete, Zahler_Nav-Graph_Sync, CRC16_Nav -Graph_Cync, Modus_Ubertragung_Nav graph_Symc, Index_Segment_Loschen_Nav Graph, Steuerung_Loschen _Nav-graph, Zusatzinformation_Nav graphi_Synch
+E06C14	Sygnał (1F6h): impfangen ungultig: Status_Blinken
+E06C15	Sygnał (380h): impfangen ungultig: Nummer_Fahrgestell_1-7
+E06C16	Sygnał (252h): impfangen ungultig: pozycja_Wischerblatt, status_Wischer
+E06C17	Sygnał (2C5h): impfangen ungultig: Ist_Geschwindigkeit_Tacho
+E06C18	Sygnał (328h): impfangen ungultig: Zeit_Sekunde_Zahler_Relativ
+E06C1A	Sygnał (343h): impfangen ungultig: Status_Taster_Warnung_Fahrspurverlassen
+E06C1B	Sygnał (347h) lub Sygnały (346h): nieprzyzwoity: żywy_Status_Koordynacja_Wibration_Lenkrad, Qualifier_Service_Coordination_Vibration_Lenkarad
+E06C32	Sygnał: (281h) impfangen ungultig: Mierzone-Kwota_Płyn_14V
+E06C35	Sygnał (12Fh): nieprawidłowy: Status_vehicle_state, status_klemme, status_Klemme_15n
+E06C37	Sygnał (199h): ungultig empfangen: Langsbeschleunigung_Schwerpunkt
+E06C3B	Sygnał (96h): ungultig empfangen: Position_Hell-Dunke-Grenze_Abblendlicht, Leuchtweite_Abblandlicht_FLA, Position_Hel-Dunkel-Grence_Links_Fernlight_FLA
+E06C3C	Sygnał (31Eh): nieprzyjmuje: Status_Taster_Brake Assistant, Status_Function lighting_Brake assistant
+E06C3D	Sygnał (D9h): ungultig empfangen: Ist_Winkel_Fahrpedal: Qualifier_Ist_Winkel _Fahr pedal, Ist_Wikkel_Faherpedal_Virtuell, Gradient_Ist_ Winkel_Fehrpedal, Status_Schnittstelle_Fahrerassistenzsystem
+E06C3E	Sygnał (420h): nieprzyjmuje: Qualifier_Soll_FAS_Brake Assistant_Warning threshold
+E06C3F	Sygnał (302h): impfangen ungultig: Lenkwinkel_Vorderachse_effektiv, Qualifier_Lenkwinkel_Forderachste_effektiv
+E06C40	Sygnał (19Ah): impfangen ungultig: Querbeschleunigung_Schwerpunkt, Qualifier_Querbeschleuniging_Schwerpunkt,
+E06C41	Sygnał (2F7h): impfangen ungultig:
+E06C43	Sygnał Status_Dostępność_Łańcuch_Zbrak nieprzyjmuje się lub łańcuch brakujący nie jest dostępny
+E06C44	Sygnał Status_Dostępność_Łańcuch_Powiadomienie nieprawidłowo otrzymane lub łańcuch ostrzegawczy niedostępny
+E07C00	Wiadomość (19Fh, prędkość pojazdu):
+E07C01	Wiadomość (1A1h, prędkość pojazdu): Wypadek
+E07C02	Wiadomość (2C5h, status wyświetlacz Dynamika jazdy): Wypadek
+E07C03	Wiadomość (1EEh, obsługa klawiatury: Wypadek
+E07C04	Wiadomość (2A6h, napęd operacyjny):
+E07C05	Wiadomość (2CAh, temperatura zewnętrzna): Wypadek
+E07C06	Wiadomość (2F8h, czasDatum):
+E07C07	Wiadomość (301h, jest kierowcą z kątem jazdy):
+E07C08	Przesłanie (330h, kilometry zasięgu): Wypadek
+E07C0A	Wiadomość (34Eh, Informacja o systemie nawigacyjnym):
+E07C0B	Wiadomość (EFh, jest sumą momentu hamulcowego): Wypadek
+E07C0C	Przesłanie (1F6h, blinking): Wypadek
+E07C0E	Przesłanie (173h, status stabilizacji DSC): brak
+E07C0F	Wiadomość (21Ah, stan lampy): Wypadek
+E07C10	Wiadomość (36Ah, status asystenta odległego światła):
+E07C11	Przesłanie (328h, czas względny):
+E07C13	Wiadomość (348h, niezgodność grafu nawigacyjnego):
+E07C15	Wiadomość (347h, Status Koordynacji Vibration Steering wheel lub 346h Status Vibration steering wheel): Wypadek
+E07C19	Wiadomość (343h, status element sterowania ostrzeżenie opuszczenie ścieżki jazdy): Wypadek
+E07C21	Wiadomość (12Fh, przyczepy):
+E07C22	Przesłanie (199h, poświęcone przyspieszeniu): brak
+E07C25	Wiadomość (281h, VEH_SUPPLY_VOLTAGE (BN_UVL)):Upadek
+E07C28	Wiadomość (96h Status bezstopniowych asystentów światła dalszego): Wypadek
+E07C29	Wiadomość (31Eh, status elementu sterowania asystentem hamowania): Wypadek
+E07C2A	Wiadomość (D9h, kąt pedalu): Wypadek
+E07C2B	Wiadomość (302h, bieg przedniego osi efektywny): Wypadek
+E07C2C	Wiadomość (19Ah, skrzyżowe przyspieszenie): Wypadek
+E07C2D	Wysł (2F7h, jednostki): Brak
+E07C2E	Wiadomość (21Fh, Status Objekt Koordynacja: Wyłączenie)
+FFFFFF	nieznane miejsce błędu

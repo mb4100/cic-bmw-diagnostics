@@ -1,0 +1,147 @@
+024200	Aktywny sposób oszczędności energii
+024208	Kodowanie: Urządzenie sterowania nie jest kodowane
+024209	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02420A	Kodowanie: podpis danych kodujących nieważne
+02420B	Kodowanie: dane kodujące nie pasują do pojazdu
+02420C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02420D	Kodyzacja: Kodyzacje nie wykwalifikowane
+02FF42	Wykres błędów w zakresie błędów składników tylko do celów testowych
+805E00	Światło akcentów: błędy w binningie
+805E01	Światła akcentowe: błędy uczące się
+805E02	Światło akcenty: Binning krótkoterminowy
+805E05	Światło akcenty: czujnik temperatury krótkotrwałej
+805E06	Światło akcenty: przerwanie przewodów
+805E07	Światło akcentujące: czujnik temperatury przerwania przewodów
+805E08	Światło akcentujące: napięcie prądu mniejsze niż docelowa wartość
+805E0A	Światło akcentalne: prąd strącowy większy niż docelowy
+805E0B	Światło akcentujące: przerwanie linii
+805E0C	Światło akcenty: nadtemperatura 2 (wyłączenie)
+805E0D	Światło akcentalne: napięcie strączkowe większe niż docelowa wartość
+805E0E	Schrittmotortreiber Leuchtweitenregulierung: Ostrzeżenie o niskim napięciu (Ostrzeżenie)
+805E0F	Schrittmotortreiber Leuchtweitenregulierung: Ostrzeżenie o wysokim napięciu (Warnung)
+805E10	Wskaźniki kierunkowe: błędy w binningie
+805E11	Wskaźniki kierunku jazdy: błędy w ujęciu
+805E12	Wskaźniki kierunku: Binning krótkotrwałej
+805E15	Wskaźnik kierunku jazdy: czujnik temperatury krótkotrwałej
+805E16	Wskaźniki kierunkowe: Przerwa przewodów Binning
+805E17	Wskaźniki kierunku jazdy: czujnik temperatury przerwania przewodów
+805E18	Wskaźniki kierunku jazdy: napięcie prądu mniejsze niż docelowa wartość
+805E1A	Wskaźniki kierunku jazdy: prąd strumieniowy większy niż docelowy
+805E1B	Wyświetlacze kierunku jazdy: przerwanie linii
+805E1C	Wyświetlacze kierunku jazdy: nadtemperatura 2 (wyłączone)
+805E1D	Wskaźniki kierunku jazdy: napięcie prądu większe niż docelowa wartość
+805E1E	Schrittmotortreiber Kurvenlicht: Ostrzeżenie o niskim napięciu (Ostrzeżenie)
+805E1F	Schrittmotortreiber Kurvenlicht: Ostrzeżenie o wysokim napięciu (Ostrzeżenie)
+805E20	Światła oznaczania stron: błędy w binningie
+805E21	Światła oznakowania stron: błędy w ujęciu
+805E22	Światła oznakowania stron: Binning krótkotrwałej
+805E25	Światło oznakowania bocznego: czujnik temperatury krótkotrwałej
+805E26	Światła oznakowania stron: Przerwanie przewodów Binning
+805E27	Światło oznakowania bocznego: Przerwanie przewodu czujnik temperatury
+805E28	Światła oznakowania bocznego: napięcie prądu mniejsze niż docelowa wartość
+805E2A	Światła oznaczania stron: prąd stron większy niż docelowa wartość
+805E2B	Światła do oznakowania stron: przełamanie linii
+805E2C	Światło oznakowania bocznego: nadtemperatura 2 (wyłączone)
+805E2D	Światła oznakowania stron: napięcie prądu większe niż docelowa wartość
+805E2E	Schrittmotortreiber BlendfreiesFernlicht: Ostrzeżenie o niskim napięciu (Warnung)
+805E2F	Schrittmotortreiber BlendfreiesFernlicht: Ostrzeżenie o wysokim napięciu (Warnung)
+805E30	Światło dzienne: błędy binning
+805E31	Światło dzienne: błędy uczące się
+805E32	Światło dzienne: uszkodzona funkcja
+805E33	Światło dzienne: Binning krótkoterminowy
+805E36	Światło dzienne: czujnik temperatury krótkoterminowej
+805E37	Światło dzienne: przerwanie przewodów
+805E38	Światło dzienne: odcięcie przewodów
+805E39	Światło dzienne: napięcie prądu poniżej docelowej wartości
+805E3A	Światło dzienne: prąd strumieniowy mniejszy niż docelowy
+805E3B	Światło dzienne: prąd strumieniowy większy niż docelowy
+805E3C	Światło dzienne: przerwanie linii
+805E3D	Światło dzienne: nadtemperatura 2 (wyłączone)
+805E3E	Światło dzienne: napięcie prądu większe niż cel
+805E3F	FUSI błędy blink
+805E40	Blinky błędów plawilizacyjnych
+805E41	Zastępny silnik bezprześwietlenia: krótki włączenie 1
+805E42	Zastępny silnik bezprześwietlenia: krótki zakres węzła 1 masy
+805E43	Zastępny silnik bezprześwietlenia: krótki przełączenie wkręcenia 1 do Plus
+805E44	Zastępny silnik bezświetlny światło odległe: krótki włączenie do zakręcenia 2
+805E45	Silnik zastępczy Światło bez oświetlenia: krótki zakres węża 2 według masy
+805E46	Zastępny silnik bezprześwietlenia: krótki włączenie do zakrętu 2 po Plus
+805E47	Zastępny silnik Bezświetlny światło odległe: przerwanie przewodu w zakręcie 1
+805E48	Zastępny silnik bezświetlny światła dalekiego: przerwanie włączenia węglowego 2
+805E49	Zastępny silnik bezprześwietlenia: nadtemperatura (wyłączenie)
+805E4A	Światło z zakrętów silnika zamiennego: krótki zakręt węglowy 1
+805E4B	Światło z zakrętów silnika zamiennego: krótki zakręt w zakręcie 1 według masy
+805E4C	Światło z zakrętów silnika zamiennego: krótki przewód wkręcenia 1 do plus
+805E4D	Światło krzywowe silnika zamiennego: krótki zakres węglowy 2
+805E4E	Światło krzywowe silnika zamiennego: krótki zakręt w zakręcie 2 według masy
+805E4F	Światło z zakrętów silnika zamiennego: krótki przewód wkręcenia 2 do plus
+805E50	Światło krzywowe silnika zamiennego: przerwanie przewodu w zakręcie 1
+805E51	Światło z zakrętów silnika zamiennego: przerwanie przewodów w zakręcie 2.
+805E52	Światło z zakrętów silnika zastępczego: nadtemperatura (wyłączone)
+805E53	Wykładnik zastępczy: regulacja szerokości światła: krótki zakład węglowy 1
+805E54	Wykładnik zastępczy: regulacja szerokości światła: krótki zakład węża 1 według masy
+805E55	Zastępny silnik regulacja długości światła: krótki przełączenie wkręcenia 1 do plus
+805E56	Zastępny silnik regulacja szerokości światła: krótki włączenie węża 2
+805E57	Zastępny silnik regulacja szerokości światła: krótki zakres węża 2 według masy
+805E58	Zastępny silnik regulacja szerokości światła: krótki zakres węża 2 do plus
+805E59	Zastępny silnik regulacja szerokości światła: przerwanie przewodu w zakręcie 1
+805E5A	Zastępny silnik regulacja szerokości światła: przerwanie przewodu w zakręcie 2
+805E5B	Zastępny silnik regulacja szerokości światła: nadtemperatura (wyłączenie)
+805E61	DWA Blinken: funkcja uszkodzona
+805E63	Światło odległe/prześwietlenie: uszkodzona funkcja
+805E64	Światło odległe: uszkodzona funkcja
+805E65	Follow Me Home: funkcja uszkodzona
+805E66	Blinking paniki: funkcja jest uszkodzona
+805E67	Światło zaparkowe: funkcja jest uszkodzona
+805E69	Dalsze światło: funkcja jest uszkodzona
+805E6B	Światło stałe: uszkodzona funkcja
+805E6C	Alarm nadpadkowy: funkcja jest uszkodzona
+805E6E	/Welcome Light: funkcja uszkodzona
+805E70	Wykryto nadpłynność
+805E71	Wykryte pod napięciem
+805E72	Kierownik: uszkodzony czujnik temperatury
+805E73	Sprzęt sterowania: nadtemperatura 2
+805E75	Nie do wiedzy z identyfikacji miejsc spożycia
+805E77	Światło krzywowe: przekroczone granicy strat stopniowych
+805E78	Ledów nieuczonych
+805E79	BFL: Programu awaryjnego
+805E7A	BFL: Brak czujników
+805E7B	Płynność BFL: przekroczona granica straty stopniowej
+805E7C	Funkcja światła dziennego: błędy zewnętrzne
+805E7D	Światło krzywowe: program nadzwyczajny
+805E7E	Światło krzywowe: brak czujników
+805E7F	Czujniki: wykrywają nadpłynność
+805E80	Sensory: wykrywają pod napięcie
+805E81	Przekazywanie czujników: impulsy przepływowe
+805E82	Kierowcy silników stopniowych: wykryto pod napięciem
+805E83	Kierowcy silników stopniowych: wykryto nadpłyn
+805E84	Lin uszkodzony
+805E8B	Proces włączenia LED: FRAZ_SYNC nie działa
+805E8C	Wykorzystanie LED: osiągnięcie maksymalnego czasu
+805E8D	Wykorzystanie energii elektrycznej w procesie LED: nie można ustawić zakodowanej napięcia wyjściowej na konwerterze LED-DC/DC
+805E8E	Proces rozpoznawania LED: nie można ustawić zakodowanego napięcia wyjściowego na TFL-DC/DC Converter
+805E8F	Wykorzystanie LED: nie można ustawić zakodowanego prądu wyjściowego na TFL-DC/DC Converter
+805E90	Wykład LED: obliczone PWM nieprawdopodobne
+805E91	Przekazanie napięcia LED-DC/DC przewodu
+805E92	Przekaz napięcia TFL-DC/DC przełącznik zaburzony
+D98514	B2-CAN Moduł sterowania Autobus OFF
+D98BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+D99400	Wiadomość: Timeout
+D99401	Wiadomość (kontrola_światła_za): Timeout
+D99402	Wiadomość (kontrola_światło_za): Timeout
+D9AC00	Sygnał (Status_Blinken): niewykorzystany
+D9AC01	Sygnał (Alive_Steuerung_Licht_Aussen_2): niewinny
+D9AC02	Sygnał (CRC_Steuerung_Licht_Aussen_2): niewinny
+D9AC05	Sygnał (Steuerung_Lichtverteilung_Fahrlicht_rechts): niewinny
+D9AC06	Sygnał (Steuerung_Modus_Funktion_Sonderblinken): niewinny
+D9AC07	Sygnał (Steuerung_Phase_Funktion_Sonderblinken): nieprzyjemny
+D9AC08	Sygnał (Steuerung_Funktion_Begrussungslicht): nieprzyjemny
+D9AC09	Sygnał (Steuerung_Funktion_Heimleuchten): nieprzyjemny
+D9AC0A	Sygnał (Steuerung_Funktion_Parklicht): nieprzyjemny
+D9AC0B	Sygnał (Steuerung_Funktion_Remote-Light): nieprzekraczający
+D9AC0C	Sygnał (Steuerung_Funktion_Standlicht): nieprzyjemny
+D9AC0D	Sygnał (Steuerung_Funktion_Tagfahrlicht): niewykorzystany
+D9AC0E	Sygnał (Steuerung_Helligkeitswert_Licht_Aussen): nieprzyjemny
+D9AC0F	Sygnał (Status_Blinken_STOP): nieprzyjemny
+D9AC10	Sygnał (Takt_Blinken): nieprzyjemny
+FFFFFF	nieznane miejsce błędu

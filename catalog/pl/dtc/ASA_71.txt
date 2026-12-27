@@ -1,0 +1,41 @@
+00612C	Wykonawcy: błędy w sprzęcie
+00612D	Wskazówka podatkowa: monitorowanie rozwoju programu
+00612E	Numer kierowcy
+00612F	Sterowanie: pod napięciem
+006130	Wartość kontroli: nadmiar napięcia
+006131	Dynamika silnika
+006132	Wskazówka podatkowa: błędy w kodzie
+006133	Wykrywacz silnika
+006134	Prąd silnikowy / napięcie silnikowe
+006135	Położenie silnika
+006136	Niewłaściwe zamknięcie
+006137	Samoimmunologiczne monitorowanie
+006138	Połączone monitorowanie pozycji w obrębie
+006139	niewykorzystane
+00613A	Rzecznik podatkowy: bardziej zróżnicowanie obliczeń
+00613B	Wskazówka podatkowa: błędy w prądziku
+00613C	System sterowania: system operacyjny
+00613D	Przycisnąć 30
+00613E	Inicjalizowanie pozycji silnika
+00613F	Wskazówka podatkowa: opóźnienie rozpoczęcia
+00CE84	niewykorzystane
+00CE85	niewykorzystane
+00CE86	niewykorzystane
+00CE87	PT-CAN błędy w komunikacji
+00CE88	niewykorzystane
+00CE89	niewykorzystane
+00CE8A	niewykorzystane
+00CE8B	ICM-CAN błędy komunikacyjne
+00CE8C	niewykorzystane
+00CE8D	niewykorzystane
+00CE8E	niewykorzystane
+00CE8F	niewykorzystane
+00CE90	niewykorzystane
+00CE91	niewykorzystane
+00CE92	niewykorzystane
+00CE93	niewykorzystane
+00CE94	Wiadomość (słoneczny kąt, ID=0x13B) ICM na ICM-CAN
+00CE95	Powiadomienie (stanowa klawiatura, ID=0x130) CAS na PT-CAN
+00CE96	Posiadłość (numer kierowcy, ID=0x130) CAS na PT-CAN
+00CE97	Przesłanie (danych silnika, ID=0x1D0) od DME do PT-CAN
+00FFFF	nieznane miejsce błędu

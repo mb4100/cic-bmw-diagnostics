@@ -1,0 +1,100 @@
+002711	ECU: WIN_INCORRECT
+02FF5D	DM_TEST_APPL
+800A00	Kamera pomiaru prądu poza obszarem
+800A01	Kamera EEPROM błędy komunikacyjne
+800A02	Urządzenie sterujące do pomiaru napięcia wewnętrznego poza zasięgiem
+800A03	Sensor kamery uszkodzony
+800A04	LVDS błędy w komunikacji Kamera - urządzenie sterujące
+800A05	Kamera nie kalibrowana
+800A06	Kamera pomiaru napięcia poza obszarem
+800A07	Aktywator zniszczony
+800A08	Wykonanie błędów w przeglądzie
+800A09	Kamera EEPROM błędy w przeglądzie
+800A10	Urządzenie sterujące napędowe poza zasięgiem
+800A11	Własność kamery
+800A12	Niewykonanie kamery
+800A13	Własność zwrotnej
+800A20	Zmiana wrażliwości aparatu
+800A21	CAM: SPC fałszywy
+800A22	Władze wewnętrzne urządzenia kontrolnego
+800A23	ECU: WIN_INCORRECT
+800AB1	coding_event_not_coded
+800AB2	coding_event_transaction_failed
+800AB3	coding_event_signature_error
+800AB4	kodujące_wypadek_niewłaściwe_pojazd
+800AB5	coding_event_invalid_data
+800AB6	Aktywny sposób oszczędności energii
+E0440A	FA-CAN BUS OFF
+E04BFF	DM_TEST_COM
+E06C00	Signal(173h) nieprawidłowo: Status_braking_driver
+E06C01	Sygnał19Fh) niewłaściwe przyjmowanie: Głupia_pojazd
+E06C02	Sygnał 1A1h) nieprzyzwoity: prędkość_pojazd_głośność
+E06C03	Sygnał: Bedienung_Lenkstocktaster
+E06C04	Sygnał: Bedienung_Wischertaster, Bedienung/Wischerpotentiometer
+E06C05	Sygnał nieprzyzwoity: Temperatura_za zewnątrz
+E06C06	Sygnał: Index_Segment_Nav-Graph, Index_Water-Segment_Nav-Graph
+E06C07	Sygnał: Ist_Lenkwinkel_Fahrer
+E06C08	Sygnał: 330h) impfangen ungultig: Wegstrecke_Kilometer
+E06C09	Signal(348h) ungultig empfangen: Status_Ubereinstimmung_Position_Relativ, Status_Ubeinstimmung_Index_Segment, Status_ Ubereinstimmung _Qualitat
+E06C0A	Sygnał34Ch) niezależny: Status_Qualitat_Position
+E06C0B	Signal(34Eh) ungultig empfangen: Status_Version_Protokoll_Navigation, Status_Vertion_Karte_Navigi, Status_Landercodierung_Nawigacja
+E06C0C	Sygnał nieprzyzwoity: Ist_bremsmoment_sum
+E06C0D	Sygnał: Status_Anhanger
+E06C0E	Sygnał: Anzeige_Stunde, Anzeige/Minute, Anzege_Datum_Tag, Anzeuge_Datum/Wochentag, Anzeege_Datum-Jahr, Status_Anzeige_Uhrzeit_Datum
+E06C0F	Sygnał ((36Ah) ungaltig empfangen Anzeige_Fernlicht_Assistent
+E06C11	Sygnał 3CCh) ungaltig empfangen: Index_Segment_Nav-Graph_Geschwindigkeit, Verkehrszeichen_Geschwitdigkeit_Variabel, Begrenzung_Geschwiddigkeit_Bedingt, Bedingung_Begrenzung_Beschwindigkeit
+E06C12	Sygnał ((27Ah) ungultig empfangen: Status_Anzahl_Pakete, Zahler_Nav-Graph_Sync, Index_Segment_Loschen_Nav -Graph, Steuerung_Loschen
+E06C13	Sygnał(3F7h) impfangen ungultig: Index_Segment_Nav-Graph_Fahrspur
+E06C14	Sygnał: Status Blinken
+E06C15	Sygnał: Fahrgestellnummer
+E06C16	Sygnał (252h):ungultig empfangen: Pozycja_Wischerblatt
+E06C17	Sygnał: Ist_Geschwindigkeit_Tacho
+E06C18	Sygnał: Zeit_Sekunde_Zahler_Relativ
+E06C19	Signal(3A0h) nieprawidłowo otrzymywany: Status_Energie_FZM, Status_Slock_Error memory_FZm
+E06C1A	Sygnał (343h) Status_Taster_Warnung_Fahrspurverlassen Steuerung_Funktionsbeleuchtung_TLC
+E06C1B	Sygnał (347h) ungaltig empfangen: Status Koordynacja wibracja Lenkrad
+E06C2A	Sygnał (2F7h) impfangen ungultig:
+E07C00	19Fh, prędkość pojazdu):Upadek
+E07C01	Wiadomość: 1A1h, prędkość pojazdu: Wypadek
+E07C02	Wiadomość: 2C5h, status wyświetlacz Dynamika jazdy):Upadek
+E07C03	Wiadomość: Wypadek
+E07C04	Wiadomość: 2A6h, obsługa przełącznika:
+E07C05	Wiadomość, temperatura zewnętrzna:
+E07C06	Wiadomość: 2F8h, godzina/data: Wypadek
+E07C07	Wiadomość: 301h, jest kierowcą:
+E07C08	Przesłanie: 330h, odległość/obszar kilometry):
+E07C09	Wiadomość 34Ch, GPS 2):Złamanie
+E07C0A	Informacja o systemie nawigacyjnym:
+E07C0B	Przesłanie (EFh, Is braking moment sum):wypadek
+E07C0C	Przesłanie 1F6h, błyskawice):Upadek
+E07C0D	Powiadomienie: 2F7h
+E07C0E	173h, status stabilizacji DSC):Upadek
+E07C0F	Wiadomość 21Ah, stan lampy:
+E07C10	Wiadomość: 36Ah, status asystent światła dalekiego):Upadek
+E07C11	Przesłanie: 328h, czas względny
+E07C12	Wiadomość: wypadek
+E07C13	348h, niezgodność grafu nawigacyjnego):Upadek
+E07C14	Wiadomość: 27Ah NAV_GRAPH_SYNC (włączając kill-all):Upadek
+E07C15	Przesłanie347h, status Koordynacja wibracja kierownica):Upadek
+E0D400	19Fh, prędkość pojazdu):Upadek
+E0D401	Wiadomość: 1A1h, prędkość pojazdu: Wypadek
+E0D402	Wiadomość: 2C5h, status wyświetlacz Dynamika jazdy):Upadek
+E0D403	Wiadomość: Wypadek
+E0D405	Wiadomość: 2A6h, obsługa przełącznika:
+E0D406	Wiadomość, temperatura zewnętrzna:
+E0D407	Wiadomość: 2F8h, godzina/data: Wypadek
+E0D408	Wiadomość: 301h, jest kierowcą:
+E0D40A	Przesłanie: 330h, odległość/obszar kilometry):
+E0D40C	Wiadomość 34Ch, GPS 2):Złamanie
+E0D40D	Informacja o systemie nawigacyjnym:
+E0D40E	Przesłanie (EFh, Is braking moment sum):wypadek
+E0D40F	Przesłanie 1F6h, błyskawice):Upadek
+E0D410	Wiadomość: 2E4h, status załączników:
+E0D412	173h, status stabilizacji DSC):Upadek
+E0D413	Wiadomość: 21Ah, funkcjonowanie
+E0D414	Powiadomienie: 2F7h
+E0D415	Przesłanie: 328h, czas względny
+E0D416	Wiadomość: wypadek
+E0D417	348h, niezgodność grafu nawigacyjnego):Upadek
+E0D418	Wiadomość: 27Ah NAV_GRAPH_SYNC (włączając kill-all):Upadek
+FFFFFF	nieznane miejsce błędu

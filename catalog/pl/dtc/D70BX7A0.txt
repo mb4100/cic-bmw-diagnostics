@@ -1,0 +1,1765 @@
+021200	Aktywny tryb oszczędności energii: pojazd ustawiony w trybie produkcji, transportu lub flash
+02FF12	Test diagnostyczny, I14229_ROETst_Appl: tworzenie zapisu błędów aplikacji z pracą diagnostyczną
+240000	DCC: wymóg momentu obrotowego nie jest wiarygodny
+240100	Przeglądanie torów obrotowych DCC: nie dozwolone wymaganie momentu obrotowego w przypadku zatłoczonej hamulcówki
+240400	Wypuszczalność, odchylenie od regulaminu: masa powietrza do niskich/pozytywnych odchylenia od regulamina
+240500	Wypuszczalność, odchylenie od regulaminu: masa powietrza nad wysoką/odchylenie od negatywnego regulaminu
+240600	Generator: brak komunikacji za pomocą interfejsu BSD
+240700	Generator: brak komunikacji z interfejsem BSD (fałszywy rejestr)
+240800	Sensor ciśnienia hamulcowego, wiarygodność: za mało ciśnienia podczas procesu hamulcowania
+240900	DDE-kontrolator wewnętrzny (CoVMErrL2): ciągłe monitorowanie momentu, nadwyżka prędkości napędu
+240A00	DDE-kontrolator wewnętrzny (CY320): błędna komunikacja CY320 SPI
+240F00	Czas ustawienia silnika: błędne określenie czasu ustawienia silników
+241200	Przegląd ilości wstrzyknięcia (FMO): Korekta ilości błędów nad dopuszczalnym zakresem (wartość lampy i powietrza nie jest wiarygodna z ilością wstrzyknienia)
+241300	Przegląd ilości wstrzyknięcia (FMO): Korekta ilości błędów w dopuszczalnym zakresie (wartość lampy i masy powietrza nie jest wiarygodna z ilością wstrzyknienia)
+241400	Elektryczne luftery, komunikat diagnostyczny 1: powietrze nieznacznie ciężkie (nie osiągnięte prędkość obrotu)
+241500	Elektryczne luftery, zgłoszenie rozpoznawcze 2: Wielkość przepływu powietrza (nie osiągnięta prędkość obrotu)
+241600	Elektrowy przełącznik, powiadomienie o wykryciu: błąd powietrza z zaburzeniami funkcjonowania (przełącznik nie obraca się)
+241700	Elektryczny łącznik, powiadomienie o wykryciu 4: Niewłaściwy powietrze (nie jest w stanie obsługiwać się powietrzem)
+241800	Elektryczne przełączniki, sterowanie: krótki zakres w masie
+241A00	Urządzenie sterujące glutą, zgłoszenie o wyczuciu: konfiguracja silnika lub typ tłuszczu glut nie pasuje do urządzenia sterującego glutą
+241B00	Urządzenie podatkowe, zgłoszenie diagnozowania: wewnętrzny błąd EEPROM
+241C00	Urząd podatkowy, zgłoszenie diagnozowania: błędy w komunikacji (od DDE do uczestnika LIN)
+241D00	Przesłanie (ERR_ST_GSG_LIN, 0x17, LIN): Przesłanowione przez GSG
+241E00	Przesłanie (ST_GSG_LIN, 0x18, LIN): Przesłane przez GSG
+241F00	Głosówka: Głosowka końcowa, cylinder 1 defekt
+242000	Gluźnik cylindr 1, sterowanie: przerwanie
+242100	Gluźnik cylindr 1, sterowanie: krótko zamknięte
+242200	Węglowodporny cylinder 1, sterowanie: odporność na węglowody poza specyfikacją
+242300	Głosówka: Głosowka końcowa, cylindr 2 defekt
+242400	Gluźnik cylindr 2, sterowanie: przerwanie
+242500	Gluźnik cylindr 2, sterowanie: krótko zamknięte
+242600	Cylinder 2, sterowanie: odporność na czajniki poza specyfikacją
+242700	Głosówka: Głosowka końcowa cylindr 3 uszkodzona
+242800	Gluźnik cylindr 3, sterowanie: przerwanie
+242900	Wykładnik z żetonem, cylinder 3, sterowanie: krótki zakład
+242A00	Głowy cylindr 3, sterowanie: odporność glowów nieokreślona
+242B00	Głosówka: Głosowka końcowa, cylindr 4 defekt
+242C00	Gluźnik cylindr 4, sterowanie: przerwanie
+242D00	Wykładnik z żetonem, cylinder 4, sterowanie: wstrzymanie krótkie
+242E00	Głowy cylindr 4, sterowanie: odporność głowówek poza specyfikacją
+242F00	Głosówka: Głosowka końcowa, cylinder 5 defekt
+243000	Gluźnik cylinder 5, sterowanie: przerwanie
+243100	Gluźno-przewodniczący cylinder 5, sterowanie: krótko zamknięte
+243200	Głowy cylinder 5, sterowanie: odporność głowiny poza specyfikacją
+243300	Głosówka: Głosowka końcowa cylinder 6 uszkodzona
+243400	Gluźno-przewodniczący cylinder 6, sterowanie: przerwanie
+243500	Gluźnik cylinder 6, sterowanie: krótkie zamknięcie
+243600	Silinda 6, sterowanie: odporność na silniki poza specyfikacją
+243700	Urządzenie do opodatkowania glut, zgłoszenie o wystąpieniu diagnozy: masowe przesyłki między urządzeniem do opodkowania glut i pętlami glut
+243800	Urządzenie sterowania węglem, zgłoszenie zjawiska diagnostycznego: błędy wewnętrzne w sprzęcie
+243900	Urządzenie podatkowe, zgłoszenie diagnozowania: brak komunikacji
+243A00	Gluchówka, sygnał diagnozowy: nie ma napięcia o 30.00 na Gluchowce
+243B00	Urządzenie do sterowania glutą, zgłoszenie zjawiska: temperatura wewnętrzna jest zbyt wysoka
+243C00	Sprzęt podatkowy, zgłoszenie diagnozowe: różnica napięcia sprzęt podłożowy o godzinie 30 do DDE
+243D00	Prędkość bezprzewodowa, wiarygodność: jest zbyt wysoka
+243E00	Prędkość bezprzewodowa, wiarygodność: jest zbyt niska
+243F00	Inteligentny czujnik baterii: brak komunikacji z interfejsem BSD
+244500	DDE-kontrolator wewnętrzny (MonUMaxSupply1): DDE napięcie wewnętrzne zbyt wysokie
+244600	DDE-kontrolator wewnętrzny (MonUMinSupply1): DDE wewnętrzne napięcie zbyt niskie
+244700	Sensor stanu oleju: brak komunikacji za pośrednictwem interfejsu BSD (fałszywy rejestr)
+244800	Informacja - System filtrów cząstek: ograniczone przebiegi filtra cząstek można przeprowadzić
+244900	System filtrów cząstkowych: maksymalny przebieg filtra cząstków przekroczony
+244A00	Regulacja ciśnienia ładunku Stopień ciśnienia, odchylenie od regulaminu: Ciśnienie ładunku do niskiego/pozytywnego odchylenia od regulamina
+244B00	Regulacja ciśnienia ładowania Poziom ciśnienia niskiego, odchylenie od regulaminu: nadwyżka ciśnienia Ładowania/odchylenie od zasady negatywne
+244C00	Regulacja ciśnienia ładowania, odchylenie od regulaminu: Niska/pozytywna odchylenie
+244D00	Regulacja ciśnienia ładowania, odchylenie od regulaminu: nadwyżka ciśnienia Ładowania/odchylenie od zasady
+245000	System filtrów cząstkowych: objętość popiołu w filtrowaniu cząstków powyżej maksymalnej
+245300	System filtrów cząstkowych: przewyższenie maksymalnego ciśnienia różnicy (filter zatłoczony)
+245400	System filtrów cząsteczkowych: minimalny poziom ciśnienia różnicowego
+245500	System filtrów cząstkowych: minimalny ciśnienie różnice po regeneracji
+245600	System filtrów cząsteczkowych: aktywowana regeneracja obciążenia
+245700	System filtrów cząstkowych: Filtry cząsteczkowe są mocno obciążone (wysokie ciśnienie odpadu)
+245800	System filtrów cząstkowych: Filtry cząsteczkowe są mocno obciążone (przyciśnienie odpadu nad maksymalną).
+245B00	System filtrów cząsteczkowych: przekroczony maksymalny okres regeneracji
+245C00	System filtrów cząsteczkowych: zbyt wysoka odporność na prąd (filtr zatłoczony)
+245D00	System filtrów cząstkowych: zbyt niski odporność na prąd (filter uszkodzony lub niewłączony)
+245E00	System filtrów cząsteczkowych, plazybilność: zbyt duża różnica pomiędzy symulowaną a korelowaną masą rosyjską
+245F00	System filtrów cząsteczkowych, plazybilność: zbyt niska różnica pomiędzy symulowaną a korelowaną masą rosyjską
+246000	System filtrów cząstkowych: obliczona masa w filtrowaniu cząstków nad maksymalną
+246100	Ciśnienie przeciwgasom po turbinie, plazybilność: ciśnienie przeciwgasu nie jest prawdopodobne
+246200	Temperatura wyjścia przed kotem, plausibilita: przekroczona dopuszczalna temperatura
+246300	Temperatura odpadu przed kotem podczas regeneracji, plausibilita: przekroczona dopuszczalna temperatura
+246400	Temperatura wyjścia przed kotem, plazybilność: nie do wiedzy.
+246500	Temperatura odpadu przed filtrem cząstkowym, plazybilność: przekroczona dopuszczalna temperatura
+246600	Temperatura odpadu przed filtrem cząsteczkowym podczas regeneracji, plazybilność: temperatura przekroczona
+246700	Temperatura odpadu przed filtrem cząsteczkowym, plazybilność: nie do wiedzy.
+246800	System filtrów cząsteczkowych: filtr jest nadal odnawialny
+246900	System filtrów cząstkowych: filtr nie jest już odnawialny
+246A00	System filtrów cząstkowych: zbyt duża liczba regeneracji
+246B00	Sensor ciśnienia ładowania, sygnał: plazybilność z czujnikiem ciśnienia środowiska w stanie wolnym
+246D00	DDE urządzenie sterujące wewnętrznie (R2S2_MscComm1): R2S2 element 1 MSC komunikacja błędna
+246E00	DDE urządzenie sterujące wewnętrznie (R2S2_MscComm2): R2S2 element 2 MSC komunikacja błędna
+246F00	CPC (przyłączona regulacja ciśnienia/kwalifikacji): wielkość ustawienia podciśnienia nie jest wiarygodna
+247000	Płynność ciśnienia kolejowego CPC (połączone ciśnienie/regulacja ilości): poniżej minimalnego ciśnienia
+247100	Płynność ciśnienia kolejowego CPC (przyłączone ciśnienie/regulacja ilości): przekroczona maksymalna ciśnienie
+247500	Wyrządzona elastyczność ciśnienia kolejowego: ciśnienie kolejowe z niskim/pozytywnym odchyleniem od przepisów
+247600	Płuszczność prądu pod wielkością: prążek z niskim/pozytywnym odchyleniem od regulaminu i zbyt wysoka wielkość miejsca
+247700	Gotowość ruchu kolejowego regulowana: Gotowości ruchu kolejnego regulowane w przypadku maksymalnej regulacji (RA negatywny)
+247900	Wykorzystanie elastyczności prądu: poniżej minimalnego ciśnienia
+247A00	Różnorodność ruchu kolejowego: przekroczeniem maksymalnego ciśnienia
+248500	Płynność ciśnienia kolejowego podlegająca regulacji: ciśnienie kolejowe z niskim/pozytywnym odchyleniem od reguły
+248600	Płynność ciśnienia pod prądem: prynęt do niskiego/pozytywnego odchylenia od regulaminu i sterowanie nadprynętem pod prynętem
+248700	Płynność prądu pod kontrolą: prędkość prądu nad wysokim/negatywne odchylenie od reguły przy minimalnym sterowaniu
+248900	Płynność ciśnienia kolejowego regulowana: poniżej minimum ciśnienia
+248A00	Płynność ciśnienia kolejowego: nad maksymalnym ciśnieniem
+249300	Śledzenie ciśnienia kolejowego w momencie uruchomienia silnika: zbyt niski ciśnienie kolejowe w momencie Uruchomienia
+249400	Napięcie żywności 1: krótkość po plusie lub masie
+249500	Napędy pokarmowe 2: krótkość po plusie lub masie
+249600	Napięcie żywności 3: krótkość po plusie lub masie
+249700	Wykładnik klapów drogowych: uszkodzony mechanicznie (odchylenie od reguły w pobliżu pozycji zamkniętej)
+249800	Wykładnik klapów drogowych: uszkodzony elektrycznie lub mechanicznie (nieprawidłowe odbicie czujnika, odchylenie reguły, nadprzemiany silnika)
+249900	Wykładnik podmuchów: sygnał sterowania jest nieprzewidywalny, napięcie napędowe jest nieprawidłowe, nadtemperatura
+249A00	Wykładnik klapów drogowych: elektrycznie uszkodzony (EEPROM)
+249B00	Printer prasowy: prasowy prasowy elektryczny lub mechaniczny, uszkodzony lub nadtemperatywny
+249C00	Printer ładowania: uszkodzony czujnik pozycji w printerze ładowania
+249D00	Printer ładowniczy, sterowanie: sygnał sterowania Printer ładunkowy nie do wiary
+249E00	Printer ładowania: wykrywanie nadtemperatury w printerze ładowania
+249F00	Printery ładownicze, sterowanie: krótki zakład według masy
+24A000	Prężnik ładowania, czujnik pozycji lub przewodnik stanu: przerwanie lub skrócenie po Plus
+24A100	Prężnik ładunkowy, czujnik pozycji lub przewodnik stanu: przerwanie lub skrócenie po masie lub sygnale nieprawidłowe
+24A300	Ogrzewanie środka redukcyjnego, wiarygodność: nie udało się uwolnić ogrzewania
+24A400	Temperatura zbiornika aktywnego środka zmniejszającego, plazybilność: średnia temperatura zmniejszania zbyt wysoka
+24A500	Wykładnik podmuchów: uszkodzony mechanicznie (odchylenie od reguły w pobliżu pozycji zamkniętej)
+24A600	Wykładnik węzłowy: uszkodzony elektrycznie lub mechanicznie (nieprawidłowy czujnik położenia, odchylenie reguły, nadprzemiana silnika)
+24A700	Szybkość węzła: sygnał sterujący jest niewyraźny, napięcie napędowe jest nieprawidłowe, nadtemperatura
+24A800	Wykładnik węzłowy: uszkodzony elektrycznie (EEPROM)
+24A900	Elektryczne grzejniki: wykrywanie nadtemperatury w grzejniku
+24AA00	Elektryczny grzejnik 2 (nv): błędy grzejnika 2
+24AB00	Elektryczne ogrzewanie 3 (nv): błędy ogrzewania 3
+24AC00	Elektryczny grzejnik 4 (nv): błędy grzejnika 4
+24AD00	Elektryczne ogrzewanie, sterowanie: krótki zakład według masy
+24BB00	Zdość dostosowania do wstrzykiwacza cylinder 1: dopuszczalne filtrowane korekty okresu sterowania zbyt wysokie
+24BC00	Zero-volumetowe dostosowanie do wstrzykiwacza cylinder 5: dopuszczalne filtrowane korekty trwania sterowania zbyt wysokie
+24BD00	Zero-volumen adaptacja cylindrów do wstrzykiwacza 3: dopuszczalne filtrowane korekcje okresu sterowania zbyt wysokie
+24BE00	Zdość dostosowania do wstrzykiwacza cylinder 6: dopuszczalne filtrowane korekty okresu sterowania zbyt wysokie
+24BF00	Wykonanie dostosowania do ilości 0 cylinder injektora 2: dopuszczalne filtrowane korekty okresu sterowania zbyt wysokie
+24C000	Wykonanie dostosowania do ilości 0 cylindry: dopuszczalne filtrowane korekty okresu sterowania
+24C100	Zdołań wprowadzający do przestrzegania wymogów:
+24C200	Zero-volumetowe dostosowanie cylindrów wtryski 5: dopuszczalna filtrowana korekcja okresu sterowania jest zbyt niska
+24C300	Zero-volumen adaptacja cylindrów wstrzykiwacza 3: dopuszczalne filtrowane korekcje okresu sterowania zbyt niskie
+24C400	Zero-volumen adaptacja cylindrów injektora 6: dopuszczalna filtrowana korekcja okresu sterowania zbyt niska
+24C500	Zdołań wprowadzający do pracy:
+24C600	Zdoławana wartość dostosowania do wstrzykiwacza 4 cylindry: dopuszczalna filtrowana korekcja okresu sterowania zbyt niska
+24C700	Liczba wymaganych zastrzyków ograniczona: przez bilans ładowania kondensatora wzmacniacza
+24C800	Liczba wymaganych zastrzyków jest ograniczona: według ilościowego bilansu pompy wysokiego ciśnienia
+24C900	Liczba wymaganych zastrzyków ograniczona: przez oprogramowanie zestawione na urządzenia podatkowe
+24CA00	Liczba wymaganych zastrzyków ograniczona: przez czas trwania
+24CE00	Mierniki masy powietrza: stosunek do masy powietrza obliczanego nadmiernie
+24CF00	Mierniki mas powietrza: stosunek do masy powietrza obliczonej za małą
+24D400	Wynik usług klimatycznych, kontrola: przerwa
+24D500	Wynik efektywności klimatycznej, sterowanie: końcowy poziom nadtemperatura
+24D600	Wynik efektywności klimatycznej, kontrola: krótki okres po Plus
+24D700	Wynik efektywności klimatycznej, sterowanie: krótki termin w masie
+24DA00	Przełącznik kompresora, sterowanie: przerwanie
+24DB00	Przewód do przepływu kompresora, sterowanie: stopnia końcowa nadtemperatury
+24DC00	Przełącznik kompresora, sterowanie: krótki wstrzyknięcie do plus
+24DD00	Przewód do przepływu kompresorów, sterowanie: krótki zakres po masie
+24E200	Termostat lodówkowy, plazybilność: średnia temperatura jest zbyt niska w porównaniu z modelowaną temperaturą
+24E400	E-boxy, sterowanie: przerwanie
+24E500	E-box, sterowanie: stopnia końcowa nadtemperatury
+24E600	E-boxy, sterowanie: krótki wstrzyknięcie do Plus
+24E700	E-boxy, sterowanie: krótki zakres po masie
+24E800	AGR-Kuhler okładka bieżnika, sterowanie: przerwanie
+24E900	AGR-Kuhler przewód do przejścia, sterowanie: końcowy poziom nadtemperatura
+24EA00	AGR-Kuhler bypassklap, sterowanie: krótkie po Plus
+24EB00	Wykładnik AGR-Kuhler bypassklap, sterowanie: krótki zakład po masie
+24EC00	Wykład silnika, sterowanie: przerwanie
+24ED00	Pojemnik silnika, sterowanie: końcowy poziom nadtemperatury
+24EE00	Wykład silnika, sterowanie: krótki wstrzyknięcie po plus
+24EF00	Pojemnik silnika, sterowanie: krótki zakres w masie
+24F000	Wyróżnienie do CAS, sterowanie: przerwanie
+24F100	Wyrzucenie do CAS, sterowanie: końcowy poziom nadtemperatury
+24F200	Wypłaty do CAS, sterowanie: krótki termin po Plus
+24F300	Wyróżnienie do CAS, sterowanie: krótki zakres masy
+24F400	Elektryczne przełączniki, sterowanie: przerwanie
+24F500	Elektryczne przełączniki, sterowanie: końcowy poziom nadtemperatury
+24F600	Elektryczne przełączniki, sterowanie: krótki wstrzyknięcie do plus
+24F700	Ogrzewanie filtrowe paliwa, sterowanie: przerwanie
+24F800	Ogrzewanie filtrowe paliwa, sterowanie: końcowy poziom nadtemperatury
+24F900	Ogrzewanie filtrowe paliwa, sterowanie: krótki wstrzyknięcie po plus
+24FA00	Ogrzewanie filtrowe paliwa, sterowanie: krótki zakres masy
+250100	Węzeł regulacyjny, sterowanie: przerwanie
+250200	Węzeł maszynowy, sterowanie: krótko zamknięte po plus
+250300	Mengenregelventil Stromregelung: zakres sygnału ADC sprawdzenie wysokiego błędu jednostki pomiarowej AD-kanału
+250400	Mengenregelventil Stromregelung: Zakres sygnału ADC sprawdź niską błędem jednostki pomiarowej AD-kanału
+250500	Węzeł napędowy, sterowanie: przerwanie
+250600	Kłopot węgla, sterujące: krótki przełącznik po Plus
+250700	Wyrządzanie prądem dla zaworu ruchowego (SRCmax): nie stosowane
+250800	Wyrządzenie prądu dla zaworu ruchowego (SRCmin): nie stosowane
+250900	Sensor ciśnienia kolejowego, sygnał: przerwanie lub przełączenie po Plus
+250A00	Sensor ciśnienia kolejowego, sygnał: krótki zakres masy
+250F00	Wyróżnienie startu do CAS, sterowanie: przerwanie
+251000	Początkowe sterowanie do CAS, sterowanie: końcowy poziom nadtemperatury
+251100	Wyróżnienie startu do CAS, sterowanie: krótkie zakończenie po Plus
+251200	Wyróżnienie startowe do CAS, sterowanie: krótkie zakończenie według masy
+251300	Wykładnik skrzyżowania, sterowanie: przerwanie
+251400	Szybkość węzłowa, sterowanie: przekroczenie maksymalnej mocy
+251500	Wykładnik klapów drogowych, sterowanie: końcowy poziom nadtemperatura
+251600	Wypływ 1 (DC+), sterowanie: krótki wstrzyknięcie do Plus
+251700	Wypływ 2 (DC+), sterowanie: krótki wstrzyknięcie do Plus
+251800	Wyrządzający węzeł drogowy wyjście 1 (DC-), sterowanie: krótki zakład według masy
+251900	Wykładnik skrzyni wyjściowy 2 (DC-), sterowanie: krótki zakład według masy
+251A00	Szybkość, przyczepność
+251B00	Szybkość węzłowa, sterowanie: przekroczenie maksymalnego prądu zależnego od temperatury
+251C00	Wykładnik skrzydeł, sterowanie: napięcie napędowe jest zbyt niskie
+251D00	Wykładnik skrzyżowania, sterowanie: przerwanie
+251E00	Wykładnik klapów drogowych, sterowanie: końcowy poziom nadtemperatura
+251F00	Wykładnik skrzydeł, sterowanie: krótki wstrzyknięcie do plus
+252000	Szybkość węzła, sterowanie: krótki zakres po masie
+252100	Węzeł Wastegate, sterowanie: Przerwanie
+252200	Węzeł Wastegate, sterowanie: końcowy poziom nadtemperatury
+252300	Węzeł Wastegate, sterowanie: krótko zamknięte po Plus
+252400	Węzeł Wastegate, sterowanie: krótko zamknięte według masy
+252500	Printer ładowy, sterowanie: przerwanie
+252600	Printer ładowania, sterowanie: stopnia końcowa nadtemperatury
+252700	Printer ładowniczy, sterowanie: krótki wstrzyknięcie do Plus
+252800	Przemysł prasowy (VNT), sterowanie: przerwanie
+252900	Printer ładowania (VNT), sterowanie: końcowy poziom nadtemperatury
+252A00	Przemysł prasowy (VNT), sterowanie: krótki wstrzyknięcie po plus
+252B00	Przetłumacz ładowania (VNT), sterowanie: krótki zakład według masy
+252C00	Zmniejszające środki Wentyła dozowa, sterowanie: przerwanie
+252D00	Zmniejszające środki Wentyła dozowa, sterowanie: końcowy poziom nadtemperatury
+252E00	Zmniejszające środki Wentyła dozująca, sterowanie: minuszek krótki po plus
+252F00	Zmniejszające środki Wentyła dozująca, sterowanie: minuszek Krótki zakład po masie
+253000	Zmniejszające środki: pompa napędowa, sterowanie: przerwanie
+253100	Środki redukcyjne: pompę przewodową, sterowanie: końcowy poziom nadtemperatury
+253200	Zmniejszające środki: pompę przewodząca, sterowanie: krótki wstrzyknięcie po plus
+253300	Zmniejszające środki: pompę przewodową, sterowanie: krótki zakład według masy
+253400	Wykładnik drogowy, regulacja pozycji: drogowe węzły do otwarcia/pozytywnego odchylenia od reguły
+253500	Szybkie drzwi, regulacja pozycji: Szybko otwarte drzwi/pozytywne odchylenie od reguły
+253600	Wykładnik drogowy, regulacja pozycji: drogowe przewody zbyt zamknięte/odchylenie od reguły
+253700	Wykładnik drogowy, regulacja pozycji: drogowe zamknięte zbyt daleko/negatywne odchylenie od regulaminu
+253800	Elektryczne ogrzewanie, sterowanie: przerwanie
+253900	Elektryczne ogrzewanie, sterowanie: końcowy poziom nadtemperatury
+253A00	Elektryczne ogrzewanie, sterowanie: krótki zakres po Plus
+254300	Środki redukcyjne Sensor ciśnienia, wiarygodność: zbyt wysokie ciśnienie środka redukcyjnego
+254400	Zmniejszające środki Ciśnienie, plausibilita: nie można zwiększyć ciśnienia
+254A00	Miernik masy powietrza: masy powietrza zbyt niska (częstotliwość sygnału zbyt niska)
+254B00	Miernik masy powietrza: masy powietrza zbyt wysoka (częstotliwość sygnału zbyt wysoka)
+254C00	Informacja - wypadek bezpieczeństwa: jednocześnie aktywny pedał i hamulc
+254D00	Wpływ zasilania: nadwyżka napięcia zasilania DDE
+254E00	Wpływ napędu: wpływ napięcia DDE poniżej
+255000	Sensor ciśnienia hamulca, sygnał: krótki zakres do plus
+255100	Czujnik ciśnienia hamulcowego, sygnał: przerwanie lub przełączenie w zależności od masy
+255200	Czujnik ciepła, obszar: przekroczona górna granica fizyczna
+255300	Czujnik ciepła, obszary: poniżej granicy fizycznej
+255400	Sensor ciepła, sygnał: Przerwanie lub krótki przełączenie po Plus
+255500	Sensor ciepła, sygnał: krótki zakres masy
+255600	AGR-Kuhler bypassklap position sensor, obszary: przekroczona górna granica fizyczna
+255700	AGR-Kuhler bypassklap position sensor, obszary: niższa granica fizyczna
+255800	AGR-Kuhler bypassklap position sensor, sygnał: krótki wstrzyknięcie do Plus
+255900	Szenadnik pozycjonowania AGR-Kuhler bypass valve, sygnał: przerwanie lub skrócenie po masie
+255A00	Temperatura urządzenia sterowania: zbyt wysoka
+255B00	Sprzedawca gazowego, regulacja pozycji: zamykanie węzła do głębokości/pozytywne odchylenie od reguły
+255C00	Sprzedawcy gazu wysyłkowego, regulacja pozycji: łącznik do dużej otwartości/negatywne odchylenie od reguły
+255D00	Sprzedawcy, sterowanie: przerwanie
+255E00	Wykładnik prądu, sterowanie: przekroczenie maksymalnej mocy
+255F00	Sprzedawcy, sterowanie: końcowy poziom nadtemperatury
+256000	Wypuszczalnik prądowy wyjście 1 (DC+), sterowanie: krótki wstrzyknięcie po Plus
+256100	Wypuszczalny sprężarnik wyjście 2 (DC-), sterowanie: krótki wstrzyknięcie po Plus
+256200	Wypuszczalny sprężarnik wyjście 1 (DC+), sterowanie: krótki zakres masy
+256300	Wypuszczalny sprężarnik wyjście 2 (DC-), sterowanie: krótki zakres masy
+256400	Sprzedawcy spłynów, sterowanie: przeciążenie
+256500	Wykładnik prądu, sterowanie: nadwyżka maksymalnego prądu zależnego od temperatury
+256600	Sprzedawcy spłynów, sterowanie: napięcie przesyłowe jest zbyt niskie
+256700	Władza węglowa, włączająca się do gazu wyciskowego
+256800	Władza węglowa, włączająca się do gazu wyciskowego
+256900	Przetrzymanie węglowodpornika, sterowanie: przerwa
+256A00	Przetrzymanie prądu w gazie, sterowanie: przekroczenie maksymalnego prądu
+256B00	Przemysł prądowy, sterowanie: końcowy poziom nadtemperatury
+256C00	Wykładnik prądu wyprężonego z niskiego ciśnienia wyjście 1 (DC+), sterowanie: krótki przewód do plus
+256D00	Wykładnik prądu węglowego o niskim ciśnieniu wyjście 2 (DC-), sterowanie: krótki przewód do plus
+256E00	Wykładnik prądu wyprężonego z niskiego ciśnienia wyjście 1 (DC+), sterowanie: krótki zakres masy
+256F00	Wypływ 2 (DC-), sterowanie: krótki zakład w masie
+257000	Wykładnik prądu z gazu, sterowanie: przeciążenie
+257100	Prężnik prądowy, sterowanie: nadwyżka maksymalnego prądu zależnego od temperatury
+257200	Przetrzymanie prądu z gazu, sterowanie: napięcie napędowe jest zbyt niskie
+257300	Przetrzymanie węglowodpornika, sterowanie: przerwa
+257400	Przemysł prądowy, sterowanie: końcowy poziom nadtemperatury
+257500	Prężnik prądu węgla, sterowanie: krótki przewód do plus
+257600	Prężnik prądu węglowego, sterowanie: krótki przewód według masy
+257700	Szencer pozycyjny, sygnał: krótki wstrzyknięcie do Plus
+257800	Szencer pozycyjny, sygnał: przerwanie lub skrócenie w zależności od masy
+257900	Sprzedawcy, sterowanie: przerwanie
+257A00	Sprzedawcy, sterowanie: końcowy poziom nadtemperatury
+257B00	Sprzedawcy, kierownictwo: krótki wstrzyknięcie po plus
+257C00	Sprzedawcy, sterowanie: krótki zakres w masie
+257D00	Szencer pozycyjny, sygnał: krótki wstrzyknięcie do Plus
+257E00	Szencer pozycyjny, sygnał: przerwanie lub skrócenie masy
+257F00	Wykrywanie przepływu: mechanicznie zbyt duża prędkość silnika
+258000	Sygnał torów TD, sterowanie: przerwanie
+258100	Szybki sygnał TD, sterowanie: krótko po plus
+258200	Sygnał torów TD, sterowanie: krótki zakres po masie
+258300	Senzor przepływu gazu, sygnał: sygnał do góry
+258400	Sensor temperatury abgastowej vor Kat, sygnał: sygnał do wysokości
+258500	Odbiór temperatury przed filtrem cząstek, sygnał: sygnał do wysokości
+258600	xDFC_EnhSRCMaxT3ExhTMon: Sprawdzenie błędu diagnostycznego pod kątem ulepszenia SRC-Max trzeciej temperatury gazu wydechowego
+258700	Sensor przepływu gazu: sygnał do niedrig
+258800	Sensor abgastemperaturowy vor Kat, sygnał: sygnał do niedrig
+258900	Odbiór temperatury przed filtrem cząstkowym, sygnał: sygnał do niska
+258A00	xDFC_EnhSRCMinT3ExhTMon: Diagnostyczna kontrola błędu na ulepszoną temperaturę SRC-Min trzeciego gazu wydechowego
+258B00	Środowiskowy czujnik ciśnienia (włączony do urządzenia sterowania), obszary: przekroczona górna granica fizyczna
+258C00	Sensor ciśnienia środowiska (włączony do urządzenia sterującego), obszary: poniżej granicy fizycznej
+258D00	Środowiskowy czujnik ciśnienia (włączony do urządzenia sterowania), sygnał: krótki przejście po Plus
+258E00	Czujnik ciśnienia otoczenia (włączony do urządzenia sterowania), sygnał: przerwanie lub krótkie zakończenie według masy
+258F00	Sensor zewnętrznej temperatury, plazybilność: temperatura zewnętrzna nie jest plazybilna
+259100	Sensor temperatury odpadu przed kotem, plazybilność: różnica pomiarowa w temperaturze odpadu obliczonej przed kotem jest zbyt wysoka
+259200	Sensor temperatury odpadu przed filtrami cząstek, plazybilność: różnica pomiarowa w obliczonej temperaturze odpadu przed filtry cząstek jest zbyt wysoka
+259300	Sensor temperatury wyjścia przed SCR-katem, plazybilność: różnica pomiarowa w temperaturze wyjścia obliczonej przed SCR Katem zbyt wysoka
+259700	Sensor prasowy, sygnał: przerwanie lub przełączenie po Plus
+259800	Sensor ciśnienia wstępnego, sygnał: krótki zakres masy
+259C00	Sensor temperatury paliwa, obszar: przekroczona górna granica fizyczna
+259D00	Sensor temperatury paliwa, obszary: poniżej granicy fizycznej
+259E00	Czujnik temperatury paliwa, sygnał: przerwanie lub przełączenie po plusie
+259F00	Czujnik temperatury paliwa, sygnał: krótki zakres masy
+25A000	Sensor Nullgang, sygnał: Periodendauer zu hoch
+25A100	Sensor Nullgang, sygnał: Periodendauer zu niedrig
+25A200	Sensor zerowy, sygnał: Tastverhaltnis zu hoch
+25A300	Sensor zerowy, sygnał: Tastverhaltnis zu niedrig
+25A400	Ciśnienie kolejowe, plazybilność: ciśnienie koleje podczas regulacji ciśnienia kolejowego zbyt niskie dla sterowania wtryskiem
+25AD00	Węzeł masowym, sterowanie: krótko zamknięte według masy
+25AF00	Senzor NOx vor DeNOx-Kat, Bereich binares Lambda: obere physicalche Grenze uberschritten
+25B000	NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda: untere physikalische Grenze unterschritten
+25B100	NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda: obere physicalche Grenze uberschritten
+25B200	Wykryto w załączniku I do rozporządzenia (WE) nr 1370/2009:
+25B300	Sensor NOx przed DeNOx-katem, plausibility Lambda: zbyt wysoki stężenie tlenu w ruchu
+25B400	Senzor NOx przed DeNOx-katem, plausibility Lambda: zbyt niski stężenie tlenu w ruchu
+25B500	NOx-Sensor vor DeNOx-Kat, Bereich NOx: obere physicalche Grenze uberschritten
+25B600	NOx-Sensor vor DeNOx-Kat, Obszar NOx: podkreślony
+25B700	Senzor NOx vor DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung: Unterbrechung
+25B800	Sensor NOx vor DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung: Kurzschluss
+25BE00	Senzor NOx według DeNOx-Kat, plausibility Lambda: zbyt wysoki poziom tlenu w ruchu
+25BF00	Sensor NOx według kategorii DeNOx, plausibility Lambda: zbyt niskie stężenie tlenu w ruchu
+25C000	NOx-Sensor nach DeNOx-Kat, Bereich NOx: obere physicalche Grenze uberschritten
+25C100	NOx-Sensor nach DeNOx-Kat, Bereich NOx: untere physikalische Grenze unterschritten
+25C200	NOx-Sensor nach DeNOx-Kat, Sygnał NOx, binarne Lambda, linearne Lambda oder Heizung: Unterbrechung
+25C300	NOx-Sensor nach DeNOx-Kat, Sygnał NOx, binaryjne Lambda, linearne Lambda oder Heizung: Kurzschluss
+25C400	Sensor odcinkowy, sygnał: dynamicznie nieprawdopodobny
+25C500	Środowiskowy czujnik ciśnienia (włączony do urządzenia sterowania): Środowiskowe ciśnienie nie jest wiarygodne z ciśnieniem przed filtrami cząstek
+25C600	Sensor ciśnienia różnicy gazu, filtr cząstkowy, plazybilność: przewody hodowlane podłączone
+25C700	System filtrów cząstkowych: przewód rur do czujnika przeciwciśnienia gazu odpadowego przed wyłączeniem filtrów czcząstkowych
+25C800	Sensor przeciwciśnieniowy gazu: napęd czujnik poza tolerancją
+25CB00	Oldrucks sensor, sygnał: krótki wstrzyknięcie do plus
+25CC00	Oldrucks sensor, sygnał: krótki wstrzyknięcie po masie
+25CD00	Węzeł napędowy, sterowanie: krótki zakład według masy
+25CE00	Czujnik prądu ładowania, obszar: przekroczona górna granica fizyczna
+25CF00	Sensor ciśnienia ładowania, obszary: podchodzące do granicy fizycznej
+25D000	Czujnik prądu ładowania, sygnał: krótki wstrzyknięcie do Plus
+25D100	Czujnik prądu ładowania, sygnał: przerwanie lub przełączenie w zależności od masy
+25D200	Sensor przeciwciśnienia gazu przed filtrami cząstkowymi, obszar: przekraczający górną granicę fizyczną
+25D300	Sensor przeciwciśnienia gazu przed filtrami cząstkowymi, obszar: poniżej granicy fizycznej
+25D400	Sensor odcisku gazu przed turbiną, obszar: przekroczona górna granica fizyczna
+25D500	Sensor odcisku gazu przed turbiną, obszary: poniżej granicy fizycznej
+25D600	Sensor Fahrpedalmodul 1, sygnał: Kurzschluss nach Plus
+25D700	Sensor Fahrpedalmodul 2, sygnał: Kurzschluss nach Plus
+25D800	Czujnik 1, sygnał: Przerwanie lub skrócenie masy
+25D900	Sensor 2, sygnał: przerwanie lub przełączenie w zależności od masy
+25DA00	Sensor ciśnienia różnicy gazu, filtry cząstek, sygnał: krótki wstrzyknięcie po plus
+25DB00	Sensor przeciwciśnienia gazu przed filtrem cząstek, sygnał: krótki wstrzyknięcie do plus
+25DC00	Sensor odcisku gazu przed turbiną, sygnał: krótki wstrzyknięcie po plus
+25E100	Środek redukcyjny czujnik ciśnienia, sygnał: krótki wstrzyknięcie do plus
+25E200	Sensor ciśnienia odmiany gazu Filtry cząstkowe, sygnał: przerwanie lub krótkie zamknięcie według masy
+25E300	Sensor przeciwciśnienia gazu przed filtrem cząstek, sygnał: przerwanie lub krótkie zakończenie według masy
+25E400	Sensor odcisku gazu przed turbiną, sygnał: przerwanie lub krótkie zakończenie według masy
+25E900	Środki redukcyjne Sensor ciśnienia, sygnał: przerwanie lub przeciągnięcie po masie
+25EB00	xDFC_SigUPmpP: błąd sygnału dla wiadomości CAN
+25EC00	Sensor ciśnienia różnicy gazu Filter cząstkowy, plazybilność: przewód węglowy przed filtrem cząsteczkowym do czujnika ciśnienia rozróżnienia gazu zamknął się
+25ED00	Moduł pedałowy, plazybilność: zaburzona plazybilności między czujnikiem 1 a 2
+25EE00	Przewód budzący: przyczep 15 krótkoterminowych po masie
+25EF00	Sensor temperatury wciągu powietrza: temperatura jest zbyt wysoka (przebieg badania)
+25F000	Sensor temperatury wciągu powietrza: zbyt niska temperatura (przewiduje się, że jest zbyt nisko)
+25F100	Sensor temperatury powietrza przyjmującego (sygnał odniesienia dla mas powietrza): zbyt niska częstotliwość
+25F200	Sensor temperatury powietrza przyjmującego (sygnał odniesienia dla mas powietrza): zbyt wysoka częstotliwość
+25F300	Sensor temperatury wciągu powietrza, sygnał: przerwanie lub krótkie zakończenie po plus/masie lub zbyt wysokiej temperaturze
+25F400	Sensor temperatury wciągu powietrza, sygnał: temperatura jest zbyt niska
+25F500	Sensor temperatury wciągu powietrza, sygnał: przerwanie lub krótkie zamknięcie po Plus
+25F600	Sensor temperatury powietrza wysyłkowego, sygnał: krótki zakres masy
+25F700	Sensor temperatury ładowania powietrza, obszar: przekroczony górny limit fizyczny
+25F800	Sensor temperatury ładowania powietrza, obszar: poniżej granicy fizycznej
+25F900	Sensor temperatury ładowania powietrza, sygnał: przerwanie lub przełączenie po Plus
+25FA00	Czujnik temperatury ładowania powietrza, sygnał: krótki wstrzyknięcie według masy
+25FB00	Sensor temperatury urządzenia sterującego, obszar: przekroczony górny limit fizyczny
+25FC00	Sensor temperatury urządzenia sterującego, obszar: poniżej granicy fizycznej
+25FF00	Sensor temperatury gazowej w gęstości, obszary: przekraczające górną granicę fizyczną
+260000	Sensor temperatury gazowej w gęstości, obszary: poniżej granicy fizycznej
+260100	Sensor temperatury gazowej w gęstości przepływu gazowego, sygnał: przerwanie lub krótkie zamknięcie w plus
+260200	Sensor temperatury gazowej w oparciu o gazowy węzeł napędowy, sygnał: krótki zakres w zależności od masy
+260300	Sensor temperatury spalania gazu po przepływie węgla, sygnał: przerwanie lub krótkie zamknięcie po Plus
+260400	Sensor temperatury spalania gazu w oparciu o niskociśnienie, sygnał: krótki przewlek po masie
+260900	Sensor gazowy przed katalizatorem, obszar: przekroczona górna granica fizyczna
+260A00	Sensor temperatury gazu przed katalizatorem, obszar: poniżej granicy fizycznej
+260B00	Sensor temperatury gazu przed filtrami cząstkowymi, obszar: przekraczający górną granicę fizyczną
+260C00	Sensor temperatury gazu przed filtrami cząstek, obszar: poniżej granicy fizycznej
+260F00	Sensor pozycyjny, sygnał: krótki wstrzyknięcie do Plus
+261000	Sensor pozycji, sygnał: przerwanie lub przełączenie w zależności od masy
+261100	Sensor gazowy przed SCR-katem, obszar: przekroczona górna granica fizyczna
+261200	Sensor temperatury gazu przed SCR-katem, obszar: poniżej granicy fizycznej
+261300	Ogrzewanie, sterowanie: przerwanie
+261400	Przewody drukowe redukcyjne Ogrzewanie, sterowanie: krótki wstrzyknięcie do plus
+261500	Przewody drukowe redukcyjne Ogrzewanie, sterowanie: krótki przewód po masie
+261600	Przesyłka drukowana przez środek redukcyjny Diagnoza ogrzewania, sygnał: krótki przejście po Plus
+261700	Przewód do drukowania środka redukcyjnego Diagnoza ogrzewania, sygnał: przerwanie lub krótkie zamknięcie według masy
+261800	Ogrzewanie, sterowanie: przerwanie
+261900	Ogrzewanie, sterowanie: krótki termin po plus
+261A00	Ogrzewanie, sterowanie: krótki zakres w masie
+261B00	Zmniejszacz aktywnej czołgi Diagnoza ogrzewania, sygnał: krótki termin po plus
+261C00	Zmniejszacz aktywny zbiornik Diagnoza ogrzewania, sygnał: przerwanie lub krótkie zamknięcie według masy
+261D00	Oddział: nad górną granicą fizyczną
+261E00	Szencer pełnowartościowy, obszar: niższa granica fizyczna
+261F00	Środki redukcyjne Sensor ciśnienia, obszary: przekroczona górna granica fizyczna
+262000	Środki zmniejszające ciśnienie czujnika, zakres: poniżej granicy fizycznej
+262100	Środek redukcyjny czujnik ciśnienia, wiarygodność: zbyt wysoki ciśnienie różnicy
+262200	Środek redukcyjny czujnik ciśnienia, plazybilność: różnica ciśnienia jest zbyt niska
+262300	Jednostka pompowania środka redukcyjnego, sterowanie: przerwa
+262400	Jednostka pompowania, sterujące środki redukcyjne: krótki wstrzyknięcie po plus
+262500	Jednostka pompowania, sterujące środki redukcyjne: krótki zakres według masy
+262600	Środki redukcyjne Wentila przełącznika, sterowanie: przerwanie
+262700	Zmniejszacz, przełącznik, sterowanie: krótki wstrzyknięcie do plus
+262800	Zmniejszające środki, przełącznik, sterowanie: krótko zamknięte według masy
+262B00	Środek redukcyjny - czujnik stacjonarny, obszar: przekroczona górna granica fizyczna
+262C00	Działalny czujnik, obszar: niższa granica fizyczna
+262D00	Sensor temperatury aktywnego zbiornika redukcyjnego, sygnał: przerwanie lub krótkie zakończenie po plusie
+262E00	Czujnik temperatury zbiornika aktywnego środka zmniejszającego, sygnał: krótki zakres masy
+262F00	xDFC_UTnkTSig: błąd sygnału w wiadomości CAN
+263000	Sensor temperatury aktywnego zbiornika redukcyjnego, plazybilność: temperatura zbiornika jest zbyt wysoka w porównaniu z temperaturą zewnętrzną
+263100	Czujnik temperatury zbiornika aktywnego środka zmniejszającego, plausibilność: temperatura zbiornika jest zbyt niska w porównaniu z temperaturą zewnętrzną
+263200	Wykładnik drogowy, sterowanie: przerwanie
+263300	Wykładnik drogowy, sterowanie: przechodzenie nad maksymalną prądem
+263400	Sprzęt drogowy, sterowanie: końcowy poziom nadtemperatury
+263500	Wypływ 1 (DC+), sterowanie: skrót do Plus
+263600	Wypływ 2 (DC+), sterowanie: skrót do Plus
+263700	Wypływ 1 (DC-), sterowanie: krótki zakład według masy
+263800	Wyrządzający węgiel drogowy wyjście 2 (DC-), sterowanie: krótki zakład według masy
+263900	Wykładnik węzłowy, sterowanie: przeciążenie
+263A00	Wykładnik drogowy, sterowanie: nadwyżka maksymalnego prądu zależnego od temperatury
+263B00	Wykładnik węglowy, sterowanie: napięcie napędowe jest zbyt niskie
+263C00	Wykładnik drogowy, sterowanie: przerwanie
+263D00	Sprzęt drogowy, sterowanie: końcowy poziom nadtemperatury
+263E00	Wykładnik węzłowy, sterowanie: krótki zakres do plus
+263F00	Szybkie węzły, sterowanie: krótki zakład według masy
+264000	Sensor pozycyjny, sygnał: krótki wstrzyknięcie do Plus
+264100	Szencer pozycyjny, sygnał: przerwanie lub skrócenie po masie
+264200	Sygnał prędkości jazdy: Sygnały prędkość nadwyższona
+264300	Sygnał prędkości jazdy: plazybilność z ilością wstrzyknięcia i prędkością silnika
+264400	Sygnał prędkości jazdy nad CAN: błędny
+264500	Przełączników łączących, sygnał: niewykluczone z zmianą biegu
+267200	Wstrzykiwacze Bank 1, sterowanie: krótki okres
+267300	Wstrzykiwacze Banku 2, sterowanie: krótki okres
+267600	DDE urządzenie sterujące wewnętrznie (IVDiaChp_0): wstrzykiwacze Bank 1, błędy w konstrukcji sterującej
+267E00	Injektor cylindr 1, sterowanie: zawieszenie w odcinku
+267F00	Cylinder 5 wstrzykiwacz, sterowanie: zawieszenie na stronie minus
+268000	Injektor 3 cylindrów, sterowanie: zawieszenie w odcinku
+268100	Injektor cylinder 6, sterowanie: przerwanie na minus
+268200	Injektor cylindr 2, sterowanie: przerwanie na stronie minus
+268300	Injektor 4 cylindr, sterowanie: przerwanie na minus.
+268400	Wyrzutnik cylindr 1, sterowanie: krótki zakład
+268500	Wyrzutnik cylindr 5, sterowanie: krótki przełącznik
+268600	Injektor 3 cylindrów, sterowanie: krótki przełącznik
+268700	Injektor cylindrów 6, sterowanie: krótki przełącznik
+268800	Injektor cylindr 2, sterowanie: krótki zakład
+268900	Injektor 4 cylindrów, sterowanie: krótki wstrzyknięcie
+268A00	Injektor cylindr 1, sterowanie: minusza strona krótka do plusza
+268B00	Wstrzykiwacz cylindrów 5, sterowanie: minusza strona krótka do plusza
+268C00	Injektor 3 cylindrów, sterowanie: minusza strona krótka do plusza
+268D00	Wstrzykiwacz cylindrów 6, sterowanie: strona miniatura krótka w stronę plus
+268E00	Injektor cylindr 2, sterowanie: minuszyta krótki wstrzyknięcie do pluszytu
+268F00	Injektor 4 cylindry, sterowanie: minusza strona krótka do plusza
+26CF00	Przetwarzanie prędkości paliwa (Layer_NDR1): Prędkość prędkość paliwa do niskiego/pozytywnego odchylenia od kontroli
+26D000	Prędkość prędkości paliwa (Layer_NDR1): prędkość napięcia paliwa do wysokiego/negatywnego odchylenia od rzędu
+26D100	Sprzęt napędowy paliwowy (Layer_NDR1): zużycie mocy pompy paliwowej na prędkość prądu obecnego
+26D200	Sprzęt napędowy paliwa (Layer_NDR1): moc pompy paliwa jest zbyt wysoka dla prędkości napędu paliwa
+26D400	Wykorzystanie prędkości paliwa (Layer_NDR2): zbyt często uruchomione ogrzewanie filtra paliwa/zbyt niską moc ogrzewania
+26D500	Wykorzystanie prędkości napędu paliwa (Layer_NDR2): zbyt wysokie ciśnienie paliwa do sterowania obecnymi pompami paliwa
+26EC00	Senzor NOx vor DeNOx-Kat, Plausibilitat NOx: Sygnał NOx-Offset zu hoch im Schub
+26ED00	Senzor NOx vor DeNOx-Kat, Plausibilitat NOx: Sygnał NOx
+26EE00	Sensor NOx przed DeNOx-katem, plazybilność NOx: Status NOx podczas przejścia w trybie operacyjnym od tłuszczu do picia do picia
+26EF00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset zu hoch im Schub
+26F000	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset zu niedrig
+26F100	Sensor NOx według kategorii DeNOx, plausibility NOx: Status NOx podczas przełączenia w trybie operacyjnym od tłuszczu do picia do picia
+26F200	Własność węglowa, sterowanie: podnoszenie prądu w przypadku opóźnienia startu
+26F300	Sensor ciśnienia kolejowego, plazybilność: zbyt wysoki gradient sygnału ciśnienia kołowego
+26F400	System DeNOx, wydajność: zbyt niski poziom efektywności
+26F500	System DeNOx, efektywność: zbyt niską skuteczność w obszarze 1 (w pełni)
+26F600	System DeNOx, efektywność: za niską skuteczność w zakresie 2 (dozowanie online)
+26F800	Zmniejszające środki Węzeł dozujący, plazybilność: Węzełek dozujący jest zamknięty
+26F900	Środki redukcyjne, przełącznik, plazybilność: przełącznik jest zamknięty
+26FB00	Ogrzewanie w zbiornikach aktywnych środka redukcyjnego, plazybilność: zbyt niski wzrost temperatury
+26FC00	Środki redukcyjne regulacja ciśnienia, plazybilność: zbyt niskie ciśnienie środka redukcyjnego
+26FD00	Dosię środków zmniejszających, adaptacja na dłuższy czas: zbyt wysoka wartość adaptacyjna
+26FE00	Dosię środków zmniejszających, adaptacja długotrwała: zbyt niska wartość adaptacyjna
+270500	Wracanie zwrotnej kompensacji napędowej: Kompensacja napędowa po wymianie wstrzykiwacza nie jest odwrócona
+270700	Sensor zerowy, wiarygodność: sensor zerowy jest uszkodzony
+270A00	Test diagnostyczny, I14229_ROE_BufFull: niepełne przesyłanie błędów pamięci do diagnostycznych (wysyłka pełna)
+271600	DDE wewnętrzny organ podatkowy (niewykonalny): nieprawidłowa suma czekowa
+271700	DDE Internal Tax Board (kompensacja z tytułu niewykonania czynności): błędna kwota czekowa
+271900	Błąd 1: nie używany
+271C00	Własność węglowa, adaptacja: wartość adaptacyjna zbyt wysoka
+271D00	Węzeł napędowy, adaptacja: zbyt niska wartość adaptacji
+271E00	Przełączanie regulacji ciśnienia kolejowego: regulacja ciśnienia kołowego została przełączona na regulację ilościową poprzez diagnozę
+271F00	Przełączanie regulacji ciśnienia kolejowego PCV: regulacja ciśnienia kojowego została przełączona na regulację ciśnienia PCV przez diagnozę
+272000	Środki ograniczające pełność napędu, scenariusz wyłączenia: osiągnięty maksymalny zasięg pozostały (nie można uruchomić silnika)
+272100	System filtrów cząstkowych: przewody rur lub czujnik przeciwciśnienia gazu przed zamrożeniem filtrów czcząstkowych
+272500	Przewód budzący: błędy wewnętrzne w urządzeniach sterowania (wyłączenie 15 uszkodzone)
+272600	Zmniejszające środki Wentila dawkowa: Wentila Dawkowa dłużej nad temperaturą graniczną
+272800	Czujnik temperatury ciepła, wiarygodność: test absolutnej wiarygodności
+272900	Sensor ciepła, plazybilność: brak wzrostu temperatury
+272A00	Sensor temperatury grzewkowej, plazybilność: temperatura stale zbyt wysoka
+272B00	DDE wewnętrzny (EEP): EEP błędy w wyładowaniu
+272C00	DDE wewnętrzny (EEP): EEP błędy w odczytaniu
+272D00	DDE wewnętrzny organ zarządzający (EEP): EEP błędy w pisaniu
+272E00	Węzeł napędowy, plazybilność: uszkodzony mechanicznie w pobliżu pozycji zamkniętej
+272F00	Węzeł napędowy wylotowy, plazybilność: uszkodzony mechanicznie w pobliżu pozycji otwartej
+273000	Węzeł napędowy węglowy, plazybilność: uszkodzony mechanicznie w pobliżu pozycji zamkniętej
+273100	Węzeł napędowy węglowy, plazybilność: defekt mechaniczny w pobliżu pozycji otwartej
+273200	Pozycja przewoźnika prądu spalanego, długotrwałe napędzenie: zbyt wysokie odchylenie pozycji (obecny/nowy stan)
+273300	Niedogłośnienie węglowe, plazybilność: uszkodzony mechanicznie podczas opracowywania oprogramowania
+273400	Własność węglowa węglowy, placybilność: EEPROM
+273500	Pozycja przewoźnika wycisku gazowego z niskiego ciśnienia, krótkotrwałe napędzenie: zbyt wysokie odchylenie pozycji (obecny/ostatni cyklus jazdy)
+273600	Pozycja wysyłającego gazu, długotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/nowy stan)
+273700	Węzeł napędowy, plazybilność: uszkodzony mechanicznie podczas uczelni offsetowej
+273800	Wypuszczalny zawór prądowy, możliwość wprowadzenia: EEPROM
+273900	Pozycja przewoźnika prądu, krótkotrwałej eksploatacji: zbyt wysokie odchylenie pozycji (obecny/ostatni cyklus jazdy)
+273A00	DDE Internal Controller (EngICO): wyłączenie wstrzykiwacza przy dużej prędkości podczas ograniczenia momentów z poziomu2
+273B00	Sensor Nockenwell, sygnał: fałszywy sygnał
+273C00	Sensor Nockenwellensens, sygnał: keinsignal
+273D00	Przegląd obrotowy: różnica pomiędzy pozycją fal skrętowych i fal płytkowych zbyt wysoka
+273E00	Czujnik Kurbelwell, sygnał: fałszywy sygnał
+273F00	Czujnik kurbelwellensensor, sygnał: keinsignal
+274000	Sensor temperatury paliwa, plazybilność: różnica między temperaturą paliwa a temperaturą odniesienia zbyt wysoka
+274300	Diagnostyczny tryb testowania kompresji: Aktywowany test kompresji
+274900	DDE główny tramwaj: prędko wyłącza się lub jest pod napięciem
+274A00	DDE-Główny tramwaj: Relay wyłącza się za późno
+274C00	Wykrycie wycisku: liczba wykrytych wycisków jest zbyt wysoka
+274D00	Wykrycie wyłączenia: Cylinder 5: zbyt duża liczba wykrytych wyłączeń
+274E00	Wykrywanie wyłączeń: Cylinder 3: zbyt duża liczba wykrywanych wyłączeń
+274F00	Wykrycie wykrycia cylindr 6: zbyt duża liczba wykrytych wykrywaczy
+275000	Wykrywanie wyłączeń cylinder 2: zbyt duża liczba wykrywanych wyłączeń
+275100	Wykrywanie wyłączeń Cylinder 4: zbyt duża liczba wykrywanych wyłączeń
+275200	Wykrycie w kilku cylindrach: zbyt duża liczba wykrytych wyprzedzających
+275300	DDE-kontrolator wewnętrzny (MoCADCNTP): błędy w sprzęcie, nieprawidłowy przewód analogiczny/cyfrowy NTP
+275400	DDE-kontrolator wewnętrzny (MoCADCTst): błędy w sprzęcie, nadmiar napięcia analogicznego/cyfrowego transformatora
+275500	DDE-kontrolator wewnętrzny (MoCADCVltgRatio): błędy w sprzęcie, zachowanie napędu analogicznego/cyfrowego
+275600	DDE-kontrola wewnętrzna (MoCComErrCnt): błędy w sprzęcie, ustawianie możliwości funkcjonalnych komputerów i moduł monitorowania
+275700	DDE Internal Controller (MoCComSPI): błędy w sprzęcie, zakłócenie komunikacji SPI
+275800	DDE-kontrolator wewnętrzny (MoCROMErrXPg): błędy w sprzęcie, uszkodzony ROM
+275900	DDE-kontrolator wewnętrzny (MoCSOPHwNoRdy): błędy w sprzęcie, inicjalizacja sprzętu trwa zbyt długo
+275A00	DDE Internal Controller (MoCSOPLoLi): błędy w sprzęcie, zbyt niskie napięcia wewnętrzne podczas badania ścieżki przełączenia
+275B00	DDE Internal Controller (MoCSOPMM): błędy w sprzęcie, moduł monitorowania watchdog
+275C00	Internal DDE controller (MoCSOPTimeOut): błędy w sprzęcie, test przełączenia trwa zbyt długo
+275D00	DDE Internal Controller (MoCSOPUpLi): błędy w sprzęcie, nadmierne napięcie wewnętrzne podczas badania ścieżki przełączenia
+275E00	Funkcjonalne monitorowanie urządzeń sterowania, moduł pedałowy: zniekształcona placybilność pomiędzy czujnikiem 1 a 2
+275F00	DDE-kontrola wewnętrzna (MoFESpd): ciągłe monitorowanie momentów, błędy w prędkości silnika
+276000	DDE-DatPhi (MoFInjDatPhi): Kontynuuje monitorowanie momentów, wiarygodność pomiędzy rozpoczęciem kontroli a sposobem wstrzykiwania
+276200	DDE wewnętrzny (MoFOvR): Kontynuujące monitorowanie momentów, monitorowanie wzornictwa
+276300	DDE-Powód wewnętrzny (MoFVehAccET): przyspieszone monitorowanie momentów, nieprawdopodobne czas trwania kontroli
+276400	DDE-kontrola wewnętrzna (MoFVehAccErrDiff): przyspieszone monitorowanie momentów, przyspieszanie rzeczywistości, duże przyspieszenie celu
+276900	Nieprawidłowe zastosowanie kodu PhyMod_trq2qBasX_MAP: wartości kodu nie są wiarygodne
+276B00	Szencer prądu offsetowy: przekroczono maksymalny limit offsetu
+276C00	Test offsetowy czujnika ciśnienia kolejowego: obniżenie wartości offsetu
+276D00	Ochrona przed manipulacją EWS: Check of maximum for DFP_SIA_E1
+276E00	Ochrona przed manipulacją EWS: nie zaprojektowano jeszcze klucza sekretnego
+276F00	Ochrona przed manipulowaniem EWS: nie otrzymała żadnej autentycznej odpowiedzi
+277000	EWS-Manipulationsschutz: kontrola sygnału dla DFP_SIA_E1
+277100	Interfejs EWS-DDE: błęd CAS-bus HW
+277200	Interfejs EWS-DDE: błędy przyjmowane w interfejsie CAS, błędy ramy
+277300	Interfejs EWS-DDE: błędy przyjmowane przez interfejs CAS, błędy CRC
+277400	Interfejs EWS-DDE: Timeout EWS4 Telegram
+277500	DDE Internal Control Board (data EWS): Dane EWS, brak wolnego klucza sekretnego
+277600	DDE wewnętrzny (dane EWS): dane EWS, błędy w pisaniu FSC
+277700	DDE wewnętrzny organ fiscalny (dane EWS): dane EWS, błędy w sumie czekowej
+277800	DDE wewnętrznie (dane EWS): dane EWS, błędy w pisaniu Secret Key
+277900	Wiadomość EWS-DDE błędna: błędy w odbiciu FlexRay
+277A00	Wiadomość EWS-DDE nieprawidłowa: błędy w odbiciu CAN-Bus
+277B00	Wiadomość EWS-DDE błędna: sprawdzenie wiarygodności dla DFP_SIA_E4
+277C00	Wiadomość EWS-DDE błędna: Timeout telegram EWS4
+277D00	DDE-kontrolat wewnętrzny (Recovery visible): wystąpiła reakcja
+277E00	DDE Internal (Recovery locked): wystąpiła reakcja
+277F00	DDE-kontrolator wewnętrzny (recovery suppressed): wystąpiła regeneracja
+278600	Sensor temperatury wciągu powietrza, plazybilność: różnica od wartości początkowej do temperatury odniesienia zbyt wysoka
+278700	Sensor temperatury ładowania powietrza, wiarygodność: różnica od wartości początkowej do temperatury odniesienia zbyt wysoka
+278800	Sensor temperatury gazowej w oparciu o wyciśnienie gazowe, plazybilność: różnica od wartości początkowej do temperatury odniesienia zbyt wysoka
+278900	Pozycja zestawu skrzydeł, długotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/nowy stan)
+278A00	Wykładniki z zakładów drogowych: uszkodzone elektrycznie lub mechanicznie
+278B00	Węzeł drobnoustrojowy, plazybilność: węzeł tramowy mechanicznie uszkodzony podczas nauki offsetowej
+278C00	Właszcza w przypadku, w którym nie ma zastosowania do usunięcia lub usunięcie włączenia, należy stosować odpowiednie przepisy.
+278D00	Właszczyzna, ustawienie pozycji: Właszcza zamknięta węzeła/negatywne odchylenie od reguły
+278E00	Pozycja zestawu skrzydeł, krótkotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/ostatni cyklus jazdy)
+278F00	Węzeł drogowy, plazybilność: uszkodzony mechanicznie
+279000	Pozycja zestawu podmuchów, długotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/nowy stan)
+279100	Węzeł drogowy, plazybilność: Węzełek drogowy mechanicznie uszkodzony w trakcie nauki offsetowej
+279200	Właszczyzna, wiarygodność: EEPROM
+279300	Pozycja zestawu podmuchów drogowych, krótkotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/ostatni cyklus jazdy)
+279400	Właszczyzna, plazybilność: złamane pióro
+279700	Aktywna klapa, zgłoszenie diagnozowe: nie wykryto ataku.
+279800	Aktywny zawór, zgłoszenie o rozpoznaniu ataku: za wcześnie wykryto atak
+279900	Aktywna klapa powietrza, zgłoszenie diagnozowe: nie wykryto otwartego ataku
+279A00	Aktywna klapa, zgłoszenie diagnozowania: błędy w komunikacji (od DDE do uczestnika LIN)
+279B00	Aktywny zawór, zgłoszenie rozpoznawcze: błędy elektryczne
+279C00	Aktywny balonowy przełącznik, zgłoszenie zjawiska: błędy w temperaturze
+279D00	Aktywny węzeł do powietrza piłkarskiego, zgłoszenie zjawiska diagnostyczne: błędy napięcia
+279E00	Elektryczne napędy, sterowanie: przerwanie
+279F00	Elektryczne napędowe, sterowanie: końcowy poziom nadtemperatury
+27A000	Elektryczne napędy, sterowanie: krótki przełączenie po Plus
+27A100	Elektryczne napędowe, sterowanie: krótki przewód po masie
+27A600	DDE, kodowanie wariantów: błąd w porównaniu próby kodowej z VIN
+27A700	DDE, kodowanie wariantów: otrzymane dane kodowane nie są wiarygodne
+27A800	DDE-kontrolator, kodowanie wariantów: brak kodowania wariantów lub wykorzystanie danych neutralnych
+27A900	DDE, kodowanie wariantów: nieważne podpisywanie danych kodowanych
+27AA00	DDE, kodowanie wariantów: wyłączanie podczas pisania danych kodujących lub próbek kodujących
+27AB00	DDE system kontrolny wewnętrzny (autentyfikacja cykliczna): nieprawidłowe sprawdzanie danych
+27AC00	DDE-kontrola wewnętrzna (autentykacja cykliczna): nieprawidłowe sprawdzanie poziomu programu
+27AF00	DDE-kontrolator wewnętrzny (MoFBrk): napęd przyspieszony w czasie obserwacji, poziom 2 sygnał hamowania nie jest wiarygodny
+27B200	Płuszczność: zbyt niskie efektywność pęcherza
+27B300	xDFC_ASModPIndVolDvtMax: Dfc for TwinTrbn observer
+27B400	xDFC_ASModPIndVolDvtMaxLP: Dfc for TwinTrbn observer
+27B500	Dfc for TwinTrbn observer
+27B600	xDFC_ASModPIndVolDvtMinLP: Dfc for TwinTrbn observer
+27B700	Ciśnienie odpadu przed turbiną, plazybilność: różnica pomiarowego zbyt wysokiego ciśnienia odpadu do obliczenia
+27B800	Ciśnienie gazu przed turbiną, plausibility: różnica pomiarowego ciśnienia gazu nadmiernie wysokiego podczas regulacji napięcia ładowania
+27B900	Ciśnienie gazu przed turbiną, plazybilność: różnica pomiarowego ciśnienia gazu do obniżenia
+27BA00	Ciśnienie gazu przed turbiną, plausibility: różnica pomiarowego ciśnienia gazu do obniżenia podczas regulacji napięcia ładowania
+27BB00	Wiadomość (powiadomienie o diagnozie printeru, 0xXX): Signal(e) w wiadomości nie jest prawidłowy
+27BC00	Wiadomość (powiadomienie o diagnozie printeru ładowania, 0xXX): wiadomość printeruładowania nie spełniona
+27BD00	Interfejs danych bit-serial BSD: krótki zakończenie
+27BE00	Regulatory temperatury gazu, odchylenie od regulaminu: odchylenie się od wartości temperatury słonecznej zbyt wysokiej (obecna wielkość wejścia wewnętrznego obwodu regulacyjnego w maksymalnej wartości)
+27BF00	Regulatorów temperatury gazu, odchylenie od reguły: odchylenie się od wartości temperatury zbyt niskiej (obecna wielkość miejsca wewnętrznego cyklu regulacyjnego przy minimalnej wartości)
+27C000	Regulatory temperatury gazu, odchylenie od regulaminu: odchylenie się od wartości temperatury słonecznej zbyt wysokiej (obecna wielkość wymiany zewnętrznego obwodu regulacyjnego w maksymalnej wartości)
+27C100	Regulatorów temperatury gazu, odchylenie od reguły: odchylenie się od wartości temperatury zbyt niskiej (obecna wielkość wymiany zewnętrznego obwodu regulacyjnego w wartości minimalnej)
+27C200	System filtrów cząsteczkowych: zbyt duże odbudowy obciążenia
+27C700	Sensor zewnętrznego temperatury, plazybilność: temperatura zewnętrzna nie jest plazybilna do pozostałych sygnałów temperatury
+27C800	Czujnik temperatury ładowania powietrza, wiarygodność: temperatura ładowania nie jest wiarygodna z pozostałymi sygnałami temperatury
+27C900	Sensor temperatury gazowej w oparciu o wyciśnienie węgla, plazybilność: temperatura w oparcie o wyciśnięcie węgla nie jest wiarygodna z pozostałymi sygnałami temperatury
+27CA00	Sensor gazowy o temperaturze w gęstości niskiej, plausibility: temperatura w gęsości niskiego, nie jest wiarygodna z pozostałymi sygnałami temperatury
+27CB00	Sensor temperatury wysyłki powietrza, plazybilność: temperatura wysyłki nie jest wiarygodna z pozostałymi sygnałami temperatury
+27CC00	Sensory temperatury, plazybilność: nie jest to możliwe, gdy kilka sygnałów temperatury są ze sobą sprzeczne.
+27CD00	Zmniejszające środki Wentyła dozowa, sterowanie: Plus-strona
+27CE00	Zmniejszające środki Wentyła dozowa, sterowanie: plus strona krótki zakres masy
+27CF00	Jednostka pompowania, sterowanie: końcowy poziom nadtemperatury
+27D000	Masometry powietrza, obszary: przekraczające górną granicę fizyczną
+27D100	Masometry powietrza, obszary: podchodzące do granicy fizycznej
+27D200	Szencer pozycyjny, obszary: przekroczona górna granica fizyczna
+27D500	Szencer pozycyjny, obszar: niższa granica fizyczna
+27D800	Sensor pozycji, obszar: przekroczona górna granica fizyczna
+27D900	Szencer pozycyjny, obszary: poniżej granicy fizycznej
+27DA00	Sensor zewnętrzny, obszar: przekroczona górna granica fizyczna
+27DB00	Sensor zewnętrzny, obszar: podchodzący do granicy fizycznej
+27DC00	xDFC_ExhFlpLPGovDvtMax: DFC for Governor deviation crossing max threshold
+27DD00	xDFC_ExhFlpLPGovDvtMin: DFC for Governor deviation crossing min threshold
+27DE00	xDFC_ExhFlpLPOL: brak błędu ładowania
+27DF00	xDFC_ExhFlpLPSCB: błędy krótkotrwałe do baterii
+27E000	xDFC_ExhFlpLPSCG: błęd krótkotrwałkowy do ziemi
+27E100	xDFC_ExhFlpLPSRCMax: DFC dla zasięgu sygnału sprawdź wysoki poziom błędu
+27E200	xDFC_ExhFlpLPSRCMin: DFC dla zasięgu sygnału sprawdź niewielkie błędy
+27E300	Sensor prasowy, test offsetowy: offset poza dopuszczalnym zasięgiem
+27E600	Środek redukcyjny - czujnik stacjonarny, wiarygodność: błędy wiarygodności
+27E700	Wykorzystanie środków zmniejszających pasywny czołg czujnik stacjonarny, sygnał: błędy czujnika
+27E800	Szencer pełnowartościowy, sygnał: błędy w czuwaniu nad czujnikiem
+27E900	Czujnik stacjonarny, wiarygodność: błędy wiarygodności
+27EA00	Szencer pełnowartościowy, sygnał: błędy w czujniku
+27EB00	Szencer pełnowartościowy, sygnał: błędy w obserwacji nad czujnikiem
+27ED00	Regulatorów temperatury wyjścia, plazybilność: czas odbioru wewnętrznego obwodu regulacyjnego jest zbyt wysoki
+27EE00	Regulatorów temperatury wyjścia, plazybilność: czas odbioru zewnętrznego obwodu regulacyjnego zbyt wysoki
+27EF00	System filtrów cząsteczkowych: zwiększony czas regeneracji
+27F000	Przegląd przewodów ładowniczych w stanie wolnym: spadek przewodówładowych
+27F100	Przegląd przewodów ładowania powietrza: spadek przewodu ładowania
+27F200	Ochrona silnika: wyłączenie silnika przy nadprędkości
+27F300	Czujnik temperatury paliwa, plazybilność: zbyt wysoki gradient sygnału temperatury
+27F400	Injektor cylindr 1, równość ilości injekcji: brak programowania IMA
+27F500	Cylinder 5 wstrzykiwacz: brak programowania IMA
+27F600	Cylinder 3 wstrzykiwacz: brak programowania IMA
+27F700	Cylinder 6 injektor: brak programowania IMA
+27F800	Cylinder 2 wstrzykiwacz: brak programowania IMA
+27F900	Injektor 4 cylindryczny, EQUAL: Brak programowania IMA
+27FA00	Czujnik, sygnał: Przerwanie lub przełączenie po Plus
+27FB00	Sensor zewnętrzny, sygnał: krótki zakres masy
+27FC00	DDE Internal Control Device (IVHFreeInjPlcErr): Kolizja w programowaniu miejsca wstrzyknięcia
+27FD00	DDE Internal Controller (MoCSOPErrMMRespByte): błędy w sprzęcie, utrata synchronizacji z monitoringu do procesora
+27FE00	DDE-kontrolator wewnętrzny (MoCSOPErrRespTime): błędy w sprzęcie, nie działa odpowiedniość dla strażnika
+27FF00	DDE-kontrolator wewnętrzny (MoCSOPErrSPI): błędy w sprzęcie, SPI błędy komunikacyjne podczas testu ścieżki przełączenia
+280000	DDE-kontrola wewnętrzna (MoCSOPOSTimeOut): błędy w sprzęcie, przewyższenie czasu systemu operacyjnego dla procesu testowania ścieżki odłączenia
+280100	DDE Internal Controller (MoCSOPPSIniTimeOut): błędy w sprzęcie, brak możliwości wstrzyknięcia
+280200	System filtrów cząstkowych, wiarygodność: zbyt niska efektywność filtra cząstków
+280300	System filtrów cząstek: niepełna regeneracja
+280400	Sensor gazowy o temperaturze spłuczystej, w oparciu o niskociśnienie węgla spłuczającego gazu spłucznego, placybilność: różnica od wartości początkowej do temperatury odniesienia zbyt wysoka
+280500	Gęstość spluwy, plazybilność: zbyt niski efekt spluwy
+280700	Ogrzewanie drukowane przez środek redukcyjny: krótki okres ogrzewania
+280C00	Czujnik NOx przed DeNOx-katem, napięcie zasilania: nadmiernie niski napięcie w czujniku Nox
+280D00	Sensor NOx vor DeNOx-Kat, Sygnał NOx: Sygnały NOx zu lange ungultig
+280E00	Działalność: Notowanie nad czujnikiem Nox jest zbyt nisko
+280F00	NOx-Sensor nach DeNOx-Kat, Sygnał NOx: Sygnały NOx zu lange ungultig
+281200	NOx-Sensor vor DeNOx-Kat, Plausibilitat Nox: Różnice pomiędzy nimi
+281300	NOx-Sensor vor DeNOx-Kat, Plausibilitat Nox: Różnice pomiędzy nimi NOx-Signal zu niedrig
+281400	Zmniejszające środki, plausibility: Niewłaściwe środki redukcyjne
+281700	Starożytny przełącznik pręgowy, plazybilność: Starożyty status pręgowego nie jest wiarygodny z stanem pracy silnika
+281900	System filtrów cząsteczkowych: wykryto nieprawdopodobny skok odcisku (resflow)
+281A00	Lambdasonde: nieprawdopodobne stężenie surowca (Signal przez Heizung beeinflusst)
+281B00	Lambdasonde nach Kat: nieprawdopodobne stężenie surowca (Signal przez Heizung beeinflusst)
+282600	xDFC_NSCNOxDyn: Ścieżka sprawdzania awarii dla sygnału dynamicznego NOx
+282700	xDFC_NSCNOxSlipMax: Ścieżka sprawdzania błędów dla ślizgu NSC NOx
+282800	xDFC_NSCNOxStkRM: Ścieżka sprawdzania błędu dla sygnału statycznego NOx podczas eksploatacji mieszanki bogatej
+282900	NOx przechowywanie, plazybilność: zbyt niski poziom regeneracji NOx
+282A00	NOx przechowywanie, plausibility: NSC przechowywania zbyt niskie (zbyt wysoka liczba środków redukcyjnych)
+282B00	Równoległe odbieganie od regulaminu: Niskie/pozytywne odbiegania od regulamina
+282C00	Gęstość prądu wylotowego, odchylenie od regulaminu: wysoka/negatywna odchylenie z regulaminu
+282D00	Lambdasonde, sterowanie ogrzewanie: krótki wstrzyknięcie po plus
+282E00	Lambdasonde do Kat, sterowanie ogrzewanie: krótki koniec po Plus
+282F00	Lambdasonde, sterowanie ogrzewanie: krótki wstrzyknięcie według masy
+283000	Lambdasonde po kotach, sterowanie ogrzewaniem: krótki koniec po masie
+283100	Lambdasonde, sterowanie ogrzewanie: stopnia końcowa nadtemperatury
+283200	Lambdasonde do kota, sterowanie ogrzewanie: stopnia końcowa nadtemperatury
+283300	Lambdasonde, sterowanie ogrzewanie: przerwanie
+283400	Lambdasonde do kota, sterowanie ogrzewanie: przerwanie
+283500	Lambdasonde, ogrzewanie: zbyt wysoka temperatura
+283600	Lambdasonde do kotów, ogrzewanie: temperatura jest zbyt wysoka
+283700	Lambdasonde, ogrzewanie: zbyt niska temperatura
+283800	Lambdasonde do kotów, ogrzewanie: temperatura jest zbyt niska
+283900	Węzeł regulacyjny, sterowanie: końcowy poziom nadtemperatury
+283A00	Kłopot węglowy, sterowanie: końcowy poziom nadtemperatury
+283C00	Sensor temperatury ciepła, sygnał: CAN nie jest wiarygodny
+283D00	xDFC_EnhSRCMaxT4ExhTMon: Sprawdzenie błędu diagnostycznego w celu uzyskania ulepszonego SRC-Max czwartej temperatury gazu wydechowego
+283E00	xDFC_EnhSRCMaxT5ExhTMon: Sprawdzenie błędu diagnostycznego na ulepszoną SRC-Max temperatury piątego gazu wydechowego
+283F00	xDFC_EnhSRCMaxT6ExhTMon: Sprawdzenie błędu diagnostycznego na ulepszoną SRC-Max szóstej temperatury gazu wydechowego
+284000	xDFC_EnhSRCMinT4ExhTMon: Diagnostyczna kontrola błędów w celu zwiększenia temperatury SRC-Min czwartego gazu wydechowego
+284100	xDFC_EnhSRCMinT5ExhTMon: Diagnostyczna kontrola błędu na wzmocnienie SRC-Min temperatury piątego gazu wydechowego
+284200	xDFC_EnhSRCMinT6ExhTMon: Sprawdzenie błędu diagnostycznego w celu uzyskania ulepszonego SRC-Min w temperaturze szóstego gazu wydechowego
+284300	Sensor temperatury gazu przed kotem, plazybilność: temperatura gazu przed katem nie jest plazybilna w stosunku do pozostałych sygnałów temperatury gaza
+284400	Sensor temperatury gazu przed filtrem cząstkowym, plazybilność: temperatura gazu przed filterem cząsteczkowym nie jest wiarygodna z pozostałymi sygnałami temperatury gaza
+284500	Sensor temperatury gazu przed SCR-katem, plazybilność: temperatura gazu przedSCR-kat nie jest wiarygodna z pozostałymi sygnałami temperatury gaza
+284600	4 czujnik temperatury gazu, plazybilność: temperatura gazu, 4 nie jest w stanie być wykonalna w stosunku do pozostałych sygnałów temperatury gaza
+284700	Sensor temperatury wyjścia 5, plazybilność: temperatura wyjścia 5 nie jest plazybilna w stosunku do pozostałych sygnałów temperatury wyjściowej
+284800	Sensor temperatury wyjścia 6, plazybilność: temperatura wyjścia 6 nie jest plazybilna w stosunku do pozostałych sygnałów temperatury wyjściowej
+284900	Sensory temperatury odpadu gazowego, plazybilność: nie jest to możliwe, gdy kilka sygnałów o temperaturze odpadu gazu są ze sobą połączone
+284A00	Sensor temperatury wyjścia przed SCR-katem, plazybilność: Różnica pomiarowana w temperaturze wyjścia obliczonej przed SCR Katem jest zbyt wysoka (model bezsensoryczny)
+284B00	Sensor temperatury odpadu gazowego 5, wiarygodność: różnica pomiarowa w obliczonej temperaturze odpadu gazu 5 zbyt duża
+284C00	Sensor temperatury odpadu gazowego 6, wiarygodność: różnica pomiarów temperatury odpodu gazowego obliczonej 6 zbyt duże
+284D00	Lambdasonde, sygnał Nernst napięcie: przerwanie
+284E00	Lambdasonde do Kat, sygnał Nernst napięcie: przerwa
+284F00	Lambdasonde, sygnał prądu pompowego: przerwanie
+285000	Lambdasonde do Kat, sygnał napędu: przerwanie
+285100	Lambdasonde, sygnał masy wirtualnej: przerwanie
+285200	Lambdasonde do Kat, sygnał masy wirtualnej: przerwa
+285300	Lambdasonde: napędy sygnałowe zbyt wysokie lub przełomówka sygnałowa
+285400	Lambdasonde do Kat: napędy sygnałowe zbyt wysokie lub sygnał przerwania przepływu
+285500	Lambdasonde: napęd sygnałowy jest zbyt niski
+285600	Lambdasonde do Kat: napięcie sygnałowe jest zbyt niskie
+285700	DDE-kontrolator wewnętrzny (LSU SPI): prędkość napędu na chipie SPI (określenie sygnału Lambda)
+285800	DDE urządzenie sterujące wewnętrznie (LSU według Kat SPI): napędowe zasilanie na chipie SPI jest zbyt niskie (określenie sygnału Lambda)
+285900	Sonde lambdasonde, sygnał prądu pompowego, napięcie nernstów lub masy wirtualnej: krótki przejście po plus
+285A00	Lambdasonde według kat, sygnał prądu pompowego, napięcia nernstów lub masy wirtualnej: krótki koniec według plus
+285B00	Szybkość, sygnał, prąd pompowy, napięcie lub masę wirtualną: krótka masa
+285C00	Lambdasonde według koła, sygnał prądu, napięcia nernstów lub masy wirtualnej: krótkość według masy
+285D00	DDE-kontrolator wewnętrzny (MoFDCS): Kontynuuje monitorowanie momentów, ograniczanie MSR tylko w poziomie 2 aktywne i nieaktywne w poziomie 1
+285E00	DDE-kontrola wewnętrzna (MoFVSS): napęd przyspieszający, niewiarygodny sygnał prędkości jazdy poziom 2.
+286400	Sonda Lambdasonde, plausibility: różnica w stężeniu tlenu pomiędzy sondą Lambdasonde i sondą LambdaSonde po gatunku zbyt wysoka
+286500	Lambdasonde: Dynamika sygnału sondy jest niewiarygodna
+286600	Lambdasonde do Kat: Dynamika sygnału sondy jest niewiarygodna
+286900	DDE-kontrola wewnętrzna (kalibracja LSU): offset nadmiernej wartości sygnału Lambda (korekty zeropunktowe)
+286A00	DDE urządzenie sterujące wewnętrznie (LSU według kalibracji Kat): offset nadmiernego wyceny sygnału Lambda (korekty zeropunktowe)
+286B00	DDE urządzenie sterujące wewnętrznie (kalibracja LSU): offset nadniskiej wartości sygnału Lambda (korekty zeropunktowe)
+286C00	DDE urządzenie sterujące wewnętrznie (LSU według kalibracji kat): offset nadmiernego wycenia sygnału Lambda (korekty zeropunktowe)
+286D00	Lambdasonde: niewiarygodnie wysokie stężenie tlenu (na pełnym obciążeniu)
+286E00	Lambdasonde po kat: niewiarygodnie wysokie stężenie tlenu (na pełnym obciążeniu)
+286F00	Lambdasonde: niewiarygodnie wysoki poziom tlenu (w trakcie pracy)
+287000	Lambdasonde według kat: niewiarygodnie wysoka stężenie tlenu (w trakcie pracy)
+287100	Lambdasonde: niewiarygodnie wysokie stężenie tlenu (w przypadku częściowego obciążenia)
+287200	Lambdasonde po kat: niewiarygodnie wysokie stężenie tlenu (w przypadku częściowego obciążenia)
+287300	Lambdasonde: niewiarygodnie niskie stężenie tlenu (na pełnym obciążeniu)
+287400	Lambdasonde po kat: niewiarygodnie niskie stężenie tlenu (na pełnym obciążeniu)
+287500	Lambdasonde: niewiarygodnie niskie stężenie tlenu (w trakcie pracy)
+287600	Lambdasonde według kat: niewiarygodnie niskie stężenie tlenu (w trakcie pracy)
+287700	Lambdasonde: niewiarygodnie niskie stężenie tlenu (w przypadku częściowego obciążenia)
+287800	Lambdasonde po kat: niewiarygodnie niskie stężenie tlenu (w przypadku częściowego obciążenia)
+287D00	DDE wewnętrzny urządzenie sterujące (LSU referencyjna odporność): zbyt wysoka opór referencyjny (Lambda-temperaturowa ocena)
+287E00	DDE urządzenie sterujące wewnętrznie (LSU w zależności od odporności referencyjnej kat): zbyt wysoka odporność referencyjna (obliczenie temperatury lamby)
+287F00	DDE urządzenie sterujące wewnętrznie (LSU odporność odniesienia): odporność odniesienie jest zbyt niska (obliczenie temperatury lamby)
+288000	DDE urządzenie sterujące wewnętrznie (LSU według odporności referencyjnej kat): odporność referencyjna zbyt niska (obliczenie temperatury lamby)
+288500	Lambdasonde, wykrywanie obok końca: prąd pompowy jest zbyt niski w przypadku sondy chłodnej
+288600	Lambdasonde do kota, wykrywanie obok końca: prąd pompowy jest zbyt niski w przypadku sonda na zimno
+288700	Przełączniki łączące, plazybilność: sygnały łączenia przewodu otwarte i niewielkie podłączenie się do siebie nie jest prawdopodobne
+288800	Powermanagement (Layer_AEPBATTDEF): Bateria uszkodzona w transporcie
+288900	Powermanagement (Layer_AEPBATTENTL): rozładowanie baterii na transport
+288A00	Powermanagement (Layer_AEPBNS): bezbateryjne działanie
+288B00	Strona elektryczna, systemy obserwacji tramwaju (Layer_AEPRUHVERL):
+288C00	Zarządzanie zasilą, monitorowanie baterii (Layer_AEPTIEFENTL): Niskie ładowanie
+288D00	Przetwarzanie energii elektrycznej (Layer_AEPUESPG): nadpłynność
+288E00	Strona elektryczna (Layer_AEPUSPG): pod napięciem
+288F00	Powermanagement (Layer_AEPVERBRED): redukcja konsumpcji
+289000	Inteligentny czujnik baterii (Layer_IBSELIN): komunikacja z rozszerzonym protokołem IBS nie działa
+289100	Inteligentny czujnik baterii (Layer_IBSI): uszkodzony wewnętrzny pomiar prądu
+289200	Inteligentny czujnik baterii (Layer_IBSSYS): błędy w systemie
+289300	Inteligentny czujnik baterii (Layer_IBST): uszkodzony wewnętrzny pomiar temperatury
+289400	Inteligentny czujnik baterii (Layer_IBSU): uszkodzony pomiar napięcia wewnętrznego
+289800	Rozmiary procesów silnika: zbyt duże odbiegi
+289900	Pozycja zerowa, porównanie: pozycja nie zdiagnozowana
+28A200	Ograniczenie prędkości w stanie stania pojazdu: prędkość bezprzewodowa zbyt długa
+28A300	Test diagnostyczny, I14229_ROE_TxFailed: wykrycie przesyłania ResponseOnEvent nie powiodło się
+28A600	DDE wewnętrzny urządzenie sterowania (LSU SPI): nieprawdopodobne wartości w chipie SPI (oszacowanie sygnału Lambda)
+28A700	DDE urządzenie sterujące wewnętrznie (LSU według Kat SPI): nieprawdopodobne wartości w chipie SPI (określenie sygnału Lambda)
+28A900	Injektor cylindr 1, sterowanie: czas sterowania wymagany jest zewnętrznie
+28AA00	Cylinder 5 wstrzykiwacz, sterowanie: czas sterowania wymagany jest zewnętrznie
+28AB00	Injektor 3, sterowanie: czas trwania sterowania wymagany jest zewnętrznie
+28AC00	Cylinder 6 wstrzykiwacz, sterowanie: czas sterowania wymagany jest zewnętrznie
+28AD00	Cylinder 2 wstrzykiwacz, sterowanie: czas sterowania wymagany jest zewnętrznie
+28AE00	Injektor cylinder 4, sterowanie: czas sterowania został wymagany zewnętrznie
+28AF00	Przetrzymanie prądu w gazie: Pozycja docelowa Przetrzanie prędu w gaze jest zbyt ograniczone
+28B200	Inteligentny czujnik baterii, zgłoszenie diagnozowania: błędy w komunikacji (od DDE do uczestnika LIN)
+28B300	Wiadomość (CHGCOND_ST_IBS_LIN, 0xA, LIN): Przesłanie IBS (inteligentny czujnik baterii)
+28B400	Przesłanie (DT_RD_IBS_LIN, 0xF, LIN): Przesłane przez IBS (Intelligent Battery Sensor)
+28B500	Wiadomość (ERR_ST_IBS_LIN, 0xB, LIN): wiadomość z IBS (inteligentny czujnik baterii)
+28B600	Wiadomość (SFY_STOR_RSACC_IBS_LIN, 0x10, LIN): wiadomość z IBS (Intelligent Battery Sensor) nie działała
+28B800	Wiadomość (VL_IBS_LIN, 0x9, LIN): wiadomość z IBS (inteligentny czujnik baterii)
+28B900	Inteligentny czujnik baterii, komunikat o wywołaniu: błędy w przyczepie aktywne
+28BA00	Inteligentny czujnik baterii, komunikat o wycofaniu: błędy w przyczepie
+28C900	Wiadomość (ST_AKKS_LIN, 0x33, LIN): Wiadomość aktywnego węża powietrza piłkarskiego wygasła
+28CA00	Napędy zasilania: wykrycia błędów częściowo wyłączone przez nadpłynność
+28CB00	Wpływ napędu: wykrycia błędów częściowo wyłączone przez pod napięcie
+28CC00	Lin Bus, komunikacja: urządzenie sterowania wyłączyło się z autobusu (bus off)
+28CD00	Lin Bus, komunikacja: nie otrzymuj wiadomości od aktywnego węgla
+28CE00	Lin Bus, komunikacja: nie otrzymujemy wiadomości od GSG
+28CF00	LIN Bus, komunikacja: nie otrzymuj wiadomości z IBS (inteligentny czujnik baterii)
+28D100	Oksydujący katalizator, plazybilność: Konwersja HC w czasie reakcji exothermalnej jest zbyt niska
+28D400	Lambdasonde: zbyt niski napięcie zasilania
+28D500	Lambdasonde do Kat: napięcie napędowe jest zbyt niskie
+28D600	Miernik masy powietrza: Sygnał przerwania lub krótkiego zakończenia po pluszie/masie
+28D700	Ogrzewanie z wentylacją silnikową, sterowanie: przerwanie
+28D800	Ogrzewanie z odwadnieniem silnika, sterowanie: stopnia końcowa nadtemperatury
+28D900	Ogrzewanie z odtwarzaniem silnikowym, sterowanie: krótki wstrzyknięcie po Plus
+28DA00	Ogrzewanie z wentylacją silnikową, sterowanie: krótki zakres masy
+28DB00	Sensor drehzahl Getriebe, sygnał: kein
+28DC00	Przesunięcie czujnika prędkości, sygnał: błędny sygnał
+28DD00	Przesunięcie czujnika prędkości, placybilność: maksymalna prędkość przekroczona
+28DE00	Sensor ciśnienia gazu przed turbiną, plazybilność: Ciśnienia gaza przed turbinami dynamicznie nie są plazybilne
+28DF00	Sensor temperatury gazowej w przewodzie spalania gazowego, obszary: przekroczona górna granica fizyczna
+28E000	Sensor temperatury gazowej w zakresie niskociśnieniowego, obszary: poniżej granicy fizycznej
+28E100	Sensor temperatury odpadu przed kotem, plazybilność: różnica pomiarowana do symulowanej temperatury odpasu przed kotem zbyt wysoka
+28E200	Gastro-temperaturowy czujnik przed katalizatorem, sygnał: przerwanie lub krótkie zakończenie po plusie
+28E300	Sensor temperatury gazu przed katalizatorem, sygnał: krótki zakres masy
+28E400	Elektryczne luftery, plazybilność: nie reaguje na zapytanie testowe
+28E500	Elektryczne przewody, plazybilność: błędy powietrza z ograniczeniem funkcjonowania (blokowane lub uszkodzone elektrycznie)
+28E600	Elektryczne lufty, plazybilność: powietrze jest uszkodzone (nie ma możliwości eksploatacji powietrza)
+28E700	Senzor NOx nach DeNOx-Kat, sygnały binarne Lambda: Kurzschluss nach Plus
+28E800	NOx-Sensor nach DeNOx-Kat, Sygnały binarne Lambda: Kurzschluss nach Masse
+28E900	Senzor NOx nach DeNOx-Kat, liniary sygnałowe Lambda: Kurzschluss nach Plus
+28EA00	NOx-Sensor nach DeNOx-Kat, Lineary sygnałowe Lambda: Kurzschluss nach Masse
+28EB00	Senzor NOx vor DeNOx-Kat, Plausibilitat: Sygnał NOx dynamiczny zu langsam bei Zug-Schub-Ubergang
+28EC00	Sensor ciśnienia gazu przed turbiną, plausibilita: Ciśnienia gazowe przed turbinami nie są plausybilne do środowiskowego ciśnienia w dalszym ciągu
+28ED00	Czujnik ciśnienia ładowania, plazybilność: Ciśnienie ładowania nie jest wiarygodne do ciśnienia gazu przed turbiną w odtwarzaniu
+28EE00	Senzor NOx vor DeNOx-Kat, Plausibilitat NOx: Sygnał NOx-Offset Lernwert zu hoch
+28EF00	Senzor NOx vor DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset Lernwert zu niedrig
+28F000	Senzor NOx nach DeNOx-Kat, Plausibilitat NOx: Sygnał NOx
+28F100	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset Lernwert zu niedrig
+28F200	Łącznik, plazybilność (Layer_CLTPRTS1): przenośny moment zbyt niski, łagodnie uszkodzony
+28F300	Łącznik, plazybilność (Layer_CLTPRTS2): przenośny moment zbyt niski, łączenie uszkodzone
+28F400	Łącznik, plazybilność (Layer_CLTPRTS3): przenośny moment jest zbyt niski, łączenie jest bardzo uszkodzone
+28F500	DDE urządzenie sterowania wewnętrznym (MoCSOPErrNoChk): błędy w sprzęcie, testy ścieżki przełączenia lub sterowanie wtryskiem nie są wiarygodne
+28F600	DDE-kontrola wewnętrzna (MoFTraDXCCpl): przyspieszone monitorowanie momentów, wykrycie koła w EEPROM nieprawidłowe
+28F700	DDE-kontrola wewnętrzna (MoFTraTypVehCpl): monitorowanie akcelerowanego momentu, identyfikacja typu pojazdu błędna w EEPROM
+28F800	DDE urządzenie sterujące wewnętrznie (bus CAN): uszkodzony sterownik CAN
+28F900	DDE-kontrola wewnętrzna (FlexRay): uszkodzony kontroler FlexRay
+28FA00	Sensor poziomu, sygnał: elektrycznie uszkodzony
+28FB00	Sensor poziomu oleju, plazybilność: poziom oleju
+28FC00	Sensor poziomu, plazybilność: temperatura poziomu
+28FD00	Sensor temperatury, sygnał: elektrycznie uszkodzony
+28FE00	Sensor temperatury oleju, placybilność: temperatura oleju
+28FF00	Sensor stanu oleju, sygnał: brak poziomu oleju
+290000	Sensor stanu oleju, plazybilność: poziom oleju
+290100	Sensor stanu oleju, sygnał: Olqualitat defekt
+290200	Szencer ołowy, plazybilność:
+290300	Sensor stanu oleju, sygnał: temperatura oleju jest uszkodzona
+290400	Sensor stanu oleju, plazybilność: temperatura oleju
+290500	Przyczep 15.3, sygnał: krótki przejście po plusie (status przyczep 15.3 podczas wyłączania przyczep 15)
+290600	Przyczep 15.3, sygnał: przerwanie lub skrócenie po masie (status przyczepy 15.3 w czasie przyczepy 15)
+290700	Przesunięcie czujnika prędkości, plazybilność: zbyt duża różnica w prędkościach silnika
+290800	Mód regulacji ciśnienia kolejowego, plazybilność: wykryto niepożądane przełączenie CPC (połączone regulacje ciśnienia/kwalifikacji) do regulacji ilości
+290900	System powietrza, przepływ masy powietrza do AGR Plausibility: zmierzona masa powietrza w porównaniu z obliczoną masą powietrza jest zbyt wysoka
+290A00	System powietrza, przepływ masy powietrza do AGR Plasibilność: zmierzona masa powietrza w porównaniu z obliczoną masą powietrza zbyt wysoka i duża odchylka odcisków
+290B00	System powietrza, przepływ masy powietrza do AGR Plausibility: zmierzona masa powietrza w porównaniu z obliczoną masą powietrza jest zbyt niska
+290C00	System powietrza, przepływ masy powietrza do AGR Plausibility: zmierzona masa powietrza w porównaniu z obliczoną masą powietrza przy wysokiej lub niskiej odchyleniacie ciśnienia ładowania
+290D00	Sensor stanu oleju: brak komunikacji z interfejsem BSD
+290E00	DDE-kontrolator wewnętrzny (MonUMaxSupply2): DDE napięcie wewnętrzne zbyt wysokie
+290F00	DDE wewnętrzny (MonUMinSupply2): DDE wewnątrzwspannie zbyt niskie
+291000	Regulatory ładowania dla baterii dodatkowej: zniekształcona bateria sekundarna
+291100	Regulatory ładowania baterii dodatkowej: błędy w komunikacji (od DDE do uczestnika LIN)
+291200	Regulatory ładowania baterii dodatkowej: Przerwanie ładowania przez awaryjne działanie
+291300	Regulatory ładowania dla baterii dodatkowej: błędy wewnętrzne
+291400	Wiadomość (ST_ENERG_GEN_BN2_LIN, 0x5, LIN): Wiadomość od ładowarki
+291500	Regulatory ładowania baterii dodatkowej, monitorowanie przewodów: awaria
+291600	Regulatory ładowania baterii dodatkowej: błędy w elementie oddzielnym / drzewie kablowym lub w sekundarnej baterii z głębokim ładowaniem
+291700	Regulatory ładowania baterii dodatkowej: błędy na drugim poziomie napięcia
+291800	Lin Bus, komunikacja: nie otrzymujemy wiadomości od ładowarki baterie dodatkowe
+291D00	Prężnik ładowania (VNT): prężnik ładunku elektryczny lub mechaniczny uszkodzony lub nadtemperatury
+291E00	Władowy czujnik printeru (VNT): uszkodzony czujnik pozycji władowego urządzenia printeru
+291F00	Printer ładowania (VNT), sterowanie: Signal sterowania Printer ładunku niewyraźny
+292000	Przetłumacz ładowania (VNT): wykrywanie nadtemperatury w przetłumaczach ładowania
+292100	Prężnik ładowania (VNT): prężnik ładunku elektryczny lub mechaniczny uszkodzony lub nadtemperatury
+292200	Prężnik ładowania (VNT): czujnik pozycji w prężniku ładowania jest uszkodzony lub jest podpłynny
+292300	Printer ładowania (VNT), sterowanie: Signal sterowania Printer ładunku niewyraźny
+292400	Przetłumacz ładowania (VNT): wykrywanie nadtemperatury w przetłumaczach ładowania
+292500	Prężnik ładowania (VNT), czujnik pozycji lub przewodnik stanu: przerwanie lub skrócenie po Plus
+292600	Prężnik ładowania (VNT), czujnik pozycji lub przewodnik stanu: zawieszenie lub skrócenie po masie lub sygnale błędne
+292700	Zmniejszający środek aktywny - pełny stan: aktywny jest pusty
+292900	Ogrzewanie: krótkotrwałe ogrzewanie
+292A00	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych: krótki okres ogrzewania
+292B00	Czujnik temperatury zbiornika aktywnego środka zmniejszającego, sygnał: sygnał temperatury zbiórki poza dopuszczalnym zakresem
+292C00	Zmniejszacz aktywnego zbiornika czujnik temperatury, plazybilność: różnica w temperaturze zbiornika do zbyt wysokiej temperatury odniesienia
+292D00	Szencer pełnego zasięgu paliwa 1, obszary: przekroczona górna granica fizyczna
+292E00	Szencer pełnego zasięgu paliwa 1, obszary: podchodzące do granic fizycznej
+292F00	Szencer pełnego zasięgu paliwa 2, obszary: przekroczona górna granica fizyczna
+293000	Czujnik pełnego zasięgu paliwa 2, obszary: podchodząca do granic fizycznej
+293500	Ograniczenie urządzeń redukcyjnych, sterowanie: przerwanie
+293600	Ogrzewce redukcyjne, sterowanie: końcowy poziom nadtemperatury
+293700	Ograniczenie, sterowanie: krótkie zakończenie po plus
+293800	Ograniczenie oczyszczania, sterowanie: krótki zakres w masie
+293900	Ogrzewanie: Przerwanie kręgu grzewczego
+293A00	Ogrzewanie: maksymalna moc ogrzewania jest zbyt niska
+293B00	Ogrzewanie: maksymalna moc ogrzewania jest zbyt wysoka
+293C00	Ogrzewanie: przerwanie cyklu grzewczego
+293D00	Ogrzewanie pojemników do przechowywania: maksymalna moc ogrzewania jest zbyt niska
+293E00	Zmniejszacz aktywnej czołgi Czarniaki ogrzewanie: maksymalny nadmierny wydajność ogrzewania
+293F00	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych: przerwanie cyklu grzewczego
+294000	Ogrzewanie w zbiorniku aktywnym środka redukcyjnego: maksymalna moc ogrzewania jest zbyt niska
+294100	Ogrzewanie w zbiornikach aktywnych środków redukcyjnych: maksymalna moc ogrzewania jest zbyt wysoka
+294200	Ogrzewanie, sterowanie: przerwanie
+294300	Ogrzewanie, sterowanie: krótki termin po plus
+294400	Ogrzewanie, sterowanie: krótki zakres masy
+294500	Zmniejszające środki aktywne zbiornik łyżki przewozowe Diagnoza ogrzewania, sygnał: krótki okres po Plus
+294600	Zmniejszające środki aktywne zbiornik łyżki podgrzewcze Diagnoza ogrzewania, sygnał: przerwanie lub krótkie zamknięcie według masy
+294A00	Senzor NOx vor DeNOx-Kat, Plausibilitat: Sygnał NOx dynamiczny zu langsam bei Zug-Schub-Ubergang (Aktualisierung von OBD-DIUMPR)
+294B00	Sensor NOx przed DeNOx-katem, plazybilność ogrzewania: temperatura czujnika po fazie ogrzewania jest zbyt niska
+294C00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu hoch
+294D00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu niedrig
+294E00	Sensor NOx według DeNOx-kat, plausibility ogrzewanie: temperatura czujnika według fazy ogrzewania jest zbyt niska
+294F00	Sensor NOx według DeNOx-kat, plazybilność NOx: średnia stężenie NOx nie jest w stanie przekroczyć się do sygnału NOx przed DeNOx Kat przy zmianie obciążenia
+295000	Sensor NOx według DeNOx-kat, plazybilność NOx: wymagana przemiana sygnału NOx nie jest w stanie przekroczyć się do sygnału Nox przed DeNOx kat przy zmianie obciążenia
+295100	DDE urządzenie sterujące wewnętrznie (TECUSPIErr): uszkodzony czujnik temperatury urządzenia sterującego (LM71)
+295200	Zmniejszające środki: pompę przewodową: faza ogrzewania nie zakończona z powodzeniem
+295300	Środki redukcyjne regulacja ciśnienia, plazybilność: zbyt wysokie ciśnienie środka redukcyjnego
+295400	Dosię środka redukcyjnego, uwolnienie: czujnik temperatury odpadu przed SCR-katem i po katie wypadł
+295500	Środki redukcyjne: prędkość silnika pompy nie jest wiarygodna
+295700	Jednostka pompowania środka redukcyjnego: zbyt niska prędkość pompy transferowej
+295D00	Czujnik pełnego zasięgu paliwa 1, sygnał: krótki wstrzyknięcie do plus
+295E00	Czujnik pełnego zasięgu paliwa 1, sygnał: przerwanie lub krótkie zakończenie według masy
+295F00	Czujnik pełnego zasięgu paliwa 2, sygnał: krótki wstrzyknięcie po plus
+296000	Czujnik pełnego zasięgu paliwa 2, sygnał: przerwanie lub krótkie zakończenie według masy
+296200	Ochrona przed manipulacją SWT: ograniczenie prędkości 1
+296300	Ochrona przed manipulacją SWT: ograniczenie prędkości 2
+296400	Ochrona przed manipulacją SWT: ograniczenie prędkości
+297000	Wiadomość (AVL_STEA_FTAX, 57.1.2, FX): niewystarczająca jakość sygnału QU_AVL_ STEA_FTAx_WHL
+297100	Sygnał o prędkości jazdy TD, sterowanie: końcowy poziom nadtemperatury
+297200	Poziom oleju (Layer_MOELNIV): zbyt niski poziom silnika
+297400	Printer prasowy: prasowy prasowy elektryczny lub mechaniczny, uszkodzony lub nadtemperatywny
+297500	Printer ładowania: uszkodzony czujnik pozycji w printerze ładowania
+297600	Printer ładowniczy, sterowanie: sygnał sterowania Printer ładunkowy nie do wiary
+297700	Printer ładowania: wykrywanie nadtemperatury w printerze ładowania
+297800	Printer prasowy: prasowy prasowy elektryczny lub mechaniczny, uszkodzony lub nadtemperatywny
+297900	Prężnik ładunkowy: czujnik pozycji w prężniku ładunkowym uszkodzony lub niedopuszczony
+297A00	Printer ładowniczy, sterowanie: sygnał sterowania Printer ładunkowy nie do wiary
+297B00	Printer ładowania: wykrywanie nadtemperatury w printerze ładowania
+297C00	Printer ładowania, przewodnik statusowy: przerwanie lub krótkie zamknięcie po Plus
+297D00	Printer prasowy, przewodnik stanu: błędny w zakres masy lub sygnału
+297E00	Prężnik ładowania (VNT): prężnik ładunku elektryczny lub mechaniczny uszkodzony lub nadtemperatury
+297F00	Władowy czujnik printeru (VNT): uszkodzony czujnik pozycji władowego urządzenia printeru
+298000	Printer ładowania (VNT), sterowanie: Signal sterowania Printer ładunku niewyraźny
+298100	Przetłumacz ładowania (VNT): wykrywanie nadtemperatury w przetłumaczach ładowania
+298200	Printer ładowania (VNT), przewodnik stanu: przerwanie lub skrócenie po Plus
+298300	Prężnik ładowania (VNT), przewodnik stanu: błędny krótki zakres masy lub sygnału
+298700	Printer ładowy, sterowanie: przerwanie
+298800	Prężnik ładowania, sterowanie: przekroczenie maksymalnego prądu
+298900	Printer ładowania, sterowanie: stopnia końcowa nadtemperatury
+298A00	Prężnik ładowania wyjście 1 (DC+), sterowanie: krótki wstrzyknięcie do Plus
+298B00	Prężnik ładowania wyjście 2 (DC+), sterowanie: krótki przewód do Plus
+298C00	Prężnik ładowania wyjście 1 (DC-), sterowanie: krótki zakład według masy
+298D00	Prężnik ładowania wyjście 2 (DC-), sterowanie: krótki zakład według masy
+298E00	Printer ładowy, sterowanie: przeciążenie
+298F00	Prężnik ładowania, sterowanie: nadwyżka maksymalnego prądu zależnego od temperatury
+299000	Printer ładowania, sterowanie: napięcie zasilania zbyt niskie
+299100	Przemysł prasowy (VNT), sterowanie: przerwanie
+299200	Prężnik ładowania (VNT), sterowanie: przewyższenie maksymalnego prądu
+299300	Printer ładowania (VNT), sterowanie: końcowy poziom nadtemperatury
+299400	Prężnik ładunkowy (VNT) wyjście 1 (DC+), sterowanie: krótki wstrzyknięcie do Plus
+299500	Prężnik ładowania (VNT) wyjście 2 (DC+), sterowanie: krótki przewód po Plus
+299600	Prężnik ładowania (VNT) wyjście 1 (DC-), sterowanie: krótki zakres masy
+299700	Prężnik ładowania (VNT) wyjście 2 (DC-), sterowanie: krótki zakres masy
+299800	Przemysł prasowy (VNT), sterowanie: przeciążenie
+299900	Prężnik ładowania (VNT), sterowanie: nadwyżka maksymalnego prądu zależnego od temperatury
+299A00	Prężnik ładowania (VNT), sterowanie: napięcie napędowe zbyt niskie
+299B00	Czujnik prądu klimatycznego, sygnał: krótki wstrzyknięcie do Plus
+299C00	Czujnik prądu klimatycznego, sygnał: przerwanie lub przełączenie w zależności od masy
+299D00	Pozycja printeru ładowania, długotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/nowy stan)
+299E00	Printer ładowniczy, plazybilność: Printer ładujący jest mechanicznie uszkodzony podczas nauki offsetowej
+29A100	Pozycja printeru ładunkowego, krótkotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/ostatni cyklus jazdy)
+29A200	Pozycja urządzenia prasowego (VNT), długotrwałe przepływ: zbyt wysokie odchylenie pozycji (obecny/nowy stan)
+29A300	Władowy urządzenie prasowe (VNT), plazybilność: mechanicznie uszkodzone podczas uczzenia się ofsetów
+29A600	Pozycja prężnika ładowania (VNT), krótkotrwałe napędzenie: zbyt wysokie odchylenie pozycji (obecny/ostatni cyklus jazdy)
+29A700	Gęsowy, wyprężony, plazybilny: zmniejszona skuteczność gęsowej
+29A900	Wykładnik węzłowy: uszkodzony mechanicznie (pozycja uderzenia końcowego nie jest wiarygodna)
+29AA00	Lambdasonde do kota, plausibility: dynamika sygnału sondy w przejściu na tłuste nieprawdopodobne
+29AB00	Lambdasonde, plausibility: Dynamika sygnału sondy w przejściu z małym na tłuste niepoważne
+29AC00	Pompa przedwczesna relay, sterowanie: przerwanie
+29AD00	Pompa wstępna, sterowanie: stopnia końcowa nadtemperatury
+29AE00	Pompa przedwczesna, sterowanie: krótki zakres po plus
+29AF00	Pompę przedprzewodniczącą relay, sterowanie: krótki zakład według masy
+29B500	Dyskryminacja stanu baterii (Layer_BZEBTDFK): Bateria jest uszkodzona
+29E700	Sensor zerowania, plazybilność (Layer_NGPLAUS): Sensor zerowanie jest uszkodzony
+29E800	Senzor NOx vor DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu hoch
+29E900	Senzor NOx vor DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu niedrig
+29EA00	Ładownicze pęcherza powietrza, plazybilność: zbyt niskie efektywność pęcherzy
+29EB00	Wypuszczalny kupiec, plazybilność: AGR kupiec z wadą lub zbyt niskim działaniem kupca
+29FB00	System DeNOx, scenariusz ostrzeżenia i wyłączenia: poziom ostrzeżenia 1
+29FC00	System DeNOx, scenariusz ostrzeżenia i wyłączenia: poziom ostrzeżenia 2.
+29FD00	System DeNOx, scenariusz ostrzeżenia i wyłączenia: poziom ostrzeżenia 3 (do osiągnięcia maksymalnego zasięgu pozostałego)
+2A0500	Zmniejszający środek pasywny zbiornik pełny stan: zbiornik pasywny jest pusty
+2A0600	Jednostka pompowania środków redukcyjnych: niewiarygodnie niska kwota zapotrzebowania
+2A0700	Pozycja "Layer_BZETE"
+2A0800	Błąd 2: nie używany
+2A0900	Inteligentny czujnik baterii (Layer_IBSNPL): IBS nie jest wiarygodny
+2A0A00	Inteligentny czujnik akumulatora (Layer_IBSWUOP): 15h Przerwanie przewodu budzącego się
+2A0B00	Inteligentny czujnik baterii (Layer_IBSWUSC): 15h Przewód budzący się
+2A0C00	Inteligentny cluster generatorów startowych: brak kodowania
+2A0D00	Generator (Layer_ISGGENBUS): brak komunikacji
+2A0E00	Generator (Layer_ISGGENEL): błędy elektryczne
+2A0F00	Generator (Layer_ISGGENELB): napięcie sieciowe w porównaniu z napędem generatora
+2A1000	Generator (Layer_ISGGENHT): nadgrzewanie (zgłoszone przez regulatory generatora)
+2A1100	Generator (Layer_ISGGENME): błędy mechaniczne
+2A1200	Generator (Layer_ISGGENSUL): Wykluczenie kryteriów SULEV
+2A1300	Generator (Layer_ISGGENUP): niewłaściwy rodzaj lub regulamin generatora jest zainstalowany
+2A1400	Generator startowy w pasie (Layer_ISGSGRBUS): brak komunikacji
+2A1500	Generator startowy w pasie (Layer_ISGSGREL): uszkodzona elektroniczna przełomowa sieć
+2A1600	Generator startowy w pasie (Layer_ISGSGRELB): napięcie sieci pokładowej jest zbyt niskie w porównaniu z napięciem siłowym generatorów
+2A1700	Generator startowy w pasie (Layer_ISGSGRHT): nadtemperatura
+2A1800	Generator startowy w pasie (Layer_ISGSGRME): błędy mechaniczne
+2A1900	Generator startowy w pasie (Layer_ISGSGRMSAHWL): sterowanie sprzętem
+2A1A00	Generator startowy w pasie (Layer_ISGSGRMSAPD): stałe wyłączenie MSA
+2A1B00	Generator startowy w pasie (Layer_ISGSGRMSATD): tymczasowe wyłączenie MSA
+2A1C00	Generator startowy w pasie (Layer_ISGSGRSENS): błędy w czujniku
+2A1D00	Generator startowy w pasie (Layer_ISGSGRSUL): Wykluczenie kryteriów SULEV
+2A1E00	Generator startowy w pasie (Layer_ISGSGRUP): niewłaściwy rodzaj lub regulamin generatora używany
+2A1F00	MSA, koncepcja bezpieczeństwa (Layer_MSASIKO): błędy wykryte przez MSA
+2A2400	Przyczepka bieżniczkowa, kompresor prężny, sterowanie: przerwanie
+2A2500	Wykładnik bieżniczkowy, kompresor prężny, sterowanie: stopnia końcowa nadtemperatura
+2A2600	Szybkość przepływu węgla do prądu
+2A2700	Przeciwkowy przełącznik kompresorów, sterowanie: wkrótce po masie
+2A2B00	Poinjekcyjna ilość 1, możliwość wykonania: poinjekcja 1 wyłączona lub odchylenie kontroli od docelowej wartości
+2A2C00	Poinjekcyjna ilość 2, wiarygodność: poinjekcja 2 wyłączona lub odchylenie kontroli od docelowej wartości
+2A2D00	System DeNOx, funkcja: maksymalny czas przejścia do aktywności dawkowania
+2A2E00	Błąd (DFC_INVALID): nie używany
+2A2F00	Injektor cylindr 1, odszkodowanie zamknięcia: pomiar czasu zamknięcia zbyt wysoki
+2A3000	Injektor 5 cylindrów, odszkodowanie zamknięcia: pomiar czasu zamknięcia zbyt wysoki
+2A3100	Injektor 3 cylindrów, odszkodowanie zamknięcia: pomiar czasu zamknięcia zbyt wysoki
+2A3200	Injektor cylindrów 6, odszkodowanie zamknięcia: pomiar czasu zamknięcia zbyt wysoki
+2A3300	Injektor cylindr 2, zamykający czas: pomiar czasu zamknięcia zbyt wysoki
+2A3400	Injektor 4 cylindry, kompensacja zamknięcia: pomiar zamknięcia zbyt wysoki
+2A4200	Wiadomość (ST_AUWP_LIN, 0x38, LIN): Wiadomość pompy dodatkowego czyszczącego nie działała
+2A4300	Wiadomość (VRS_AUWP_LIN, 0x3A, LIN): Wiadomość pompy dodatkowego czynnika czyszczącego nie działała
+2A4800	Dodatkowy pompę cząsteczkową, zgłoszenie wyładowania diagnostycznego: błędy w komunikacji (od DDE do uczestnika LIN)
+2A4A00	Pompa dodatkowego środka cząsteczkowego, zgłoszenie o wyładowaniu diagnostycznym: błędy
+2A4B00	Pompa dodatkowego środka cząsteczkowego, komunikat o wyładowaniu diagnostycznym: status blokady
+2A4C00	Dodatkowy pompę sterlingu, zgłoszenie o wygaszeniu diagnostycznym: stan przepływu suchego
+2A4E00	Dodatkowy pompę, sygnalizacja: przekroczenie dopuszczalnej temperatury elektronicznej
+2A4F00	Pompa dodatkowego czyszczącego środka, zgłoszenie rozpoznawcze: przekroczenie dopuszczalnego przyjmowania prądu
+2A5000	Pompa dodatkowego cząsteczka, zgłoszenie wyładowania diagnostycznego: status napięcia zasilania
+2A5500	LIN Bus, komunikacja: nie otrzymujemy wiadomości z pompy dodatkowego czyszczącego
+2A5600	Rzecznik, wiarygodność: maksymalna wartość docelowa nie może być ustalona
+2A5700	Rzecznik, wiarygodność: minimalna wartość docelowa nie może być ustalona
+2A5800	Rzeczebność, wiarygodność: czas odbioru niewiarygodny
+2A6000	Wpływ napędowy: napięcie poza dopuszczalnym zasięgiem
+2A6400	Miernik masy powietrza, kompensacja drogowa: zbyt wysokie odchylenie sygnału w biegu pustym
+2A6500	Miernik masy powietrza, kompensacja drogowa: odchylenie sygnału zbyt duże w pełnym obciążeniu
+2A6600	Urządzenie do sterowania glutami, tryb produkcji aktywny: Gluza jest wyłączona
+2A6800	Zylinder 1: ilość korekcji poza dopuszczalnym zasięgiem
+2A6900	Zylinder 5: Korygatorek poza dopuszczalnym zasięgiem
+2A6A00	Cylinder 3: ilość korekcji poza dopuszczalnym zakresem
+2A6B00	Cylinder 6: ilość korekcji poza dopuszczalnym zakresem
+2A6C00	Zylinder 2: ilość korekcji poza dopuszczalnym zasięgiem
+2A6D00	Cylindry 4 regulatory biegów: ilość korekt poza dopuszczalnym zasięgiem
+2A6E00	Ogrzewanie, sterowanie: przerwanie cyklu grzewczego
+2A6F00	Ogrzewanie, sterowanie: krótki krąg ogrzewania
+2A7000	Moduł przepływu redukcji ogrzewania, sterowania: przerwanie cyklu ogrzewania
+2A7100	Moduł ośrodka redukcyjnego ogrzewania, sterowania: krótki krąg ogrzewania
+2A7200	Senzor NOx przed DeNOx-katem, plazybilność Lambda: Dynamika sygnału sondy nie jest prawdopodobna
+2A7300	Senzor NOx według DeNOx-Kat, plazybilność Lambda: Dynamika sygnału sondy nie jest prawdopodobna
+2A7400	Czujnik NOx przed DeNOx-katem, plausibility Lambda: nieprawdopodobnie wysoki poziom tlenu (na pełnym obciążeniu)
+2A7500	Sensor NOx według kategorii DeNOx, plausibility Lambda: niewiarygodnie wysoka stężenie tlenu (na pełnym obciążeniu)
+2A7600	Sensor NOx przed DeNOx-katem, plausibility Lambda: nieprawdopodobnie wysoka stężenie tlenu (w trakcie napędu)
+2A7700	Sensor NOx według kategorii DeNOx, plausibility Lambda: niewiarygodnie wysoka stężenie tlenu (w trakcie pracy)
+2A7800	Sensor NOx przed DeNOx-katem, plazybilność Lambda: niewiarygodnie wysoka stężenie tlenu (w przypadku częściowego obciążenia)
+2A7900	Sensor NOx według DeNOx-kat, plausibility Lambda: niewiarygodnie wysoka stężenie tlenu (w przypadku częściowego obciążenia)
+2A7A00	Sensor NOx przed DeNOx-katem, plausibility Lambda: niewiarygodnie niskie stężenie tlenu (na pełnym obciążeniu)
+2A7B00	Sensor NOx według kategorii DeNOx, plausibility Lambda: niewiarygodnie niskie stężenie tlenu (na pełnym obciążeniu)
+2A7C00	Sensor NOx przed DeNOx-katem, plausibility Lambda: niewiarygodnie niskie stężenie tlenu (w trakcie napędu)
+2A7D00	Sensor NOx według kategorii DeNOx, plausibility Lambda: niewiarygodnie niskie stężenie tlenu (w trakcie napędu)
+2A7E00	Sensor NOx przed DeNOx-katem, plausibility Lambda: niewiarygodnie niskie stężenie tlenu (w przypadku częściowego obciążenia)
+2A7F00	Sensor NOx według kategorii DeNOx, plausibility Lambda: niewiarygodnie niskie stężenie tlenu (w przypadku częściowego obciążenia)
+2A8300	Wykład sporu gazowego, dynamika: powolne zachowanie reakcji na obniżenie masy powietrznej w przypadku negatywnych gradientów masy powietrza
+2A8400	Wykład sporu, dynamika: powolna reakcja wzrostu masy powietrznej przy pozytywnych gradientach masy powietrza
+2A8500	Wyrządzanie prądem spalania gazu, dynamika: powolne zachowanie reagujące na obniżkę raty AGR w przypadku negatywnego gradientu raty AGG
+2A8600	Rządzenie prądu węgla, dynamika: powolne reakcje wzrostu stawki AGR w przypadku pozytywnych odsetek stawek AGR
+2A8700	Wykonawcy ruchu, funkcja: Maksymalny czas przejścia do aktywnego ruchu
+2A8800	Wyrzucenie silnika do startu (MSASTARTVERZ) automatycznie: wykryto zbyt wolne lub brak kierowcy podczas startu.
+2A8900	silnikowy start-stop automatyczny MSA (Layer_STARTTIMEOUT): system startowy nie sterowany lub niedozwolony wysoki czas startu MSA
+2A8A00	Czas włączenia: dostosowanie
+2A8B00	DDE-kontrolator wewnętrzny (AccMonAccPedErr): chwilowy moment kierowcy poziom 1 większy niż poziom 2
+2A8C00	Status samokrycia, konfiguracja pojazdu, plazybilność: BCU i PCU jednocześnie nauczone
+2A8D00	Wstrzykiwacze, ilość zerowa: wstrzykiwacz otwiera się zbyt wcześnie
+2A8E00	Wiadomość (ST_GEN_LIN, 0x15, LIN): Wiadomość z generatorem nie działała
+2A9100	Lin Bus, komunikacja: nie otrzymujemy wiadomości z generatora
+2A9200	Płuszczność ruchu kolejowego regulowana: wielkość ustawienia przepływu ruchu nie jest wiarygodna
+2A9900	Wiadomość (IDENT_GEN_LIN, 0x12, LIN): Wiadomość z generatora nie działa
+2A9B00	Przełącznik do przepływu, sterowanie: przerwanie
+2A9C00	Przełączone ogrzewanie, sterowanie: końcowy poziom nadtemperatury
+2A9D00	Zmieniające się spluwy, sterowanie: krótki wstrzyknięcie po plus
+2A9E00	Przełącznik do przepływu, sterowanie: krótki koniec po masie
+2A9F00	Sensor termiczny poziomu oleju, plazybilność: poziom oleju
+2AA000	Sensor termiczny, sygnał: kein Signal
+2AA100	Sensor termiczny, sygnał: nieprawdopodobne sygnał
+2AA200	Sensor termiczny o poziomie olejowym, plazybilność: temperatura olejowa
+2AA300	Zastępność, plawizja: Transformacja nie jest wiarygodna z konfiguracją urządzenia sterowania silnikiem
+2AA400	Szybkość silnika: niewiarygodna
+2AA500	Generator, komunikat diagnostyczny: błędy w komunikacji (od DDE do uczestnika LIN)
+2AA600	Wiadomość (IDENT_GEN_LIN, 0x12, LIN): Sygnał
+2AA700	Wysyłanie wiadomości (ST_GEN_LIN, 0x15, LIN):
+2AA800	Sygnał (ST_AUWP_LIN, 0x38, LIN):
+2AA900	Wiadomość (VRS_AUWP_LIN, 0x3A, LIN): sygnał
+2AAA00	Sygnał (ERR_ST_IBS_LIN, 0xB, LIN):
+2AAB00	Wysyłanie (VL_IBS_LIN, 0x9, LIN): Signal(e) wysyłanie nie jest ważne
+2AAC00	Sygnał (ST_ENERG_GEN_BN2_LIN, 0x5, LIN):
+2AAD00	Wysyłanie wiadomości (ST_GSG_LIN, 0x18, LIN):
+2AAF00	Wysyłka (ST_AKKS_LIN, 0x33, LIN): Signal(e) wysyłka nie jest ważna
+2AB100	Przesunięcie biegu, wiarygodność: niewiarygodne
+2AB200	Sensor ciśnienia otoczenia (włączony do urządzenia sterującego), wiarygodność: zbyt wysokie ciśnienie otoczenia (nie wiarygodne dla ciśnienia przed turbiną i ciśnieniem ładowania)
+2AB300	Sensor ciśnienia otoczenia (włączony do urządzenia sterującego), wiarygodność: zbyt niskie ciśnienie otoczenia (nie wiarygodne do ciśnienia przed turbiną i ciśnieniem ładowania)
+2AB400	Sensor ciśnienia ładowania, plazybilność: zbyt wysokie ciśnienie ładowania (nie jest wiarygodne do ciśnienia przed turbiną i ciśnieniem otoczenia)
+2AB500	Czujnik ciśnienia ładowania, plazybilność: zbyt niski ciśnienie ładowania (nie jest możliwe do presji przed turbiną i ciśnieniem otoczenia)
+2AB600	Czujnik odcisku gazu przed turbiną, plazybilność: zbyt wysokie ciśnienie przed turbinami (nie jest wiarygodne w zakresie ciśnienia ładowania i ciśnienia otoczenia)
+2AB700	Czujnik odcisku gazu przed turbiną, plazybilność: zbyt niskie ciśnienie przed turbinami (nie jest to możliwe pod względem ciśnienia ładowania i ciśnienia otoczenia)
+2AB800	Czujniki ciśnienia, wiarygodność: Ciśnienie przed turbiną, ciśnienie ładowania i ciśnienie otoczenia nie są wiarygodne ze sobą
+2AB900	Urządzenie do kontroli glutonu, zgłoszenie diagnozowania: wykryto mieszanie różnych rodzajów tłuszczu glutonu
+2ABA00	Urządzenie sterowania węglem, zgłoszenie rozpoznawcze: wymagana konfiguracja silnika nie występuje w GSG
+2ABB00	VSU Stabilizator napięcia do wspierania sieci na pokładzie, sterowanie: przerwa
+2ABC00	VSU Stabilizator napięcia do wspierania sieci pokładowej, sterowanie: końcowy poziom nadtemperatury
+2ABD00	VSU Stabilizator napięcia do wspierania sieci na pokładzie, sterowanie: krótki wstrzyknięcie po Plus
+2ABE00	VSU Stabilizator napięcia do wspierania sieci na pokładzie, sterowanie: krótki zakład według masy
+2ABF00	Temperatura łączenia, CC-powiadomienie (Layer_CLUTCH_TEMP1): przewyższa się poziom 1 bez uszkodzenia
+2AC000	Temperatura łączenia, komunikat CC (Layer_CLUTCH_TEMP2): przewyższa się poziom 2 bez uszkodzenia
+2AC100	DDE programowanie, wiarygodność: błędne dane
+2AC200	Ogrzewanie, sterowanie: końcowy poziom nadtemperatury
+2AC300	Ogrzewanie, sterowanie: końcowy poziom nadtemperatury
+2AC400	Czujnik temperatury, obszar: przekroczona górna granica fizyczna
+2AC500	Czujnik temperatury, obszary: niższa granica fizyczna
+2AC600	System DeNOx, efektywność: zbyt niski poziom skuteczności w zakresie 3
+2AC700	Stary ciśnienie, plazybilność: zbyt niski (wysokie ciśnienie słoneczne)
+2AC800	Starość ciśnienia, plazybilność: Starość zbyt wysoka (niskie ciśnienie słoneczne)
+2AC900	System sterujący EPS, ogłaszanie stanu: Węgi napięcia na punkcie wsparcia startowego nie i.O.
+2ACA00	Pompa dodatkowego czynnika czyszczącego, plazybilność: odchylenie prędkości przepływu docelowej/istotnej
+2ACB00	Informacja CC (ID 257): silnik na gorąco!
+2ACC00	CC (ID 39): silnik przegrzewany.
+2ACD00	Informacja CC (ID 567): Połączenie powietrza silnikowego
+2ACE00	Informacja CC (ID 212): Ciśnienie silnika.
+2AD000	Informacja CC (ID 25): Zapraszamy.
+2AD100	Informacja CC (ID 484): bateria OK (w trybie transportu)
+2AD200	Informacja CC (ID 229): ładowanie baterii
+2AD300	Informacja CC (ID 27): Wypełnienie motorolem
+2AD400	CC-powiadomienie (ID 450): funkcja Auto Start Stop wyłączona
+2AD500	Informacja CC (ID 397): funkcja Auto Start Stop nie działa
+2AD700	CC (ID 278): Wybierz niższy kurs
+2AD800	Przewody biegów automatyczne (Layer_GRBX_RP_OT): nadtemperatura
+2AD900	Przewody biegów automatyczne (Layer_GRBX_RP_OT_DMG): przegrzewanie i przeprzedzanie
+2ADA00	Inteligentny start-generator cluster (Layer_ISGCOMP): użytkownik lub typ maszyny kodowanej nie jest zgodny ze stanem programu
+2ADB00	Ochrona silnika, koncepcja bezpieczeństwa: obniżenie prędkości silnika z powodu niewiarygodnego przyspieszenia
+2ADC00	Początek silnika - stop automatyczny MSA (Layer_MSASTARTERREFLEX), start: osiągnięta maksymalna liczba wszelkich startów refleksyjnych (MSA startów ryzyka wpierania się w bieżący silnik)
+2ADD00	Początkowy start-stop automatyczny MSA (Layer_MSASTARTERTOTAL), start: osiągnięta maksymalna liczba wszystkich startów silnika
+2ADE00	Płuszczność ciśnienia kolejowego: ciśnienie kolejowe przy niskim/pozytywnym odchyleniu od regulaminu podczas ogrzewania węgla
+2ADF00	Płuszczność ciśnienia kolejowego: ciśnienie kolejowe z wysokim/negatywnym odchyleniem od regulaminu podczas ogrzewania kotów
+2AE000	Płuszczność prądu, wpis zbiorowy: prędkość prądu do wysokiego/negatywnego odchylenia od reguły podczas ogrzewania
+2AE100	Płuszczność prądu kolejowego, wpis zbiorowy: prążek kolejowy do niskiego/pozytywnego odchylenia od reguły podczas ogrzewania
+2AE200	Wykładnik zapalniczki: mechanicznie uszkodzony (odchylenie od reguły w pobliżu zamkniętej pozycji) podczas ogrzewania katów
+2AE300	Wykładnik podmuchów: uszkodzony elektrycznie lub mechanicznie (nieprawidłowe czujniki, odchylenie kontroli, nadprzemiany silnika) podczas ogrzewania
+2AE400	Szybkość zapału: sygnał sterujący jest nieprzewidywalny, napięcie napędowe jest nieprzyzwoite, nadtemperatura podczas ogrzewania kotów
+2AE500	Wykładnik zapalniczki: uszkodzony elektrycznie (EEPROM) podczas ogrzewania katów
+2AE600	Wykładnik podmuchów: mechanicznie uszkodzony (odchylenie od reguły w pobliżu zamkniętej pozycji) podczas ogrzewania
+2AE700	Wykładnik podmuchów: mechanicznie uszkodzony (nie do wykrycia pozycja końcowa) podczas ogrzewania węgla
+2AE800	Sprzęt drogowy: elektrycznie lub mechanicznie uszkodzony (załamanie czujnika, odchylenie kontroli, nadprzemiana silnika) podczas ogrzewania
+2AE900	Wykładnik węglowy: sygnał sterujący jest nie do wiedzy, napięcie napędowe jest niegodne, nadtemperatura podczas ogrzewania kotów
+2AEA00	Wykładnik podmuchów: uszkodzony elektrycznie (EEPROM) podczas ogrzewania
+2AEB00	Gęstość odchylenia, odchylenie od regulaminu: Niskie/pozytywne odchylenie od regulamina podczas ogrzewania węgla
+2AEC00	Wypuszczalność, odchylenie od regulaminu: masa powietrza do niskiego/pozytywnego odchylenia od regulamina podczas podgrzewania
+2AED00	Gęstość odchylenia od prądu, odchylenie od regulaminu: wysoka/negatywna odchylenie z regulaminu podczas ogrzewania węgla
+2AEE00	Wyrobka gazowa, odchylenie od regulaminu: masa powietrza jest zbyt wysoka/odchylenie od zasady podczas ogrzewania węgla
+2AEF00	Wykładnik podmuchów, sterowanie: krótki zakres masy podczas ogrzewania kotów
+2AF000	Wykładnik podmuchów, sterowanie: krótki zakres masy podczas ogrzewania
+2AF100	Aktywny tryb montażu: sterowanie aktywatorem jest zablokowane
+2AF200	Węzeł napędowy, plazybilność: uszkodzony mechanicznie w pobliżu zamkniętej pozycji podczas ogrzewania
+2AF300	Węzeł napędowy, plazybilność: uszkodzony mechanicznie w pobliżu pozycji otwartej podczas podgrzewania
+2AF400	Niedogłośnienie węglowe węglowodporne, plazybilność: uszkodzenie mechaniczne w pobliżu pozycji zamkniętej podczas ogrzewania
+2AF500	Własność: uszkodzenie mechaniczne w pobliżu pozycji otwartej podczas podgrzewania.
+2AF600	Test offsetowy czujnika ciśnienia kolejowego: dopuszczalna korekta ciśnienia kołowego zbyt wysoka
+2AF700	Test offsetowy czujnika ciśnienia kolejowego: dopuszczalna korekta ciśnienia jazdy jest zbyt niska
+2AF800	Sprzęt napędowy, zgłoszenie stanu: aktywny program napędu elektrycznego lub mechanicznego
+2AF900	Ogrzewanie, sterowanie: stopnia końcowa nadtemperatury
+2AFA00	Środki redukcyjne, przełącznik, sterowanie: końcowy poziom nadtemperatury
+2AFC00	Pozycja magazynowania paliwa cylinder 1, odchylenie od regulaminu: pozytywne / wczesne odchylenie od regulamina
+2AFD00	Pozycja magazynowania paliwa cylinder 5, odchylenie od regulaminu: pozytywne / wczesne odchylenie od regulamina
+2AFE00	System składowania paliwa cylinder 3, odchylenie od regulaminu: Położenie głównej paliwy do szybkiego/pozytywnego odchylenia od regulamina
+2AFF00	Pozycja składowania paliwa cylinder 6, odchylenie od regulaminu: pozytywne / wczesne odchylenie od regulamina
+2B0000	Pozycja magazynowania paliwa cylinder 2, odchylenie od regulaminu: pozytywne / wczesne odchylenie od regulamina
+2B0100	Pozycja magazynowania paliwa cylinder 4, odchylenie od regulaminu: pozytywne / wczesne odchylenie od regulamina
+2B0200	Pozycja magazynowania paliwa cylindr 1, odchylenie od regulaminu: pozycja głównej paliwy w czasie spadku/odchylenie od zasady negatywne
+2B0300	Pozycja magazynowania paliwa cylinder 5, odchylenie od regulaminu: pozycja głównego spalania w późnym czasie/odchylenie od zasady
+2B0400	Pozycja składowania paliwa cylinder 3, odchylenie od regulaminu: pozycja głównej paliwy w czasie spadku/odchylenie od zasady
+2B0500	Pozycja składowania paliwa cylinder 6, odchylenie od regulaminu: pozycja głównej spalania w późnym czasie/odchylenie od zasady
+2B0600	System magazynowania paliwa cylinder 2, odchylenie od regulaminu: Położenie głównej spalania w późnym czasie/odchylenie od zasady
+2B0700	Pozycja magazynowania paliwa cylinder 4, odchylenie od regulaminu: pozycja głównej spalania w późnym czasie/odchylenie od zasady
+2B0800	Czujnik temperatury 6, wiarygodność: temperatura 6 nie wiarygodna z pozostałymi sygnałami temperatury
+2B0900	Węzeł oszczędnościowy, węzeł uszczędnośny
+2B0A00	Węzeł oszczędnościowy rezerwuarów lub środków spożywczych, sterowanie: stopnia końcowa nadtemperatury
+2B0B00	Węzeł oszczędnościowy rezerwuarów lub środków spożywczych, sterowanie: krótki zakres po plus
+2B0C00	Cylinder 1, sprawdzenie odwołania: gradient ciśnienia nie do wiedzy
+2B0D00	Cylinder 5, sprawdzenie odwołania: gradient ciśnienia nie jest wiarygodny
+2B0E00	Cylinder 3 czujnik ciśnienia w przestrzeni spalania, sprawdzenie odwołania: gradient ciśnienia nie jest wiarygodny
+2B0F00	Cylinder 6, sprawdzenie odwołania: gradient ciśnienia nie jest wiarygodny
+2B1000	Cylinder 2 czujnik ciśnienia ruchu paliwa, sprawdzenie odwołania: gradient ciśnienia nie jest prawdopodobny
+2B1100	Cylinder 4 czujnik ciśnienia w przestrzeni paliwowej, sprawdzenie odwołania: gradient ciśnienia nie jest wiarygodny
+2B1200	Cylinder 1 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu: dysferencja histeryczna w odsyłaniu poza dopuszczalną przestrzeń
+2B1300	Cylinder 5 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu: dysferencja histeryczna w odsyłaniu poza dopuszczalną przestrzeń
+2B1400	Cylinder 3 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu: dysferencja histeryczna w odsyłaniu poza dopuszczalną przestrzeń
+2B1500	Cylinder 6 czujnik ciśnienia w przestrzeni paliwowej, badanie histeryzmu: dysferencja histeryczna w odsyłaniu poza dopuszczalną przestrzeń
+2B1600	Cylinder 2, badanie hysteryzmu: dysferencja hysteryczna w odsyłaniu poza dopuszczalną przestrzeń
+2B1700	Cylinder 4 czujnik ciśnienia w przestrzeni paliw, badanie histeryzmu: dysferencja histeryczna w odsyłaniu poza dopuszczalną przestrzeń
+2B1800	Ciśnienie ruchu paliwowego, odbiór sygnałów: nieprawidłowe pomiary sygnału ciśnienia (SG intern)
+2B1900	Cylinder 1, sygnał: Przerwa lub krótki przełącznik po Plus
+2B1A00	Cylinder 5, sygnał: przerwanie lub krótkie zamknięcie po Plus
+2B1B00	Cylinder 3, sygnał: przerwanie lub krótkie zakończenie po Plus
+2B1C00	Cylinder 6, sygnał: Przerwa lub krótki przełącznik po Plus
+2B1D00	Cylinder 2, sygnał: Przerwa lub krótki przełączenie po Plus
+2B1E00	Cylinder 4, sygnał: przerwanie lub krótkie zamknięcie po Plus
+2B1F00	Cylindr 1, sygnał: krótki zakres masy
+2B2000	Cylinder 5, sygnał: krótki zakres masy
+2B2100	Cylinder 3, sygnał: krótki zakres masy
+2B2200	Cylinder 6, sygnał: krótki zakres masy
+2B2300	Cylindr 2, sygnał: krótki zakres masy
+2B2400	Cylinder 4, sygnał: krótki zakres masy
+2B2500	Cylindr 1, obszary: przekroczona górna granica fizyczna
+2B2600	Cylinder 5, obszary: przekroczona górna granica fizyczna
+2B2700	Cylinder 3, obszary: przekroczona górna granica fizyczna
+2B2800	Cylinder 6, obszary: przekroczona górna granica fizyczna
+2B2900	Cylinder 2, obszary: przekroczona górna granica fizyczna
+2B2A00	Cylinder 4, obszary: przekroczona górna granica fizyczna
+2B2B00	Cylindr 1, obszary: podchodzące do granicy fizycznej
+2B2C00	Cylindr 5, obszary: podchodząca do granic fizycznej
+2B2D00	Cylinder 3, obszary: podchodzące do granic fizycznej
+2B2E00	Cylindr 6, obszary: podkręcenie granicy fizycznej
+2B2F00	Cylinder 2, obszary: podchodząca do granic fizycznej
+2B3000	Cylindr 4, obszary: podchodzące do granic fizycznej
+2B3100	Cylinder 1, plazybilność: sygnał przesunięcie wartości lub offset nieprawdopodobny
+2B3200	Cylindr 5, plazybilność: sygnał przesunięcie wartości lub offset nieprawdopodobny
+2B3300	Cylinder 3 czujnik ciśnienia paliwowego, wiarygodność: sygnał przesunięcie wartości lub offset niewiarygodny
+2B3400	Cylinder 6 czujnika ciśnienia paliwowego, wiarygodność: sygnał przesunięcia wartości lub offsetu niewiarygodny
+2B3500	Cylindr 2, plazybilność: sygnał przesunięcie wartości lub offset nieprawdopodobny
+2B3600	Cylinder 4 czujnik ciśnienia paliwowego, wiarygodność: sygnał zbyt niski lub niewiarygodny
+2B3700	Cylinder 1, sprawdzenie wrażliwości: maksymalny ciśnienie w odruchu w porównaniu z wartością modelu nad napięciem ładowania niewyraźne
+2B3800	Sensor ciśnienia ruchu paliwowego, cylinder 5, sprawdzenie wrażliwości: maksymalny nacisk w przepływie w porównaniu z wartością modelu nad napięciem ładowania niewiarygodny
+2B3900	Sensor ciśnienia ruchu paliwowego, cylinder 3, sprawdzenie wrażliwości: maksymalny nacisk w odruchu w porównaniu z wartością modelu nad napięciem ładowania niewyraźnie
+2B3A00	Cylinder 6, sprawdzanie czułości: maksymalny ciśnienie w odruchu w porównaniu z wartością modelu nad napięciem ładowania niewyraźne
+2B3B00	Cylinder 2, sprawdzenie wrażliwości: maksymalny ciśnienie w przepływie w porównaniu z wartością modelu nad napięciem ładowania niewyraźne
+2B3C00	Cylinder 4, sprawdzenie wrażliwości: maksymalny ciśnienie w przepływie w porównaniu z wartością modelu nad napięciem ładowania niewyraźne
+2B3D00	Cylinder 1 czujnik ciśnienia w przestrzeni paliwowej, badanie górnego punktu martwego: pozycja maksymalnego ciśnienia wypuszczalnego poza dopuszczalną przestrzeń
+2B3E00	Cylinder 5 silnikowy czujnik przenikający w przestrzeni paliwowej: pozycja maksymalnego ciśnienia w odruchu poza dopuszczalną przestrzeń
+2B3F00	Cylinder 3 czujnik ciśnienia w przestrzeni paliwowej, badanie na górnym miejscu martwym: pozycja maksymalnego ciśnienia wypuszczalnego poza dopuszczalną przestrzeń
+2B4000	Cylinder 6 czujnik ciśnienia w przestrzeni paliwowej, górny punkt martwy: pozycja maksymalnego ciśnienia wypuszczalnego poza dopuszczalną przestrzeń
+2B4100	Cylinder 2 czujnik ciśnienia w przestrzeni paliwowej, badanie górnego punktu martwego: pozycja maksymalnego ciśnienia wypychanego poza dopuszczalne zakres.
+2B4200	Cylinder 4 silnikowy czujnik ciśnienia: pozycja maksymalnego ciśnienia w odruchu poza dopuszczalną przestrzeń
+2B4300	Węzeł oszczędnościowy, węzeł oczyszczalny
+2B4400	Sensory ciśnienia ruchu paliwowego, zapis zbiorowy: wiele czujników jest uszkodzone lub niewłaściwe w wykonaniu sygnału
+2B4500	Cylinder 1, wpis do zbierania: Sensor uszkodzony lub błędny w wykonaniu sygnału (podczas aktywności bieżącego cylindra)
+2B4600	Cylinder 5, wpis do zbierania: czujnik uszkodzony lub błędny w odbiciu sygnału (podczas aktywności bieżącego cylindra)
+2B4700	Cylindr 3 czujnik ciśnienia ruchu paliwego, wpis zbiorowy: czujnik uszkodzony lub niewłaściwa odbiórka sygnału (podczas aktywności bieżącego silnika)
+2B4800	Cylinder 6, wpis do zbierania: Sensor uszkodzony lub niewłaściwy w odbiciu sygnału (podczas aktywnego cylindru)
+2B4900	Cylindr 2, wpis do zbierania: czujnik uszkodzony lub niewłaściwy w wykonaniu sygnału (podczas aktywności bieżącego cylindra)
+2B4A00	Cylinder 4 czujnik ciśnienia ruchu paliwowego, wpis do zbierania: czujnik uszkodzony lub niewłaściwy w zakresie odbioru sygnału (podczas aktywności silnika)
+2B4B00	Jednostka pompowania środka redukcyjnego: wymóg pompy transferu jest zbyt niski
+2B4D00	Sensor pętli, sygnał: niewłaściwe śledzenie kierunku obrotu
+2B4E00	Przełącznik węża do obwodów krążących na poziomie niskiej temperatury AGR, sterowanie: przerwanie
+2B4F00	Przełącznik węża do obwodów krążących na poziomie niskiej temperatury AGR, sterowanie: końcowy poziom nadtemperatury
+2B5000	Przełącznik węża, obwodów krążących na wodę, włączając się do wody, włączenie włącza: krótki przewlek po plus
+2B5100	Dodatkowe AGR-Kuhler okładka bieżnika, sterowanie: przerwanie
+2B5200	Dodatkowe AGR-kołaki do przejścia, sterowanie: końcowy poziom nadtemperatury
+2B5300	Dodatkowe AGR-Kuhler okładka do przejścia, sterowanie: krótki koniec po Plus
+2B5400	Dodatkowy pompę cząsteczkową dla niskiej temperatury AGR, sterowanie: przerwanie
+2B5500	Dodatkowy pompę leśną do niskich temperatur AGR, sterowanie: końcowy poziom nadtemperatury
+2B5600	Dodatkowy pompę do opalania na niską temperaturę AGR, sterowanie: krótki zakres po plus
+2B5700	Czujnik ciepła przed AGR, sygnał: przerwanie lub krótkie zamknięcie po plus
+2B5800	Czujnik ciepła przed piłkami AGR, sygnał: krótki zakres masy
+2B5900	Przełącznik wentylacyjny dla krążenia w kręgu piekarnika w warunkach temperatury niskiej AGR, sterowanie: krótki zakład według masy
+2B5A00	Dodatkowe AGR-Kuhler przewody, sterowanie: krótki zakład według masy
+2B5B00	Dodatkowy pompę cząsteczkową dla niskich temperatur AGR, sterowanie: krótki zakres masy
+2B5C00	Sensor temperatury gazowej po dodatkowym zbiorniku AGR, sygnał: przerwanie lub krótkie zamknięcie po plus
+2B5D00	Sensor temperatury gazowej w zależności od dodatkowych glomerów AGR, sygnał: krótki zakres w zależnej masie
+2B5E00	Zero adaptacja, funkcja: Maksymalny czas przekroczony do aktywnej adaptacji
+2B5F00	Dodatkowe koły AGR, plazybilność: zbyt niski efekt koła
+2B6000	Dodatkowe koła AGR, plazybilność: zmniejszona skuteczność koła
+2B6100	Płuszczność: zmniejszona skuteczność pęcherza
+2B6200	Senzor NOx-Sensor vor DeNOx-Kat, Plausibilitat: Sensor Eigendiagnose der Empfindlichkeit
+2B6300	Senzor NOx-Sensor nach DeNOx-Kat, Plausibilitat: Sensor Eigendiagnose der Empfindlichkeit
+2B6400	Ciśnienie ładunkowe w oparciu o kompresor niskociśnieniowy, odchylenie reguły: Ciśnienie Ładunkowe do niskociężenia/pozytywnego odchylenia reguły
+2B6500	Ciśnienie ładowania po skompresorze niskiego ciśnienia, odchylenie regulaminu: Ciśnienie naładowania nad wysokim/negatywnym odchyleniem regulaminu
+2B6600	Czujnik ciśnienia ładowania według skompresorów niskiego ciśnienia, obszar: przekroczony górny limit fizyczny
+2B6700	Czujnik prądu w oparciu o skompresor, obszar: poniżej granicy fizycznej
+2B6800	Sensor prądu obciążenia w optymalnym stopniu, sygnał: plazybilność z czujnikiem prądu otoczenia w stanie wolnym
+2B6900	Czujnik ciśnienia ładowania po sprężeniu niskim, sygnał: krótki przejście po Plus
+2B6A00	Czujnik ciśnienia ładowania według skompresorów niskociśnienia, sygnał: przerwanie lub krótkie zamknięcie według masy
+2B6C00	Sensor zerowego wyjścia (SENT), komunikat diagnostyczny: błędy wewnętrzne w sprzęcie
+2B6D00	Senzor zerowania (SENT), komunikacja: Przesłanie z czujnika zerowania nie działa
+2B6F00	Przegląd ilości wstrzyknięcia (FMO), funkcja: Maksymalny czas przekroczony do aktywnej poprawy ilości błędów
+2B7000	Lambdasonde, funkcja: Maksymalny czas wykrycia przebiegów do punktów zanieczyszczeń
+2B7100	Lambdasonde, funkcja: Maksymalny czas wykrycia przejścia do punktów zanurzenia (aktualizacja OBD-DIUMPR)
+2B7200	Dodatkowe opłaty gazowe, plazybilność: dodatkowe AGR opłaty z kolei z wadą lub zbyt niskim działaniem
+2B7300	Pumpę ołową regulowaną, plazybilność: uszkodzona mechanicznie (nadwyższy ciśnienie)
+2B7400	Pumpę ołową regulowaną, plazybilność: uszkodzona mechanicznie (nadmiar ciśnienia)
+2B7500	Dynamiczny odchylenie od reguły:
+2B7600	Informacja CC (ID 427): Ciśnienie silnika!
+2B7700	Informacja CC (ID 212): Ciśnienie silnika!
+2B7800	Starożytny zawór regulacyjny, plazybilność: uszkodzony mechanicznie (prężenie zbyt niskie)
+2B7900	Starożytny zawór regulacyjny, plazybilność: uszkodzony mechanicznie (nadwyższy ciśnienie)
+2B7A00	Starożytny zawór regulacyjny, plazybilność: uszkodzony mechanicznie (pręż nie jest w stanie być wykryty)
+2B7B00	Przeciwkość ruchu, odchylenie od reguły statyczne: zbyt duże
+2B7C00	Statyczne odchylenie od reguły: zbyt niski
+2B7D00	Sensor prasowy, plazybilność: Prasowy prasowy jest zbyt wysoki (nie jest możliwe do uzyskania prasowego prasowego przed startem)
+2B7E00	Sensor prasowy, plazybilność: Prasowy prasowy jest zbyt niski (nie jest możliwe do zastosowania do prasowego prasowego przed startem)
+2B7F00	Stary czujnik ruchu, wiarygodność: sygnał o zbyt niskiej zmianie wartości
+2B8000	Starożytny system: niezrównoważony system starego ciśnienia
+2B8100	Senzor NOx vor DeNOx-Kat, Plausibilitat Nox: gefilterte
+2B8200	Senzor NOx vor DeNOx-Kat, Plausibilitat Nox: gefilterte Differenz gemessenes zu berechnetem
+2B8300	Zmniejszenie ilości dawki, adaptacja czasu: adaptacja wartości do wysokiego poziomu
+2B8400	Dawkowanie środka zmniejszającego, adaptacja na dłuższy czas: zbyt wysoka wartość adaptacyjna ze względu na złą jakość środka zmartwiającego
+2B8500	Wyrobka gazowa, odchylenie kontroli: masa powietrza Odchylenie kontroli podczas ogrzewania (z dużą różnicą docelową wartością w stosunku do normalnej eksploatacji)
+2B8600	Równoległe regulacje prądu gazowego, odchylenie od regulaminu: Odchylenie od zasady prążenia gazowego podczas ogrzewania (z dużą różnicą docelową wartością w stosunku do normalnej eksploatacji)
+2B8700	Ilość wstrzyknięcia paliwa, plazybilność: zbyt wysoka ilość wstrzykiwania w stanie wolnym
+2B8800	Ilość wstrzyknięcia paliwa, plausibilita: zbyt niska ilość wstrzykiwania w stanie wolnym
+2B8B00	Wykonanie regulacji przepływu gazu, funkcja: maksymalny okres przekroczony do ponownego uruchomienia regulacji przepyłu gazu
+2B8C00	Wyrobka przepływu gazu, funkcja: Maksymalny czas przekroczony do pierwszej aktywności regulacji przepływów gazu
+2B8E00	Sensor zerowy (SENT), plazybilność: współrzędne kątowe nie są w stanie być wykryte w pozycji przełącznika
+2B9200	System DeNOx, efektywność (aktywne obserwacje na pełnym stanowisku): zbyt niskie.
+2B9300	Zmniejszający środek: podłączone w czasie aktywnego obserwacji
+2B9400	Środek redukcyjny, podłącze dawkowe, plazybilność: podłącze do dawkowej zatykane w trakcie aktywnego obserwacji stałego pobytu (aktualizacja OBD-DIUMPR)
+2B9500	Injektor cylindr 1, regulacja zamknięcia: zbyt duże odstępstwo w regulacji zamknięcia
+2B9600	Injektor cylindr 5, regulacja zamknięcia: zbyt duże odchylenie w regulacji zamknięcia
+2B9700	Injektor 3 cylindrów, regulacja okresu zamknięcia: zbyt duże odstępstwo od normy okresu zamknienia
+2B9800	Injektor cylindrów 6, regulacja zamknięcia: zbyt duże odchylenie od regulacji zamknięcia
+2B9900	Injektor cylindr 2, regulacja zamknięcia: zbyt duże odstępstwo od regulacji zamknięcia
+2B9A00	Injektor 4 cylindrów, regulacja okresu zamknięcia: zbyt duże odstępstwo od normy okresu zamknienia
+2B9B00	Część czujnika, komunikat diagnostyczny: różnica napięcia cząstek czujnika do DDE napędu zasilania zbyt wysoki (bez włączenia czujnika)
+2B9C00	Botschaft (EGSPM_Diag, 0x249, Sensor-CAN): Sygnał
+2B9D00	Sensor cząsteczek, sygnał ogrzewania: ośrodek grzewczy, uszkodzony elektrycznie (bez włączenia czujnika do ogrzewania)
+2B9E00	Sensor cząstek, sygnalizacja odczucia: ośrodek grzewczy, uszkodzony elektrycznie (podczas włączenia czujnika do grzewcy)
+2B9F00	Sensor cząsteczek, sygnalizacja: elektrodród pomiarowy, strona negatywna elektrycznie uszkodzona (w trakcie pomiaru)
+2BA000	Botschaft (EGSPM_Sig, 0x250, Sensor-CAN): Sygnał
+2BA100	Sensor cząsteczek, zgłoszenie rozpoznania: pomiar temperatury miesięcznej, uszkodzenie elektryczne
+2BA200	Sensor cząsteczek, plazybilność: Mierzone temperatury miesiąca w porównaniu z modelowaną temperaturą nie są wiarygodne
+2BA300	Printer ładowniczy, regulacja pozycji: Printer ładunkowy o dużej otwartej/pozycyjnej odchyłaniu od reguły
+2BA400	Printer prasowy, regulacja pozycji: Printer prosowy prasowy zbyt zamknięty/negatywne odchylenie od zasad
+2BA500	Przemysł prasowy (VNT), regulacja pozycji: Przemysł władzy prasowej (VNT) do szeroko otwartego/pozytywnego odchylenia od regulaminu
+2BA600	Przemysł prasowy (VNT), regulacja pozycji: prasowy prasowy jest zbyt zamknięty/odchylenie od reguły
+2BA700	Sensor temperatury odpadu przed SCR-katem, plazybilność: różnica pomiarowa w temperaturze odpadu obliczonej jest zbyt wysoka
+2BA800	Wypompujący paliwo, sterowanie: przerwanie
+2BA900	Wypompu wstępnego paliwa, sterowanie: końcowy poziom nadtemperatury
+2BAA00	Wypompujący paliwo, sterowanie: krótki wstrzyknięcie po plus
+2BAB00	Wypompujący paliwo, sterowanie: krótki zakład według masy
+2BAC00	Sensor temperatury gazu przed filtrami cząstek, plazybilność: różnica pomiarów temperatury gazowej obliczonej jest zbyt wysoka
+2BAD00	Sensor temperatury gazu przed filtrem cząsteczkowym, sygnał: przerwanie lub krótkie zakończenie po plusie
+2BAE00	Sensor temperatury gazu przed filtrem cząstek, sygnał: krótki zakres masy
+2BAF00	Sensor temperatury gazowej przed SCR-katem, sygnał: przerwanie lub krótkie zakończenie po Plus
+2BB000	Sensor temperatury gazowej przed SCR-katem, sygnał: krótki zakres masy
+2BB100	System filtrów cząstkowych, plazybilność z czujnikiem cząstków: zbyt niska efektywność filtra cząstkowców
+2BB200	Szybki czujnik cząstek, zgłoszenie rozpoznawcze: krążek ogrzewający, diagnoza własna
+2BB300	Sensor cząsteczek, zgłoszenie rozpoznania: elektrodrody pomiarowe, diagnoza własna
+2BB400	Sensor cząstek, sygnalizacja odczucia: drodek pomiarowy, strona negatywna elektrycznie uszkodzona (w trakcie pomiaru)
+2BB500	Sensor cząsteczek, zgłoszenie zjawiska diagnostycznego: drodek pomiarowy, pozytywna strona elektrycznie uszkodzona
+2BB600	Część czujnika, zgłoszenie rozpoznania: drodek pomiarowy, wykrywanie końcowego
+2BB700	Sensor cząstek, plazybilność: przepełniony rurą zabezpieczającą czujnik
+2BB900	Sensor cząstek, plazybilność: drodek pomiarowy, faktura korekcyjna poza dopuszczalnym zasięgiem
+2BBA00	Sensor cząsteczek, plazybilność: temperatury miesiąca nie są w stanie uwierzytelnić w stosunku do pozostałych sygnałów temperatury odpadu
+2BBB00	Prężnik ładowania, plazybilność: uszkodzony mechanicznie w pobliżu pozycji zamkniętej
+2BBC00	Prężnik ładowania, plazybilność: uszkodzenie mechaniczne w pobliżu pozycji otwartej
+2BBD00	Prężnik ładowania (VNT), plazybilność: uszkodzenie mechaniczne w pobliżu pozycji zamkniętej
+2BBE00	Prężnik ładowania (VNT), plazybilność: uszkodzenie mechaniczne w pobliżu pozycji otwartej
+2BBF00	Botschaft (EGSPM_DIAG, 0x249, Sensor-CAN): Botschaft von Partikelsensor ausgefallen
+2BC000	Botschaft (EGSPM_SIG, 0x250, Sensor-CAN): Botschaft von Partikelsensor ausgefallen
+2BC100	Sensor-CAN-bus: urządzenie sterowania wyłączyło się z autobusu (bus off)
+2BC300	Botschaft (NOx-Sensor vor DeNOx-Kat, 0x135, Sensor-CAN):
+2BC500	Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN):
+2BC600	Botschaft (CALId-CVN von NOx-Sensor vor DeNOx-Kat, 0x362, Sensor-CAN):
+2BC700	Botschaft (CALId-CVN von NOx-Sensor nach DeNOx-Kat, 0x35B, Sensor-CAN):
+2BC800	Sensory NOx, tryb żądania: nie do wiedzy
+2BC900	Senzor NOx nach DeNOx-Kat, Plausibilitat: falscher Sensor verbaut
+2BCA00	Senzor NOx vor DeNOx-Kat, Plausibilitat: falscher Sensor verbaut
+2BCB00	NOx-Sensor nach DeNOx-Kat, Plausibilitat: Kennlinien-Korrekturfaktor im Sensor (Steigung oder Offset) poza granicami
+2BCC00	Szenzor NOx vor DeNOx-Kat, Plausibilitat: Kennlinien-Korrekturfaktor im Sensor (Steigung oder Offset) poza granicami
+2BCD00	Senzor zerowego przejścia (SENT), czujnik temperatury: temperatura biegów poza dopuszczalnym zakresem
+2BCE00	Sensor zerowego wejścia (SENT), slow-channel: błędy w wiadomości (błąd w zestawieniu)
+2BCF00	Jednostka pompowania środka zmniejszającego, wiarygodność: obliczona masa środków zmniejszających do maksymalnej wypełnienia paliwa nie wiarygodna
+2BD000	Lambdasonde, plausibility: zbyt niski poziom pamięci tlenu
+2BD100	Lambdasonde po kotach, plausibility: zbyt niska ilość tlenu
+2BD200	Sensor zerowy (SENT), czujnik temperatury: nadmiar temperatury skrzyżowania
+2BD300	Sensor zerowy (SENT), sygnał: Przerwanie lub krótki przełączenie po Plus
+2BD400	Senzor zerowania (SENT), sygnał: krótki wstrzyknięcie według masy
+2BD500	Sensor zerowy (SENT), szybki kanał: sygnał(e) w wiadomości nie jest złoty
+2BD600	Sensor zerowego przejścia (SENT), szybki kanał: błędy w wiadomości (błędy w zestawieniu danych)
+2BD700	Działanie żeglugi, funkcja: Niewykonane z powodu nieprawdopodobnych warunków zwolnienia
+2BD800	Przełącznik węzełkowy krążenie wody do temperatury niskiej AGR, plausibilność: zmiana temperatury wody do poziomu niskiego (przed AGR) po przełączeniu
+2BDF00	FPC, zgłoszenie diagnostyczne: błędy wewnętrzne
+2BE000	FPC, komunikat diagnostyczny: poziom nadtemperatury 2
+2BE100	FPC, zgłoszenie rozpoznawcze: poziom nadtemperatury 3
+2BE200	Wypłynność z napędu przedwykonawczego FPC, zgłoszenie rozpoznawcze: wypłynę przedwykonująca
+2BE300	Wypompujący paliwo FPC, zgłoszenie o wyładowaniu: błędy komunikacyjne Sygnał awarii (od DDE do FPC)
+2BE400	FPC, zgłoszenie rozpoznawcze: brak aktywnego zestawu parametrów
+2BE500	FPC, komunikat diagnostyczny: pompa wstępna
+2BE600	FPC, komunikat diagnostyczny: pompa wstępna prądy zbyt niska
+2BE700	FPC, komunikat diagnostyczny: napędowy pomp przewódcy
+2BE800	Starożytkowy system: zbyt niska redukcja torów z powodu starego ciśnienia
+2C1900	DDE Internal Control Device (AccPedSailMOErr): Płoty wyłączone z powodu błędnego obliczenia prędkości
+2C1A00	DDE Internal Control Device (rMaxStackCons): zbyt wysokie zużycie stacków użytkownika/CSA
+2C1B00	DDE Internal (rMaxStackConsAppl): zużycie stacków użytkownika/CSA zbyt wysokie w systemie aplikacyjnym
+2C1C00	Gotowość: podwyżka temperatury przed gatem, podczas gdy ogrzewanie jest zbyt niskie.
+2C1D00	Gotowość: podwyżka temperatury po gatku, podczas gdy ogrzewanie jest zbyt niskie
+2C1E00	Obserwacja ilości wstrzyknięcia (FMO), dyskretna: korekcja ilości nad dopuszczalnym zasięgiem (wartość lampy i masy powietrza nie jest wiarygodna z ilością wstrzyknienia)
+2C1F00	Przeglądanie ilości wstrzyknięcia (FMO), dyskretne: poprawa ilości błędów w dopuszczalnym zakresie (wartość lampy i mas powietrza nie jest wiarygodna z ilością wstrzyknienia)
+2C2000	Sensor bez własnej diagnozy
+2C2100	Senzor NOx-Sensor nach DeNOx-Kat, Plausibilitat: Sensor ohne Eigendiagnose verbaut
+2C2200	Czujnik temperatury grzewkowej przed AGR, plazybilność: temperatura grzewka przed AGR do temperatury grzawki nie jest wiarygodna
+2C2300	Cylindrowy regulator przepływu 1: Korekty wstrzykiwacza dopasowania poprzez adaptację poza dopuszczalnym zakresem
+2C2400	Cylindrowy regulator przepływu 5: Korekty wstrzykiwacza dopasowania poprzez adaptację poza dopuszczalnym zakresem
+2C2500	Cylindrowy regulator biegów 3: korekta wstrzykiwacza dopasowania poprzez adaptację poza dopuszczalnym zasięgiem
+2C2600	Cylinder 6 regulatorów przepływu: Korekty wstrzykiwacza zrównania przez adaptację poza dopuszczalnym zasięgiem
+2C2700	Cylindrowy regulator biegów 2: korekta zróżnicowania ilości wstrzykiwacza poprzez dostosowanie poza dopuszczalnym zasięgiem
+2C2800	Cylinder 4 regulatorów przepływu: Korekty wstrzykiwacza dopasowania poprzez adaptację poza dopuszczalnym zasięgiem
+2C2900	Czujnik ciepła przed kulorami AGR, obszar: przekroczona górna granica fizyczna
+2C2A00	Czujnik ciepła przed piłkami AGR, obszary: poniżej granicy fizycznej
+2C2B00	Sensor temperatury gazowej w oparciu o dodatkowe kołaki AGR, obszar: przekroczony górny limit fizyczny
+2C2C00	Sensor temperatury gazowej w oparciu o dodatkowe kulki AGR, obszar: poniżej granicy fizycznej
+2C2D00	Czujnik NOx-Sensor vor DeNOx-Kat, Plausibilitat: Czujniki własne zostały wykryte
+2C2E00	Sensor NOx-Sensor nach DeNOx-Kat, Plausibilitat: Senzor Eigendiagnose wurde abgebrochen
+2C2F00	GbxPosLrnEepRdWrErr: EEPROM błędy w odczytaniu/pisanie nauczyonego się czujnika zerowego
+2C3000	Urządzenie sterujące SCR, zgłoszenie zjawiska diagnostyczne: Status błędu systemu OBD
+2C3100	Pompa dodatkowego cząsteczka dla niskotemperaturowych AGR, plazybilność: pompa nie wysyła wykrycia żywego
+2C3200	Węzeł drogowy, plazybilność: uszkodzony mechanicznie (wykrywanie złamania dźwigni)
+2C3300	Dodatkowy pompę odświeżającą na niską temperaturę AGR, zgłoszenie rozpoznawcze 1: Status suchowy
+2C3400	Dodatkowy pompę cząsteczkową dla niskiej temperatury AGR, zgłoszenie rozpoznawcze 2: status blokowania lub odchylenia biegów
+2C3500	Dodatkowy pompę cząsteczkową dla niskiej temperatury AGR, zgłoszenie rozpoznawcze 3: Status nadgrzewania
+2C3600	Dodatkowy pompę cząsteczkową dla niskociepłynnych AGR, zgłoszenie diagnostyczne 4: status wyłączenia prądu
+2C3700	xDFC_EGRCPmpXErr: Kod fałszywy dla diagnostycznego klawiszu podłożowego X błąd
+2C3800	xDFC_EGRCPmpY2Err: Kod fałszywy dla diagnostycznego klucza podłoża Y Błąd
+2C3900	xDFC_EGRCPmpY3Err: Kod fałszywy dla diagnostycznego klucza podłoża Y
+2C3A00	xDFC_EGRCPmpY4Err: Kod fałszywy dla diagnostycznego klucza podłoża Y
+2C3B00	xDFC_EGRCPmpY5Err: Kod fałszywy dla diagnostycznego klawiszu podłogowego Y
+2C3C00	xDFC_EGRCPmpYErr: Kod fałszywy dla diagnostycznego klucza podłoża Y Błąd
+2C4800	Lambdasonde, wirtualna masa: potencjał napięcia zbyt wysoki
+2C4900	Lambdasonde do Kat, wirtualna masa: potencjał napięcia zbyt wysoki
+2C4A00	Lambdasonde, wirtualna masa: potencjał napięcia jest zbyt niski
+2C4B00	Lambdasonde do Kat, masy wirtualnej: potencjał napięcia zbyt niskiego
+2C4C00	Lambdasonde, plausibility: różnica między nadmierną koncentracją tlenu przed i po Lambdasonde (w pracy stacjonarnej)
+2C4D00	Sensor cząsteczek, zgłoszenie rozpoznawcze: różnica napięcia czujnika cząsteczki do DDE napędu zasilania zbyt wysokiego (podczas włączenia czujnika do ogrzewania)
+2C4E00	System DeNOx, plausibility: wykryto błędy w systemie lub złe środki redukcyjne jakość
+2C4F00	Lambdasonde według kat, plausibility: koncentracja tlenu w czujniku NOx przed deNOx kat nie jest plausybilna (w trakcie eksploatacji tłuszczu)
+2C5000	Elektryczne luftery, aktywny komunikat diagnostyczny 1: ciężkie powietrze (zbyt duże zużycie mocy)
+2C5100	Elektrowy przełącznik, aktywny komunikat diagnostyczny 2: przepływ powietrza (przekroczenie regulacji prądu)
+2C5200	Elektrowy przełącznik, aktywny sygnał rozpoznawczy 3: obciążenie powietrza (przekroczenie progu ostrzeżenia o temperaturze)
+2C5300	Elektrowy przełącznik, aktywny sygnał wykrycia 4: powietrze jest zablokowane (przekroczono progę wyłączenia prądu)
+2C5400	Elektrowy przełącznik, aktywny sygnał o wyładowaniu 5: nadtemperatura (przekroczona progu wyłączenia temperatury)
+2C5500	Elektryczne przełączniki, aktywne zgłoszenie rozpoznawcze 6: błędy wewnętrzne (brak elektryczny)
+2C5600	Właszczyzna, regulacja pozycji: Właszcza zamknięta/pozytywna odchylenie od reguły podczas RHU
+2C5700	Węzeł drogowy, regulacja pozycji: Węzełek drogowy zbyt otwarty/negatywne odchylenie od reguły podczas RHU
+2C5800	Przystosowanie do zerowej ilości, funkcja: Korekta trwania sterowania (aktualizacja OBD-DIUMPR)
+2C5900	Gęstość spalania i dodatkowa AGR, plazybilność: całkowita skuteczność spalania jest zbyt niska
+2C5A00	Sygnał nie jest ważny w wiadomości
+2C5B00	Sensor ciśnienia hamulcowego, obszar: przekroczony górny limit fizyczny
+2C5C00	Sensor ciśnienia hamulcowego, obszary: podchodzące do granicy fizycznej
+2C5D00	Sensor ciśnienia hamulcowego, wiarygodność: za mało ciśnienia podczas procesu hamulcowania
+2C5E00	CC-Meldung (ID 446): Kontrola uruchomienia aktywna
+2C5F00	Sensor ciśnienia hamulca, sygnał: krótki zakres do plus
+2C6000	Czujnik ciśnienia hamulcowego, sygnał: przerwanie lub przełączenie w zależności od masy
+2C6100	Sensor NOx przed DeNOx-katem, plazybilność: nie występuje czujnik własny
+2C6200	Sensor NOx według kategorii DeNOx, możliwość wykrycia prawdopodobieństwa: nie ma własnego czujnika
+2C6300	Łącznik, plazybilność (Layer_KSU1): przenośny moment zbyt niski, łagodnie uszkodzony
+2C6400	łącze, plazybilność (Layer_KSU2): przenośny moment zbyt niski, łącze uszkodzone
+2C6500	Łącznik, plazybilność (Layer_KSU3): przenośny moment zbyt niski, łączenie bardzo uszkodzone
+2C6600	Wypuszczalny kupolnik, wiarygodność: AGR-kułnik bez zamknięcia przewodu bieżącego
+2C6700	Dodatkowe zgasy sterujące, plazybilność: dodatkowe AGR-zgasy sterzące bez zamknięcia
+2C6800	Dodatkowe zgasy sterujące, placybilność: dodatkowe AGR-zgasy sterzące nie otwierają się
+2C6900	Wypuszczalny, plazybilny: nie otwiera się węża bieżącego
+2C6A00	Sensor NOx przed DeNOx-katem, plazybilność: koncentracja tlenu w Lambdasonde po kat nie jest wiarygodna (w trakcie eksploatacji tłuszczu)
+2C6B00	Wynik węglowy, placybilność: pierwsza wykształcona wartość offsetowa poza zakresem złotych
+2C6C00	Informacja CC (ID 400): zbyt wysoka nieprawidłowość silnika
+2C6D00	Miernik masy powietrza, zgłoszenie zjawiska: błędy wewnętrzne
+2C6E00	Sensor prędkości kół przodu lewej, sygnał: krótki zakres po masie (głoszony przez DSC_modul)
+2C6F00	Sensor prędkości kół przednio prawicowy, sygnał: krótki zakres po masie (głoszony przez DSC_modul)
+2C7000	Sensor prędkości kół w lewo, sygnał: krótki zakres masy (zgłoszony przez DSC_modul)
+2C7100	Sensor biegów kółkowych z tyłu na prawej stronie, sygnał: krótki zakres masy (głoszony przez DSC_modul)
+2C7200	Czujnik biegów przedniej lewej, sygnał: krótki odcinek po Plus (zgłoszony przez DSC_modul)
+2C7300	Sensor prędkości kół w przodu prawej, sygnał: krótki przejście do Plus (zgłoszone przez DSC_modul)
+2C7400	Sensor prędkości koła w lewo, sygnał: krótki przejście po Plus (zgłoszony przez DSC_modul)
+2C7500	Sensor biegów kółkowych z tyłu na prawej stronie, sygnał: krótki odcinek po Plus (zgłoszony przez DSC_modul)
+2C7600	Sensor prędkości kół przedniej lewej, sygnał: przerwanie (głoszony przez DSC_modul)
+2C7700	Sensor prędkości kół, przedni prawy, sygnał: przerwanie (głoszony przez DSC_modul)
+2C7800	Sensor prędkości koła w lewo, sygnał: przerwanie (głoszony przez DSC_modul)
+2C7900	Sensor biegów koła w prawo, sygnał: przerwanie (zgłaszane przez DSC_modul)
+2C7A00	SCR, informacja o zamykanie DDE: przekazywanie
+2C7B00	SCR, informacja o zamykaniu DDE: przekazanie reakcji zamiennej 1
+2C7C00	SCR, informacja o zamykaniu DDE: przekazanie reakcji zamiennej 2
+2C7D00	SCR, informacja o zamykanie DDE: przekazanie reakcji zamiennej 3
+2C7E00	SCR, informacja o zamykaniu DDE: przekazanie reakcji zamiennej 4
+2C7F00	DDE-kontrolator wewnętrzny (MoXTrqAct): błędnie obliczony sygnał przesyłowy FlexRay Ist_Dream_Curve wave (AVL_TORQ_CRSH)
+2C8000	DFC_Layer_AEPHYSYSNIO: -
+2C8100	DFC_Layer_AEPHYUSPG: -
+2C8200	DFC_Layer_CCM_AUTEST_NOK: -
+2C8300	DFC_Layer_CCM_AUTEST_OK: -
+2C8400	xDFC_Layer_IBSOBDI_MAX: -
+2C8500	xDFC_Layer_IBSOBDI_MIN: -
+2C8600	xDFC_Layer_IBSOBDT_MAX: -
+2C8700	xDFC_Layer_IBSOBDT_MIN: -
+2C8800	xDFC_Layer_IBSOBDU_MAX: -
+2C8900	xDFC_Layer_IBSOBDU_MIN: -
+2C8A00	DFC_Layer_NGELRN: -
+2C8B00	DFC_Layer_RSSTARTTIMEOUT: -
+2C8C00	DFC_Layer_SGRSTARTTIMEOUT: -
+2C8D00	DFC_Layer_EMSTARTTIMEOUT: -
+2C8E00	DFC_Layer_EMSTARTTIMEOUTX: -
+2C8F00	DFC_Layer_BLS_DIAG: błędy w przełączniku hamulcowym
+2C9000	Płynność prądu pod wielkością regulowaną: wielkość ustawienia pod progem (jednostka pomiaru przyciskuje się otwarte)
+2C9100	Wymaganie płynności prądu: wielkość wymiany węża pod progem (defekt jednostki pomiarowej)
+2C9200	Informacja CC (ID 882): zabezpieczenie pojazdu przed biegiem
+2C9300	DFC_Layer_HSCHALT_KOMB: Powołanie do podłączenia komby jako CC
+2C9400	DFC_Layer_RSCHALT_KOMB: Pozycja odwrócenia się do komby jako CC
+CD840A	Autobus FA-CAN: urządzenie kierownicze wyłączyło się z autobusu (bus off)
+CD841F	FlexRay: fizyczne błędy autobusowe
+CD8420	FlexRay: urządzenie sterowania wyłączyło się z autobusu.
+CD8486	A-CAN-bus: urządzenie sterowania wyłączyło się z autobusu (bus off)
+CD8487	DDE-kontrola wewnętrzna (FlexRay): niewykonane uruchomienie FlexRay
+CD8BFF	Test diagnostyczny, I14229_ROETst_Netw: tworzy się zapis błędów w sieci z pracą diagnostyczną
+CD8D01	CCP-CAN-bus: urządzenie kierownicze wyłączyło się z autobusu (bus off)
+CD9400	Wysyłka (RQ_AIC, 0x2F9, FA): Signal(e) wysyłka nie jest ważna
+CD9401	Przesłanie (RQ_AIC, 0x2F9, FA): Przesłane przez IHKA
+CD9402	Wysyłanie (A_TEMP, 0x2CA, FA): Signal(e) wysyłanie nie jest ważne
+CD9403	Przesłanie (A_TEMP, 0x2CA, FA): Przesłane wiadomości kombowe
+CD9406	Wiadomość (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): błędy w wiadomości
+CD9407	Wiadomość (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Wiadomość z Urzędu Podatkowego nie aktualna (Alivecounter)
+CD9408	Informacja (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Signal(e) w wiadomości nie jest ważny
+CD9409	Wiadomość (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Przesłanie DSC
+CD9410	Wiadomość (CODIERING_PM, 0x395, FA): Signal(e) w wiadomości nie jest ważny
+CD9416	/CTR_CRASH_SWO_EKP, 0x135, FA): Signal(e) w wiadomości nie jest ważny
+CD9417	Wiadomość (CTR_CRASH_SWO_EKP, 0x135, FA): Przegląd ACSM
+CD9418	SG system czasu: wiadomość (RELATIVE TIME, 0x328, FA) z komboju podczas aktywnego nieprzejmowania autobusu
+CD941D	Wysyłka (DIAG_OBD_GRB, 0x396, A): Signal(e) wysyłka nie jest ważna
+CD941E	Wiadomość (DIAG_OBD_GRB, 0x396, A): Przesłanie kierowcy napędowego nie spełnione
+CD9422	Wiadomość (FAHRZEUGTYP, 0x388, FA): Signal(e) w wiadomości nie jest ważny
+CD9423	Wiadomość (FLLUPT_GPWSUP, 0x3BE, FA): Sygnał
+CD9424	Przesłanie (FLLUPT_GPWSUP, 0x3BE, FA): Przesłane przez CAS
+CD9425	Wiadomość (DT_GRDT, 0x1AF, A): błędy w wiadomości (błąd w przeglądarce)
+CD9426	Wiadomość (DT_GRDT, 0x1AF, FA): błędy w wiadomości (błąd w przeglądarce)
+CD9427	Przekaz (DT_GRDT, 0x1AF, A): Przekaz od Urzędu Podatkowego nie jest aktualny (Alivecounter)
+CD9428	Przekaz (DT_GRDT, 0x1AF, FA): Przekaz od Urzędu ds. Sendency nie jest aktualny (Alivecounter)
+CD9429	Wysyłka (DT_GRDT, 0x1AF, A): Signal(e) wysyłka nie jest ważna
+CD942A	Wysyłka (DT_GRDT, 0x1AF, FA): Signal(e) wysyłka nie jest prawidłowa
+CD942B	Przesłanie (DT_GRDT, 0x1AF, A): Przesłane przez kierowcę napędu
+CD942C	Przekaz (DT_GRDT, 0x1AF, FA): Przekaz zestawu napędowego
+CD942D	Wiadomość (KLEMMEN, 0x12F, FA): błędy w wiadomości (błąd w przeglądzie)
+CD942E	Przekaz (KLEMMEN, 0x12F, FA): Przekaz od Urzędu Podatkowego nie jest aktualny (Alivecounter)
+CD942F	Wiadomość (KLEMMEN, 0x12F, FA): Signal(e) w wiadomości nie jest ważny
+CD9430	Przesłanie (KLEMMEN, 0x12F, FA): Przesłane przez CAS
+CD9433	Sygnał (KILOMETERSTAND, 0x330, FA): Signal(e) w wiadomości nie jest ważny
+CD9434	Przesłanie (KILOMETERSTAND, 0x330, FA): Przesłane wiadomości z kombi
+CD9437	Wysyłanie (RELATIVE TIME, 0x328, FA): Sygnał
+CD9438	Przesłanie (RELATIVE TIME, 0x328, FA): Przesłane wiadomość z kombi
+CD943D	Informacja (AVL_RPM_WHL, 46.1.2, FX): błędy w wiadomości (nieprawidłowe zestawienie)
+CD943E	Wiadomość (AVL_RPM_WHL, 46.1.2, FX): wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD943F	Przesłanie (AVL_RPM_WHL, 46.1.2, FX): Przesłane przez DSC
+CD944D	Wiadomość (SLRDI_GLB_FZM, 0x3A5, FA): Przesłanie z ZGW
+CD944F	Informacja (V_VEH, 55.3.4, FX): błędy w wiadomości (błąd w przeglądarce)
+CD9450	Przekaz (V_VEH, 55.3.4, FX): Przekaz od Urzędu Podatkowego nie jest aktualny (Alivecounter)
+CD9451	Wysyłanie (V_VEH, 55.3.4, FX): Signal(e) wysyłanie nie jest ważne
+CD9452	Wiadomość (V_VEH, 55.3.4, FX): Przegląd ICM_QL
+CD9453	Informacja (ST_STAB_DSC, 47.1.2, FX): błędy w wiadomości (błąd w przeglądzie)
+CD9454	Wiadomość (ST_STAB_DSC, 47.1.2, FX): wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD9455	Sygnał (ST_STAB_DSC, 47.1.2, FX):
+CD9456	Wydarzenie (ST_STAB_DSC, 47.1.2, FX): Przegląd DSC
+CD9459	Powiadomienie (STAT_EKP, 0x335, A): Signal(e) w wiadomości nie jest ważne
+CD945A	Przesłanie (STAT_EKP, 0x335, A): Przesłane przez EKP
+CD945B	Wiadomość (STAT_GANG_RUECKWAERTS, 0x3B0, FA): Signal(e) w wiadomości nie jest ważna
+CD945C	Przesłanie (STAT_GANG_RUECKWAERTS, 0x3B0, FA): Przesłane przez FRMFA
+CD945D	Powiadomienie (STAT_ZV_KLAPPEN, 0x2FC, FA): Sygnał
+CD945E	Przesłanie (STAT_ZV_KLAPPEN, 0x2FC, FA): Przesłane przez CAS
+CD9465	Sygnał (ST_BLT_CT_SOCCU, 0x297, FA): Signal
+CD9467	Wiadomość (ST_BLT_CT_SOCCU, 0x297, FA): Przegląd ACSM
+CD9468	Wysyłka (ST_GRB_ECU, 0x39A, A): Signal(e) wysyłka nie jest ważna
+CD9469	Sygnał (ST_GRB_ECU, 0x39A, FA): Signal
+CD946A	Przekaz (ST_GRB_ECU, 0x39A, A): Przekaz zestawu napędowego
+CD946B	Przesłanie (ST_GRB_ECU, 0x39A, FA): Przesłane przez kierowcę napędu
+CD947A	Wiadomość (WORCE_DATUM, 0x2F8, FA): Signal(e) w wiadomości nie jest ważny
+CD947B	Wiadomość (WORCE_DATUM, 0x2F8, FA):
+CD947D	Sygnał (STAT_ANHAENGER, 0x2E4, FA): Signal(e) w wiadomości nie jest ważny
+CD947F	Przesłanie (STAT_ANHAENGER, 0x2E4, FA): Przesłane przez AHM
+CD9480	Informacja (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): błędy w wiadomości (nieprawidłowe zestawienie)
+CD9481	Wiadomość (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD9482	Sygnał (RQ_TORQ_CRSH_DRDY, 58.1.4, FX):
+CD9483	Wiadomość (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): Przegląd ICM_QL
+CD9484	Informacja (RQ_TORQ_CRSH_GRB, 0xB0, A): błędy w wiadomości (niewłaściwe przeglądanie)
+CD9485	Wiadomość (RQ_TORQ_CRSH_GRB, 0xB0, A): Wiadomość od Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9486	Sygnał (RQ_TORQ_CRSH_GRB, 0xB0, A):
+CD9487	Wiadomość (RQ_TORQ_CRSH_GRB, 0xB0, A): Przesłanie kierowcy napędu nie spełnione
+CD948E	Wiadomość (RQ_TORQ_CRSH_GRB, 0xB0, FA): błędy w wiadomości
+CD948F	Wiadomość (RQ_TORQ_CRSH_GRB, 0xB0, FA): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9490	Wiadomość (RQ_TORQ_CRSH_GRB, 0xB0, FA): Signal(e) w wiadomości nie jest ważna
+CD9491	Wiadomość (RQ_TORQ_CRSH_GRB, 0xB0, FA): Przesłanie kierowcy napędu nie spełnione
+CD9496	Informacja (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): błędy w wiadomości (nieprawidłowe zestawienie)
+CD9497	Informacja (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Informacja z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9498	Informacja (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Signal(e) w wiadomości nie jest ważne
+CD9499	Wiadomość (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Przegląd ICM_QL
+CD94A5	Informacja (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): błędy w wiadomości (błąd w przeglądarce)
+CD94A6	Wiadomość (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD94A7	Wysyłanie wiadomości (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Signal(e) wysyłanie nie jest ważne
+CD94A8	Przesłanie (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Przesłane przez DSC
+CD94AD	Wiadomość (ACLNX_MASSCNTR, 55.0.2, FX): błędy w wiadomości
+CD94AE	Wiadomość (ACLNX_MASSCNTR, 55.0.2, FX): wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD94AF	Wiadomość (ACLNX_MASSCNTR, 55.0.2, FX): Signal(e) w wiadomości nie jest ważna
+CD94B0	Wiadomość (ACLNX_MASSCNTR, 55.0.2, FX): Przegląd ICM_QL
+CD94B1	Wiadomość (ACLNY_MASSCNTR, 55.0.2, FX): błędy w wiadomości
+CD94B2	Wiadomość (ACLNY_MASSCNTR, 55.0.2, FX): wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD94B3	Wysyłka (ACLNY_MASSCNTR, 55.0.2, FX): Signal(e) wysyłka nie jest ważna
+CD94B4	Wiadomość (ACLNY_MASSCNTR, 55.0.2, FX): Przegląd ICM_QL
+CD94B5	Informacja (SU_SW_DRDY, 272.4.8, FX): Informacja z Urzędu Podatkowego nie jest aktualna
+CD94B6	Wysyłanie (SU_SW_DRDY, 272.4.8, FX): Signal(e) wysyłanie nie jest ważne
+CD94B7	Wiadomość (SU_SW_DRDY, 272.4.8, FX): Przegląd ICM_QL
+CD94B8	Wiadomość (DISP_RPM_ENG_DYNS, 0xF8, A): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD94B9	Wiadomość (DISP_RPM_ENG_DYNS, 0xF8, A): Sygnał
+CD94BA	Wiadomość (DISP_RPM_ENG_DYNS, 0xF8, A): Przesłanie kierowcy napędu nie działało
+CD94BB	Sygnał (AVL_RPM_WHL, 46.1.2, FX):
+CD94BD	Wiadomość (SU_SW_DRDY, 272.4.8, FX): błędy w wiadomości
+CD94BE	Sygnał (FZZSTD, 0x3A0, FA): Signal(e) w wiadomości nie jest ważny
+CD94BF	Przesłanie (FZZSTD, 0x3A0, FA): Przesłane przez JBBF
+CD94C1	Informacja (V_VEH, 55.3.4, FX): niewystarczająca jakość sygnału V_VEH_COG
+CD94C2	Wysyłka (DIAG_OBD_GRB, 0x396, FA): Signal(e) wysyłka nie jest ważna
+CD94C3	Przekaz (DIAG_OBD_GRB, 0x396, FA): Przekaz zestawu napędowego wyładowany
+CD94C6	Informacja (RQ_PWR_EL_EPS, 234.0.2, FX): Signal(e) w wiadomości nie jest ważna
+CD94C7	Wiadomość (RQ_PWR_EL_EPS, 234.0.2, FX): Przegląd EPS
+CD94C8	Wysyłka (RQ_PWR_EL_PCU, 0x33F, A): Signal(e) wysyłka nie jest ważna
+CD94C9	Przesłanie (RQ_PWR_EL_PCU, 0x33F, A): Przesłane przez PCU
+CD94CA	Wysyłanie (ST_ENERG_GEN_BN2, 0x2AF, A): Signal(e) wysyłanie nie jest ważne
+CD94CB	Wiadomość (ST_ENERG_GEN_BN2, 0x2AF, A): Przegląd PCU
+CD94CE	Sygnał w wiadomości nie jest prawidłowy
+CD94CF	Przesłanie (ST_VHSS, 263.1.4, FX): Przesłane przez DSC
+CD94D0	Informacja (ST_VHSS, 263.1.4, FX): błędy w wiadomości (błąd w przeglądarce)
+CD94D1	Wiadomość (ST_VHSS, 263.1.4, FX): wiadomość z Urzędu Podatkowego nie aktualna (Alivecounter)
+CD94D2	Wiadomość (ST_VEHSS_PBRK, 0x2DC, FA): błędy w wiadomości
+CD94D3	Wiadomość (ST_VEHSS_PBRK, 0x2DC, FA): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD94D4	Wiadomość (ST_VEHSS_PBRK, 0x2DC, FA): sygnał
+CD94D5	Wiadomość (ST_VEHSS_PBRK, 0x2DC, FA): Przesłanie z EMF
+CD94D9	Wiadomość (TEN-ID2=68 Wymaganie elektryczne konsumentów, 0x580-0x5FF, FA): Signal(e) w wiadomości nie jest ważne
+CD94DA	Wiadomość z różnych wskaźników emisji podatków (DSC, ICM, ...)
+CD94DB	Sygnał (FA) nie jest ważny w wiadomości
+CD94DC	Kierownik napędowy, komunikacja: komunikacja napędowa na A-CAN i FA-CAN usunięta
+CD94DD	Botschaft (DIENSTE-ID2=140 OBD Sensor Diagnosestatus, 0x580-0x5FF, FA): Sygnał(e) w Botschaft nicht gultig
+CD94DE	Wiadomość (DYENSTE-ID2=140 OBD Sensor Diagnosestatus, 0x580-0x5FF, FA): wiadomość z różnych urządzeń sterowania nadawczymi (kombi, ...)
+CD94DF	Wiadomość (TEN-ID2=8 Powermanagement Stand consumer, 0x580-0x5FF, FA): Signal(e) w wiadomości nie jest ważne
+CD94E0	Wiadomość (TEN-ID2=8 Powermanagement Stand consumer, 0x580-0x5FF, FA): wiadomość z różnych podatków od przesyłających (FRMFA, ZGW, AHM, ...)
+CD94E1	Wiadomość (WY-ID2=21 wymóg poziom elektryczności, 0x580-0x5FF, FA): sygnał(e) w wiadomości nie jest ważny
+CD94E2	Wiadomość (TEN-ID2=21 Wymaganie poziom elektryczności, 0x580-0x5FF, FA): Wiadomość z różnych urządzeń nadawczych (EPS, ICM, ...)
+CD94E3	Wiadomość (TEN-ID2=19 wymóg MSA funkcja, 0x580-0x5FF, FA): sygnał(e) w wiadomości nie jest ważny
+CD94E4	Wiadomość (WYJEDNIE-ID2=19 wymóg MSA funkcja, 0x580-0x5FF, FA): wiadomość z różnych podatków od przesyłających (DSC, CAS, EGS, SEC1, IHKA, ...)
+CD94E5	Wiadomość (TEN-ID2=110 status konsumenta, 0x580-0x5FF, FA): Signal(e) w wiadomości nie jest ważny
+CD94E6	Powiadomienie (DIENSTE-ID2=110 status konsumenta, 0x580-0x5FF, FA): wiadomość z różnych podatków od nadawców (DSC, FRMFA, JBBF, AHM, IHKA, SM, ...)
+CD94E7	Wiadomość (AVL_STEA_FTAX, 57.1.2, FX): błędy w wiadomości
+CD94E8	Przekaz (AVL_STEA_FTAX, 57.1.2, FX): Przekaz od Urzędu Podatkowego nie jest aktualny (Alivecounter)
+CD94E9	Powiadomienie (AVL_STEA_FTAX, 57.1.2, FX): Signal(e) w wiadomości nie jest ważne
+CD94EA	Wiadomość (AVL_STEA_FTAX, 57.1.2, FX): Przegląd ICM_QL
+CD94EB	Wysyłanie (SLRDI_GLB_FZM, 0x3A5, FA): Signal(e) wysyłanie nie jest ważne
+CD94EC	Sygnał (DT_DISP_GRDT, 0x3FD, FA): Signal(e) w wiadomości nie jest ważny
+CD94ED	Wiadomość (DT_DISP_GRDT, 0x3FD, FA): Przesłanie kierowcy napędu nie spełnione
+CD94EE	Wiadomość (AVL_RPM_WHL, 46.1.2, FX): niewystarczająca jakość sygnału
+CD94EF	Wiadomość (AVL_RPM_WHL, 46.1.2, FX): Jakość sygnału jest niewystarczająca_prędkość_Rad_VR
+CD94F0	Wiadomość (AVL_RPM_WHL, 46.1.2, FX): jakość sygnału jest niewystarczająca_prędkość_rad_HL
+CD94F1	Wiadomość (AVL_RPM_WHL, 46.1.2, FX): jakość sygnału jest niewystarczająca_prędkość_Rad_HR
+CD94FC	Wiadomość (ST_BLT_CT_SOCCU, 0x297, FA): błędy w wiadomości
+CD94FD	Wiadomość (ST_BLT_CT_SOCCU, 0x297, FA): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9509	Wiadomość (RQ_TORQ_CRSH_GRB_2, 0xA0, A): błędy w wiadomości
+CD950A	Wiadomość (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): błędy w wiadomości
+CD950B	Wiadomość (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Wiadomość odbiornika nie jest aktualna (Alivecounter)
+CD950C	Wiadomość (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD950D	Wysyłanie (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Signal(e) wysyłanie nie jest ważne
+CD950E	Wysyłka (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Signal(e) wysyłka nie jest ważna
+CD950F	Wiadomość (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Przesłanie kierowcy napędu nie spełnione
+CD9510	Wiadomość (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Przesłanie kierownictwa napędowego nie działa
+CD9511	Informacja (STAT_DS_VRFD, 256.3.4, FX): błędy w wiadomości (błąd w przeglądarce)
+CD9512	Wiadomość (STAT_DS_VRFD, 256.3.4, FX): wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD9513	Sygnał (STAT_DS_VRFD, 256.3.4, FX):
+CD9514	Przekaz (STAT_DS_VRFD, 256.3.4, FX): Przekaz FRMFA nie został opublikowany
+CD9515	Powiadomienie (DT_GRDT, 0x1AF, A, FA): błędy w przekazie lub sygnale urządzenia sterowania napędem podczas pod napięciem
+CD9516	Informacja (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): błędy w wiadomości (nieprawidłowe przeglądanie)
+CD9517	Wiadomość (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Wiadomość od Urzędu Podatkowego nie aktualna (Alivecounter)
+CD9518	Wiadomość (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Signal(e) w wiadomości nie jest ważna
+CD9519	Wiadomość (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Przegląd ICM_QL
+CD951A	Powiadomienie (ST_GRB_ECU, 0x39A, A, FA): błędy w przekazie lub sygnale urządzenia sterowania napędem podczas pod napięciem
+CD951B	Wiadomość (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): Signal(e) w wiadomości nie jest ważna
+CD951C	Wiadomość (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): Przegląd EPS
+CD951F	Sygnał (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX):
+CD9520	Przesłanie (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Przesłane przez DSC podczas napięcia
+CD9522	Wiadomość (SU_SW_DRDY_SU_SW _DRDY _2, 272.4.8, FX): Przegląd ICM_QL
+CD9523	Informacja (RQ_WMOM_PT_SUM_SUMSTAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): błędy w wiadomości (erory w przeglądzie)
+CD9524	Wiadomość (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Wiadomość od Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9525	Informacja (RQ_WMOM_PT_SUM_SUMSTAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Signal(e) w wiadomości nie jest ważny
+CD9526	Wiadomość (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Przegląd DSC
+CD9527	Wiadomość (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): błędy w wiadomości
+CD9528	Wiadomość (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Wiadomość od Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9529	Wiadomość (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Signal(e) w wiadomości nie jest ważna
+CD952A	Wiadomość (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Przesłanie LMV (dostęp długich momentów)
+CD952B	Wiadomość (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Jakość sygnału jest niewystarczająca_odpływ_przydział_czas_przychodnia_poziemna
+CD952C	Wiadomość (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): jakość sygnału Soll_distribution_longsmoment_front axis_back axis_substitution niewystarczająca
+CD952D	Wysyłanie (SU_SW_DRDY_SU_SW _DRDY _2, 272.4.8, FX): Signal(e) wysyłanie nie jest ważne
+CD952E	Wiadomość (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): Signal(e) w wiadomości nie jest ważna
+CD952F	Wiadomość (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): Przegląd EPS
+CD9530	Sygnał nie jest prawidłowy w wiadomości
+CD9531	Informacja (QU_SER_ECBA_BRTORQ_SUM_COOTD, 63.1.4, FX): błędy w wiadomości (nieprawidłowe zestawienie)
+CD9532	Wiadomość (QU_SER_ECBA_BRTORQ_SUM_COOTD, 63.1.4, FX): Wiadomość z Urzędu Podatkowego wysyłającego nie jest aktualna (Alivecounter)
+CD9533	Sygnał (QU_SER_ECBA_BRTORQ_SUM_COOTD, 63.1.4, FX): Signal(e) w wiadomości nie jest ważny
+CD9534	Wiadomość (QU_SER_ECBA_BRTORQ_SUM_COOTD, 63.1.4, FX): Przegląd DSC
+CD9535	Wysyłanie (DIAG_OBD_SCR, 0x3EE, FA): Signal(e) wysyłanie nie jest ważne
+CD9536	Wiadomość (DIAG_OBD_SCR, 0x3EE, FA): wiadomość z urzędu sterowania SCR nie została przekazana
+CD9539	Sygnał (ST_FFLV_SCRA, 0x40B, FA):
+CD953A	Przesłanie (ST_FFLV_SCRA, 0x40B, FA): Przesłane przez SCR
+CD953B	Sygnał (ST_RESO_SCRA, 0x8A, FA):
+CD953C	Przesłanie (ST_RESO_SCRA, 0x8A, FA): Przesłane przez SCR
+CD953E	Powiadomienie (STAT_EKP, 0x335, FA): Sygnał
+CD953F	Przesłanie (STAT_EKP, 0x335, FA): Przesłane przez EKP
+CD9540	Wiadomość (ENINHEITEN_BN2020, 252.0.4, FX): Signal(e) w wiadomości nie jest ważna
+CD9541	Wiadomość (EINHEITEN_BN2020, 252.0.4, FX): Przesłanie z kombi
+CD9542	Wiadomość (WY-ID2=246 Wymaganie Zamknięcie siły funkcja żeglugi, 0x580-0x5FF, FA): Signal(e) w wiadomości nie jest ważne
+CD9543	Wiadomość (DYENSTE-ID2=246 Wymaganie zamknięcia siły funkcja żeglugi, 0x580-0x5FF, FA): wiadomość z różnych urządzeń nadawczych (DSC, ICM, IHKA, ...)
+CD9544	Informacja (RQ_2_WMOM_PT_SUM_DRS, 131.1.4, FX): błędy w wiadomości (błąd w zestawieniu danych)
+CD9545	Informacje o zasięgu (RQ_2_WMOM_PT_SUM_DRS, 131.1.4, FX): Informacje przekazywane przez Urząd Podatkowy nie są aktualne (Alivecounter)
+CD9546	Wysyłanie wiadomości (RQ_2_WMOM_PT_SUM_DRS, 131.1.4, FX):
+CD9547	Wiadomość (RQ_2_WMOM_PT_SUM_DRS, 131.1.4, FX): wiadomość z DSC nie trafiła
+CD9548	Wiadomość (SLRDI_GLB_FZM, 0x3A5, FA): Sygnał (CTR_SLRDI _GLB) w wiadomości nie jest ważny
+CD9549	Powiadomienie (DYENSTE-ID2=19 wymóg MSA funkcja, 0x598, FA): wiadomość od Urzędu Podatkowego (EGS_EL) nie została przekazana
+CD954A	Powiadomienie (TEN-ID2=19 wymóg MSA funkcja, 0x5F8, FA): Przesłanie z Urzędu Podatkowego (IHKA)
+CD954B	Wiadomość (ST_MUE_DRDY, 53.1.4, FX): błędy w wiadomości (błąd w zestawieniu)
+CD954C	Przekazanie (ST_MUE_DRDY, 53.1.4, FX): Przekazanie od Urzędu Podatkowego nie jest aktualne (Alivecounter)
+CD954D	Sygnał (ST_MUE_DRDY, 53.1.4, FX):
+CD954E	Przesłanie (ST_MUE_DRDY, 53.1.4, FX): Przesłane przez DSC
+CD954F	Wiadomość (DT_DISP_GRDT, 0x3FD, FA): błędy w wiadomości
+CD9550	Wiadomość (DT_DISP_GRDT, 0x3FD, FA): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9551	Przesłanie (ST_DCDC, 125.0.2, FX): Przesłane przez EME
+CD9552	Sygnał (ST_ENRG_U_I, 0x399, FA): Signal(e) w wiadomości nie jest ważny
+CD9553	Przesłanie (ST_ENRG_U_I, 0x399, FA): Przesłane przez PCU
+CD9554	Wysyłka (TS_TR_ST, 279.4.8, FX): Signal(e) wysyłka nie jest ważna
+CD9555	Przesłanie (STAT_CT_HABR, 243.1.2, FX): Przesłane przez FEM
+CD9556	Wiadomość (DIAG_OBD_HYB_1, 263.3.4, FX): Wiadomość z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD9557	Wiadomość (DIAG_OBD_HYB_1, 263.3.4, FX): Signal(e) w wiadomości nie jest ważna
+CD9558	Wiadomość (DIAG_OBD_HYB_1, 263.3.4, FX): Przesłanie DSC
+CD9559	Informacja (ST_STAB_DSC_2, 47.1.2, FX): Signal(e) w wiadomości nie jest ważna
+CD955A	Przesłanie (ST_STAB_DSC_2, 47.1.2, FX): Przesłane przez DSC
+CD955B	Sygnał (STAT_DRUCK_KAELTE, 131.0.2, FX): Signal(e) w wiadomości nie jest ważny
+CD955C	Przesłanie (STAT_DRUCK_KAELTE, 131.0.2, FX): Przesłane przez BDC
+CD955D	Informacja (MASS_VEH, 108.1.2, FX): błędy w wiadomości (nieprawidłowe przeglądanie)
+CD955E	Informacja (MASS_VEH, 108.1.2, FX): Informacja z Urzędu Podatkowego nie jest aktualna (Alivecounter)
+CD955F	Powiadomienie (MASS_VEH, 108.1.2, FX): Sygnał
+CD9560	Wiadomość (MASS_VEH, 108.1.2, FX): wiadomość ICM_QL nie trafiła
+FFFFFF	nieznane miejsce błędu

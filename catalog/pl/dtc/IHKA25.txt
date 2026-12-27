@@ -37,7 +37,188 @@
 8011C6	Przycisk FBM 6: zakleszczony lub wciśnięty zbyt długo
 8011C7	Przycisk FBM 7: zakleszczony lub wciśnięty zbyt długo
 8011C8	Przycisk FBM 8: zakleszczony lub wciśnięty zbyt długo
+8011C9	Przyciski Eject: przyciski lub przyciski dłuższe niż x sekundy
+8011CA	Klawisze MODE: przyciskany lub zatwierdzony przez dłużej niż x sekundy
+8011CB	TP, AM/FM, TRF: klawiszek przyciskowany lub zatwierdzony dłużej niż x sekundy
+8011CC	Rzeczność
+8011CD	Rzeczność
+8011CE	Przyciski ON/OFF: przyciski naciskane lub zatwierdzone dłużej niż x sekundy
+8011CF	Podzespoły audio: wszystkie klawisze FBM są drukowane
+8011D0	Elektrownia stacjonarna, pęcherz: krótki wstrzyknięcie po przekroczeniu lub przerwie
+8011D1	Główne urządzenia do ogrzewania stałego, sztylety: krótki wstrzyknięcie według masy
+8011D2	Główny odwrot: nie osiągnięty
+8011D3	Gotowe urządzenie do ogrzewania stałego, pęcherz powietrzny: krótki po przełączeniu lub przerwaniu
+8011D4	Gotowe urządzenie do ogrzewania stałego, pęcherz powietrzny: krótki zakład według masy
+8011D5	Gotowe urządzenie do ogrzewania stałego, pęcherz powietrzny: blokowanie
+8011D6	Gotowe urządzenie do ogrzewania stałego, pęcherz powietrzny: ciężkość
+8011D7	Gotowe urządzenie do ogrzewania stałego, pompa wodna: krótki wstrzyknięcie po przekroczeniu lub przerwie
+8011D8	Gotowe urządzenie do ogrzewania stałego, pompa wodna: krótki przewód według masy
+8011D9	Gotowe urządzenie do ogrzewania stałego, zawór magnetyczny: krótki przełącznik po przekroczeniu lub przerwie
+8011DA	Główne urządzenie do ogrzewania stałego, zawór magnetyczny: krótki zakres według masy
+8011DB	Gotowy urządzenie do ogrzewania stałego, pompa dozująca: krótki wstrzyknięcie po przekroczeniu lub przerwie
+8011DC	Gotowe urządzenie do ogrzewania stałego, pompę do wstrzykiwań: krótki zakres według masy
+8011DD	Gotowe urządzenie do ogrzewania stałego, czujnik temperatury: krótki przełącznik po przekroczeniu lub przerwie
+8011DE	Gotowy urządzenie stacjonarne, czujnik temperatury: krótki zakład według masy
+8011DF	Elektryczne urządzenie do ogrzewania stałego: wykryto nadpłynność
+8011E0	Elektryczne urządzenia do ogrzewania stałego: wykryto pod napięciem
+8011E1	Elektryczne urządzenie do ogrzewania stałego: zamknięte z powodu nadgrzewki
+8011E2	Gotowe urządzenie do ogrzewania stałego: Gotowe działanie zamknięte
+8011E3	Gotowe urządzenie: uszkodzone urządzenie sterowania (RAM,ROM,SW)
+8011E4	Gotowe urządzenie: błędy w zestawieniu EOL
+8011E5	Standheizgerat, Uberhitzungssensor: sygnał oberhalb Schwelle
+8011E6	Gotowe urządzenie do ogrzewania: rozpad płomienia
+8011E7	Gotowe urządzenie do ogrzewania: rozpad płomienia: powtarzający się rozpad w cyklu ogrzewania
+8011E8	Gotowe urządzenie do ogrzewania: start płomienia - brak startu: brak płomienia w normalnej pracy
+8011E9	Gotowe urządzenie do ogrzewania: zapalenie, uruchomienie - brak uruchomienia: brak płomienia w pracy testowej
+8011EA	Gotowe urządzenie do ogrzewania stałego: pre-ogrzewanie paliwa: przerwanie lub przełączenie po plusie
+8011EB	Gotowe urządzenie do ogrzewania stałego: krótki zakres przedogrzewania paliwa według masy
+8011EC	Gotowy urządzenie stacjonarne: błęd komunikacji LIN bit
+8011ED	Głóźnik stacjonarny: nie udało się wykryć linii komunikacyjnej LIN
+8011EE	Gotowe urządzenie: Lin-Komunikacja-LIN-Time out (-> Nadzwyczajny bieg:Zgasz)
+8011EF	Standheizgerat: LIN-Kommunikation-Signal mit Ungultigkeitssignatur
+8011F0	Główne urządzenie do ogrzewania, błędy w systemie: przekroczenie wymogu czasu ogrzewania
+8011F1	Głóźnik stały, błędy w systemie: wystąpiła potrzeba awaryjnego wyłączenia, możliwe kłopoty
+8011F2	Gotowe urządzenie do ogrzewania stałego: zamykacz: przerwanie lub przełączenie po dodatku
+8011F3	Gotowe urządzenie do ogrzewania stałego, zawężenie: krótko zamknięte według masy
+8011F4	Gotowe urządzenie: Wyłączenie zależne od systemu - Wyłączenie dla konsumentów
+8011F5	Gotowe urządzenie: Wyłączenie w zależności od systemu - osiągnięty rezerw paliwa
+8011F6	Moduł PTC: przełączenie lub przerwanie w linii grzewczej
+8011F8	Moduł PTC: nadtemperatura
+8011F9	Moduł PTC: Redukcja mocy ciepła ze względu na zarządzanie energią
+8011FA	Moduł PTC: pod napięciem lub nad napięciem
+8011FE	Elektryczne urządzenia do ogrzewania stałego: światło zewnętrzne (wyłączone/przerwane) lub płyta żarówkowa
+8011FF	STandheizer: niewykonano napełniania przewodów
+80120A	LIN: nie udało się zweryfikować adresów samochodowych
+80120C	Błąd wewnętrzny w urzędzie podatkowym
+80120D	Wykryte pod napięciem
+80120E	Wykryte nadpłynność
+801211	Kodowanie: urządzenie sterowania nie jest kodowane
+801212	Kodowanie: nieprawdopodobne dane podczas transakcji
+801213	Kodyzacja: nielegalne podpisywanie danych
+801214	Kodowanie: Kodowanie nie pasuje do pojazdu
+801215	Kodowanie: wystąpiły błędy w kodowaniu
+801290	Wpływ zasilania czujnika: krótki przejście w stosunku do minus
+801291	12V periferia: krótki wstrzyknięcie do minus
+8012A0	Mikrowy przełącznik centralnego napędu: nieprzewidywalny - stale otwarty
+8012A1	Mikrowy przełącznik centralnego napędu: niewykonalny - trwale zamknięty
+8012A2	Mikrowy przełącznik centralny: niewiarygodne wykrywanie płaszczyzny
+8012B7	Posiadłość podnóża: krótki po plusie lub przerwie
+8012B8	Posiadacz przestrzeni: krótko po minusie
+8012C1	Silnik zderza się na lewo: błędy w inicjacji
+8012C2	Włączenie powietrza do lewej strony: błędy wewnętrzne silnika
+8012C3	Silnik łączący powietrze na lewo: blokada
+8012C4	Silnik zderza się po prawej stronie: błędy w inicjacji
+8012C5	Węzeł napędowy w prawo: błędy wewnętrzne silnika
+8012C6	Silnik Droga powietrze mieszane: blokada
+8012C7	Silnik centralny napęd: błędy inicjacyjne
+8012C8	Silnik centralny napęd: błędy wewnętrzne silnika
+8012C9	Silnik napęd centralny: blokada
+8012CA	Temperatura silnika / ilość powietrza na lewo i w prawo: błędy inicjacji
+8012CB	Temperatura silnika / ilość powietrza w tylnej lewo i prawej części: błędy wewnętrzne silnika
+8012CC	Temperatura silnika / ilość powietrza w tylnej lewo i prawej części: blokowanie
+8012CD	Włączenie silnika: błędy w inicjalizacji
+8012CE	Silnik Niewłączenie powietrza: błędy wewnętrzne silnika
+8012CF	Silnik powietrze mieszane: blokowanie
+801300	Brak głośności
+801302	Podział audio: błędy wewnętrzne
+801304	Oddział audio: błędy w komunikacji
+801370	Rzeczność
+801371	Rzeczność
+801372	Rzeczność
+801373	Rzeczność
+801374	Rzeczność
+801375	Rzeczność
+801376	Rzeczność
+801377	Rzeczność
+801378	Rzeczność
 E7040B	Błąd fizyczny magistrali K-CAN
 E70414	Sterownik K-CAN: stan Bus Off
 E70BFF	Testowy wpis pamięci błędów sieci
+E70C19	Lin-bus: silnik nie odpowiada
+E70C1A	Lin-bus: silnik podwiewka: nie odpowiada
+E70C1B	Lin-bus: silnik centralny napęd: nie odpowiada
+E70C1C	Lin-bus: silnik dołączający do prawej strony: nie odpowiada
+E70C1D	Lin-bus: silnik dołączający do lewej strony: nie odpowiada
+E70C1E	Lin-bus: rozmrożenie silnika: nie odpowiada
+E70C1F	Lin-bus: silnik powietrza: nie odpowiada
+E70C23	Lin-bus: silnik stopień: nie odpowiada
+E70C27	Lin-bus: powłoki silnika: nie odpowiada
+E70C2B	Lin-bus: silnik świeży powietrze
+E70C2C	Lin-bus: Audiobook: nie odpowiada
+E70C2E	Lin-bus: moduł PTC: nie odpowiada
+E71400	/Mówienie (0x2CA, temperatura zewnętrzna):
+E71401	0x202, zmarszczka: Wypadek
+E71402	Wiadomość (0x3F9, dane linii napędowej 2): Wypadek
+E71403	Przesłanie (0x330, wysokość kilometryOsiągnięcie): Wypadek
+E71404	Wiadomość (0x12F, przyczepy): Wypadek
+E71405	Wiadomość (0x393, regulacja jasności LCD):
+E71406	Przesłanie (0x3B3, Power Management, Consumer Control): Wypadek
+E71407	0x3D3, status czujnika słonecznego: Wypadek
+E71408	Wiadomość (0x22A, status BFS): Wypadek
+E71409	Przesłanie (0x2D2, status ciśnienia: Wypadek
+E7140A	Przesłanie (0x232, status FAS): Wyłączenie
+E7140B	Przekaz (0x2D1, status przyczepy płytka V): Wypadek
+E7140C	Przesłanie (0x2F7, jednostki):
+E7140D	Przesłanie (0x2D3, status warstwy Funduszu): Wypadek
+E7140E	Przesłanie (0x2D0, status czujnika AUC): Wypadek
+E7140F	Przesłanie (0x380, numer jazdy): Wypadek
+E71410	Przesłanie (0x2D6, status kompresora klimatycznego)
+E71411	Informacja (0x2CF, status pompy dodatkowej wody): Wypadek
+E71412	Sygnał (0x12F) nieprawidłowy: Status_pojazd_Stato
+E71413	Przesłanie (0x0A5, toroskula: Wypadek
+E71414	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+E71415	Wiadomość (0x3FB, dane linii napędowej 1): Wypadek
+E71416	0x1B9, kierownictwo silnika: Wypadek
+E71417	Signal (0x2CA) nieprzewidywalny: temperatura_zachodnia
+E71418	Sygnał (0x202) impfangen ungultig: Steuerung_Beleuchtung_Schalter
+E71419	Sygnał (0x3F9) nieprawidłowy: Status_Propulsory_Wyjazd
+E7141A	Sygnał (0x3F9) nieprzewidywany: Temperatura_motora_napęd
+E7141B	Sygnał (0x12F) impfangen ungultig: Status_Klemme
+E7141C	Sygnał (0x3D3): Status_Solarsensor_BF
+E7141D	Sygnał (0x3D3): Status_Solarsensor_FA
+E7141E	Sygnał (0x22A) impfangen ungultig: Status_Sitzheizung_BF
+E7141F	Przesłanie (0x328, czas względny):
+E71420	Sygnał (0x2D2) impfangen ungultig: Daten_Drucksensor_Kaltekreislauf
+E71421	Sygnał (0x232) ungaltig empfangen: Status_Sitzheizung_FA
+E71422	Przesłanie (0x3B5, stan zaworu wodnego): Wypadek
+E71423	Sygnał (0x2D1) unultig empfangen: Daten_Beschlag_Scheibe_V
+E71424	0x1FE, Crash: Wypadek
+E71427	Sygnał (0x2D3) nieprzyjemny: Daten_Schichtung_Fond_Klima
+E71429	Sygnał (0x2D0) impfangen ungultig: Daten_Sensor_AUC
+E7142C	Sygnał (0x2D6) impfangen ungultig: Status_Klima_Kompressor_Kupplung
+E7142D	Sygnał (0x2CF) impfangen ungultig: Status_Zusatzwasserpumpe
+E71431	Sygnał (0x0A5) nieprawidłowo otrzymany: Ist_turn speed_motor_curve wave
+E71432	Sygnał (0x1A1) niewłaściwy: prędkość_pojazd_głośność
+E71433	Signal (0x393) ungultig empfangen: Ziel_LCD_Leuchtdichte
+E71434	Signal (0x393) ungultig empfangen: Dampfung_LCD_Leuchtdichte
+E71435	Sygnał (0x3B3): Steuerung_Leistung_Verbraucher
+E71436	Sygnał (0x3B3) unultig empfangen: Steuerung_Standverbraucher
+E71437	Sygnał (0x3B3) impfangen ungultig: Steuerung_Leistung_Sonderverbraucher
+E71438	Sygnał (0x1B9) impfangen ungultig: Begrenzung_Drehmoment_Kurbelwelle_Klimakompresor
+E71439	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E71442	Sygnał (0x330) impfangen ungultig: Wegstrecke_Kilometer
+E71443	Sygnał (0x330) ungultig empfangen: Reichweite
+E71444	Sygnał (0x328) ungaltig empfangen: Zeit_Sekunde_Zahler_Relativ
+E71445	Sygnał (0x328) ungultig empfangen: Zeit_Tag_Zahler_Absolut
+E71446	Sygnał (0x1FE) impfangen ungultig: Steuerung_Crash_Standheizung
+E71447	Sygnał (0x3FB) niewykorzystany: Luftdruck_Motor_Antrieb
+E71448	Sygnał (0x3FB) impfangen ungultig: Status_Schubabschaltung_Antrieb
+E71449	Przekaz (0x23A, status przełącznika radiowego): Wypadek
+E7144A	Signal (0x380) ungultig empfangen: Nummer_Fahrgestell
+E7144C	Wiadomość (0x226, prędkość czujnika deszczu): Wypadek
+E7144D	Sygnał (0x226) impfangen ungultig: Intensitat_Regen
+E7144E	Nieprawidłowy odbiór sygnału (0x2F7): jednostka_temperatura
+E7144F	Wiadomość (0x3BE, czas przejścia): Wypadek
+E71450	Przesłanie (0x2FC, ZV i stanie złożenia): Wypadek
+E71451	Nieprawidłowy odbiór sygnału (0x3BE): czas przepływu_przekazywanie energii
+E71452	Sygnał (0x2FC) ungaltig empfangen: Status_Zentralverriegelung
+E71453	Rzeczność
+E71454	Sygnał (0x3A0) nieprzewidywany: Status_Slockre_error memory_FZM
+E71455	Przekaz (0x314, status oświetlenia): Wyłączenie
+E71456	Sygnał (0x314) ungultig empfangen: Status_Fahrlicht_Grund
+E71457	Wiadomość (0x2A6, obsługa przełącznika): Wypadek
+E71458	Sygnał (0x2A6) impfangen ungultig: Bedienung_Wischertaster
+E71459	K-CAN wiadomość (SU_SW_DRDY_2, 0x3E6, FA): Timeout
+E71460	K-CAN Botschaft (SU_SW_DRDY_2, 0x3E6, FA): nieważny sygnał AVL_MOD_SW_DDY_INTR
+E71461	Sygnał (0x2D1) unultig empfangen: Daten_Beschlag_Scheibe_V
 FFFFFF	Nieznane miejsce usterki

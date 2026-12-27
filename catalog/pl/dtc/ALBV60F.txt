@@ -1,0 +1,31 @@
+00A708	Pod napięciem lub nadmiarem
+00A709	Aktuator błędów Links
+00A70A	SG błędy
+00A70B	Sygnał stanu Klemmen
+00A70C	Sygnał Bediennung Sitz
+00A70D	Bediennung LBV Sygnał aktywny
+00A70E	Sygnał przekształcenia pamięci
+00A70F	Sygnał temperatury zewnętrznej
+00A710	Sygnał czasu względny
+00A711	Winkel Fahrpedal Signal
+00A712	Szybkość pojazdu
+00A713	Sygnał Laengsbeschleunigung
+00A714	Sygnał przejściowy
+00A715	Sygnał żałosny
+00A716	Kilometrowy sygnał
+00A717	Sygnał Lenkradwinkel
+00A718	Sygnał prędkości Lenkradwinkel
+00A719	Sygnał wycofania silnika
+00A71A	Sygnał FA Gutkontakt
+00A71B	Sygnał Gurtkontakt BF
+00A71C	Sygnał Gewichtsklasse
+00A71F	Sygnał Fahrertur
+00A720	Sygnał Beifahrertur
+00A721	Otwarte łączności
+00A722	Prawa motoryzacyjne otwarte
+00A723	Aktuator błędy prawa
+00A724	Ofset LWS
+00A725	Ofset AYS
+00A727	Aktywny sposób oszczędności energii
+00DF47	Autobus błędy komunikacyjne Pt-CAN
+00FFFF	nieznane miejsce błędu

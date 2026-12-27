@@ -1,0 +1,17 @@
+00A168	VIP_Micro_ Fault
+00A169	VIP_ROM_Fault
+00A16A	VIP_EEPROM_Fault
+00A16B	VIP_GW_CRC_Fault
+00A16C	IPC_Com_Fault
+00A16E	Tuner_Com_Fault
+00A16F	VIP_Fan_Fault
+00A170	Aktywny sposób oszczędności energii
+00E184	K-CAN błędy w przewodzie
+00E187	Kontrolator CAN
+00E18C	Urządzenie nie odebrało ani nie potwierdziło wiadomości monitorującej. (Error_Monitoring).
+00E18D	Urządzenie budzące się próbowało 3 razy bezskutecznie budzić sieć.
+00E18E	Choć wysyłano wyłączanie, światło nie wygasło.
+00E18F	Centralny rejestr nie jest zgodny z konfiguracją docelową (Error_Registry_New).
+00E190	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00E192	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,17 @@
+023700	Aktywny sposób oszczędności energii
+02FF37	DM_TEST_APPL
+B7F481	Kodowanie: Urządzenie podatkowe nie kodowane
+B7F482	Kodowanie: wystąpiły błędy w kodowaniu
+B7F483	Kodyzacja: nielegalne podpisywanie danych
+B7F484	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F485	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F490	Właściwe urządzenia sterowania
+B7F491	Wewnętrzne błędy urządzeń sterowania Hardware
+B7F492	Nieprawidłowe dane kodujące do wyrównania
+B7F4A0	Kierownik: wykryto nadtemperaturę
+B7F4E0	Logiczny element: wykrycie pod napięciem
+B7F4E2	Logiczny element: wykryto nadpłynność
+D6C40B	Autobus K-CAN
+D6C414	Autobus modułu sterowania K-CAN
+D6CBFF	DM_TEST_COM
+FFFFFF	nieznane miejsce błędu

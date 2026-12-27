@@ -1,0 +1,35 @@
+00A688	Wypłaty pamięci
+00A689	Szencer Hall VSW1.1
+00A68A	Szencer Hall VSW1.2
+00A68B	Szacunek węgla VSW2.1
+00A68C	Szacunek węgla VSW2.2
+00A68D	Szenadnik Hall VSW2.3
+00A68E	Szencer Hall VSW2.4
+00A68F	Szencer Hall VSW4.1
+00A690	Szencer Hall VSW4.2
+00A691	Szencer Hall VSW5.1
+00A692	Szencer Hall VSW5.2
+00A693	Sensor Hall VSW5.3
+00A694	Sensor Hall VSW6.1
+00A695	Szencer Hall VSW6.2
+00A696	Sensor Hall VSW6.3
+00A697	Szacuje się, że w przypadku zastosowań do urządzeń do przechowywania węglowodorów
+00A698	Wykrywacz VSW10
+00A699	Wykrywacz:
+00A69A	Węzeł V1
+00A69B	Węzeł V2
+00A69C	Węzeł V3
+00A69D	Węzeł V4
+00A69E	Węzeł V5
+00A69F	Relais RP1.1
+00A6A0	Relais RP1. 2
+00A6A1	Silnik zamykający
+00A6A2	SCA
+00A6A3	Sensor temperatury
+00A6A4	Roof
+00A6A5	Czujniki pozycji końcowej dostaw
+00A6A6	Sensory pozycji dostaw
+00A6A7	Aktywne zapisy
+00D204	Physical bus error
+00D206	Autobusy
+00FFFF	nieznana lokalizacja błędu

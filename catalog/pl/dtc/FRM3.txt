@@ -1,0 +1,366 @@
+027200	Aktywny sposób oszczędności energii
+02FF72	DM_TEST_APPL
+030000	FH FA, otwieranie relaju, brak napięcia wyjściowego: przyczepka relajowa lub zabezpieczenie uszkodzone lub krótko zamknięte według masy
+030001	FH FA, zamknięcia relażowe, bez napięcia wyjściowego: przyczepki relażowe lub zabezpieczenia uszkodzone lub krótkie po masie
+030002	FH FA, otwierające relaje: krótkie zakończenie do ubatt lub kleju relay
+030003	FH FA, zamknięcie relaju: krótkie zamknięcie do ubatt lub kleju relajowego
+030005	FH FA, halogen A: Halogen uszkodzony lub przerwany
+030006	FH FA, halogen B: Halogen uszkodzony lub przerwany
+030007	FH FA, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03000A	FH FA: Hallelement A: Krótki koniec według masy
+03000B	FH FA, halogen B: krótkość według masy
+03000E	FH FA, element A: Przerwanie przewodów
+03000F	FH FA, element B: Przerwanie przewodów
+030010	FH FA, elementy węzłowe pokazujące niewłaściwą kierunek obrotu: podłącze polirowe lub drzewa kablowe
+030011	FH FA, ruch nieprawidłowego silnika: podłącza lub drzewa kablowe
+030012	FH FA: Timeout, bez identyfikacji bloków
+030014	FH FA: przejście z pozycji zerowej, utrata norm
+030015	FH FA: nieprawidłowa linia identyfikacyjna, brak norm
+030016	FH FA: Nie uruchomiono silnika z powodu nadtemperatury
+030017	FH FA: Przerwanie jazdy przez nadtemperaturę
+030018	FH FA: Nie uruchomienie silnika z powodu nadpływu
+030019	FH FA: Dane w kodowaniu są nielegalne
+03001C	FH FA: brak inicjalizacji ze względu na niejasne warunki randkowe
+03001D	FH FA: Przerwanie zasilania przez nadpłynność
+03001E	FH FA: Brak napięcia wejściowego na relajach: uszkodzone zabezpieczenie lub krótki zakres po masie
+030080	FH BF, otwieranie relaju, brak napięcia wyjściowego: przyczepka relajowa lub zabezpieczenie defektem lub krótkim zamknięciem według masy
+030081	FH BF, zamknięcia relażowe, bez napięcia wyjściowego: przyczepki relażowe lub zabezpieczenia defektne lub krótkie po masie
+030082	FH BF, otwierające relaje: krótkie zakończenie do ubatt lub przyczepki relajowej
+030083	FH BF, zamknięcia relasowe: krótkie zamknięcie do ubatt lub kleju relasowego
+030085	FH BF, halogen A: Halogen uszkodzony lub przerwany
+030086	FH BF, Hallelement B: Hallelement uszkodzony lub przerwany
+030087	FH BF, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+03008A	FH BF: Hallelement A: krótki zakres według masy
+03008B	FH BF, halogen B: krótkość według masy
+03008E	FH BF, halogen A: Przerwa przewodów
+03008F	FH BF, halogen B: przerwanie przewodów
+030090	FH BF, elementy węglowe pokazujące niewłaściwą kierunek obrotu: podłącze lub drzewa kablowe
+030091	FH BF, ruch nieprawidłowego silnika: polerowanie włącza lub druku kablowego
+030092	FH BF: Timeout control, brak wykrywania bloków
+030094	FH BF: przejście z pozycji zerowej, utrata norm
+030095	FH BF: nieprawidłowa linia identyfikacyjna, brak norm
+030096	FH BF: Nie uruchomienie silnika z powodu nadtemperatury
+030097	FH BF: Przerwanie jazdy przez nadtemperaturę
+030098	FH BF: brak uruchomienia silnika z powodu nadpływu
+030099	FH BF: Kodowane dane są nielegalne
+03009C	FH BF: brak inicjalizacji ze względu na niejasne warunki randkowe
+03009D	FH BF: Wyłączenie zasilania z powodu nadpłynności
+03009E	FH BF: brak napięcia wejściowego na relajach: uszkodzone zabezpieczenie lub krótki zakres w zależności od masy
+800E81	Oprogramowanie do wprowadzenia błędów wewnętrznych
+800E82	Niespójność: wersja oprogramowania i indeks kodujący
+800E83	Dane kodujące: Moduł niekodujący
+800E84	Dane kodujące: odwołanie transakcji
+800E85	Dane kodujące: błędy w podpisaniu
+800E86	Dane kodujące: znaki zaproszenia nie są zgodne z numerem jazdy
+800E87	Dane kodujące: odwołanie z powodu nieprawidłowych danych
+800E88	Niespójność: HW i SW nie do wiedzy @@
+800E89	Diagnoza energii
+800E8B	Przyczepka 30A łącze błędne
+800E8C	Przyczepka 30B niewłaściwy łącz
+800E8D	Niewykonane zestawienia 30A
+800E8E	Wykluczone zestaw 30B
+800E8F	Wypadki ELSV
+800E90	Wypłaty wspierania MSA
+800E91	Komunikacja z CoProsessorem zablokowana
+800E92	Niskiej ochronie od ładowania baterii: wyłączenie światła stałego
+800E93	Środki ochrony baterii: wyłączanie światła parkingowego
+800E96	Zarządzanie energią elektryczną: odłączenie konsumpcji ogrzewanie spojrzenia
+800E9A	Sprzęt, nadmiar temperatury SCLS 1
+800E9B	Sprzęt, nadmiar temperatury SCLS 2
+800E9C	Wykorzystywanie sprzętowe, nadmiar temperatury SCLS 3
+800E9D	Sprzęt, nadmiar temperatury SCLS 4
+800E9E	Niewykonalna komunikacja z SCLS
+800E9F	SCLS ograniczone diagnozowanie lampy
+800EA0	Brak przycisku 15
+800EA1	Wykładnik hamulcowy zapewnia nieprawdopodobne wartości sygnałowe
+800EA3	Bedieneinheit Schaltzentrum Tur (SZT): Smager hangt oder Taster Signal is ungultig
+800EA4	Jednostka sterowania Centrum przełącznika (SZT): Klawiszek jest włączony
+800EA5	Bedieneinheit Schaltzentrum Tur (SZT): Smager Signal is ungultig
+800EAB	WBL: Szybki kontakt ostrzegawczy
+800EAC	/Z lewej strony włączony /
+800EAD	Słuchy przełącznik zwrotny
+800EB0	Przyciski światło wewnętrzne przednie zawieszone lub ma krótkie zamknięcie w zależności od masy
+800EB1	Przyciski światło wewnętrzne Funduszu zawiesza lub ma krótkość w zależności od masy
+800EB2	Przykład światła mgłowego lub światła zamykalnego
+800EB3	Przyciski światło wewnętrzne przedni zakręt kontakt
+800EB6	Jednostka obsługiwania światło (BEL): uszkodzony przełącznik
+800EBC	Jednostka operacyjna Centrum Kontroli (SZT): wewnętrzne błędy w elektronikach
+800EBD	Niewłaściwa wersja Centrum przełączania (SZT)
+800EBF	Zamek 1 ma przełączenie krótkie po uszkodzeniu lub przełomie
+800EC0	Krótkość po masie
+800EC1	Osiągnięcie (do jazdy): Wielokrotne przebudzenie
+800EC2	Klosek 1 zawiesza się
+800EC3	Schlossnuss 1 nieprawdopodobne sygnał
+800EC4	Zamek 2 ma krótki przewód po uszkodzeniu lub złamanie przewodu
+800EC5	Krótkość po masie
+800EC7	Wykręta 2
+800EC8	Schlossnuss 2 nieprawdopodobne sygnał
+800ECA	Turkontakt FAT ma krótkość według masy
+800ECB	Turkontakt FAT przełomowe przepływ krótki do Ub
+800ECC	Turkontakt FAT nieprawdopodobne sygnały
+800ECD	Kontakcja: Wielokrotne przebudzenie
+800ECE	Turkontakt BFT ma krótki kurs według masy
+800ECF	Turkontakt BFT przełomowe przepływ włącza krótki do Ub
+800ED0	Turkontakt BFT nieprawdopodobne sygnały
+800ED1	Kontak pasażera: Wielokrotne przebudzenie
+800ED2	Turkontakt FAT_H ma krótkość według masy
+800ED3	Turkontakt FAT_H Przerwanie przewodu
+800ED4	Turkontakt FAT_H nieprawdopodobne sygnały
+800ED5	Kontakcie jazdy z tyłu: Wielokrotne przebudzenie
+800ED6	Turkontakt BFT_H ma krótki kurs według masy
+800ED7	Turkontakt BFT_H Przerwanie przewodów lub krótki przewód do Ub
+800ED8	Turkontakt BFT_H nieprawdopodobne sygnał
+800ED9	Kontakcja z tyłu: Wielokrotne przebudzenie
+800EDB	Sygnał Redundante FAS-Leitung Otwarty ładunek
+800EDC	Sygnał redundant FAS przewód krótki
+800EE0	Jednostka operacyjna systemy asystencji kierowcy (BEFAS)
+800EE5	Jednostka operacyjna systemy asystencji kierowcy (BEFAS) (LIN): funkcjonalne oświetlenie iBrake uszkodzone
+800EE6	Jednostka operacyjna Systemy asystencji kierowcy (BEFAS) (LIN): funkcjonalne oświetlenie silnikowe
+800EE7	Niewłaściwa wersja systemów obsługiwania jednostki jazdy (BEFAS),
+800EF0	Jednostka obsługi pamięci siedzącej kierowca: schemat jest włączony
+800EF4	Jednostka obsługi pamięć siedząca pasażera: zawieszony przełącznik
+800EF8	Jednostka operacyjna Siedząca pamięć kierowcy: wewnętrzne błędy w elektronikach
+800EFA	Jednostka obsługi Siedzenie pamięci pasażerów: błędy wewnętrzne w elektronikach
+800EFC	Nieprawidłowa wersja urządzenia obsługiwania pamięci siedzącej dodatkowe funkcje kierowcy
+800EFD	Nieprawidłowa wersja urządzenia obsługiwania pamięci siedzącej dodatkowe funkcje pasażera
+800F00	Wykładnik światła (LWR): rozbicie spluwy na jednym lub dwóch silnikach
+800F01	LWR nad napięciem
+800F02	LWR pod napięciem
+800F03	Wyrzuty kierowcy LWR
+800F04	Wyrządzenie o zasięgu światła (LWR): włączenie krótkie do jednego lub dwóch silników ruchowych
+800F05	LWR błędy środowiskowe lub nadtemperatura
+800F0A	Światło hamulcowe 2 z lewej strony nie działa
+800F0B	Światło hamulcowe 2 po prawej stronie jest uszkodzone
+800F0C	Wyjście światło hamulcowe 2 po lewej stronie ma skrót
+800F0D	Wyjście światło hamulcowe 2 po prawej stronie ma zamknięcie
+800F11	Moduł głównej oświetlenia LED (LHM) na lewo: błędy wewnętrzne urządzenia sterowania
+800F12	Moduł LED (LHM) na prawo: błędy wewnętrzne urządzenia sterowania
+800F13	Moduł głównej oświetlenia LED (LHM) po lewej stronie: uszkodzony światło reflektorne LED
+800F14	Moduł głównej oświetlenia LED (LHM) po prawej stronie: uszkodzony światło reflektorne LED
+800F15	Moduł głównej oświetlenia LED (LHM) po lewej stronie: uszkodzony światło odległe
+800F16	Moduł głównej oświetlenia LED (LHM) po prawej stronie: uszkodzony światło odległe
+800F17	Moduł światła LED (LHM) po lewej stronie: błędy w kodowaniu sprzętu
+800F18	Moduł światła LED (LHM) w prawo: błędy w kodowaniu sprzętu
+800F19	Moduł LED (LHM) po lewej stronie: błędy w komunikacji
+800F1A	Moduł LED (LHM) po prawej stronie: błędy w komunikacji
+800F1B	Moduł światła LED (LHM) po lewej stronie: nadtemperatura reflektorów po lewej
+800F1C	Moduł światła LED (LHM) po prawej stronie: nadtemperatura reflektorów po prawej
+800F1D	Moduł głównej oświetlenia LED (LHM) na lewo: Defekt powietrza 1
+800F1E	Moduł głównej oświetlenia LED (LHM) po prawej stronie: Defekt powietrza 1
+800F1F	Moduł głównej oświetlenia LED (LHM) na lewo: Defekt powietrza 2
+800F20	Moduł światła LED (LHM) po prawej stronie: Defekt powietrza 2
+800F21	Moduł światła LED (LHM) po lewej stronie: uszkodzony czujnik temperatury
+800F22	Moduł światła LED (LHM) po prawej stronie: Sensor temperatury uszkodzony
+800F23	Moduł światła LED (LHM) na lewo: pod napięciem LHM na lewo
+800F24	Moduł światła LED (LHM) na prawo: pod napięciem LHM na prawo
+800F25	Moduł głównej oświetlenia LED (LHM) na lewo: błąd w godzinie 30b w LHM na lewo
+800F26	Moduł LED (LHM) po prawej stronie: błąd w godzinie 30b w prawej stronie LHM
+800F28	Dalsze światło po lewej stronie jest uszkodzone
+800F29	Dalsze światło na prawej stronie jest uszkodzone
+800F2A	Wyjście odległe światło na lewo ma skrót
+800F2B	Wyjście odległe światło na prawej stronie jest krótkie
+800F2E	Nie udało się odtworzyć światła bi-xenonu
+800F2F	Światło odświeżeniowe na prawej stronie uszkodzone lub niewykonane odtwarzanie dla bi-xenonu
+800F30	Wyjście oświetlenie na lewo ma krótki zamknięcie
+800F31	Wyjście oświetlenie na prawej stronie ma krótkie zakończenie
+800F32	Jeden lub więcej wyjść przekroczyły liczbę dopuszczalnych cykli krótkotrwałych (kodujących)
+800F34	Światło pozycyjne po lewej stronie jest uszkodzone
+800F35	Światło pozycyjne po prawej stronie jest uszkodzone
+800F36	Wyjście oświetlenie pozycji na lewo ma krótki zakres
+800F37	Wyjście światło pozycyjne w prawo ma krótkie zakończenie
+800F3A	Niewykorzystane na lewo światła
+800F3B	Światła w niebieskich stronach
+800F3C	Wyjście światła mgła na lewo ma krótki zakres
+800F3D	Wyjście mgłaśników na prawo jest krótko zamknięte
+800F40	Wyświetlacz w kierunku jazdy z przodu na lewo uszkodzony
+800F41	Wykrywacz przodu prawy uszkodzony
+800F42	Wyjście wskaźnika kierunku jazdy wprost na lewej stronie ma skrót
+800F43	Wyjście wskaźnika kierunku jazdy w przód po prawej stronie jest krótko zamknięte
+800F44	Wyjście wskaźnika kierunku jazdy Dodatek po lewej stronie ma skrót
+800F45	Wyjście wskaźnika w kierunku jazdy Dodatek na prawo ma krótki zakres
+800F46	Wyświetlacz kierunku jazdy z tyłu na lewo uszkodzony
+800F47	Wykładnik kierunku jazdy w tylnej prawej części jest uszkodzony
+800F48	Wyjście wskaźników kierunku jazdy w tylnej części / dodatkowe po lewej stronie ma krótki zakres
+800F49	Wyjście wskaźników kierunku jazdy w tylnej części / Dodatek na prawej stronie ma krótki zakres
+800F4A	Wyświetlacz kierunku 2 z przodu na lewo uszkodzony
+800F4B	Wskaźnik kierunkowy 2 z prawej przodu uszkodzony
+800F4C	Wyjście wskaźnika kierunku 2 z przodu na lewo ma skrót
+800F4D	Wyjście wskaźnika kierunku jazdy 2 wprost po prawej stronie ma krótki zakres
+800F50	Szybkie zamknięcie bi-ksenonowego węża
+800F56	Zniknięcie lewego światła hamowania
+800F57	Światło hamulcowe na prawej stronie uszkodzone
+800F58	Wyjście światło hamulcowe po lewej stronie ma przełączenie krótkie
+800F59	Wyjście światło hamujące na prawo ma krótki zakres
+800F5C	Środkowe światło hamujące jest uszkodzone
+800F5D	Wyjście światło hamulcowe środkowe ma krótki zakończenie
+800F5F	Światło końcowe po lewej stronie jest uszkodzone
+800F60	Światło końcowe po prawej stronie w środku uszkodzone
+800F61	Wyjście światło końcowe lewo w środku jest krótkie.
+800F62	Wyjście światło końcowe w środku ma zamknięcie.
+800F65	Światło końcowe z lewej zewnętrznej defekt
+800F66	Światło końcowe na prawej zewnętrznej uszkodzone
+800F67	Wyjście światło końcowe lewo zewnętrzne ma zamknięcie krótkie
+800F68	Wyjście światło końcowe w prawo od zewnątrz ma krótkie zamknięcie
+800F6B	Niewłaściwe światło oznakowania
+800F6C	Wyjście oświetlenie znakowe ma krótki zakres
+800F6E	Wyjście oświetlenie wewnętrzne Front IB_IL ma skróty
+800F6F	Wynik oświetlenia wnętrza Fond IB_IL_2 ma krótki zakres
+800F70	Wyjście Color Switch KL58g Amb1 ma skrót
+800F71	Wyjście Color Switch KL58g Amb2 ma skrót
+800F72	Wyjście Klemme VA ma krótki koniec
+800F74	Niewłaściwe światło w mgle
+800F75	Światło w mgle na prawej stronie jest uszkodzone
+800F76	Wyjście mgłaśnia na lewo ma krótki zakres
+800F77	Wyjście mgłaśnia na prawo ma krótkie zamknięcie
+800F7A	Zniszczony lewy światło od tyłu
+800F7B	Światło od tyłu po prawej stronie nie działa
+800F7C	Wyjście tylne światło na lewej stronie jest zamknięte.
+800F7D	Wyjście tylne światło na prawo ma zamknięcie
+800F80	BFD lewy defekt
+800F81	BFD prawy defekt
+800F82	Wyjście BFD na lewo ma krótki termin
+800F83	Wyjście BFD w prawo ma krótki
+800F86	Światło dzienne / Światlo pozycjonalne lewo uszkodzone
+800F87	Światło dzienne / światło pozycyjne po prawej stronie jest uszkodzone
+800F88	Wyjście światła dziennego / światło pozycyjne po lewej stronie ma zamknięcie
+800F89	Wyjście światło dzienne / Światło pozycyjne po prawej stronie ma zamknięcie
+800F8A	Światło dzienne Bloki aktywne
+800F8C	Zwrócone na lewo defekt
+800F8D	Wykrzywione na prawej stronie defekt
+800F8E	Wyjście wywrócone na lewo ma krótki zakończenie
+800F8F	Wyjście zwrócone w prawo ma krótki zakończenie
+800F92	/ Witaj Światło / Aktywny blokada
+800F93	Światła domowe aktywne
+800F94	Wynik 58g jest krótki.
+800F96	Wyjście światła ostrzegawcze / światła wejściowe
+800F98	Wyjście światła wstępnego (OVT) jest krótko zamknięte
+800F9A	Oświetlenie wstępne (OVT) Wypłynęło zabezpieczenie termiczne
+800F9B	ELSV plawilizacja przełomowa Hallsensor Lange
+800F9C	ELSV Hallsensor Wersyfikacja pionowa krótkoterminowa według masy
+800F9D	ELSV Przerwa przewodów silnika Lange
+800F9F	ELSV plawilizacja przewodu przełomowego Hallsensor skłonność
+800FA0	Wykładnik ELSV Hallsensor Przesunięcie horyzontalne Krótki zakres po masie
+800FA1	ELSV Przerwanie przewodów
+800FA3	Glebki relay ELSV
+800FA5	ELSV maksymalna liczba przejazdów bloków przekroczonych
+800FA7	ELSV nadpłynność
+800FA8	ELSV pod napięciem
+800FA9	ELSV przekształcenie horyzontalne wywołało ochronę termiczną
+800FAA	ELSV wywołał termiczne zabezpieczenie
+800FAB	ELSV Niski opór między przewodami
+800FAC	ELSV Niski opór pomiędzy przewodami
+800FAE	Spójrz w lewo, napęd: nie osiągnięto końcowego uderzenia
+800FAF	Spójrz na prawo, napęd: nie osiągnięto końcowego uderzenia
+800FB0	Wypłynęły spojrzenie napędu
+800FB1	Sprzęt wylotówki z prawej strony uszkodzony
+800FB2	Przyczepki napędowe wyświetlenie lewo uszkodzone
+800FB3	Przyczepki napędowe okłady zewnętrzne prawe uszkodzone
+800FB4	Pozorność po prawej stronie
+800FB5	Pozornik prawy Poti defekt
+800FB6	Wypłynęte ogrzewanie lub elektro-chrom na lewo
+800FB7	Wypłynność ogrzewania odzwierciedlającego lub elektro-chromy prawej
+800FB8	Wyświetlenie nad napięciem
+800FB9	Wynik pod napięciem
+800FBA	Ogrzewanie odzwierciedlające lewo/prawe pod napięciem
+800FBB	Spójrzcie na lewo/prawe nadtemperatury.
+800FBC	Światłowy obudowa odbiór
+800FBD	Widok po prawej stronie: ostrzeżenie o zmianie torów informuje o wadze w widoku
+800FBE	Pozornik na lewo, ostrzeżenie o zmianie śladu (HC2): funkcja nie dostępna
+800FBF	Poświetlenie po prawej stronie, ostrzeżenie o zmianie śladu (HC2): funkcja nie jest dostępna
+800FC0	TMS po lewej: błędy LWR
+800FC1	TMS po prawej stronie: błędy LWR
+800FC2	Moduł sterowania reflektorem (TMS) w prawo: błąd kodujący lub timeout
+800FC3	Moduł kierowcy reflektorów (TMS) na lewo: błędy w kodzie lub timeout
+800FC4	Moduł sterowania reflektory (TMS) po prawej stronie: błędy środowiskowe (przekład/przekład, nadtemperatura)
+800FC5	Moduł sterowania reflektorów (TMS) na lewo: błędy w otoczeniu (przekład/przekład, nadtemperatura)
+800FC6	Moduł sterowania reflektorów (TMS) w prawo: błędy wewnętrzne
+800FC7	Moduł kierowcy reflektorów (TMS) na lewo: błędy wewnętrzne
+800FC8	LM_LIN błędy autobusowe TMS po lewej stronie
+800FC9	LM_LIN błędy autobusowe TMS w prawo
+800FCA	Potencjometr LWR: nieprawdopodobne
+800FCB	Światło (TMS) z lewej strony uszkodzone
+800FCD	Wyjście sterownika modułu reflektorów (TMS) na lewo ma krótki zakres
+800FCE	Światło (TMS) na prawej stronie jest uszkodzone
+800FCF	Wyjście kierowcy moduł reflektorów (TMS) na prawo ma krótki zakres
+800FD0	Światło do oznaczania konstrukcji/stron lewo uszkodzone
+800FD1	Światło do oznaczania stron na lewej stronie ma skrót
+800FD2	Światło do oznaczania stron zaprojektowanych jest uszkodzone po prawej stronie
+800FD3	Światło projektowe/wyznaczające stronę na prawej stronie ma zamknięcie
+800FD6	Moduł głównej oświetlenia LED (LHM2) po lewej stronie: niewyraźne stan funkcji oświetlacza
+800FD7	Moduł głównej oświetlenia LED (LHM2) po prawej stronie: Niewyraźne stan funkcji osłaniającego światło
+800FD8	Moduł kierowcy reflektorów (TMS3) na lewo: nieprawdopodobne zachowanie funkcja blink
+800FD9	Moduł sterowania reflektorów (TMS3) po prawej stronie: nieprawdopodobne zachowanie funkcja blink
+800FDA	Night Vision osoby zgłaszają błędy
+800FDB	iBrake zgłasza błędy
+800FDC	TLC zgłasza błędy
+800FE0	Wyłączenie światła parkowego 12h
+800FE1	Wyłączenie 12h
+800FE2	Światło awaryjne z przyczepą 15 aktywne
+800FE3	Światłowe awaryjne aktywne w prędkości
+800FF0	SMO Nadpłynność, podpłynności lub zbyt wysokie zużycie energii
+800FF1	SMO błędy czujnik elektrody górnej
+800FF2	SMO błędy czujnik elektrody w dole
+800FF3	SMO błędy peryferyjne 3
+800FF4	SMO błędy wewnętrzne
+800FF5	SMO Ochrona środowiska stale aktywna
+800FF6	SMO Ochrona środowiska w czasie aktywnym
+800FF7	SMO ochrona gier do najbliższego uruchomienia silnika była aktywna
+800FF8	SMO Ochrona gier tymczasowo aktywna
+800FF9	SMO: Nieprawidłowe parametryzowanie
+E5845F	Body-CAN: fizyczne błędy autobusu
+E58468	Body-CAN: błędy w sprzęcie, błędy protokołowe lub bus-off
+E58500	Status telegram DSC Timeout ST_STAB_DSC(371/173h)
+E58501	Telegrama obsługa sterownika Timeout EDIENING_LENKSTOCK(494/1EEh)
+E58502	Telegram Wysokość pojazdu filtrano Timeout HGLV_VEH_FILT (228/E4h)
+E58503	Telegram obsługa wiązki napęd Timeout EDIENING_LENKSAULE(490/1EA)
+E58504	Telegrama sterowanie Elektrochromem Blending Timeout CTR_EC_ABBLENDEN(646/286h)
+E58505	Telegrama sterowanie odległym światłem asystent Timeout CTR_MAB_ASST (658 / 292h)
+E58506	Telegram Status-AHM Timeout STAT_ANHAENGER(740/2E4h)
+E58507	Nieprawidłowy sygnał CAN prędkość_pojazd_poważność (V_VEH_COG)
+E58508	Telegram Status Światło Timeout STAT_Światło(788/314h)
+E58509	Telegrama prędkość Timeout V_VEH(417/1A1h)
+E5850A	Telegram Gierrate Timeout VYAW_VEH(415/19Fh)
+E5850B	Telegraf Status przyczepności Timeout KLEMMEN(303/12Fh)
+E5850C	Nieprawidłowe status telegramy Światło STAT_FAHRLICHT
+E5850D	Nieprawidłowe telegramy wciskają KLEMEN
+E5850E	Telegram Crash Timeout CRASH (510 / 1FEh)
+E5850F	Nieprawidłowe dane telegramy łącze napędowe 2 DT_PT_2(1017/3F9h)
+E58510	Telegraf dane napędowe 2 Timeout DT_PT_2(1017/3F9h)
+E58511	Telegram Powermanagement Timeout POWERMGMT_CTR_COS(947 / 3B3h)
+E58512	Telegrama węzła przedniej osi Efektywny Timeout STEA_FTAX_EFFV(770/302h)
+E58513	Niewykorzystuje CAN-Signal Lenkwinkel_Vorderachse_effektiv (STEA_FTAX_EFFV)
+E58514	Nieprawidłowy sygnał CAN (VYAW_VEH)
+E58515	Nieprawidłowe sygnały CAN o wysokości_pojazdu_filtrowane z przodu / tyłu (HGLV_VEH_FILT_RLH, HGLV_ VEH_FELT_RRH, H GLV_VEh_FILt_FLH, HHLV_VE H_FIL T_FRH)
+E58516	Władze precrash
+E58517	Telegram Precrash Timeout
+E58518	Telegram Objekt dane bez stopnia asystenta światła odległego Timeout (149/95h)
+E58520	Moduł głównej oświetlenia LED (LHM2) na lewo: Timeout status message ST_LP_EX_FE_2_LH (1FBh)
+E58521	Moduł głównej oświetlenia LED (LHM2) po prawej stronie: Timeout status message ST_LP_EX_FE_2_RH (1FDh)
+E58522	Moduł kierowcy reflektorów (TMS3) na lewo: wiadomość o statusie Timeout ST_LP_EX_FE_1_LH (1E0h)
+E58523	Moduł sterowania reflektorów (TMS3) po prawej stronie: Timeout status message ST_LP_EX_FE_1_RH (1E0h)
+E58524	Status telegramu NiVI Timeout STA_NIVI(545/21Eh)
+E58526	Telegram wyświetlanie_LDM_2 Timeout DISP_LDM _2(827/33Bh)
+E58528	Telegram Status System ostrzegawczy o opuszczeniu śladu Timeout ST_TLC(807/327h)
+E58530	Nieprawidłowe sygnały moduł głównej oświetlenia LED (LHM2) po lewej stronie: status ST_LP_EX_FE_2_LH (1FBh)
+E58531	Nieprawidłowe sygnały moduł głównej oświetlenia LED (LHM2) po prawej stronie ST_LP_EX_FE_2_RH (1FDh)
+E58532	Nieprawidłowe sygnały Moduł sterowania reflektorem (TMS3) po lewej stronie: status ST_LP_EX_FE_1_LH (1E0h)
+E58533	Nieprawidłowe sygnały Moduł sterowania reflektorem (TMS3) po prawej stronie: status ST_LP_EX_FE_1_RH (1E6h)
+E58534	Telegraf widoczny_system pomocy kierowcy Timeout DISP_DRASY(796/31Ch)
+E58BFF	DM_TEST_COM
+E58C3D	Spogląd (ASP): Nieoczekiwany LIN Slave
+E58C3E	K_LIN_1 Bus Error widok z lewej
+E58C3F	K_LIN_1 Bus Error widok w prawo
+E58C42	K_LIN_1 Autobus Error (BUS ERROR)
+E58C43	K_LIN_1 Autobus Error System obsługiwania pamięci siedzącej
+E58C44	K_LIN_1 BUS ERROR
+E58C4A	Funkcja dodatkowa pamięci siedzenia Kierowca: nieoczekiwany LIN Slave
+E58C4B	Funkcja dodatkowa pamięci siedzenia Kierowca: nieoczekiwany LIN Slave
+E58D5D	Jednostka operacyjna systemy obsługi kierowcy (BEFAS): Nieoczekiwany LIN Slave
+E58D5E	K_LIN_8 Autobus Error Operating Unit (BEL)
+E58D5F	K_LIN_8 Bus Error Operating Unit Driver Assistance Systems (BE_FAS)
+E58D60	K_LIN_8 Bus liczba nieautoryzowanych startów przekroczona
+E58D62	K_LIN_8 Bus Error Smart-Opener(SMO)
+E58D63	Smart-opener (SMO): nieoczekiwany LIN Slave
+E58E7E	Timeout LIN status wiadomości LED moduł głównego światła (LHM) w lewo
+E58E7F	Timeout LIN status wiadomości LED moduł głównego światła (LHM) w prawo
+FFFFFF	nieznane miejsce błędu

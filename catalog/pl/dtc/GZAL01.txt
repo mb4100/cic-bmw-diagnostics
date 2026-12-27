@@ -1,0 +1,23 @@
+024600	Aktywny sposób oszczędności energii
+024608	Kodowanie: urządzenie sterowania nie jest kodowane
+024609	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02460A	Kodyzacja: nieważne podpisywanie danych kodujących
+02460B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02460C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF46	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805680	Spotlight: krótkoterminowy katode
+805681	Przekazywanie LED: krótkotrwałe
+805682	Spotlight: Przerwanie przewodów
+805683	Światło projektowe: krótkoterminowy katode
+805685	Światło konstrukcyjne: przerwanie przewodów
+805686	Niewłaściwy silnik
+805687	Niewłaściwy kierowca silnika
+80568B	Wyłączenie z powodu nadtemperatury
+80568F	Pod napięciem
+805690	Nadpłynność
+805695	Wiadomość 0x22C (CTR_GZA)
+805696	Sygnał CTR_GZADL ungultig
+805697	Sygnał podatkowy: Światło docelowe niewłaściwe
+DA8514	B2-CAN Moduł sterowania Autobus OFF
+DA8BFF	Wykrywanie błędów w sieci tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

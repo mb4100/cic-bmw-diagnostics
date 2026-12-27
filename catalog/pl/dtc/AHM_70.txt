@@ -1,0 +1,86 @@
+009DE8	Błąd jednostki sterowania AHM: błąd logiczny / błąd pamięci
+009DE9	Modu energetycznego aktywnego
+009DEA	Błąd jednostki sterowania AHM: błąd kierowcy / ciągły krótokręt
+009DEB	Światło hamulcowe AHM: uszkodzona lampa lub otwarty obwód
+009DEC	Wykręcanie w lewo AHM: zepsuta lampa lub otwarty obwód
+009DED	AHM migające z prawej strony: zepsuta lampa lub otwarty obwód
+009DEE	AHM dolna lewej: zepsuta lampa lub otwarty obwód
+009DEF	AHM w dół prawo: zepsuta lampa lub otwarty obwód
+009DF0	Światło odwracające AHM: uszkodzona lampa lub otwarty obwód
+009DF1	Światło mgły AHM: uszkodzona lampa lub otwarty obwód
+009DF2	AHM Stop / Turn Light Left: przeciążenie lub krótkotręt do ziemi
+009DF3	AHM zatrzymać / odwrócić światło w prawo: przeciążenie lub krótkotręt do ziemi
+009DF4	AHM Tail And License: przeciążenie lub krótkotręt do ziemi
+009DF5	Światło odwracające AHM: przeciążenie lub krótkotręt do ziemi
+009DF6	AHV: uznawana pozycja pośrednia
+009DF7	Światło hamulcowe sygnału sprzętowego AHM: obwód otwarty lub obwód krótki do ziemi
+009DF8	Interfejs AHV: otwarty obwód lub krótki obwód do ziemi
+009DF9	Sygnał sprzętowy AHM błyszczący: obwód otwarty lub obwód krótki do ziemi
+009DFA	Terminal AHM 30f_b: brak zasilania / przerwania
+009DFB	Terminal AHM 30f_a: brak zasilania / przerwania
+009DFC	Światło zatrzymujące sygnał sprzętowy AHM: uszkodzenie linii z kontaktem z napięciem pokładowym
+009DFD	Interfejs AHV: uszkodzenie linii w kontakcie z napięciem pokładowym
+009DFE	Sygnał sprzętowy AHM błyszczący: uszkodzenie linii z kontaktem z napięciem pokładowym
+009DFF	Światło hamulcowe AHM: przeciążenie lub krótkotręt do ziemi
+009E00	AHM błyszczące w lewo: przeciążenie lub krótkotręt do ziemi
+009E01	AHM błyskawica z prawej strony: przeciążenie lub krótkotręt do ziemi
+009E02	AHM dolna lewej strony: przeciążenie lub krótkotręt do ziemi
+009E03	AHM w dół prawo: przeciążenie lub krótkoobwodzenie do ziemi
+009E04	Światło odwracające AHM: przeciążenie lub krótkotrwałość do ziemi
+009E05	Światło mgły AHM: przeciążenie lub krótkotrwałość do ziemi
+009E06	AHM Stop / Turn Light Left: złamana lampa lub otwarty obwód
+009E07	AHM Stop / Turn Light Right: złamana lampa lub otwarty obwód
+00AAA8	AHM Tail And License: złamana lampa lub otwarty obwód
+00AAA9	Światło odwracające AHM: zepsuta lampa lub otwarty obwód
+00AAAA	Terminal AHM 30f_a: pod napięciem < 10,5 voltów
+00AAAB	Terminal AHM 30f_b: pod napięciem < 10,5 voltów
+00AAAC	AHM terminal 30f_a: nadmiar> 15,5 voltów
+00AAAD	AHM terminal 30f_b: nadmiar> 15,5 voltów
+00AAAE	Bottom AHM: shutdown due to undervoltage
+00AAAF	Kodujące_Wydarzenie_Nie_Kodowane
+00AAB0	AHV: Błąd jednostki sterowania wewnętrznego
+00AAB1	AHV: Wykryto napięcie pod napięciem
+00AAB2	AHV: Wykryte nadpłynność
+00AAB3	Przesunięcie krótkotrwałe czujnika AHV-Hall lub przerwanie do minus
+00AAB4	Przesłanki krótkotrwałe czujnika AHV Hall do pozytywnej
+00AAB5	silnik AHV: usterka lub awaria mechaniczna
+00AAB6	Silnik AHV: line break
+00AAB7	silnik AHV: krótkoobwodny do ujemnego
+00AAB8	Silnik AHV: krótkociąg do pozytywny
+00AAB9	Silnik AHV: wyłączenie prądu nadprzyrządowego
+00AABA	Silnik AHV: Oferta osiągnęła limit bieżący
+00AABB	AHV: niepowodzone zwiększenie
+00AABC	AHV: Łatwo nie udało się
+00AABD	AHV: Nie inicjowane
+00AABE	Wykładnik mikrowyłącznika: przerwanie linii lub krótki obwod
+00AABF	AHV: CRC_Wyliczenie fałszywe
+00AAC0	AHV: v> 0 km/h z silnikiem AHV sterowania diagnostycznym
+00AAC1	Przycisk AHV: usterka lub usterka linii z krótkim układem do ujemnego
+00AAC2	Sensor końcowy AHV 1: przerwanie linii
+00AAC3	Czujnik końcowy AHV 1: krótki ruch do pozytywnego
+00AAC4	Czujnik końcowy AHV 1: obwód krótki do minus
+00AAC5	Czujnik końcowy AHV 2: przerwanie linii
+00AAC6	Czujnik końcowy AHV 2 Krótkoobwodzenie do pozytywnego
+00AAC7	Czujnik końcowy AHV 2: obwód krótki do minus
+00AAC8	AHM przeszedł nieważny sygnał CAN: Status_Klemme_15
+00AAC9	AHM przeszedł nieważny sygnał CAN: Status_Klemme_50
+00AACA	AHM przeszedł nieważny sygnał CAN: Status_Kontakt_Heckklappe
+00AACB	AHM przeszedł nieważny sygnał CAN: Status_Kontakt_Heckscheibe
+00AACC	AHM przeszedł nieważny sygnał CAN: Alive_Geschwindigkeit
+00AACD	AHM przeszedł nieważny sygnał CAN: Geschwindigkeit_Fahrzeug
+00AACE	AHM przeszedł nieważny sygnał CAN: stan jazdy pojazdu
+00E544	Autobus K-CAN: wykryto wadę
+00E547	K-CAN: Autobus modułu sterowania wyłączony
+00E548	Lin bus: AVS nie odpowiada
+00E54B	Błąd komunikacyjny LIN
+00E554	Przesłanie uderzające (0x1F6): Niepowodzenie
+00E555	Dane o silniku przesyłania (0x1D0): Niepowodzenie
+00E556	Prędkość przesyłania K-CAN (0x1A0): niepowodzenie
+00E557	Kilometraż wiadomości / zakres (0x330): Niepowodzenie
+00E558	Status terminale wiadomości (0x130): Niepowodzenie
+00E559	Stan światła przesyłania (0x21A): Nieprawidłowy
+00E55A	Wysyłanie zasilania w czasie dalszego monitorowania (0x3BE): Nieprawidłowość
+00E55B	Informacja o usłudze elektronicznej
+00E55C	Status wiadomości DSC K-CAN (0x19E): Niepowodzenie
+00E55D	Status wiadomości Central HK (0x0F2): Niepowodzenie
+00FFFF	nieznana wina

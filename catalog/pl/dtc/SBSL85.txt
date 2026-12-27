@@ -1,0 +1,141 @@
+009528	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego1
+009529	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+00952A	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+00952B	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+00952C	Przecinek krótki lub przerwa obwód detonacyjny przyłącza obszaru niskiego3
+00952D	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego3
+00952E	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego w dół4
+00952F	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego4
+009530	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego w dół5
+009531	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego5
+009532	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego6
+009533	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego6
+009534	Zwycięstwo wartości ograniczającej niższej wartości ASE
+009535	Kontrola napięcia ASE Górna wartość ograniczająca poniżej docelowej wartości
+009536	Stack overflow
+009537	OC3 błąd w komunikacji
+009538	OC3 Error
+009539	OC3 pamięć danych
+00953A	OC3 nie jest włączony
+00953B	Discharge or passenger airbag faulty
+00953C	OC3 Pre load
+00953D	coding incomplete
+009828	Wojskowy reset UP
+009829	Połączenie z systemem monitorowania czasu
+00982A	Nielegalny opcode UP
+00982B	nieprawidłowy numer ciała
+00982C	Wady w czasie systemu
+00982D	Identyfikator czasu wyjścia 01H (STVL)
+00982E	Identyfikacja przedawnienia 02H (z zastrzeżeniem)
+00982F	Identyfikator czasu 03H (STVR)
+009830	Identyfikator czasowy 04H (z zastrzeżeniem)
+009831	Identyfikator czasu wyjścia 05H (Reserved/SBSL_Y)
+009832	Identyfikacja czasu upływu 06H (z zastrzeżeniem)
+009833	Identyfikator czasu 07H (SBSR_Y)
+009834	Identyfikacja wygaśnięcia 08H (rezerwowana)
+009835	Timeout ID 09H (central_Y; E85: SIM/E6x: SFZ)
+009836	Identyfikator czasu wyjścia 0AH (E85: SIM/E6x: SGM)
+009837	Identyfikator Timeout ID 0BH (Reserved/SBSL_X)
+009838	Identyfikator czasu wyjścia 0CH (SBSR_X)
+009839	Timeout ID 0DH (central_X; E85: SIM/E6x: SFZ)
+00983A	Timeout ID 11H (SBSR battery wire)
+00983B	Identyfikacja wygaśnięcia czasu 12H (przepisana/SBSL drutka baterii)
+00983C	Timeout ID 20H (Zarezerwowana/SBSL ocena zajęć miejsc)
+00983D	Timeout ID 21H (uznanie zajęć miejsc siedzących w SBSR)
+00983E	Przerwanie linii ZK
+00983F	Identyfikator Timeout ID 71H (E85: SIM/E6x: Status SGM)
+009840	Kodujące dane
+009841	coding data wrong
+009842	PDC_3: do kilku telegramów
+009843	PDC_3: Błąd danych w telegramach
+009844	PDC_3: Wypłata w transferze
+009845	Nieprawdopodobna ciężkość awarii
+009846	Okres detonacyjny H/L-Side-Switch1 (E85: przednia airbag lewej fazy 1/E6x: Aktywny opon głowy lewej)
+009847	Okres detonacji krótkotrwałej1 (E85: przednia airbag lewej fazy 1/E6x: Aktywny opon głowy lewej) do ziemi
+009848	Okres detonacji krótkociągnięcia1 (E85: przednia airbag lewej fazy 1/E6x: Aktywny opon głowy lewej) do Ubatt
+009849	Resistor detonation pill detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest left) to small
+00984A	Resistor detonation pill detonation circuit1 (E85: front airbag left stage 1/E6x: Active headrest left) to huge
+00984B	Okres detonacyjny pigułek do detonacji opornych1 (E85: przednia torebka powietrzna lewej fazy 1/E6x: Aktywny opon głowy lewej) nie mierzony
+00984C	Działalność wybuchu (E85: front airbag left stage 1/E6x: Active headrest left)
+00984D	Okres wybuchu napięcia1 (E85: przednia airbag lewej fazy 1/E6x: Aktywny opon głowy lewej) N.I.O.
+00984E	Detotacja w zakresie zdolności do detonacji (E85: front airbag left stage 1/E6x: active headrest left)
+00984F	coding/configuration detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest left)
+009850	Przerwanie obwód wyładowy obwód detonacyjny1 (E85: przednia torebka powietrzna lewej etapy 1/E6x: Aktywny opon głowy lewej)
+009851	Obwod do detonacji H/L-Side-Switch2 (E85: przednia torebka powietrzna w lewo etap 2/E6x: Aktywny opon głowy w prawo)
+009852	Okres detonacyjny krótkoterminowy2 (E85: przednia airbag lewej etapy 2/E6x: Aktywny opon głowy w prawo) do ziemi
+009853	Okres wybuchu krótkociągnięty2 (E85: przednia airbag lewej etapy 2/E6x: Aktywny opon głowy prawe) do Ubatt
+009854	Resistor detonation pill detonation circuit2 (E85: front airbag left stage 2/E6x: active headrest Right) to small
+009855	Resistor detonation pill detonation circuit2 (E85: front airbag left stage 2/E6x: Active headrest Right) to huge
+009856	Okres detonacji pigułek do detonacji z rezystorem2 (E85: przednia torebka powietrzna lewej etapy 2/E6x: Aktywny podpożycz głowy w prawo) nie mierzony
+009857	Okruh detonacyjny przerwania2 (E85: przednia airbag lewej etapy 2/E6x: Aktywny opony głowy prawe)
+009858	Okruh detonacyjny napięcia2 (E85: przedni airbag lewej etapy 2/E6x: Aktywny opon głowy prawe) niezależnie od miejsca pracy
+009859	Pojemność detonacji obwód detonacyjny2 (E85: przednia airbag lewej etapy 2/E6x: Aktywny opon głowy prawe) niezależne
+00985A	okład detonacyjny kodujący/konfiguracyjny2 (E85: przednia airbag lewej etapy 2/E6x: Aktywny opon głowy prawe) disonant
+00985B	Przerwanie obwód wyładowania obwód detonacyjny2 (E85: przednia airbag lewej etapy 2/E6x: Aktywny opon głowy prawe)
+00985C	Obwod oddziaływania H/L-Side-Switch3 (po lewej stronie napędowca pasów siedzących)
+00985D	Okres wybuchu krótkotrwałkowy3 (po lewej stronie napędownik pasów siedzących) do ziemi
+00985E	obwód detonacyjny krótkowy3 (po lewej stronie napędownik pasów siedzących) do Ubatt
+00985F	Okres detonacji pigułek do detonacji rezystorowych3 (po lewej stronie napędowca pasów siedzących) do małych
+009860	Resistor detonation pill detonation circuit3 (seat belt tensioner left) to huge
+009861	Okres detonacji pigułki detonacyjnej z rezystorem3 (po lewej stronie napędowca pasów siedzących) nie mierzony
+009862	Okres detonacyjny przerwania3 (po lewej stronie napędowca pasów siedzących)
+009863	Okres detonacyjny napięcia3 (po lewej stronie napędowca pasów siedzących) N.O.
+009864	Pojemność detonacji obwód detonacyjny3 (po lewej stronie napędowca pasów siedzących) N.O.
+009865	obwodek detonacyjny kodujący/konfiguracyjny3 (po lewej stronie napędowca pasów siedzących) disonant
+009866	Przerwanie obwód wyładowy obwód detonacyjny3 (po lewej stronie napędownik pasów ESeat)
+009867	Środek detonacyjny H/L-Side-Switch4 (E85: tylna lewej bocznej airbag/E60,E61: tylna lewa toraksowej airbag/ E63,E64: przednia lewa kolanowa airbag)
+009868	Okres detonacyjny krótkotrwałkowy4 (E85: airbag boczny lewy/E60,E61: airbag toraksowy tylny lewy/ E63,E64: airbag kolanowy przedni lewy) do ziemi
+009869	Okres detonacyjny krótkotrwałkowy4 (E85: airbag boczny lewej/E60,E61: airbag toraksowy tylne lewej/ E63,E64: airbag kolanowy przednie lewej) do Ubatt
+00986A	Okres detonacji pigułki detonacyjnej opornej4 (E85: airbag boczny lewy/E60,E61: airbag klatki piersiowej z tyłu lewej/E63,E64: airbag kolanowy przednie lewe) do małych
+00986B	Okres detonacji pigułki detonacyjnej opornej4 (E85: z lewej strony airbag/E60,E61: z lewej tylnej części toraksu airbag/ E63,E64: z przedniej i lewej strony kolana airbag) do ogromnego
+00986C	Okres detonacji pigułki detonacyjnej opornej4 (E85: airbag boczny lewy/E60,E61: airbag toraksowy tylny lewej/E63,E64: airbag kolanowy przedni lewy) nie mierzony
+00986D	Okres detonacji przerwania4 (E85: airbag boczny lewy/E60,E61: airbag toraksowy tylny lewy/ E63,E64: airbag kolanowy przedni lewy)
+00986E	Okres detonacji napięcia4 (E85: airbag boczny lewy/E60,E61: airbag toraksowy tylny lewy/ E63,E64: airbag kolanowy przedni lewy) niezależne dane
+00986F	Pojemność detonacji obwód detonacyjny4 (E85: airbag boczny lewy/E60,E61: airbag toraksowy tylny lewy/ E63,E64: airbag kolanowy przedni lewy) niepoważne
+009870	kodowanie/konfiguracja obwodu detonacyjnego4 (E85: airbag boczny lewy/E60,E61: airbag toraksowy tylny lewej/E63,E64: airbag kolanowy przednie lewe) disonant
+009871	Przerwanie obwód detonacyjny obwodu wyładowania4 (E85: boczny airbag w lewo/E60,E61: tylna lewej toraksowej airbag w tylnej lewej stronie/E63,E64: przednia lewej stronie kolanowej airbag)
+009872	Obwod detonacyjny H/L-Side-Switch5 (E85: rezerwowany/E6x: tylna lewej części napędownicy pasów siedzących)
+009873	obwód wybuchowy krótko przecinany5 (E85: rezerwowany/E6x: tylna lewej strona napędowa pasów siedzących) do ziemi
+009874	Okres detonacyjny krótkotrwałkowy5 (E85: rezerwowany/E6x: z tyłu lewej strony napędowca pasów siedzących) do Ubatt
+009875	Okres detonacji pigułki detonacyjnej opornej5 (E85: rezerwowany/E6x: z tyłu w lewo napędownik pasów siedzących) do małej
+009876	Okres detonacji pigułki detonacyjnej rezystorowej5 (E85: rezerwowany/E6x: z tyłu w lewo napędownik pasów siedzących) do ogromnego
+009877	Okres detonacji pigułki detonacyjnej opornej5 (E85: rezerwowany/E6x: z tyłu lewej strony napędowca pasów siedzących) nie mierzony
+009878	Okres detonacyjny przerwania5 (E85: rezerwowany/E6x: z tyłu lewej strony napędownicy pasów siedzących)
+009879	Okres detonacyjny napięcia5 (E85: Zatrzymany/E6x: Po lewej stronie tylnego napędownika pasów siedzących) N.O.
+00987A	Szybkość wybuchu obwód wybuchowy5 (E85: rezerwowany/E6x: tylna lewej część napędownicy pasów siedzących) N.O.
+00987B	obwód detonacyjny kodujący/konfiguracyjny5 (E85: rezerwowany/E6x: napędownik pasów siedzących z tyłu w lewo) disonant
+00987C	Przerwanie obwód wyłączający obwód detonacyjny5 (E85: rezerwowany/E6x: z tyłu lewej strony napędowca pasów siedzących)
+00987D	Okres detonacyjny H/L-Side-Switch 6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe)
+00987E	Okres wybuchu krótkociągnięty6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe) do ziemi
+00987F	Okres wybuchu krótkowy6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe) do Ubatt
+009880	Okres detonacji rezystorowych tabletek do detonacji6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe) do małych
+009881	Okres detonacji pigułki rezystorowej do detonacji6 (E85: Airbag kolanowy/E6x: Head-Airbag lewej) do ogromnej
+009882	Okres detonacji pigułek do detonacji opornych6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe) nie mierzony
+009883	Okruh detonacyjny przerwania6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe)
+009884	Okres detonacji napięcia6 (E85: Airbag kolanowy/E6x: Head-Airbag lewej) niezależny
+009885	Okruh detonacyjny o mocy wybuchowej6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe)
+009886	obwodzenie detonacyjne kodujące/konfiguracyjne6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe)
+009887	Przerwanie obwód wyładowy obwód detonacyjny6 (E85: Airbag kolanowy/E6x: Head-Airbag lewe)
+009888	Sensor przyspieszania x: Offset do dużego
+009889	błędy Sensor przyspieszenia x: wartość samokontroli do kilku
+00988A	Sensor przyspieszenia x: samokontrola wartości do dużej
+00988B	Sensor przyspieszania y: Offset do dużego
+00988C	Błąd Sensor przyspieszenia y: wartość samokontroli do kilku
+00988D	Sensor przyspieszenia y: samokontrola wartość do dużej
+00988E	Błąd stanu Sensor przyspieszenia
+00988F	Przełącznik w hallu
+009890	Przełącznik w hallu nieprawdopodobna wartość mierzona
+009891	Wykluczanie przełącznika
+009892	Error w trasach alarmu
+009893	Przerwanie SBE1
+009894	SBE1 skrócony
+009895	Błąd komunikacyjny SBE1
+009896	Algorytmowe parametry niezgodne
+009897	EAM parametry niespójne
+009898	Aktywowana detonacja
+009899	Nieprawidłowe monitorowanie COP
+00989A	Zarezerwowane
+00989B	Zarezerwowane
+00989C	Zarezerwowane
+00989E	Nieprawidłowy zasilacz prądu (E85: SIM/E6x: SGM)
+00FFFF	Nieznana lokalizacja błędu

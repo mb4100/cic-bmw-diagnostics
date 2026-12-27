@@ -1,0 +1,728 @@
+021C00	SC-VSM Modu oszczędności energii aktywny VSM
+02FF1C	SC-DM TEST_APPL
+480002	Gotowość do działania
+480004	Gotowość operacyjna TLC
+480005	Gotowość sterowania przyczepami [prawidłowy do F001-08-09-I510]
+480006	KL30 Niskiego napięcia
+480007	KL30 nadpłynność
+480008	Flexray - sporadyczne błędy autobusowe (Flexray asynchronne)
+480009	S-CAN Bus błędy
+48000A	Error mode porównanie numer jazdy
+48000F	Wykładnia motoryzacyjna WSZYSTKIE nieprzyjemna
+480010	Węzeł umieszczania silnika HSR nieważny
+480011	SZL ponownie wbudowany
+480012	AL wolna synchronizacja węglowa
+480013	AL w trybie przerwy i pojazd obraca się
+480014	AL nieaktywny i pojazd obracający się
+48001F	Wyłączenie głównych komputerów
+480020	Wyłączenie komputerów monitorujących
+480021	Wyłączenie zabezpieczeń komputerów monitorujących
+480023	Opieki ruchome
+480024	Wykręcenie napędu
+480025	Wykręcenie bezpieczeństwa hamulca
+480026	Zarządzanie stanem parkowym
+48002A	Gotowość pedalu
+48002C	Gotowość budżetowa
+48002D	Gotowość kombinowa
+48002E	Gotowość sterowania silnikiem
+480032	DSC ANZ niemożliwe do uznania
+480033	OBR OFFSET Działalność
+480035	Prawa SRR
+480036	Po prawej SRR
+480037	SRR R Sensor SG błęd
+480038	SRR R Sensor błędów czasowych
+480039	SRR L Sensor SG błędy
+48003A	SRR L Sensor błędu czasowego
+48003B	SG błędy LRR/FRR Status
+48003C	Wykorzystany LRR/FRR (algorytm fuzji LDM)
+480043	Mód błędu ze względu na budowę w samodzielnym badaniu - nie udało się wykonać wstępnej próby
+480045	Tryb błędny ze względu na budowę w samoczynnym badaniu - nie udało się przeprowadzić cyklicznego testu
+480046	Mód wstania rolnego jest aktywny
+480048	Gotowość systemu kamery
+480049	Gotowość czujników radarowych
+48004A	Gotowość aktywatora wibracji
+48004B	Gotowość do działania Oświetlenie zewnętrzne ostrzeżenie (od F001_09_03 tylko na lewo) [prawidłowe do F001-09-09-I450]
+48004C	Przygotowanie do działania klawiszu ślad zmiany ostrzeżenie
+48004D	Przygotowanie do działania klawisze ostrzeżenie o opuszczeniu śladu
+48004F	Operationsbereitschaft Sensor Fahr-Light
+480051	Gotowość operacyjna System dynamiki pionowej
+480052	Gotowość obsługiwania błyskotliwego sterowania [prawidłowy do F001-08-09-I510]
+480055	EVV sporadycznych błędów
+480056	EVV Przerwanie obwodu
+480057	EVV masa krótkoterminowa w stosunku do Low Side
+480058	EVV krótkoterminowy Clamp 30 przeciwko Low Side
+480059	EVV masa krótkoterminowa w stosunku do High Side
+48005A	EVV krótkotrwałe przyczep 30 przeciwko High Side
+48005B	EVV krótkotrwałe wywieranie kolei
+48005C	EWS niewykrywalnego krótkoterminowego w stosunku do masy
+48005D	EWV niewykrywalnego krótkoterminowego przepisu przeciw klęskom 30
+48005E	Servo sporadycznych błędów
+48005F	Servo przerwanie obwodu
+480060	Serwo masa krótkoterminowa w stosunku do Low Side
+480061	Servo krótkotrwałe zmarszczki 30 przeciwko Low Side
+480062	Serwo masa krótkoterminowa w stosunku do High Side
+480063	Servo krótkotrwałe zmniejszenie 30 przeciwko High Side
+480064	Serwo krótkoterminowe obwodzenie węglowe
+480065	Servo niewykrywalnego krótkoterminowego przepływu do masy
+480066	Servo niewykrywalnego krótkoterminowego przepływu przeciw klęskom 30
+480067	Wysoki poziom VL napięcia zasilania
+480068	Wysokość VL napięcie pomiarowe duże U max
+480069	Wysokość VL napięcie pomiarowe mniejsze niż U min
+48006A	Wysoki poziom VR napięcie zasilania
+48006B	Wysokość VR napięcie pomiarowe duże U max
+48006C	Wysokość VR napięcie pomiarowe mniejsze U min
+48006D	Wysoki poziom HL napięcia zasilania
+48006E	Wysokość HL napięcie pomiarowe duże U max
+48006F	Wysokość HL napięcie pomiarowe mniejsze niż U min
+480070	Wysoki poziom HR napięcie zasilania
+480071	Wysokość HR napięcie pomiarowe duże U max
+480072	Wysokość HR napięcie pomiarowe mniejsze U min
+480073	Wypłaty czujników przyspieszania: dane adaptacyjne dla tolerancji czujnika do maksymalnej wartości
+480075	AL w trybie błędu
+480076	AL w nieodefiniowanym stanie maszyny państwowej
+480078	AL w trybie roboczym
+480079	AL AGB (dynamika zbyt mała, wielkość błędu zbyt duża)
+48007C	HC1 System kamery
+48007D	HC1 Kombi instrument [prawnie obowiązujący do F001-08-09-I510]
+48007E	HC1 system sterujący
+48007F	HC1 System dynamicznego wzorcowego (prawidłowy do F001-08-09-I510)
+480080	HC1 gotowość do działania EPS
+480082	Pomyśl o błędach CPU1 z powodu SU_TIMEOUT
+480083	błędny modus CPU1 z powodu ECC
+480084	Pomyśl o błędzie w trybie CPU1 z powodu IPC.
+480085	błędny modus CPU1 z powodu CPU2_MODE
+480086	błąd w trybie CPU1 z powodu CPU2_SW
+480087	Flexray asynchronny [prawidłowy do F001-09-08-I450]
+480088	błędny sposób CPU1 z powodu OS_ASYNC
+480089	błąd w trybie CPU1 z powodu RESET_CPU2
+48008A	Pomyśl o błędzie w trybie CPU1 z powodu DIV_CALC
+48008B	błąd w trybie CPU1 z powodu CODING_DATA
+48008C	błąd w trybie CPU1 z powodu EXCEPTION_CPU
+48008D	błąd w trybie CPU1 z powodu FMPLL_LOC
+48008E	błąd w trybie CPU1 z powodu FMPLL_LOL
+48008F	Pomyśl o tym.
+480090	błędny tryb CPU1 z powodu ERR_VOL_TLE
+480091	błędny tryb CPU1 z powodu ERR_VOL_LM
+480092	błędny tryb CPU1 z powodu DMA
+480093	Pomyśl o błędnym trybie CPU1 w związku z terminem OS
+480094	Pomyśl o błędzie w trybie CPU1 z powodu stackoverflow systemu OS Sys
+480096	błędny modus CPU2 z powodu ECC
+480097	Pomyśl o błędzie w trybie CPU2 z powodu IPC
+480098	błędny modus CPU2 z powodu CODING_DATA
+480099	błąd CPU2 z powodu EXCEPTION_CPU
+48009A	błędny modus CPU2 z powodu FMPLL_LOC
+48009B	błąd CPU2 z powodu FMPLL_LOL
+48009C	błędny modus CPU2 z powodu ERR_VOL_TLE [prawidłowy do F001-09-08-I450]
+48009D	błędny sposób CPU2 z powodu ERR_VOL_LM [prawidłowy do F001-09-08-I450]
+48009E	Pomyśl o błędzie CPU2 z powodu DMA
+48009F	Czujnik PsiP1 RefSpg zu hoch niedrig
+480100	HSR wolna synchronizacja z zakresem jazdy
+480101	Sensor PsiP1 SPI błędy przesyłania
+480102	Czujnik PsiP1 Pasywny test samodzielny fehlgeschlagen
+480103	Sensor PsiP2 Sig z niższego zakresu błędu
+480104	Sensor PsiP2 Sig górny zakres błędu
+480105	Czujnik PsiP2 RefSpg zu hoch niedrig
+480106	Sensor PsiP2 SPI błędy przenoszenia
+480107	Czujnik PsiP2 Pasywer Selbsttest fehlgeschlagen
+480108	Sensor AX Sig z niższego zakresu błędu
+480109	Sensor AX Sig w górnej części błędu
+48010A	Czujnik AX RefSpg zu hoch niedrig
+48010B	Sensor AX SPI błędy przenoszenia
+48010D	FDS Sport odłączony
+48010E	FDS normalnie podłączony
+48010F	FDS DTC podłączony
+480110	HSR AGB (dynamika zbyt mała, wielkość błędu zbyt duża)
+480111	FDS Sport Deaktywacja portfela funkcja
+480112	FDS Normalne wyłączenie funkcja torebki
+480113	FDS DTC Deaktywacja funkcji torebki
+480114	Informacja: Przełączniki dynamiczne jazdy - ograniczenie funkcjonalne z powodu niewłaściwego zarządu partnerskiego
+480116	Nie przeprowadzono jeszcze pomiaru wysokości
+480117	Wskaźnik wysokości nie jest prawdopodobny
+48011A	Błędy Gierrate ay - Sygnałowe monitorowanie: błędy redundancji
+48011B	b) błędy skrzyżowe ay1 - obserwacja sygnału: błąd modelu czujnika 1
+48011C	Błąd akceleracji przechodniej ay1 - Obserwacja sygnału: Sensor jakości sygnału 1 niewłaściwy
+48011D	b) błędy skrzyżowe ay2 - monitorowanie sygnału: błąd modelu czujnik 2
+48011E	Błąd akceleracji przechodniej ay2 - monitorowanie sygnału: Sensor jakości sygnału 2 niewłaściwy
+48011F	Grygi Gierrate psiP - Obserwacja sygnału: błędy redundancji
+480121	Działalność żarówki psiP1 - Obserwacja sygnału: błąd modelu czujnika 1
+480122	Większość danych przekazywanych przez urządzenie jest włączona do danych przekazujących.
+480123	Działalność żarówki psiP2 - Obserwacja sygnału: błąd modelu czujnika 2
+480124	Błąd żarówki psiP2 - monitorowanie sygnału: niewłaściwy czujnik jakości sygnału 2.
+480125	Błąd: błędy w modelu
+480126	Błąd w przybliżeniu akc - Obserwacja sygnału: niewłaściwa jakość sygnału
+480127	Błąd w kącie jazdy kierowcy - obserwacja sygnału: błąd modelu
+480128	Błąd kąta sterowania skuteczny - wprowadzenie monitorowania modelu
+480129	Błąd w kierunku efektywności - podglądanie ostatecznego uderzenia
+48012A	Błąd skrzyżowe przyspieszenie ay - obliczenia różnorodności HL oprogramowanie
+48012B	W przypadku błędów Gierrate psiP - Software obliczania różnorodności HL
+48012C	Błąd akceleracja długoterminowa - oprogramowanie obliczania różnorodności HL
+48012D	Błąd kierowcy - obliczanie różnorodności oprogramowanie HL
+48012E	Błąd efektywny w kącie sterowania - obliczanie różnorodności oprogramowanie HL
+48012F	Błąd skrzyżowania z obniżenia biegu - oprogramowanie obliczające różnorodność HL
+480131	Błąd prędkości jazdy vx - obliczanie różnorodności oprogramowanie HL
+480132	Błąd w kierunku kierownictwa - błędy wskazówek/ błędne kodowanie ASA
+480134	Niepewne kierunek jazdy przy wx większym niż 2 m/s
+480135	Wyrównanie
+480136	AL szybka synchronizacja węgla kierowcy
+480137	HSR nie działa i pojazd jest w ruchu
+480138	HSR w trybie przerwy i pojazd obraca
+480139	HSR w stanie niewypełnionej maszyny
+48013B	HSR szybka synchronizacja kątów kierowniczych
+48013D	Gotowość operacyjna
+48013E	Gotowość do działania Włączanie PCW
+48013F	Gotowość do działania Zmiana poziomów ostrzeżeń PCW
+480140	Gotowość do działania przedpłynność hamulca
+480141	Gotowość parametry DBC hamowanie
+480142	Gotowość operacyjna
+480143	Gotowość obsługi Tempomat
+480144	LDM funkcjonalny wyłączenie
+480145	Sensor AY1 Sig w niższym zakresie błędu
+480146	Sensor AY1 Sig górny zakres błędu
+480147	Sensor AY1 RefSpg zu hoch niedrig
+480148	Nieprawidłowe przesyłanie czujnika AY1 SPI
+48014A	Sensor AY2 Sig z niższego zakresu błędu
+48014B	Sensor AY2 Sig z górną zakresem błędu
+48014C	Czujnik AY2 RefSpg zu hoch niedrig
+48014D	Sensor AY2 SPI błędy przenoszenia
+48014F	Sensor PsiP1 Sig niższej odległości
+480150	Sensor PsiP1 Sig górny zakres błędu
+480151	FDS Sport masa krótkoterminowa
+480152	FDS Normalna masa krótkotrwałej
+480153	FDS DTC masa krótkoterminowa
+480154	HSR w trybie błędu
+480158	Status błędu w trybie TLE [prawidłowy do F001-09-08-I450]
+48015E	Wyróżnienie w przypadku, w którym nie ma żadnego rodzaju uszkodzenia
+48015F	Niedostępne zarządzanie stanem parkowym
+480160	SC-coding SG nie zakodowany
+480161	SC-kodowanie CODING_EVENT_TRANSACTION_FAILED
+480162	SC-kodujące błędy w danych kodujących
+480163	SC-coding Kodujące dane w niewłaściwym pojeździe
+480164	SC-kodujące fałszywe dane kodujące
+482601	Wysokość VL błędy w równaniu
+482602	Główny VR błędy w równaniu
+482603	Wzrost HL błędy w równowadze
+482604	Wysokość HR błędy w równaniu
+482605	Error mode Dane kodujące z ZFM nie są wiarygodne
+482608	ARS Servicequalifier: funkcja nieprawidłowa/ uszkodzona:
+48260F	Dane adaptacyjne dotyczące toleracji kątów jazdy do maksymalnej wartości
+482611	Zarządzanie stanem parkowym nie zostało przejęte
+482614	Wzrost progu monitorowania nadkodujących przewiduje przejście wzdłuż szyfrowania.
+482615	Błąd oświetlenia iBrake
+482616	LDM strona odbioru: przerwanie
+482617	LDM sensor: przejście w czasie obliczeniowym
+482618	FDS Normalne napięcie śledzącego
+482619	FDS Sport Tracker napięcie
+48261A	FDS DTC napięcie śledzeniowe
+48261B	Konti dane produkcyjne nieważne lub SG nie jest serii HW
+48261C	Wielkość błędu w sygnale zwiększenia ryzyka ze względu na podejrzenie błędu
+48261D	Wielkość błędu na sygnał korzystania z akceleracji krzyżowej z powodu podejrzenia błędu
+48261E	Wielkość błędu na sygnał użycia przyspieszenia w czasie trwałym z powodu podejrzenia błędu
+48261F	Wielkość błędu na sygnale użycia w kącie jazdy z powodu podejrzenia błędu
+482620	Czujnik AX Aktyw Selbsttest fehlgeschlagen
+482621	Czujnik AY1 Aktywizer Selbsttest fehlgeschlagen
+482622	Czujnik AY2 Aktywny Samotest fehlgeschlagen
+482623	Czujnik PsiP1 Aktywny samodzielny test fehlgeschlagen
+482624	Czujnik PsiP2 Aktywny Samotest fehlgeschlagen
+48262B	Gotowość do działania - spojrzenie zewnętrzne
+48262C	EPS dostarcza pomimo silnika nie działa wsparcie
+48262E	Pomyśl o błędnym trybie CPU2 z powodu Deadline OS
+48262F	Pomyśl o błędzie w trybie CPU2 z powodu stackoverflow systemu OS Sys
+482630	Flexray - Brak wszystkich wiadomości bez asynchroniczności Flexray
+482631	Nie wyposażone w urządzenie sterowania silnikiem SLD
+482632	Bezpieczeństwo SLD: zwolnienie napędu
+482633	Bezpieczeństwo SLD: Odłączenie zabezpieczeń
+482634	Bezpieczeństwo HDC: zwolnienie napędu
+482635	Bezpieczeństwo HDC: Odłączenie zabezpieczenia
+482636	Wyłączenie przez koordynatora bezpieczeństwa: napęd
+482637	Wyłączenie przez koordynatora bezpieczeństwa: hamulca
+482638	Wyłączenie przez koordynatora bezpieczeństwa: tryb operacyjny FMK
+482639	Załącznik przez koordynatora bezpieczeństwa: Załącznik zabezpieczający
+48263A	iBrake: odłączenie bezpieczeństwa przez główne komputery
+48263B	iBrake: Bezpieczeństwo iBrake Wyłączenie hamulca
+48263C	iBrake: Bezpieczeństwo iBrake ostrzeżenie
+48263D	Info: OS Sync skok
+482640	Gotowość działania DSC
+482643	Gotowość operacyjna spojrzenie zewnętrzne ostrzeżenie tylko na lewo
+482644	SLD: Wyłączenie przez komputery monitorujące
+482645	SLD: Wyłączenie zabezpieczeń przez komputery monitorujące
+482646	iBrake: wyłączenie przez komputery monitorujące
+482647	iBrake: Wyłączenie bezpieczeństwa przez komputery monitorujące
+482648	HDC: Wyłączenie przez komputery monitorujące
+482649	HDC: Wyłączenie zabezpieczeń przez komputery monitorujące
+48264A	HDC: Gotowość funkcji HDC w DSC
+48264B	Koordynator zabezpieczeń: wyłączenie przez komputery monitorujące
+48264C	Koordynator zabezpieczeń: wyłączenie zabezpieczeń przez komputery monitorujące
+D0041F	FlexRay hardware błędy
+D00420	FlexRay Controller
+D00BFF	SC-DM TEST_COM
+D01401	Wiadomość błędna (Synchronizacja grafu nawigacji, ID: NAV_GRAPH_SYNC) Transmitter: ZGW_Navi - Timeout
+D01402	Błąd w wiadomości (synchronizacja grafu nawigacyjnego, ID: NAV_GRAPH_SYNC) Transmitter: ZGW_Navi - sumę czekową [prawidłowa do F001-09-08-I450]
+D01411	Wiadomości (SEN_DT_HDWOBS) Transmitter: FRR - Timeout
+D01428	Wiadomość błędna (temperatura zewnętrzna, ID: A_TEMP) Transmisor: Kombi - Timeout
+D0142C	Nieprawidłowe przesyłanie: Kombi - Nieważne
+D0143E	Wiadomość błędna (operująca silnik, ID: EDITORY_FACTORY) nadawca: ZGW_Headunit - Timeout
+D01442	Błąd sygnałowy (operująca podwozia, ID: EDIENING_FACTORY) nadawca: ZGW_Headunit - nieprawidłowy
+D01443	Większość danych przekazywanych przez urządzenie jest niezgodna z liczbą danych przekazyanych przez urządzenie.
+D01444	Wiadomość błędna (użytkowanie tzw. tzw. przejścia, ID: EDITION_WISCHER) Transmitter: SZL_LWS - Timeout
+D01445	Błąd w przesyłaniu (status pasa kontaktowego rezerwacji, ID: ST_BLT_CT_SOCCU)
+D01448	Błąd sygnałowy (operujący szybki, ID: EDIENING_WISCHER) Transmitter: SZL_LWS - Nieprawidłowy
+D01449	Błąd w wiadomości (przetwarzanie tła, ID: EDIT_WISCHER) Transmitter: SZL_LWS - Alive [valid to F001-08-09-I510]
+D0144E	Błąd sygnału (numer pojazdu, ID: numer pojazdu) nadawca: CAS - nieważny
+D01450	Błąd sygnałowy (Blink, ID: Blink) Transmitter: FRMFA - Nieważny
+D01451	Błąd w wiadomości (Blinken, ID: Blinken) Transmitter: FRMFA - Timeout
+D01476	Nieprawidłowe przesyłanie: DME/DDE
+D01482	Błąd w wiadomości (numer pojazdu, ID: Numer pojazdu) Transmitter: CAS - Timeout
+D01483	Błąd w wiadomości (Status Vibration Steering Wheel, ID: ST_VIB_STW) Transmitter: SZL_LWS - Sumę czekową [prawidłowa do F001-09-08-I450]
+D01484	Wiadomość błędna (Status Vibration wheel, ID: ST_VIB_STW) Transmitter: SZL_LWS - Alive
+D01494	Błąd w przesyłaniu (typ pojazdu, identyfikacja: TRADERY) Transmitter: CAS - Timeout
+D01495	Błąd w przesyłce (status parkingowy, ID: ST_PMA) Transmitter: PMA - kwotę czekową [prawidłowa do F001-09-08-I450]
+D01496	Błąd w wiadomości (status parkingowy, ID: ST_PMA) Transmitter: PMA - Alive
+D01498	Nieprawidłowy (typu pojazdu, identyfikacja: WYJĄDZENIE)
+D01499	Wypłaty sygnałowe (typ pojazdu, ID: TRADING TYPE) Transmitter: CAS - Nie zdefiniowany
+D014AC	Wiadomość błędna (status pojazdu, ID: FZZSTD) Transmisor: JBBF - Timeout
+D014B2	Nieprawidłowe przesyłanie
+D014B3	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: JBBF - Nie zdefiniowany
+D014B6	Błąd sygnałowy (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Nieprawidłowy
+D014B7	Błąd sygnału (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D014D6	Błąd w wiadomości (jest kierowcą, ID: AVL_STEA_DV) nadawca: SZL_LWS - Timeout
+D014D7	Błąd w wiadomości (jest kierowcą, ID: AVL_STEA_DV) nadawca: SZL_LWS - sumę czekową
+D014D8	Błąd w wiadomości (jest kierowcą pod kątem jazdy, ID: AVL_STEA_DV) Transmitter: SZL_LWS - Alive
+D014DC	Błąd sygnałowy (jest kierowcą z kąta jazdy, ID: AVL_STEA_DV) Transmitter: SZL_LWS - nieprawidłowy
+D014DD	Większa liczba wysyłkowych danych, które nie są dostępne w systemie:
+D014E5	Błąd w wiadomości (kręgu biegów 1, ID: TORQ_CRSH_1) Transmitter: DME/DDE - sumę czekową
+D014F2	Błąd w przesyłce (km/obszary, ID: KILOMETERSTAND) Transmitter: Kombi - Timeout
+D014F6	Nieprawidłowe przesyłanie sygnału (km/dłuż, ID: KILOMETERSTAND)
+D014F8	Błąd w przesyłaniu (przyciski, identyfikacja: KLEAMEN)
+D014F9	Błąd w przesyłce (przeciśnienie, identyfikacja: KLEMMEN)
+D014FA	Błąd w przesyłce (przeciśnienie, identyfikacja: KLEAMEN)
+D014FC	Wypłaty sygnałowe (płyty, ID: KLEAMEN) nadawcy: CAS - Nieważne
+D014FD	Wyrzuty sygnałowe (klemy, ID: Klemy) Transmitter: CAS - Nie zdefiniowany
+D01513	Większość danych przekazywanych w systemie DME/DDE
+D01514	Wiadomość zwrotna (wyświetlanie Checkcontrol Dynamics 00, ID: DISP_CC_DRDY_00)
+D01515	Wiadomość o błędzie sygnałowym (Wydarzenie Checkcontrol Dynamics 01, ID: DISP_CC_DRDY_01) Transmitter: ICM_V - Nieważne
+D0151A	Błąd sygnałowy (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) Transmitter: Kombi - Nieważny [walny do F001-09-09-I450]
+D01532	Wiadomość błędna (status podsłuchów radiowych, ID: STAT_FUNKSCHLUESSEL) Transmitter: CAS - Timeout
+D01536	Błąd sygnałowy (statysowy klucz radiowy, ID: STAT_FUNCTIONAL) nadawca: CAS - nieważny
+D01537	Wyróżnienia w sygnałach (statuz klucza radiowego, ID: STAT_FUNCTION)
+D0153C	Wiadomość zwrotna (Wydarzenie Checkcontrol Dynamics 02, ID: DISP_CC_DRDY_02)
+D0153D	Wiadomość błędna (widoczność Checkcontrol dynamika jazdy 00, ID: DISP_CC_DRDY_00)
+D01546	Wiadomość błędna (widoczność Checkcontrol Dynamics 00, ID: DISP_CC_DRDY_00) Transmitter: DSC_Modul - Alive
+D01547	Wiadomość błędna (widoczność Checkcontrol dynamika jazdy 00, ID: DISP_CC_DRDY_00)
+D01552	Nieprawidłowy napęd sygnału (Radmoment Drive 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - Nieważny
+D01553	Większość z nich jest włączona do danych osobowych, o których mowa w ust. 1.
+D01557	Wiadomość błędna (Radmoment Drive 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - Timeout
+D01558	Wiadomość błędna (Radmoment Drive 2, ID: WMOM_DRV_2) Transmitter: DME/DDE - Timeout
+D01559	Wiadomość błędna (Radmoment Drive 2, ID: WMOM_DRV_2) Przekaźnik: DME/DDE - Summa kontroli
+D0155A	Wiadomość błędna (Radmoment Drive 2, ID: WMOM_DRV_2) Transmitter: DME/DDE - Live
+D0155E	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 2, ID: WMOM_DRV_2) Transmitter: DME/DDE
+D0156C	Nieprawidłowe przesyłanie: DME/DDE
+D0156D	Wiadomość błędna (Radmoment Drive 3, ID: WMOM_DRV_3) nadawca: DME/DDE - Timeout
+D01570	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME/DDE - Timeout
+D01571	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Przekaźnik: DME/DDE - Summa czekowa
+D01572	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME/DDE - Live
+D01575	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 01, ID: DISP_CC_DRDY_01) Transmitter: ICM_V - Timeout
+D01577	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME/DDE - Qualifier
+D0157A	Nieprawidłowy napęd sygnału (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME/DDE - Nieważne
+D0157B	Większość danych przekazywanych przez urządzenie do przesyłania danych jest niezgodna z liczbą danych przekazujących.
+D01580	Wiadomość błędna (widoczność Checkcontrol Dynamics 01, ID: DISP_CC_DRDY_01) Transmitter: ICM_V - Alive
+D01581	Wiadomość błędna (oświadczenie Checkcontrol Dynamics 01, ID: DISP_CC_DRDY_01) Transmitter: ICM_V - Suma przechowywana [prawidłowa do F001-09-08-I450]
+D01584	Nieprawidłowy napęd sygnału (Radmoment Drive 5, ID: WMOM_DRV_5)
+D01585	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 5, ID: WMOM_DRV_5) Transmitter: DME/DDE - Nie zdefiniowany
+D01586	Wiadomość błędna (prędkość czujnika deszczu, ID: Prędkość deszczu) nadawca: JBBF - Timeout
+D0158A	Nieprawidłowe przesyłanie: JBBF
+D0158B	Większość danych przekazywanych przez urządzenie, w którym jest użyte urządzenie, nie może być wykorzystana do przesyłania danych.
+D0158C	Wiadomość błędna (w czasie względnym, ID: W czasie względny) Transmisor: Kombi - Timeout
+D01590	Nieprawidłowe przesyłanie
+D01591	Większość danych przekazywanych przez jednostki przekazujące jest niezgodne z wymogami określonymi w załączniku I do niniejszego rozporządzenia.
+D015A0	Wiadomość błędna (status załącznika, ID: STAT_ANHAENGER) Transmitter: AHM - Timeout
+D015A4	Błąd sygnałowy (status załącznika, ID: STAT_ANHAENGER) Transmitter: AHM - Nieprawidłowy
+D015A5	Większość danych przekazywanych w systemie jest udostępniana w systemie "Signal error" (status załącznika, ID: STAT_ANHAENGER)
+D015A6	Wiadomość błędna (Status ARS, ID: ST_ARS) Transmitter: ICM_V - Timeout
+D015A7	Błąd w wiadomości (Status ARS, ID: ST_ARS) Transmitter: ICM_V - Suma sprawdzana
+D015A8	Wiadomości błędne (status ARS, ID: ST_ARS) Transmitter: ICM_V - Alive
+D015AA	Nieprawidłowy (status ARS, ID: ST_ARS)
+D015AB	Większość danych przekazywanych w systemie ICM_V
+D015AC	Wiadomość błędna (statysowy element obsługiwania asystenta hamulcowego, ID: ST_OPEL_BRAS) Transmitter: FRMFA - Timeout
+D015B0	Nieprawidłowe przesyłanie: FRMFA - nieważne
+D015B1	Większość z nich jest włączona w systemy zestawione w celu zapewnienia zgodności z wymogami określonymi w załączniku I do niniejszego rozporządzenia.
+D015B4	Błąd w wiadomości (statysowy element obsługi HDC, ID: ST_OPEL_HDC) Transmitter: ZBE - Timeout
+D015B8	Nieprawidłowe przesyłanie: ZBE - Nieważne
+D015B9	Większość danych przekazywanych w systemie zestawiony jest na podstawie danych przekazujących.
+D015BC	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Timeout
+D015BD	Błąd w wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - sumę czekową
+D015BE	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Alive
+D015C2	Błąd sygnałowy (status stabilizacji DSC, ID: ST_STAB_DSC) nadawca: DSC_modul - nieważny
+D015C3	Większość danych przekazywanych przez systemy DSC - nie określone
+D015C4	Błąd w wiadomości (statysowy elektryczny napęd przedniej osi, ID: ST_EST) Transmitter: EPS - Timeout
+D015C5	Błąd w przesyłaniu (statystyczny status elektrycznej kierownictwa przedniej osi, ID: ST_EST) Transmitter: EPS - sumę czekową
+D015C6	Błąd w wiadomości (status elektrycznej kierownictwa przedniej osi, ID: ST_EST) Transmitter: EPS - Alive
+D015C8	Nieprawidłowe przesyłanie: EPS - Nieważne
+D015C9	Nieprawidłowe przesyłanie sygnału (statystyczny status elektrycznej kierownictwa przedniej osi, ID: ST_EST) Transmitter: EPS - nie zdefiniowany
+D015CA	Wiadomości błędne (status kierownictwa wstecz, ID: ST_STE_BAX) Transmitter: HSR - Timeout
+D015CB	Błąd w przesyłaniu (status kierownictwa tylnej osi, ID: ST_STE_BAX) Transmitter: HSR - suma czekowa
+D015CC	Błąd w przesyłaniu (status kierownictwa zawodnik, ID: ST_STE_BAX) Transmitter: HSR - Alive
+D015D0	Błąd sygnałowy (status kierownictwa wstecz, ID: ST_STE_BAX) Transmitter: HSR - Nieważny
+D015D1	Błąd sygnałowy (status kierownictwa wstecz, ID: ST_STE_BAX) Transmitter: HSR - Nie zdefiniowany
+D015DC	Wiadomość błędna (status parametryzacji I-brake, ID: ST_PRMSN_IBRK) Transmitter: DSC_Modul - Timeout
+D015DD	Błąd w wiadomości (Status parametryzacji I-brake, ID: ST_PRMSN_IBRK) Transmitter: DSC_Modul - sumę czekową [prawidłowa do F001-09-08-I450]
+D015DE	Wiadomość błędna (status parametryzacji I-brake, ID: ST_PRMSN_IBRK) Transmitter: DSC_Modul - Alive
+D01628	Błąd w wiadomości (status kierownictwa przedniej osi, ID: ST_STE_FTAX) Transmitter: ASA - Timeout
+D01629	Błąd w wiadomości (status kierownictwa przedniej osi, ID: ST_STE_FTAX) Transmitter: ASA - sumę czekową
+D0162A	Błąd w wiadomości (status kierownictwa przedniej osi, ID: ST_STE_FTAX) Transmitter: ASA - Alive
+D01646	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME/DDE - Timeout
+D01647	Błąd w przekazywaniu (okiel pedalu, ID: ANG_ACPD) Transmitter: DME/DDE - sumę czekową
+D01648	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME/DDE - Live
+D0164C	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) nadawca: DME/DDE - Nieprawidłowe
+D0164D	Błąd sygnałowy (anglowy pedał jazdy, ID: ANG_ACPD) nadawca: DME/DDE - Nie zdefiniowany
+D01652	Błąd w wiadomości (ZV i zatłoczenie, ID: STAT_ZV_KLAPPEN) Transmitter: CAS - Timeout
+D01656	Błąd sygnałowy (ZV i stan zapału, ID: STAT_ZV_KLAPPEN) Transmitter: CAS - Nieważny
+D01657	Błąd w sygnale (ZV i stanie zapału, ID: STAT_ZV_KLAPPEN) Transmitter: CAS - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D01660	Błąd w wiadomości (pozycja parkowa, ID: PRQ_PBRK) Transmitter: DSC_Modul - Timeout
+D01661	Błąd w wiadomości (pożyczalny wymóg parkowania, ID: PRQ_PBRK) Transmitter: DSC_Modul - sumę czekową
+D01662	Błąd w wiadomości (pozycja parkowa, ID: PRQ_PBRK) Transmitter: DSC_Modul - Alive
+D01666	Działalność sygnałowa (wymaganie parkowania, ID: PRQ_PBRK)
+D01667	Niewłaściwy sygnał (pożyczalny wymóg parkowania, ID: PRQ_PBRK) nadawca: DSC_Modul - kwalifikacja
+D01669	Nieprawidłowe przesyłanie sygnału (pozycja parkowa, ID: PRQ_PBRK) Transmitter: DSC_Modul - Nie zdefiniowany
+D01677	Nieprawidłowe przesyłanie sygnału (połączenie czasowe 5, ID: WMOM_DRV_5)
+D016A5	Wiadomość błędna (Wydanie Checkcontrol Dynamika jazdy 02, ID: DISP_CC_DRDY_02) Transmitter: EPS - Timeout
+D016B6	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 02, ID: DISP_CC_DRDY_02) Transmitter: EPS - Alive
+D016B7	Błąd w wiadomości (oświadczenie Checkcontrol Dynamics 02, ID: DISP_CC_DRDY_02) Transmitter: EPS - sumę czekową [prawidłowa do F001-09-08-I450]
+D016DC	Błąd w wiadomości (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi - Timeout
+D016DD	Błąd w wiadomości (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY)
+D016DE	Wiadomość błędna (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi - Alive
+D016E1	Błąd sygnałowy (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmisor: Kombi - Nieważne
+D016E2	Błąd sygnałowy (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY) Transmitter: Kombi - nie zdefiniowany
+D016E4	Wiadomości błędne (status dystrybucji długotrwałej osi przedniej, ID: ST_REPAT_XTRQ_FTAX_BAX) nadawca: LMV - Timeout
+D016E5	Błąd w wiadomości (status dystrybucji długoterminowej przedniej osi, ID: ST_REPAT_XTRQ_FTAX_BAX) Transmitter: LMV - sumę czekową
+D016E6	Wiadomość błędna (status dystrybucji długotrwałej osi przedniej, ID: ST_REPAT_XTRQ_FTAX_BAX) Transmitter: LMV - Alive
+D016F2	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 03, ID: DISP_CC_DRDY_03)
+D016F3	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 03, ID: DISP_CC_DRDY_03) Transmitter: ICM_V - Alive
+D016F5	Wiadomość błędna (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Timeout
+D016F6	Błąd w wiadomości (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Alive
+D016FB	b) błędy w przesyłaniu (oświadczenie Checkcontrol dynamika jazdy 03, ID: DISP_CC_DRDY_03) nadawca: ICM_V - suma kontroli [prawidłowa do F001-09-08-I450]
+D01705	Wiadomość błędna (potrzeb torówki ARS, ID: RQ_TORQ_CRSH_ARS) nadawca: ICM_V - Timeout
+D01706	Wiadomość błędna (potrzeb obrotowy, skręcająca falę ARS, ID: RQ_TORQ_CRSH_ARS) nadawca: ICM_V - Alive
+D01707	Wiadomość błędna (potrzeb obrotowy, skręt ARS, ID: RQ_TORQ_CRSH_ARS) nadawca: ICM_V - sumę kontrolną
+D01709	Błąd sygnałowy (powinięcie biegów ARS, ID: RQ_TORQ_CRSH_ARS) nadawca: ICM_V - nieważny
+D0170A	Większość z nich nie jest w stanie wypełnić wymogów określonych w załączniku I do niniejszego regulaminu.
+D0171E	Wiadomość błędna (operująca I-Drive FAS, ID: OP_IDRV_FAS)
+D01722	Większość danych przekazywanych w systemie I-Drive FAS, ID: OP_IDRV_FAS
+D01723	Większość danych przekazywanych przez urządzenie do przesyłania danych jest udostępniana w systemie "złącza" (w tym w systemie I-Drive FAS, ID: OP_IDRV_FAS).
+D01732	Wiadomość błędna (operator tempomat, ID: OP_CCTR) Transmitter: SZL_LWS - Timeout
+D01733	Wiadomość błędna (operator Tempomat, ID: OP_CCTR) Transmitter: SZL_LWS - sumę czekową
+D01734	Wiadomość błędna (operator Tempomat, ID: OP_CCTR) Transmitter: SZL_LWS - Alive
+D01736	Większość danych przekazywanych w systemie SZL_LWS - nieważne
+D01744	Błąd w wiadomości (data linii napędowej 2, ID: DT_PT_2) nadawca: DME/DDE - Timeout
+D01745	Błąd w wiadomości (dane napędowe 2, ID: DT_PT_2) Transmitter: DME/DDE - sumę czekową
+D01746	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME/DDE - Alive
+D01748	Wiadomość o błędzie sygnałowym (wyświetlanie Checkcontrol Dynamics 03, ID: DISP_CC_DRDY_03)
+D01749	Błąd w wiadomości (dane identyfikacji jazdy 1, ID: DT_LNDT_1) Transmitter: KAFAS - Timeout
+D0174A	Błąd w wiadomości (dane identyfikacji jazdy 1, ID: DT_LNDT_1) Transmitter: KAFAS - sumę czekową [prawidłowa do F001-09-08-I450]
+D0174B	Wiadomość błędna (dane identyfikacyjne 1, ID: DT_LNDT_1) Transmitter: KAFAS - Alive
+D0174D	Wiadomość błędna (Radmoment Drive 3, ID: WMOM_DRV_3) Transmitter: DME/DDE - sumę czekową
+D0174E	Większość danych przekazywanych przez urządzenie jest włączona do danych przekazujących.
+D01751	Wiadomość błędna (Radmoment Drive 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - sumę czekową
+D01752	Wiadomość błędna (Radmoment Drive 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - Live
+D01782	Wiadomość błędna (data funkcja HDC, ID: DT_FN_HDC) nadawca: DSC_modul - Timeout
+D01783	Błąd w wiadomości (Funkcja danych HDC, ID: DT_FN_HDC) Transmitter: DSC_Modul - sumę czekową
+D01784	Wiadomość błędna (data funkcja HDC, ID: DT_FN_HDC) Transmitter: DSC_Modul - Alive
+D01786	Błąd sygnału (Funkcja danych HDC, ID: DT_FN_HDC) nadawca: DSC_Modul - nieprawidłowy
+D01787	Większość danych przekazywanych przez urządzenie do przesyłania danych jest włączona do danych przekazujących.
+D0178C	Wiadomość błędna (dane z czujnika Roll-Over, ID: DT_ROV_SEN) Transmitter: ACSM - Timeout [prawidłowy do F001-09-08-I400]
+D0178D	Błąd w wiadomości (dane z czujnika Roll-Over, ID: DT_ROV_SEN) Transmitter: ACSM - sumę czekową [prawidłowa do F001-09-08-I400]
+D0178E	Wiadomość błędna (dane z czujnika Roll-Over, ID: DT_ROV_SEN) Transmitter: ACSM - Alive [prawidłowy do F001-09-08-I400]
+D01790	Działalność sygnałowa (dane z czujnika Roll-Over, ID: DT_ROV_SEN) Transmitter: ACSM - Nieprawidłowy [prawidłowe do F001-09-08-I400]
+D01791	Działalność sygnałowa (data czujnika Roll-Over, ID: DT_ROV_SEN) Transmitter: ACSM - Nie zdefiniowany [prawidłowy do F001-09-08-I400]
+D0179F	Wiadomość błędna (jest liczba kol, ID: AVL_QUAN_EES_WHL) nadawca: DSC_Modul - Timeout
+D017A0	Błąd w wiadomości (jest liczba kol, ID: AVL_QUAN_EES_WHL) Transmitter: DSC_Modul - sumę czekową [prawidłowa do F001-09-08-I450]
+D017A1	Wiadomość błędna (jest liczba kol, ID: AVL_QUAN_EES_WHL) Transmitter: DSC_Modul - Alive
+D017A3	Błąd sygnałowy (jest liczba kol, ID: AVL_QUAN_EES_WHL) nadawca: DSC_Modul - nieprawidłowy
+D017A4	Błąd sygnałowy (jest liczba kol, ID: AVL_QUAN_EES_WHL) nadawca: DSC_Modul - nie zdefiniowany
+D017AB	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 3 ust. 1 lit. b) niniejszego artykułu.
+D017AC	Błąd w wiadomości (jest to torem hamulcowy, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - sumę czekową
+D017AD	Wiadomość błędna (jest torem hamulcowym, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Alive
+D017AF	Nieprawidłowe przesyłanie sygnału: DSC_Modul - Nieważne
+D017B0	Błąd sygnałowy (jest to torem hamulcowy, ID: AVL_BRTORQ_WHL) nadawca: DSC_Modul - nie zdefiniowany
+D017B7	Wiadomość błędna (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM) Transmitter: DSC_Modul - Timeout
+D017B8	Wiadomość błędna (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM) Transmitter: DSC_Modul - sumę czekową
+D017B9	Wiadomość błędna (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM) Transmitter: DSC_Modul - Alive
+D017BB	Nieprawidłowe przesyłanie: DSC_Modul - nieprawidłowy
+D017BC	Większość zestawów i urządzeń, w których znajdują się urządzenia zestawione w systemie zestawiania się lub zestawianych w systemie
+D017C1	Wiadomość błędna (jest koła prędkości, ID: AVL_RPM_WHL) nadawca: DSC_Modul - Timeout
+D017C2	Błąd w wiadomości (jest koła prędkości, ID: AVL_RPM_WHL) Transmitter: DSC_Modul - sumę czekową
+D017C3	Wiadomość błędna (jest prędkością koła, ID: AVL_RPM_WHL) Transmitter: DSC_Modul - Alive
+D017C5	Błąd sygnałowy (jest koła prędkości obrotu, ID: AVL_RPM_WHL) nadawca: DSC_Modul - niezgodny z prawem
+D017C6	Większość z nich jest włączona do danych, które są dostępne w systemie "Signal Error (Is speed wheel, ID: AVL_RPM_WHL) "
+D017E4	Błąd w wiadomości (Stany światła, ID: STAN LAMP) Transmisor: FRMFA - Timeout
+D017E8	Nieprawidłowe (stan lampy, ID: stan lampy)
+D017E9	Błąd sygnału (stan lampy, ID: STAN LAMP) nadawca: FRMFA - Nie zdefiniowany [prawnie do F001-08-09-I510]
+D017EA	Błąd w przekazywaniu wiadomości (regulacja jasności LCD, ID: LCD_BRIG_CLCTR)
+D017EB	Wiadomość błędna (BRAS_LRR) Transmitter: LRR - Timeout
+D017F0	Błąd w wiadomości (poziom diagnozy kierowcy, ID: STEA_DV_DIAG) Transmitter: SZL_LWS - Timeout
+D017FD	Błąd wiadomości (nawigacja GPS 1, ID: NAV_GPS1) Transmitter: ZGW_Navi - Timeout
+D01801	Nieprawidłowy (nawigacja GPS 1, ID: NAV_GPS1) Transmitter: ZGW_Navi - nieprawidłowe
+D01802	Większość danych przekazywanych w systemie GPS (nawigacja GPS 1, ID: NAV_GPS1)
+D01805	Błąd w wiadomości (nawigacja GPS 2, ID: NAV_GPS2) nadawca: ZGW_Navi - Timeout
+D01809	Nieprawidłowy (nawigacja GPS 2, ID: NAV_GPS2) nadawca: ZGW_Navi
+D0180A	Większość danych przekazywanych w systemie GPS (nawigacja GPS 2, ID: NAV_GPS2)
+D01811	Wiadomość błędna (nawigacyjna informacja systemu, ID: NAV_SYS_INF) nadawca: ZGW_Navi - Timeout
+D01815	Większość danych przekazywanych w systemie nawigacyjnym jest niezależna.
+D01816	Większość informacji o systemie nawigacyjnym (ID: NAV_SYS_INF)
+D0181B	Wiadomość błędna (nawigacyjny graf, ID: NAV_GRAPH) Transmitter: ZGW_Navi - Timeout
+D0181F	Błąd sygnału (graf nawigacyjny, ID: NAV_GRAPH) Transmitter: ZGW_Navi - Nieprawidłowy
+D01820	Błąd sygnałowy (nawigacyjny graf, ID: NAV_GRAPH) nadawca: ZGW_Navi - nie zdefiniowany
+D01831	Błąd w wiadomości (nawigacyjny graf ścieżki jazdy, ID: NAV_GRAPH_LNE) Transmitter: ZGW_Navi - Timeout
+D01835	Błąd sygnału (nawigacyjny graf ścieżki jazdy, ID: NAV_GRAPH_LNE) nadawca: ZGW_Navi - nieprawidłowy
+D01836	Błąd sygnału (nawigacyjny graf ścieżka jazdy, ID: NAV_GRAPH_LNE) nadawca: ZGW_Navi - nie zdefiniowany
+D0183B	Wiadomość błędna (nawigacja grafu prędkości, ID: NAV_GRAPH_V) Transmitter: ZGW_Navi - Timeout
+D0183F	Większość danych przekazywanych przez jednostkę nadawczą jest niezgodne z wymogami określonymi w załączniku I do niniejszego rozporządzenia.
+D01840	Błąd sygnałowy (nawigacyjny graf prędkość, ID: NAV_GRAPH_V) nadawca: ZGW_Navi - nie zdefiniowany
+D01851	Wiadomość błędna (PIA Data Request, ID: PIA_DT_INQY) Transmitter: ZGW_PIA - Timeout
+D01855	Wiadomość zwrotna (PIA data request, ID: PIA_DT_INQY)
+D01856	Wiadomość zwrotna (PIA Data Request, ID: PIA_DT_INQY)
+D0185A	Wiadomości błędne (PIA Data Set, ID: PIA_DT_SET) Transmitter: ZGW_PIA - Timeout
+D0185E	Błąd sygnału (PIA Data Set, ID: PIA_DT_SET) Transmitter: ZGW_PIA - Nieprawidłowy
+D0185F	Wiadomość zwrotna (PIA, ID: PIA_DT_SET)
+D01864	Wiadomość błędna (konfiguracja PIA, ID: PIA_SU) Transmitter: ZGW_PIA - Timeout
+D01868	Błąd sygnałowy (konfiguracja PIA, ID: PIA_SU) nadawca: ZGW_PIA - nieprawidłowy
+D01869	Większość danych przekazywanych w systemie komunikacyjnym nie jest dostępna.
+D0186C	Wiadomość błędna (transakcja PIA, ID: PIA_TRANA) Transmitter: ZGW_PIA - Timeout
+D01870	Nieprawidłowe przesyłanie danych
+D01871	Wiadomość zwrotna (transakcja PIA, ID: PIA_TRANA)
+D01872	Błąd sygnałowy (dane identyfikacji śladu jazdy 1, ID: DT_LNDT_1) nadawca: KAFAS - Nieprawidłowe
+D01881	Błąd w wiadomości (Sleep readiness Global FZM, ID: SLRDI_GLB_FZM) Transmitter: ZGW - Timeout [valid to F010-10-01-I330]
+D01885	Nieprawidłowe (godność snu Global FZM, ID: SLRDI_GLB_FZM) nadajnik: ZGW - Nieważne [prawidłowy do F010-10-01-I330]
+D01886	Niewłaściwy sygnał (Sleep readiness Global FZM, ID: SLRDI_GLB_FZM) Transmitter: ZGW - undefined [valid to F010-10-01-I330]
+D0189B	Wiadomość błędna (Soll Vibration Steering Wheel Warning Driving Trace, ID: TAR_VIB_STW_WARN_LNDP) Transmitter: KAFAS/TLC - Timeout
+D0189C	Błąd w wiadomości (Soll Vibration Steering Wheel Warning Trace Departure, ID: TAR_VIB_STW_WARN_LNDP) Transmitter: KAFAS/TLC - Summa czekowa [prawidłowa do F001-09-08-I450]
+D0189D	Wiadomość błędna (Soll Vibration Steering Wheel Warning Driving Trace, ID: TAR_VIB_STW_WARN_LNDP) Transmitter: KAFAS/TLC - Alive
+D0189F	Błąd sygnałowy (Soll Vibration Steering Wheel Warning Trace Departure, ID: TAR_VIB_STW_WARN_LNDP) Transmitter: KAFAS/TLC - Nieprawidłowe
+D018B5	Błąd w wiadomości (status pokazu komputera, ID: ST_DISP_KI) Transmitter: komputera - Timeout
+D018B6	Błąd w przesyłaniu (Status wyświetlania komputera, ID: ST_DISP_KI) Transmitter: komputera - kwotę czekową [prawidłowa do F010-10-01-I330]
+D018B7	Błąd w wiadomości (Status wyświetlania komby, ID: ST_DISP_KI) Transmitter: Kombi - Alive [prawnie do F001-08-09-I510]
+D018B9	Błąd sygnałowy (Status pokazu komputera, ID: ST_DISP_KI) Transmitter: komputera - nieważny
+D018BA	Większość danych przekazywanych w systemie komunikacyjnym
+D018BB	Błąd w wiadomości (Status wyświetlania ostrzeżenia o zmianie torów, ID: ST_DISP_WARN_LNCH) Transmitter: FRMFA - Timeout
+D018BF	Błąd sygnałowy (Status wyświetlania ostrzeżenia o zmianie torów, ID: ST_DISP_WARN_LNCH) Transmitter: FRMFA - Nieważne
+D018C0	Wiadomość o błędzie sygnałowym (Status wyświetlania ostrzeżenia o zmianie torów, ID: ST_DISP_WARN_LNCH)
+D018C7	Wiadomość błędna (Status elementu sterowania ostrzeżenie opuszczenie ścieżki jazdy, ID: ST_OPEL_WARN_LNDP)
+D018CB	Błąd sygnałowy (status elementu sterowania ostrzeżenie o opuszczeniu ścieżki jazdy, ID: ST_OPEL_WARN_LNDP) nadawca: FRMFA - nieważny
+D018CC	Wiadomość o błędzie sygnałowym (status elementu sterowania ostrzeżenie opuszczenie ścieżki jazdy, ID: ST_OPEL_WARN_LNDP)
+D018CF	Wiadomość błędna (Status elementu sterowania ostrzeżenie zmiana torów, ID: ST_OPEL_WARN_LNCH) Transmitter: FRMFA - Timeout
+D018D3	Błąd sygnałowy (Status elementu sterowania ostrzeżenie o zmianie torów, ID: ST_OPEL_WARN_LNCH) nadawca: FRMFA - nieważny
+D018D4	Wiadomość o błędach sygnałowych (Status elementy sterowania ostrzeżenie zmiana torów, ID: ST_OPEL_WARN_LNCH)
+D018D7	Wiadomość błędna (status światła, ID: STAT_FAHRLICHT) Transmitter: JBBF - Timeout
+D018D9	Wyrzuty sygnału (status światła, ID: STAT_FAHRLICHT) Transmitter: JBBF - Nieważne
+D018DA	Wiadomość o błędzie sygnałowym (status światła, ID: STAT_FAHRLICHT) Transmitter: JBBF - Nie zdefiniowany
+D018E1	Większość danych przekazywanych przez urządzenie jest włączona do danych przekazujących.
+D018E6	Błąd w wiadomości (status parkingowy, ID: ST_PMA) Transmitter: PMA - Timeout
+D018E8	Wiadomości błędne (status opony RDC, ID: ST_TYR_RDC) Transmitter: RDC - Timeout
+D018E9	Błąd w wiadomości (status opony RDC, ID: ST_TYR_RDC) Transmitter: RDC - sumę czekową
+D018EA	Błąd w wiadomości (status opon RDC, ID: ST_TYR_RDC) Transmitter: RDC - Alive
+D018EC	Nieprawidłowe przesyłanie: RDC
+D018F8	Błąd sygnału (status dystrybucji długotrwałej osi przedniej, ID: ST_REPAT_XTRQ_FTAX_BAX) nadawca: LMV - nieważny
+D018F9	Większość danych przekazywanych w systemie LMW jest dostępna w systemie CNG.
+D01901	Wiadomość błędna (Status Vibration Steering wheel, ID: ST_VIB_STW) Transmitter: SZL_LWS - Timeout
+D01903	Nieprawidłowe przesyłanie: SZL_LWS
+D01904	Większość z nich jest włączona do systemu "Signal Error" (Status Vibration Steering Wheel, ID: ST_VIB_STW)
+D0190D	Błąd w wiadomości (kontrola odświetlenia elektrochromu, ID: CTR_EC_ABLENDEN) nadawca: JBBF - Timeout [prawidłowy do F001-09-09-I450]
+D01912	Wiadomość błędna (Synchronizacja grafu nawigacyjnego, ID: NAV_GRAPH_SYNC) Transmitter: ZGW_Navi - Alive [prawnie do F001-09-08-I450]
+D01914	Błąd sygnału (Synchronizacja grafu nawigacyjnego, ID: NAV_GRAPH_SYNC) nadawca: ZGW_Navi - nieprawidłowy
+D01915	Wiadomość zwrotna (Synchronizacja grafu nawigacyjnego, ID: NAV_GRAPH_SYNC)
+D01921	Nieprawidłowy (BRAS_LRR)
+D01922	Wiadomość błędna (naprawa nawigacyjna, ID: NAV_GRAPH_MATCH) Transmitter: ZGW_Navi - Timeout
+D01926	Błąd sygnałowy (naprawa nawigacyjna, ID: NAV_GRAPH_MATCH) Transmitter: ZGW_Navi - nieprawidłowy
+D01927	Większość z nich nie jest w stanie osiągnąć wartości określonych w załączniku I do niniejszego artykułu.
+D01932	Wiadomość błędna (godzina/data, ID: CZYTA_DATUM) nadawca: Kombi - Timeout
+D01936	Większość danych przekazywanych przez urządzenie wysyłających sygnały nie jest zgodna z wymogami niniejszego rozporządzenia.
+D01937	Większość danych przekazywanych przez jednostki przekazujących jest niezgodna z danymi przekazywanymi przez jednostkę.
+D0193C	Wiadomość błędna (przypisywanie pasywnej wartości pary, ID: SPEC_DMP_QTA_PSV) Transmitter: ICM_V - Timeout
+D0193D	Błąd w wiadomości (Wydanie pasywnej wartości parowej, ID: SPEC_DMP_QTA_PSV) Transmitter: ICM_V - Sumę czekową [prawidłowa do F001-09-08-I450]
+D0193E	Wiadomość błędna (przypisywanie pasywnej wartości pary, ID: SPEC_DMP_QTA_PSV) Transmitter: ICM_V - Alive
+D01940	Większość wysyłających danych jest udostępniana przez urządzenie.
+D01941	Większość z nich nie jest w stanie wypełnić wymogów określonych w załączniku I do niniejszego regulaminu.
+D0194E	Wiadomość błędna (mocowy moment pojazdu, ID: MX_VEH) Transmitter: ICM_V - Timeout
+D01952	Wypłaty sygnału (pojazd silnikowy, ID: MX_VEH) Transmitter: ICM_V - Nieprawidłowe
+D01953	Błąd sygnałowy (pojazd silnikowy, ID: MX_VEH) Transmitter: ICM_V - Nie zdefiniowany
+D0195B	Wiadomości błędne (powiadomienie o zmianie torów, ID: WARN_LNCH) Transmitter: HC2 - Timeout
+D0195C	Błąd w wiadomości (powiadomienie o zmianie torów, ID: WARN_LNCH) Transmitter: HC2 - Suma czekowa [prawidłowa do F001-09-08-I450]
+D0195D	Wiadomość błędna (powiadomienie o zmianie torów, ID: WARN_LNCH) Transmitter: HC2 - Alive
+D0195F	Nieprawidłowe przesyłanie: HC2 - Nieważne
+D01960	Błąd sygnałowy (powiadomienie o zmianie torów, ID: WARN_LNCH) nadawca: HC2 - Nie zdefiniowany
+D01964	Wiadomość błędna (pośpieszenie pojazdu, ID: DOMACLN_VEH) Transmitter: ICM_V - Timeout
+D01965	Błąd w przesyłaniu (pośpieszanie pojazdu, ID: DOMACLN_VEH) Transmitter: ICM_V - Sumę czekową [prawidłowa do F010-10-01-I330]
+D01966	Błąd w wiadomości (pośpieszenie pojazdu, ID: DOMACLN_VEH) Transmitter: ICM_V - Alive [prawidłowy do F010-10-01-I330]
+D01968	Nieprawidłowe - nieprawidłowy
+D01969	Błąd sygnałowy (pośpieszanie pojazdu, ID: DOMACLN_VEH) Transmitter: ICM_V - Nie zdefiniowany
+D0196A	Błąd sygnału (pośpieranie pojazdu, ID: DOMACLN_VEH) Transmitter: ICM_V - Qualifier
+D0196C	Błąd w wiadomości (BRAS_FRR) Transmisor: FRR - Timeout
+D0196D	Błąd w sygnale (okładka diagnostyki kierowcy, ID: STEA_DV_DIAG)
+D01994	Błąd sygnału (status kierownictwa przedniej osi, ID: ST_STE_FTAX) nadawca: ASA - Nieważny
+D01995	Nieprawidłowe przesyłanie: DSC_Modul - Nieważne
+D01996	Błąd sygnału (status parkingowy, ID: ST_PMA) Transmitter: PMA - Nieważny
+D019A0	Nieprawidłowe (kontrolne odświetlenie elektrochromu, ID: CTR_EC_ADSLEDEN) nadajnik: JBBF - Nieważne [prawnie do F001-09-09-I450]
+D019A9	Nieprawidłowy (BRAS) nadawca: FRR
+D019AB	Nieprawidłowy przekaźnik: DME/DDE - Nieważny
+D019B7	Wiadomości błędne (DIMMING, ID: DIMMING) Transmitter: FRMFA - Timeout
+D019B9	Nieprawidłowe - nieprawidłowy
+D019BF	Błąd w wiadomości (jest momentem kierowcy, ID: AVL_STMOM_DV_ACT)
+D019C0	Błąd w wiadomości (jest moment kierowcy, identyfikacja: AVL_STMOM_DV_ACT)
+D019C1	Błąd w wiadomości (jest moment kierowcy, id: AVL_STMOM_DV_ACT)
+D019C3	Błąd sygnału (jest momentem kierowcy, identyfikator: AVL_STMOM_DV_ACT)
+D019EB	Wiadomość błędna (OBJECTDATES_LRR) Transmitter: LRR - Timeout
+D019ED	Wyróżnienie (object data_LRR) Transmitter: LRR - Nieważne
+D019EE	Wiadomość błędna (OBJDT_HDWOBS) Transmitter: FRR - Timeout
+D019F0	Nieprawidłowy (OBJDT_HDWOBS) nadawca: FRR
+D019F1	Wiadomość błędna (OBJECTDATES_SRR_L) Transmitter: SRR - Timeout
+D019F3	Wyróżnienie w przypadku błędów sygnałowych (OBJECTDATES_SRR_L) Transmitter: SRR - Nieważne
+D019F6	Wiadomość błędna (OBJECTDATES_SRR_R) Transmitter: SRR - Timeout
+D019F8	Wyróżnienie (object data_SRR_R)
+D01A08	Wiadomość błędna (Radmoment Drive 6, ID: WMOM_DRV_6) Transmitter: DME/DDE - Timeout
+D01A09	Błąd w wiadomości (Radmoment Drive 6, ID: WMOM_DRV_6) Transmitter: DME/DDE - Summa czekowa
+D01A0A	Wiadomość błędna (Radmoment Drive 6, ID: WMOM_DRV_6) Transmitter: DME/DDE - Live
+D01A0C	Nieprawidłowy napęd sygnału (Radmoment Drive 6, ID: WMOM_DRV_6)
+D01A0D	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 6, ID: WMOM_DRV_6) Transmitter: DME/DDE - Nie zdefiniowany
+D01A11	Wiadomość błędna (STAT_LRR) Transmitter: LRR - Timeout
+D01A15	Nieprawidłowy (STAT_LRR)
+D01A16	Wiadomości błędne (ST_HDWOBS) Transmisor: FRR - Timeout
+D01A17	Wyróżnienie włączania (ST_HDWOBS) Transmitter: FRR - Nie zdefiniowany
+D01A1A	Nieprawidłowy (ST_HDWOBS) nadawca: FRR
+D01A1B	Wiadomość błędna (status dystrybucji biegów, ID: ST_YMR) Transmitter: DSC_Modul - Timeout
+D01A1C	Błąd w wiadomości (status dystrybucji prądu, ID: ST_YMR) Transmitter: DSC_Modul - sumę czekową
+D01A1D	Wiadomość błędna (status dystrybucji prądu, ID: ST_YMR) Transmitter: DSC_Modul - Alive
+D01A1F	Nieprawidłowe przesyłanie: DSC_Modul
+D01A21	Wiadomość błędna (STAT_SRR_L) Transmitter: SRR - Timeout
+D01A23	Nieprawidłowy (STAT_SRR_L) nadawca: SRR
+D01A24	Wiadomość błędna (STAT_SRR_R) Transmitter: SRR - Timeout
+D01A26	Nieprawidłowy (STAT_SRR_R)
+D01A32	Wiadomość błędna (FOBJ_OBJDT) Transmitter: LRR - Timeout
+D01A34	- Nieprawidłowe
+D01A77	Błąd w wiadomości (status łańcucha śniegu, ID: ST_SNC) Transmitter: HSR - Alive
+D01A7D	Błąd w wiadomości (status łańcucha śniegu, ID: ST_SNC) Transmitter: HSR - Timeout
+D01A7E	Błąd w przesyłce (status łańcucha śniegu, ID: ST_SNC) Transmitter: HSR - kwotę czekową
+D01A7F	Nieprawidłowe przesyłanie: HSR
+D01A94	Wypłaty sygnału (poświetlacz pojazdu, ID: MX_VEH) Transmitter: ICM_V - kwalifikacja
+D01B00	Błąd w wiadomości (wymaganie funkcji hydraulicznej, ID: RQ_HYDFN) nadawca: EMF - Timeout
+D01B01	Błąd w wiadomości (pożyczalność hydrauliczna wymagana, ID: RQ_HYDFN) Transmitter: EMF - sumę czekową
+D01B02	Wiadomość błędna (wymaganie funkcji hydraulicznej, ID: RQ_HYDFN) Transmitter: EMF - Live
+D01B04	Nieprawidłowe przesyłanie: EMF
+D01B05	Wypływ sygnału (powinięcie funkcjonowania hydraulicznego, ID: RQ_HYDFN) Transmitter: EMF - Nie zdefiniowany
+D01B06	Wiadomość błędna (odsetek stabilizacji momentu oczekiwania, ID: QTA_MX_STAB) Transmitter: ICM_V - Timeout
+D01B08	Błąd sygnałowy (odsetek stabilizacji momentu oczekiwania, ID: QTA_MX_STAB) Transmitter: ICM_V - Nieprawidłowy
+D01B09	Większość danych przekazywanych w systemie jest udostępniana w formie:
+D01B0A	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) nadawca: PMA - Timeout
+D01B0B	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) Transmitter: PMA - Sumę czekową [prawidłowa do F001-09-08-I450]
+D01B0C	Wiadomość błędna (Wydarzenie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) Transmitter: PMA - Alive
+D01B0E	Błąd sygnałowy (oświadczenie Checkcontrol Dynamics 04, ID: DISP_CC_DRDY_04) Transmitter: PMA - Nieprawidłowy
+D01B0F	Błąd w wiadomości (funkcja indywidualizacja przełącznika dynamiki jazdy, ID: OP_IDVL_SW_DRDY) nadawca: ZGW_wyłącznik - Timeout
+D01B11	Błąd sygnału (funkcja indywidualizacja przełącznika dynamiki jazdy, ID: OP_IDVL_SW_DRDY) nadawca: ZGW_wyłącznik - nieprawidłowy
+D01B12	Błąd w wiadomości (operujący przełącznik łańcuch śniegu, ID: OP_SW_SNC) nadawca: ZGW_Schalter - Timeout
+D01B14	Nieprawidłowe przesyłanie sygnału (operujące przełącznik, łańcuch śniegu, ID: OP_SW_SNC)
+D01B3A	Wiadomość błędna (Qualifier Service ECBA, ID: QU_SER_ECBA) Transmitter: DSC_Modul - Timeout
+D01B3B	Błąd w wiadomości (Kualifier Service ECBA, ID: QU_SER_ECBA)
+D01B3C	Wiadomość błędna (Qualifier Service ECBA, ID: QU_SER_ECBA) Transmitter: DSC_Modul - Alive
+D01B3E	Błąd sygnału (Qualifier Service ECBA, ID: QU_SER_ECBA) Transmitter: DSC_Modul - Nieważny
+D01B3F	Wiadomość błędna (Radmoment Drive 5, ID: WMOM_DRV_5) Transmitter: DME/DDE - Timeout
+D01B40	Błąd w wiadomości (Radmoment Drive 5, ID: WMOM_DRV_5) Transmitter: DME/DDE - Summa kontroli
+D01B41	Wiadomość błędna (Radmoment Drive 5, ID: WMOM_DRV_5) Transmitter: DME/DDE - Live
+D01B4C	Wiadomość błędna (muszą być skoordynowane sumę momentu hamulcowego, ID: BRTORQ_SUM_COOTD) Transmitter: DSC_Modul - Timeout
+D01B4D	Błąd w wiadomości (muszą być skoordynowane sumę momentu hamulcowego, ID: BRTORQ_SUM_COOTD) Transmitter: DSC_Modul - sumę kontrolną
+D01B4E	Wiadomość błędna (muszą być skoordynowane sumę momentu hamulcowego, ID: BRTORQ_SUM_COOTD) Transmitter: DSC_Modul - Alive
+D01B50	Błąd sygnałowy (muszą być skoordynowane sumę momentu hamulcowego, ID: BRTORQ_SUM_COOTD) nadawca: DSC_Modul - nieprawidłowy
+D01B51	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 lit. a) i b).
+D01B52	Błąd w przesyłaniu (status zatrzymania pojazdu, ID: ST_VHSS) Transmitter: DSC_Modul - Timeout [prawidłowy do F001-09-08-I400]
+D01B53	Błąd w wiadomości (status zatrzymania pojazdu, ID: ST_VHSS) Transmitter: DSC_Modul - sumę czekową [prawidłowa do F001-09-08-I400]
+D01B54	Błąd w wiadomości (status zatrzymania pojazdu, ID: ST_VHSS) Transmitter: DSC_Modul - Alive [walny do F001-09-08-I400]
+D01B56	Błąd sygnałowy (status zatrzymania pojazdu, ID: ST_VHSS) Transmitter: DSC_Modul - Nieważny [walny do F001-09-08-I400]
+D01B63	Wiadomość błędna (status opon RPA, ID: ST_TYR_RPA) Transmitter: DSC_Modul - Timeout
+D01B64	Błąd w wiadomości (status opon RPA, ID: ST_TYR_RPA) Transmitter: DSC_Modul - sumę czekową
+D01B65	Wiadomość błędna (status opon RPA, ID: ST_TYR_RPA) Transmitter: DSC_Modul - Alive
+D01B67	Wyrzuty sygnałowe (status opon RPA, ID: ST_TYR_RPA) Transmitter: DSC_Modul - Nieważne
+D01B7C	Błąd w wiadomości (status poziomu regulacji pojazdu, ID: ST_LCS_VEH) Transmitter: EHC - Timeout
+D01B7D	Błąd w wiadomości (status poziomu regulacji pojazdu, ID: ST_LCS_VEH) Transmitter: EHC - sumę czekową [prawidłowa do F001-08-09-I500]
+D01B7E	Błąd w wiadomości (status poziomu regulacji pojazdu, ID: ST_LCS_VEH) Transmitter: EHC - Alive [walny do F001-08-09-I510]
+D01B80	Błąd sygnałowy (status poziomowej regulacji pojazdu, ID: ST_LCS_VEH) Transmitter: EHC - Nieważny
+D01B81	Błąd sygnałowy (status poziomowej regulacji pojazdu, ID: ST_LCS_VEH) Transmitter: EHC - Nie zdefiniowany
+D01C00	Błąd w wiadomości (dane identyfikacji jazdy 2, ID: DT_LNDT_2) nadawca: KAFAS - Timeout
+D01C01	Błąd w przesyłce (Data identyfikacyjna 2, ID: DT_LNDT_2) Transmitter: KAFAS - Sumę czekową [prawidłowa do F001-09-08-I450]
+D01C02	Błąd w wiadomości (dane identyfikacji jazdy 2, ID: DT_LNDT_2) Transmitter: KAFAS - Alive
+D01C03	Błąd w wiadomości (dane identyfikacyjne 3, ID: DT_LNDT_3) nadawca: KAFAS - Timeout
+D01C04	Błąd w przesyłce (Data identyfikacyjna jazdy 3, ID: DT_LNDT_3) Transmitter: KAFAS - Sumę czekową [prawidłowa do F001-09-08-I450]
+D01C05	Błąd w wiadomości (dane identyfikacyjne 3, ID: DT_LNDT_3) Transmitter: KAFAS - Alive
+D01C06	Wiadomości błędne (DGRG_HDWOBS) Transmisor: FRR - Timeout
+D01C0F	Wiadomości błędne (PCSH_RCOG) Transmitter: FRR - Timeout
+D01C18	Błąd w wiadomości (muszą być pod kątem przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - Timeout
+D01C1A	Błąd w wiadomości (musze być pod kątem przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - Alive
+D01C1F	Wiadomość błędna (przekazanie mocy elektryczne, ID: SPEC_PWR_EL) Transmitter: DME/DDE - Timeout
+D01C37	Nieprawidłowy (PCSH_RCOG) nadawca: FRR
+D01C5C	Nieprawidłowy przekaźnik: DME/DDE
+D01C5D	Nieprawidłowe przesyłanie sygnału: DME/DDE - Nie zdefiniowane
+D02C00	Wiadomość zwrotna (wyświetlenie Checkcontrol Dynamics 00, ID: DISP_CC_DRDY_00)
+D02C01	Wiadomość wysyłająca: ICM_V - Nie zdefiniowana
+D02C02	Większość danych przekazywanych w systemie EPS - niewypowiedziana
+D02C03	Większość danych przekazywanych przez urządzenie do przesyłania danych jest udostępniana w formie:
+D02C04	Większość danych przekazywanych w systemie PMA - Nie zdefiniowana
+D02C05	Nieprawidłowe przesyłanie sygnału (temperatura zewnętrzna, ID: A_TEMP)
+D02C06	Błąd sygnału (funkcja indywidualizacja przełącznika dynamiki jazdy, ID: OP_IDVL_SW_DRDY) nadawca: ZGW_wyłącznik - nie zdefiniowany
+D02C07	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 9 ust. 1 lit. a) i b).
+D02C08	Większość danych przekazywanych przez urządzenie jest włączona do danych przekazujących.
+D02C09	Większość danych przekazywanych w systemie SZL_LWS - nie zdefiniowana [prawidłowy do F001-08-09-I510]
+D02C0A	Błąd sygnałowy (Blink, ID: Blink) Transmitter: FRMFA - Nie zdefiniowany
+D02C0B	Wyróżnienie (BRAS_LRR) Transmitter: LRR - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D02C0C	Wyróżnienie (BRAS_FRR) Transmitter: FRR - Nie zdefiniowany
+D02C0D	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME/DDE - Nie zdefiniowana
+D02C0E	Większość z nich nie jest w stanie wykorzystać.
+D02C0F	Błąd sygnałowy (dane identyfikacji śladu jazdy 2, ID: DT_LNDT_2) nadawca: KAFAS - Nieprawidłowe
+D02C10	Większość z nich nie jest w stanie wykorzystać.
+D02C11	Błąd sygnałowy (dane identyfikacji śladu jazdy 3, ID: DT_LNDT_3) nadawca: KAFAS - Nieważne
+D02C12	Większość danych o identyfikacji ścieżki jazdy (ID: DT_LNDT_3) nadajnik: KAFAS - nie zdefiniowany
+D02C13	Nieprawidłowy (DGRG_HDWOBS)
+D02C14	Wyróżnienie (DGRG_HDWOBS)
+D02C18	Dysponujący system:
+D02C19	Wyróżnienie sygnału (kręgowa fala 1, ID: TORQ_CRSH_1) Transmitter: DME/DDE - Nie zdefiniowany
+D02C1A	Błąd sygnału (numer jazdy, ID: Numer jazdy) nadawca: CAS - Nie zdefiniowany
+D02C27	Błąd sygnału (jest momentem kierowcy, identyfikacja: AVL_STMOM_DV_ACT)
+D02C2A	Błąd sygnału (km/obszar, ID: KILOMETERSTAND) Transmitter: Kombi - Nie zdefiniowany [prawnie do F001-08-09-I510]
+D02C2C	Błąd sygnałowy (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) Transmitter: Kombi - Nie zdefiniowany [prawnie do F001-09-09-I450]
+D02C2D	Błąd sygnałowy (okres jazdy, ID: STEA_DV_DIAG) Transmitter: SZL_LWS - Nie zdefiniowany
+D02C33	Wyróżnienie (object data_LRR) Transmitter: LRR - Nie zdefiniowany [prawnie do F001-08-09-I510]
+D02C34	Wyróżnienie sygnału (OBJDT_HDWOBS) Transmitter: FRR - Nie zdefiniowany
+D02C35	Błąd sygnałowy (OBJECTDATES_SRR_L) Transmitter: SRR - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D02C36	Większość danych przekazywanych w systemie serwisowym
+D02C38	Wyróżnienie (PCSH_RCOG) Transmitter: FRR - Nie zdefiniowany
+D02C39	Błąd sygnałowy (Qualifier Service ECBA, ID: QU_SER_ECBA) Transmitter: DSC_Modul - Nie zdefiniowany
+D02C3A	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 2, ID: WMOM_DRV_2) Transmitter: DME/DDE - Nie zdefiniowany
+D02C3B	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 3, ID: WMOM_DRV_3) Transmitter: DME/DDE - Nie zdefiniowany
+D02C41	Błąd sygnałowy (muszą być kąty koła przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - nieważny
+D02C42	Błąd sygnałowy (muszą być kąty koła przedniej osi, id: TAR_WSTA_FTAX_PMA) nadawca: PMA - nie zdefiniowany
+D02C43	Wiadomość o błędzie sygnałowym (Soll Vibration Steering Wheel Warning Driving Trace Leaving, ID: TAR_VIB_STW_WARN_LNDP) Transmitter: KAFAS/TLC - undefined
+D02C47	Błąd sygnałowy (status zatrzymania pojazdu, ID: ST_VHSS) Transmitter: DSC_Modul - Nie zdefiniowany [prawidłowy do F001-09-08-I400]
+D02C48	Wyróżnienie (STAT_LRR) Transmitter: LRR - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D02C4B	Wyróżnienie sygnału (status dystrybucji prądu, ID: ST_YMR)
+D02C4E	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego załącznika.
+D02C50	Wiadomość (STAT_SRR_L) Transmitter: SRR - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D02C51	Błąd sygnałowy (STAT_SRR_R) Transmitter: SRR - Nie zdefiniowany [prawidłowy do F001-08-09-I510]
+D02C52	Większość urządzeń, które mogą być używane w systemie i które są wykorzystywane w systemach elektronicznych, nie jest zgodne z wymogami określonymi w niniejszym załączniku.
+D02C53	Błąd sygnału (status parkingowy, ID: ST_PMA) Transmitter: PMA - Nie zdefiniowany
+D02C54	Działalność sygnałowa (status opon RDC, ID: ST_TYR_RDC)
+D02C55	Wyróżnienie w przypadku, gdy pojazd nie jest w stanie wypełnić wymogów określonych w załączniku I do niniejszego załącznika.
+D02C56	Wyrzuty sygnałowe (status łańcucha śniegu, ID: ST_SNC) Transmitter: HSR - Nie zdefiniowany
+D02C59	Błąd w sygnale (kontrolka odblasów elektrochromowych, ID: CTR_EC_ABLANDEN) nadawca: JBBF - Nie zdefiniowany [prawidłowy do F001-09-09-I450]
+D02C5E	Wyróżnienie w zakresie danych o przewodnim obiekcie
+D02C60	Błąd sygnałowy (status wyświetlania dynamiki jazdy, ID: ST_DISP_DRDY)
+D02C75	Nieprawidłowy (SEN_DT_HDWOBS) nadawca: FRR
+D02C76	Wyróżnienie (SEN_DT_HDWOBS) Transmitter: FRR - Nie zdefiniowany
+D02D01	Błąd sygnału (okiel pedalu, ID: ANG_ACPD) Transmitter: DME/DDE - kwalifikacja
+D02D02	Nieprawidłowe przesyłanie sygnału (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM)
+D02D03	Nieprawidłowe przesyłanie sygnału (jest to torem hamulcowy, ID: AVL_BRTORQ_WHL)
+D02D04	Błąd sygnałowy (jest liczba koła z obwodami, ID: AVL_QUAN_EES_WHL) Transmitter: DSC_Modul - Qualifier
+D02D05	Większość z nich jest włączona do danych, które są dostępne w systemie "Signal Error (Is speed wheel, ID: AVL_RPM_WHL) "
+D02D06	Błąd sygnałowy (jest kierowcą pod kątem jazdy, ID: AVL_STEA_DV) nadawca: SZL_LWS - kwalifikacja
+D02D07	Błąd sygnału (jest momentem kierowcy, id: AVL_STMOM_DV_ACT) nadawca: EPS - kwalifikacja
+D02D18	Działalność sygnałowa (dane z czujnika Roll-Over, ID: DT_ROV_SEN) Transmitter: ACSM - Qualifier [walny do F001-09-08-I400]
+D02D44	Błąd sygnału (status dystrybucji długoterminowej przedniej osi, ID: ST_REPAT_XTRQ_FTAX_BAX) nadawca: LMV - kwalifikacja
+D02D47	Błąd sygnałowy (status kierownictwa wstecz, ID: ST_STE_BAX) Transmitter: HSR - Qualifier
+D02D48	Błąd sygnału (status kierownictwa przedniej osi, ID: ST_STE_FTAX) Transmitter: ASA - Qualifier
+D02D54	Działalność sygnałowa (kręgowa fala 1, ID: TORQ_CRSH_1) Transmitter: DME/DDE - kwalifikacja
+D02D58	Nieprawidłowe przesyłanie sygnału (połączenie biegów 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - kwalifikacja
+FFFFFF	nieznane miejsce błędu

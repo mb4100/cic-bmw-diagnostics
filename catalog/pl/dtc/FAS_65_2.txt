@@ -1,0 +1,157 @@
+009E48	nie hall pulse SLV
+009E49	No hall pulse SHV
+009E4A	No hall pulse LBV
+009E4B	No hall pulse LNV
+009E4C	nie hall pulse SNV
+009E4D	nie hall pulse KHV
+009E4E	No hall pulse PKV
+009E4F	No hall pulse STV
+009E50	error engine SLV
+009E51	error engine SHV
+009E52	error engine LBV
+009E53	error engine LNV
+009E54	error engine SNV
+009E55	error engine KHV
+009E56	error engine LKV
+009E57	error engine STV
+009E58	błędy w obszarze szybkiego ogrzewania poduszka NTC
+009E59	error fast heating area NTC z powrotem
+009E5A	błąd przewozu/zostawania poduszki NTC na obszarze ogrzewania
+009E5B	błędy przewozu/zostawania obszaru grzewczego NTC z powrotem
+009E5C	błędy poduszka szybkiego ogrzewania obszaru
+009E5D	error fast heating area back
+009E5E	błąd poduszka w obszarze ogrzewania przewozu/przybycia
+009E5F	błędy w zakresie przewozu/zostawania obszaru grzewczego
+009E60	Wypływ zestawu ogrzewania kierowcy w stopku lub wadę NTC
+009E61	error a/c supply cushion i back
+009E62	błędy a/c poduszka kontroli ecu
+009E63	błędy a/c ECU-control back
+009E64	error activeseat engine
+009E65	error activeseat magnet
+009E66	błąd przełącznik aktywnego miejsca
+009E67	error lordosis valve
+009E68	error lordosis pump
+009E69	napięcie zasilania błędów wewnętrznych U12s
+009E6A	wewnętrzne napięcie napędowe błędu Kl30s
+009E6B	wewnętrzny błęd EEPROM
+009E6C	Aktywny tryb oszczędności energii
+009EA8	nie hall pulse SLV
+009EA9	No hall pulse SHV
+009EAA	No hall pulse LBV
+009EAB	No hall pulse LNV
+009EAC	nie hall pulse SNV
+009EAD	nie hall pulse KHV
+009EAE	No hall pulse PKV
+009EAF	No hall pulse STV
+009EB0	error engine SLV
+009EB1	error engine SHV
+009EB2	error engine LBV
+009EB3	error engine LNV
+009EB4	error engine SNV
+009EB5	error engine KHV
+009EB6	error engine LKV
+009EB7	error engine STV
+009EB8	błędy w obszarze szybkiego ogrzewania poduszka NTC
+009EB9	error fast heating area NTC z powrotem
+009EBA	błąd przewozu/zostawania poduszki NTC na obszarze ogrzewania
+009EBB	błędy przewozu/zostawania obszaru grzewczego NTC z powrotem
+009EBC	błędy poduszka szybkiego ogrzewania obszaru
+009EBD	error fast heating area back
+009EBE	błąd poduszka w obszarze ogrzewania przewozu/przybycia
+009EBF	błędy w zakresie przewozu/zostawania obszaru grzewczego
+009EC0	Wypływ zestawu ogrzewania kierowcy w stopku lub wadę NTC
+009EC1	error a/c supply cushion i back
+009EC2	błędy a/c poduszka kontroli ecu
+009EC3	błędy a/c ECU-control back
+009EC4	error activeseat engine
+009EC5	error activeseat magnet
+009EC6	błąd przełącznik aktywnego miejsca
+009EC7	error lordosis valve
+009EC8	error lordosis pump
+009EC9	napięcie zasilania błędów wewnętrznych U12s
+009ECA	wewnętrzne napięcie napędowe błędu Kl30s
+009ECB	wewnętrzny błęd EEPROM
+009ECC	Aktywny tryb oszczędności energii
+009F08	nie hall pulse SLV
+009F09	No hall pulse SHV
+009F0A	No hall pulse LBV
+009F0B	No hall pulse LNV
+009F0C	nie hall pulse SNV
+009F0D	nie hall pulse KHV
+009F0E	No hall pulse PKV
+009F0F	No hall pulse STV
+009F10	error engine SLV
+009F11	error engine SHV
+009F12	error engine LBV
+009F13	error engine LNV
+009F14	error engine SNV
+009F15	error engine KHV
+009F16	error engine LKV
+009F17	error engine STV
+009F18	błędy w obszarze szybkiego ogrzewania poduszka NTC
+009F19	error fast heating area NTC z powrotem
+009F1A	błąd przewozu/zostawania poduszki NTC na obszarze ogrzewania
+009F1B	błędy przewozu/zostawania obszaru grzewczego NTC z powrotem
+009F1C	błędy poduszka szybkiego ogrzewania obszaru
+009F1D	error fast heating area back
+009F1E	błąd poduszka w obszarze ogrzewania przewozu/przybycia
+009F1F	błędy w zakresie przewozu/zostawania obszaru grzewczego
+009F20	Wypływ zestawu ogrzewania kierowcy w stopku lub wadę NTC
+009F21	error a/c supply cushion i back
+009F22	błędy a/c poduszka kontroli ecu
+009F23	błędy a/c ECU-control back
+009F24	error activeseat engine
+009F25	error activeseat magnet
+009F26	błąd przełącznik aktywnego miejsca
+009F27	error lordosis valve
+009F28	error lordosis pump
+009F29	napięcie zasilania błędów wewnętrznych U12s
+009F2A	wewnętrzne napięcie napędowe błędu Kl30s
+009F2B	wewnętrzny błęd EEPROM
+009F2C	Aktywny tryb oszczędności energii
+009F68	nie hall pulse SLV
+009F69	No hall pulse SHV
+009F6A	No hall pulse LBV
+009F6B	No hall pulse LNV
+009F6C	nie hall pulse SNV
+009F6D	nie hall pulse KHV
+009F6E	No hall pulse PKV
+009F6F	No hall pulse STV
+009F70	error engine SLV
+009F71	error engine SHV
+009F72	error engine LBV
+009F73	error engine LNV
+009F74	error engine SNV
+009F75	error engine KHV
+009F76	error engine LKV
+009F77	error engine STV
+009F78	błędy w obszarze szybkiego ogrzewania poduszka NTC
+009F79	error fast heating area NTC z powrotem
+009F7A	błąd przewozu/zostawania poduszki NTC na obszarze ogrzewania
+009F7B	błędy przewozu/zostawania obszaru grzewczego NTC z powrotem
+009F7C	błędy poduszka szybkiego ogrzewania obszaru
+009F7D	error fast heating area back
+009F7E	błąd poduszka w obszarze ogrzewania przewozu/przybycia
+009F7F	błędy w zakresie przewozu/zostawania obszaru grzewczego
+009F80	Wypływ zestawu ogrzewania kierowcy w stopku lub wadę NTC
+009F81	error a/c supply cushion i back
+009F82	błędy a/c poduszka kontroli ecu
+009F83	błędy a/c ECU-control back
+009F84	error activeseat engine
+009F85	error activeseat magnet
+009F86	błąd przełącznik aktywnego miejsca
+009F87	error lordosis valve
+009F88	error lordosis pump
+009F89	napięcie zasilania błędów wewnętrznych U12s
+009F8A	wewnętrzne napięcie napędowe błędu Kl30s
+009F8B	wewnętrzny błęd EEPROM
+009F8C	Aktywny tryb oszczędności energii
+00E344	Podmioty, w których funkcjonowanie jest ograniczone
+00E347	Kontrolator, autobus wyłączony
+00E384	Podmioty, w których funkcjonowanie jest ograniczone
+00E387	Kontrolator, autobus wyłączony
+00E444	Podmioty, w których funkcjonowanie jest ograniczone
+00E447	Kontrolator, autobus wyłączony
+00E484	Podmioty, w których funkcjonowanie jest ograniczone
+00E487	Kontrolator, autobus wyłączony
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,44 @@
+026100	Aktywny sposób oszczędności energii
+02FF61	Wykres błędów w zakresie błędów składników tylko do celów testowych
+B7F301	Kodowanie: Urządzenie sterowania nie jest kodowane
+B7F302	Kodowanie: wystąpiły błędy w kodowaniu
+B7F303	Kodowanie: nielegalne podpisywanie danych
+B7F304	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F305	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F311	Brak dostępu do wewnętrznej karty SIM
+B7F313	Karta SIM zablokowana
+B7F315	Antenna GPS: Przesłonięcie do Plus
+B7F316	Antenna GPS: Przerwanie
+B7F317	Antenna GPS: krótki zakres po masie
+B7F318	Nieprawidłowe wezwanie LED
+B7F319	Klawisze do połączenia w nagłych sytuacjach: krótki zakres
+B7F31A	Klawisze do wezwania do awaryjnego: przerwanie
+B7F31B	Mikrofon 1: krótko po plusie
+B7F31D	Antenna backupowa GSM: skrótowy po Plus
+B7F31E	Antenna GSM: Przesłona do Plus
+B7F31F	Antenna GSM: krótki wstrzyknięcie według masy
+B7F320	Zresetowanie sprzętu
+B7F321	Odresetowanie oprogramowania
+B7F323	Alive Signal Airbag błędny
+B7F324	Głosówki do awaryjnych rozmówców: krótki wstrzyknięcie do Plus
+B7F325	Głosówka wzywające do awaryjności: Przerwanie
+B7F326	Głośniki wzywające do awaryjności: krótkie po masie
+B7F327	Mikrofon 1: krótki wstrzyknięcie po masie
+B7F328	Mikrofon 1: Przerwa
+B7F32B	Antenna GSM: Przerwanie
+B7F32C	Antenna backupowa GSM: krótki zakres w masie
+B7F32D	Antenna backupowa GSM: przerwana
+B7F335	Wewnętrzne błędy urządzenia sterowania Hardware
+B7F336	Właściwe urządzenia sterowania
+B7F338	Brak podłącza do sieci
+B7F339	Wykryte pod napięciem
+B7F33A	Wykryto nadpłynność
+B7F33C	Wewnętrzne błędy w systemie podatkowym
+B7F33E	Automatyczne wezwanie do awaryjności często wywołane
+B7F33F	Odłączony przez diagnostykę.
+B7F341	Bateria zapasowa: uszkodzona sprzęt
+B7F343	Bateria zapasowa: przed końcem życia
+E1445F	BODY- lub IuK-CAN
+E14468	BODY- Autobuz usunięty
+E14BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+FFFFFF	nieznane miejsce błędu

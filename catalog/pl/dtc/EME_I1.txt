@@ -1,0 +1,230 @@
+021A00	Aktywny sposób oszczędności energii
+02FF1A	Wpis błędu w zakresie błędów składników tylko do celów testowych
+21EA00	wewnętrzne błędy, poziom3, błęd ROM mc0
+21EA01	wewnętrzne błędy, poziom3, błęd RAM mc0
+21EA02	wewnętrzne błędy, poziom3, błędy stack mc0
+21EA06	wewnętrzne błędy, FZM: stan systemu niewyraźny
+21EA09	Parksperre, czujnik: sygnał 1 Kurzschluss nach Masse
+21EA0A	Parksperre, czujnik: sygnał 1 Kurzschluss nach Plus
+21EA0B	Parksperre, czujnik: sygnał 2 Kurzschluss nach Masse
+21EA0C	Parksperre, czujnik: sygnał 2 Kurzschluss nach Plus
+21EA0D	Parksperre, czujnik: niezgodne z czujnikiem
+21EA0E	Parking spray, HB napięcie: nie w dopuszczalnym zakresie
+21EA10	Parksprerre, aktywator: Maksymalny nadzór nad prądem
+21EA11	Parkowanie, aktuator: pozycja PS nie osiągnięta w godnym czasie
+21EA12	Parking lock, aktuator: brak zmiany pozycji PS
+21EA13	Parking lock, aktuator: nie udało się osiągnąć wymaganej pozycji
+21EA14	Parksperre, Init: brak danych o PS otwartych/zamkniętych w ramie NV
+21EA15	Parkowanie, EWS: niepowodzone rozliczenie
+21EA16	wewnętrzny błąd, poziom3, błąd podwójny mc0
+21EA17	wewnętrzne błędy, poziom3, wewnętrzny błąd ADC mc0
+21EA19	wewnętrzne błędy, poziom3, błędy w programie mc0
+21EA1A	ELUP, czujnik: czujnik ciśnienia błędów elektrycznych
+21EA1B	ELUP, aktywator: brak przeciwindukcji
+21EA1C	ELUP, aktuator: Krótki kurs po Plus
+21EA1D	ELUP, aktuator: krótki kurs według masy
+21EA1E	ELUP, aktywator: przerwany lub niezainfekowany
+21EA1F	ELUP, kierowca: prąd jest zbyt wysoki
+21EA20	ELUP, kierowcy: Nie wyłączaj
+21EA21	ELUP, sterownik: zbyt wysoka temperatura
+21EA22	Sensor ELUP, czujnik temperatury
+21EA23	wewnętrzne błędy, poziom3, błęd w rejestrze konfiguracji mc0
+21EA24	wewnętrzne błędy, poziom3, poziom2 błędy mc0
+21EA25	Wewnętrzne błędy, poziom3, zewnętrzne błąd obserwatora mc0
+21EA27	Wewnętrzne błędy, aktywny tryb montażu
+21EA28	Parking lock, FUSI: poziom1/poziom2 błędy
+21EA29	FUSI, dynamika długoterminowa: kwadrantowe plawilizacja
+21EA60	DCDC, sprawdzanie wartości pomiarowej, fatalne błędy w opublikowaniu wartości pomiarowych U_LV
+21EA61	DCDC, sprawdzanie wartości pomiarowej, fatalne błędy w opracowywaniu wartości pomiarowych I_LV
+21EA62	DCDC, sprawdzenie wartości pomiarowej, błędy w wykonaniu wartości pomiarowych_możliwe
+21EA6B	DCDC, ProtectionHandler, prąd na stronie LV zbyt wysoki
+21EA6E	DCDC, ProtectionHandler, zbyt wysokie napięcie na stronie LV
+21EA71	DCDC, monitorowanie, napięcie na stronie HV
+21EA72	DCDC, monitorowanie, zbyt niskie napięcia na stronie HV
+21EA76	DCDC, monitorowanie, błędy masowe łączenie_przypadek
+21EA77	Główny kierownik bezpieczeństwa, HW AKS aktywny, wymagający: Crash Clamp 30C
+21EA78	Zarządzający wysokim napięciem, aktywny HW AKS, wymagający: CY320 MC0
+21EA79	Zarządzający wysokim napięciem, aktywny HW AKS, wymagający: CY320 MC2
+21EA95	wewnętrzne błędy, poziom3, błęd ROM mc2
+21EA96	wewnętrzne błędy, poziom3, błęd RAM mc2
+21EA97	wewnętrzne błędy, poziom3, błędy stack mc2
+21EA98	Wewnętrzne błędy, poziom3, duplicity błędów mc2
+21EA99	wewnętrzne błędy, poziom3, wewnętrzny błąd ADC mc2
+21EA9B	wewnętrzne błędy, poziom3, błędy w przebiegu programu mc2
+21EA9C	wewnętrzne błędy, poziom3, błęd rejestru konfiguracji mc2
+21EA9D	wewnętrzne błędy, poziom3, poziom2 błędy mc2
+21EA9E	Wewnętrzne błędy, poziom3, zewnętrzne błąd obserwatora mc2
+21EA9F	wewnętrzne błędy, FUSI, błąd ścieżki przełączenia mc2
+21EAA1	Nieprawidłowe działanie czujników, wykrywanie wartości pomiarowej, uszkodzenie wzorca kątowego/przekaźnika obrotowego
+21EAAE	wewnętrzne błędy, AEPH, napięcie pomiarowe przekraczające górny limit
+21EAAF	wewnętrzne błędy, AEPH, napięcie pomiarowe poniżej granicy
+21EAB2	wewnętrzne błędy, AEPH, napęd pomiarowy drukarów przekraczający górną granicę
+21EAB3	wewnętrzne błędy, AEPH, sterowniki drogowe, podchodzące do poziomu napięcia pomiarowego poniżej granicy
+21EAB4	wewnętrzne błędy, AEPH, wewnętrzna 12V napięcie napędowe przekraczające górną granicę
+21EAB5	wewnętrzne błędy, AEPH, wewnętrzna napięcie 12V poniżej granicy
+21EAB6	wewnętrzne błędy, AEPH, wewnętrzna napięcie 5V przekraczające górną granicę CY320_MC0
+21EAB7	wewnętrzne błędy, AEPH, wewnętrzna napięcie 5V poniżej granicy CY320_MC0
+21EAB8	wewnętrzne błędy, AEPH, wewnętrzny napięcie 3V3 przekraczające górną granicę CY320_MC0
+21EAB9	wewnętrzne błędy, AEPH, wewnętrzny napięcie 3V3 poniżej granicy CY320_MC0
+21EABA	wewnętrzne błędy, AEPH, wewnętrzna napięcie 1V5 przekraczające górną granicę CY320_MC0
+21EABB	wewnętrzne błędy, AEPH, wewnętrzna napięcie 1V5 poniżej granicy CY320_MC0
+21EABC	wewnętrzne błędy, AEPH, wewnętrzna napięcie 5V przekraczające górną granicę CY320_MC2
+21EABD	wewnętrzne błędy, AEPH, wewnętrzna napięcie 5V poniżej granicy CY320_MC2
+21EABE	wewnętrzne błędy, AEPH, wewnętrzna napięcie 3V3 przekraczające górną granicę CY320_MC2
+21EABF	wewnętrzne błędy, AEPH, wewnętrzna napięcie 3V3 poniżej granicy CY320_MC2
+21EAC0	wewnętrzne błędy, AEPH, wewnętrzna napięcie 1V5 przekraczające górną granicę CY320_MC2
+21EAC1	wewnętrzne błędy, AEPH, wewnętrzna napięcie 1V5 poniżej granicy CY320_MC2
+21EADA	wewnętrzne błędy, AEPH, temperatura na płytce cyfrowej przekraczająca górną granicę 320_MC0
+21EADB	wewnętrzne błędy, AEPH, temperatura na płytce cyfrowej poniżej granicy 320_MC0
+21EAE0	wewnętrzne błędy, AEPH, temperatura na płytce cyfrowej przekraczająca górną granicę 320_MC2
+21EAE1	wewnętrzne błędy, AEPH, temperatura na płytce cyfrowej poniżej granicy 320_MC2
+21EAE6	wewnętrzne błędy, AEPH, temperatura nad wewnętrznym czujnikiem temperatury przekraczającą górną granicę MC0
+21EAE7	wewnętrzne błędy, AEPH, temperatura przekraczająca czujnik wewnętrznego temperatury niższej granicy MC0
+21EAE8	wewnętrzne błędy, AEPH, temperatura nad wewnętrznym czujnikiem temperatury przekraczającą górną granicę MC2
+21EAE9	wewnętrzne błędy, AEPH, temperatura przekraczająca czujnik wewnętrznego temperatury niższej granicy MC2
+21EAF0	EME, plawilizacja napięć regulacyjnych
+21EAF1	EME, średnia wiązka wysokiego napięcia: przekroczona granica napięcia pamięci
+21EAF2	EME, średnia wiązka wysokiego napięcia: ograniczenie napięcia
+21EAF3	EME, średnia wiązka wysokiego napięcia: przewyższa granicę prądu ładowania
+21EAF4	EME, wielopłynkowy obwód pośredniczy: przewyższenie granicy prądu rozładowania
+21EAF5	EME, błędy wewnętrzne, ścieżka czasu: odchylenie błędy w czasie docelowym
+21EAF6	EME, napęd zasilania, naruszenie zakresu wartości: pod napięciem 12V
+21EAF7	Działalność czujnika, wykrywanie wartości pomiarowych, czujnik: sygnał pomiarowy temperatury silnikowej 1 krótkość do GND
+21EAF8	Nieprawidłowy czujnik, wykrywanie wartości pomiarowych, czujnik: sygnał pomiarowy temperatury silnika 1 krótki przejście do UBAT
+21EAF9	Działalność czujnika, wykrywanie wartości pomiarowych, czujnik: sygnał pomiarowy temperatury silnika 2
+21EAFA	Sensor błędy, wykrywanie wartości pomiarowych, sensor: sygnał pomiarowy temperatury silnika 2 krótki przejście do UBAT
+21EAFB	Działalność czujnika, wykrywanie wartości pomiarowej, czujnik: czujnik, sygnał pedałowy 1 krótkość do GND
+21EAFC	Działalność czujnika, odbiór wartości pomiarowej, czujnik: czujnik, sygnał pedałowy
+21EAFD	Działalność czujnika, wykrywanie wartości pomiarowej, czujnik: sygnał czujnika
+21EAFE	Działalność czujnika, wykrywanie wartości pomiarowej, czujnik: czujnik, sygnał pedałowy
+21EAFF	Działalność czujnika, wykrywanie wartości pomiarowej, czujnik: sygnał czujnika hamulcowego krótko zakończony do GND
+21EB00	Szacunek w sensorach, wykrywanie wartości pomiarowych, czujnik: sygnał czujnika hamulcowego, krótki kontakt do UBAT
+21EB03	DCDC, sprzęt, ochrona części, nieprawdopodobne cykle obowiązkowe w głębokości 1
+21EB04	DCDC, sprzęt, ochrona części, niewiarygodny dutycycle w głębokości 2
+21EB05	DCDC, sprzęt, ochrona części, przekroczenie maks. LV napięcie
+21EB06	DCDC, sprzęt, ochrona części, przekroczenie maks.
+21EB07	DCDC, sprzęt, ochrona części, przekroczenie maks.
+21EB08	DCDC, sprzęt, ochrona części, przekroczenie maks.
+21EB09	DCDC, sprzęt, ochrona części, przekroczenie maks.
+21EB0A	DCDC, sprzęt, ochrona części, przekroczenie maks.
+21EB0B	DCDC, sprzęt, ochrona części, przekroczenie maks. Temperatura na ciele węgla włożnika głębokiego
+21EB0C	DCDC, sprzęt, ochrona części, przekroczenie maks. Temperatura na ciele przeciwaktywnego przemiennika
+21EB0D	DCDC, sprzęt, ochrona części, przekroczenie maks. Temperatura na kołowcu ekrytoru
+21EB0E	DCDC, sprzęt, ochrona części, przekroczenie maksymalnej temperatury deski
+21EB0F	DCDC, sprzęt, ochrona części, niewiarygodna skuteczność
+21EB10	DCDC, monitorowanie, błędy w regulacjach HW, cele nie są regulowane
+21EB11	DCDC, sprzęt, ochrona części, nieprawdopodobne stosunki do przekształcenia GTW
+21EB12	DCDC, sprzęt, ochrona części, model termiczny, przełącznik TS1
+21EB13	DCDC, sprzęt, ochrona części, model termiczny, przełącznik TS2
+21EB14	DCDC, sprzęt, ochrona części, model termiczny, dioda JunctionTemp TS1
+21EB15	DCDC, sprzęt, ochrona części, model termiczny, dioda TS2
+21EB16	DCDC, sprzęt, ochrona części, model termiczny, przełącznik JunctionTemp GTW HS1
+21EB17	DCDC, sprzęt, ochrona elementów, model termiczny, przełącznik JunctionTemp GTW HS2
+21EB18	DCDC, sprzęt, ochrona części, model termiczny, przełącznik JunctionTemp GTW LS1
+21EB19	DCDC, sprzęt, ochrona części, model termiczny, przełącznik JunctionTemp GTW LS2
+21EB1A	DCDC, sprzęt, ochrona części, model termiczny, JunctionTemp GR1
+21EB1B	DCDC, sprzęt, ochrona części, model termiczny, przełącznik JunctionTemp GR2
+21EB1C	DCDC, sprzęt, ochrona części, niewiarygodny prąd rezonansu
+21EB2A	EME zablokowany przez EWS
+21EB2B	Wewnętrzne błędy, wykrywanie wartości pomiarowych, uszkodzony wewnętrzny czujnik MC0
+21EB2C	Wewnętrzne błędy, wykrywanie wartości pomiarowych, uszkodzony wewnętrzny czujnik MC2
+21EB2D	Świadczenie wartości pomiarowych, wartości kalibracji sprzętu, brak jednego lub kilku wartości w MC0
+21EB2E	Śledzenie wartości pomiarowych, wartości kalibracji sprzętu, brak jednego lub kilku wartości w MC2
+21EB2F	DCDC, SPI komunikacja, DCDC - błędne w kontrolerze
+21EB30	DCDC, komunikacja SPI, system sterowania zgodnie z DCDC
+21EB31	SLE, SPI komunikacja, ładowanie do kontroli
+21EB32	SLE, komunikacja SPI, system sterowania i ładowania nie działa
+21EB33	wewnętrzne błędy, FUSI, aktywne błędy rozładowania
+21EB34	Przegląd pojazdów, awarię sygnałową CAN eDME
+21EB35	Przegląd pojazdów, brak sygnału CAN przez MŚP
+21EB36	Przegląd pojazdów, awaria wewnętrzna
+21EB37	Przegląd pojazdów silnikowych, rozpuszczalniki
+21EB38	Parkowanie, prędkość prądu kablowy AC
+21EB3B	HW-AKS aktywny, wymagany przez FUSI, BTS lub hardware
+21EB3C	Aktywny wolny bieg HW, wymagany przez FUSI, BTS lub urządzenie
+21EB3D	wewnętrzne błędy, niezgodność między wersjami oprogramowania TriCore/PIC
+21EB3E	E-maszyna nie przeprowadziła porównania rozdzielczości lub nie offsetowała czujnika rotora w pasie tolerancyjnej.
+21EB40	Wewnętrzne błędy, HVIL, KS wyjście do masy lub KS wejście do B+
+21EB41	Wewnętrzne błędy, HVIL, KS wyjście w stosunku do B+ lub KS wejście w stosunek do masy
+21EB42	Władze wewnętrzne, HVIL, krótki przewód wejściowy do wyjścia lub otwarty przewodnik
+21EB43	Wewnętrzne błędy, HVIL, błędny sygnał
+21EB44	DCDC, sprzęt, ochrona komponentów, systemy drukarskie
+21EB45	Inwerter, temperatura nieznośna, nieokompensowana
+21EB46	Inwerter, temperatura nieznośna, skompensowana
+21EB47	Inwersyjne, trwałe nadtemperatura IGBT/dioda
+21EB48	Inwersyjna, podwyższona temperatura przenoszenia płytki do IGBT/diody
+21EB49	Inwersyjne, trwałe nadtemperatury NTC
+21EB4A	Inwersyjne, trwałe nadtemperatury
+21EB5C	Wewnętrzne błędy, aktywny tryb otwarcia
+21EB5D	Władze wewnętrzne, tryb jazdy i przekroczenie 6 km/h
+21EB5E	FUSI, identyfikacja blokady koła: Aktywny wymóg AKS
+21EB5F	Elektronika napędowa, regulatory prądu uniemożliwiają pracę
+21EB62	FUSI, aktywna plawizylizacja czasowa
+21EB63	Zidentyfikowany odwrotny, błędny pozytywny strumień id
+21EB64	Inwerter, DC przepływ wykryty
+21EB65	Wewnętrzne błędy, reset na MC0
+21EB66	Wewnętrzne błędy, reset na MC2
+21EB67	DCDC, ochrona części, nadpłyn U_LV redundantne pomiary
+21EB68	DCDC, ochrona konstrukcji, nadprzemiany I_LV
+21EB69	wewnętrzne błędy, AEPH, temperatura na płytce cyfrowej, środek płytki przekraczający górną granicę
+21EB6A	wewnętrzne błędy, AEPH, temperatura na płytce cyfrowej, w środku płyty poniżej granicy
+21EB6B	wewnętrzne błędy, HVSM, napięcie międzyokołowe przekraczające górny limit
+21EB6C	wewnętrzne błędy, HVSM, obciążenie międzyokołowe poniżej granicy
+21EB6D	FUSI, CPLD AKS wymóg, CPLd FuSi/BTS błędy zbiorowe
+21EB6E	DCDC wyłączenie linii równoległej, odbiór nie do wiedzy
+21EB6F	Świadczenie wartości pomiarowej, wartości kalibracji sprzętu, błędy CRC MC0
+21EB70	Wykrycie wartości pomiarowych, wartości kalibracji sprzętu, błędy CRC MC2
+21EB71	Zarządca bezpieczeństwa wysokiej napięcia, HW AKS aktywny, podmiot: Crash Hardwarepin
+21EB72	Zarządzający bezpieczeństwem wysokiej napięcia, HW AKS aktywny, wymagający: Crash Airbag SG MRS5
+21EB73	Główny system zabezpieczeń, aktywny HW AKS, wymagający: Dual Port RAM uszkodzony
+21EB74	Zarządzający wysokim poziomem bezpieczeństwa, HW AKS aktywny, wnioskodawca: eDME
+21EB77	DCDC, nie dozwolona wersja oprogramowania MC6
+21EB78	Inwersyjne, trwałe nadtemperatury na biegówce
+21EB79	Inwersyjne, przesyłane prądy objętości paszcza poniżej dopuszczalnego progu
+21EB7A	Rozwiązania, błędy, kąty plawilizacji
+21EE80	EME, umożliwienie prądu w trzech fazach: suma prądu poza dopuszczalnym zakresem
+21EEC5	Zewnętrzny czujnik temperatury E-maszyna Sygnał naruszenie zakresu wartości: dolny progi
+21EEC6	Wykorzystanie zewnętrznego czujnika temperatury maszyny elektronicznej
+21EF09	Wewnętrzna temperatura EME elektronika prądu: przekroczona górna granica temperatury
+21EF10	EME, czujnik prądu Faza U: nadprzesuwanie lub uszkodzenie czujnika
+21EF18	EME, czujnik prądu faza V: uszkodzony przepływ lub czujnik
+21EF20	EME, czujnik prądu faza W: przepływ lub uszkodzony czujnik
+21EF41	EME, urządzenia elektroniczne, urządzenie elektroniczne: temperatura nad 1. progem
+21EF42	EME, e-maszyny, e-machina: Temperatura nad 2. progem
+21EF43	EME, elektroniczna maszyna, elektronicza maszyna: wykryto nadrzędność
+CF8486	Autobuz modułu sterowania A-CAN
+CF8BFF	Wykrywanie błędów w sieci tylko do celów testowych
+CF9402	A-CAN, wiadomość wypełniona
+CF9403	A-CAN, przesłanie nie działało ENERG_COSP_ERR_ST_KLE
+CF9404	A-CAN, wiadomość wyładowane klimatyzacje
+CF9405	A-CAN, przesłanie wygasło LIM_CHG_DCHG_HVSTO
+CF9406	A-CAN, przesłanie nie działa LIM_KLE
+CF9407	A-CAN, przesłanie wygasło ST_CHG_HVSTO_3
+CF940D	A-CAN, przesłanie wygasło SPEC_CHGE
+CF940E	A-CAN, przesłanie wygasło SPEC_DCDC_CNV
+CF940F	A-CAN, przesłanie wygasło SPEC_ELUP
+CF9410	A-CAN, przesłanie wygasło SPEC_MOM_PRET
+CF9411	A-CAN, przesłanie wygasło SPEC_MOT_TRCT
+CF9412	A-CAN, przesłanie wygasło SPEC_PLK
+CF9413	A-CAN, przesłanie wygasło ST_HYB_2
+CF9414	A-CAN, przesłanie nie działa STAT_HVSTO_2
+CF9415	A-CAN, wiadomość nie działała AVL_DT_KLE
+CF9416	A-CAN, przesłanie nie działało AVL_DT_KLE_LT
+CF9417	A-CAN, CRC błędy SPEC_ELUP
+CF9418	A-CAN, błędy w live counter SPEC_ELUP
+CF9419	A-CAN, błędy CRC, SPEC_MOT_TRCT
+CF941A	A-CAN, błędy w live counter SPEC-MOT_TRCT
+CF941B	A-CAN, CRC błędy SPEC_PLK
+CF941C	A-CAN, błędy żywego licznika SPEC_PLK
+CF941D	A-CAN, CAN_Signal nieważny RQ_ELUP, wiadomość ELUP_SPEC
+CF941E	A-CAN, przesłanie nie działało AVL_RPM_WHL_UPRT
+CF941F	A-CAN, wiadomość wygasła CTR_CRASH_SWO_EKP
+CF9420	A-CAN, przesłanie wygasło FZZSTD
+CF9421	A-CAN, wiadomość wygasła Kilometry
+CF9422	A-CAN, wiadomość wygasła RELATIVE TIME
+CF9423	A-CAN, przesłanie wygaśnięte V_VEH
+CF9424	A-CAN, CRC błędy V_VEH
+CF9425	A-CAN, błędy żywego odbiornika V_VEH
+CF9426	A-CAN, przesłanie wygasło numerów drogowych
+CF9427	A-CAN, wiadomość wygasła DT_SME_S1
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,41 @@
+022E00	Aktywny sposób oszczędności energii
+02FF2E	PCU: Test DTC aplikacja
+803D00	PCU: Nadtemperatura
+803D01	PCU: Nad napięciem na supercap
+803D02	PCU: Błąd w sprzęcie
+803D03	PCU: Pod napięciem w supercap
+803D04	PCU: Wyłączenie co najmniej jednej fazy
+803D05	PCU: Błąd w elementie rozdzielającym
+803D06	PCU: Nieprawidłowe działanie czterech drutów
+803D07	PCU: Błąd włączenia awaryjnego
+803D08	PCU: Przewód sensoryczny z GND zamknięty
+803D09	PCU: Przewód sensoryczny z u_N1
+803D0A	PCU: Przerwanie przewodu czujnika (przerwanie ekranu)
+803D0B	PCU: Szensowa sieć z U_HSV zamknięta krótko
+803D0C	PCU: Supercap Odporność zbyt wysoka
+803D0D	PCU: Superkapitalizacja zbyt niska
+803D0E	PCU: Supercap State of Health zbyt niski
+803D0F	PCU: Zbyt duże samoodładowanie
+803D10	PCU: 4DSS nie do wiedzy
+803D11	PCU: Supercap zbyt gorący
+803D12	PCU: Supercap equilibrium platina uszkodzona
+803D13	PCU: Supercap cel wysokiej gęstości
+803D14	PCU: Sterowanie w komórce Supercap
+803D15	PCU: Supercap nieodwracalnie dezymetrizowana komórka
+803D16	PCU: Supercap Obszar napięcia
+803D17	PCU: Supercap nie jest w stanie się rozwijać
+803D18	PCU: BNE trwałych błędów systemowych
+803D19	PCU: DPSTAT
+803D41	Kodowanie: urządzenie sterowania nie jest kodowane
+803D42	Kodowanie: nieprawdopodobne dane podczas transakcji
+803D43	Kodyzacja: nielegalne podpisywanie danych
+803D44	Kodowanie: Kodowanie nie pasuje do pojazdu
+803D45	Kodowanie: wystąpiły błędy w kodowaniu
+803D50	Flash: błędy w wyciąganiu
+803D51	Flash: błędy w pisaniu
+803D52	Flash: błędy w czytaniu
+803D53	Flash: błędy w porównaniu
+D48486	PCU: Błąd CAN-BUS
+D48BFF	PCU: Test DTC sieci
+D49402	Właściwie to jest to, że nie ma żadnego rodzaju wątpliwości.
+FFFFFF	nieznane miejsce błędu

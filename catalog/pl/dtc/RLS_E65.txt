@@ -1,0 +1,9 @@
+00A128	Dźwięk deszczowy A128
+00A129	Optyczna inicjalizacja nie jest możliwa A129
+00A12A	Wysoka temperatura A12A
+00A12B	Nadmiar napięcia A12B
+00A12C	rezerwowany A12C
+00A12D	Działalność urządzenia do wykrywania błędów
+00A12E	Dźwięk oświetlenia
+00DA44	Wypłata busów DA44
+00FFFF	Nieznana lokalizacja błędu

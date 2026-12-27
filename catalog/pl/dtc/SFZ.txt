@@ -1,0 +1,42 @@
+009AA8	Wojskowy reset UP
+009AA9	Wykład zegarkowy
+009AAA	Nielegalny opcode UP
+009AAB	nieprawidłowy numer ciała
+009AAC	Wypłata czasu systemu
+009AAD	Identyfikator czasu wyjścia 01H (STVL)
+009AAE	Identyfikator czasu wyjścia 02H
+009AAF	Identyfikator czasu 03H (STVR)
+009AB0	Timeout ID 04H
+009AB1	Timeout ID 05H (SBSL)
+009AB2	Działalność w zakresie:
+009AB3	Działalność z tytułu czasu wyjścia
+009AB4	Działalność z tytułu czasu wyjścia
+009AB5	Timeout ID 09H (SFZ)
+009AB6	Identyfikator czasu wyjścia 0AH (SIM)
+009AB7	Działalność z tytułu czasu wyjścia
+009AB8	Działalność w zakresie:
+009AB9	Timeout ID 0DH (SFZ)
+009ABA	Id 0EH
+009ABB	Timeout ID 0FH
+009ABC	Timeout ID 20H (SSFA)
+009ABD	Działalność z tytułu czasu wyjścia (SSBF)
+009ABE	Działalność z tytułu czasu wyjścia
+009ABF	Identyfikacja czasu 71H (SIM)
+009AC0	Kodujące dane błąd
+009AC1	Stack overflow
+009AC2	Pre-Drive-Check_3 : to few telegrams
+009AC3	Pre-Drive-Check_3 : błędy w danych w telegramach
+009AC4	Pre-Drive-check_3: błędy w przeprowadzce
+009AC5	nieprawdopodobna ciężkość awarii
+009AC6	Sensor przyspieszania błędu:Ofsetowany do dużego (w kierunku x)
+009AC7	Sensor przyspieszania błędu: Sama sprawdź wartość do dużej (w kierunku x)
+009AC8	błędy Sensor przyspieszenia:Self check value to few (x-direction)
+009AC9	Sensor przyspieszenia błędu:Offset to big (y-direction)
+009ACA	Sensor przyspieszania błędu:Self check value to big (y-direction)
+009ACB	Błąd Sensor przyspieszania:Selfcheck wartość do nielicznych (w kierunku y)
+009ACC	Algorytmowe parametry niezgodne
+009ACD	COP-Watchdog błędny
+009AF0	Modu oszczędności energii aktywny
+009AF1	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+009AF2	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009AF3	Kodowanie niepełne

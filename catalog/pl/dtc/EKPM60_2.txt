@@ -1,0 +1,19 @@
+006291	Motory EKP: nadmierne napięcie
+006292	Silnik EKP: zbyt niski napięcie
+006293	Motory EKP: prąd jest zbyt wysoki
+006294	Motory EKP: za niskie zasilanie
+006295	Motory EKP: brak prądu
+006296	Motory EKP: brakuje prędkości
+006297	Motory EKP: zbyt duża prędkość
+006298	Silnik EKP: zbyt niska prędkość
+006299	Stopień końcowy (high-side): nadtemperatura stopnia 2
+00629A	Poziom końcowy (high-side): nadtemperatura poziom 1
+00629B	Dane kodujące: nagły rekord
+00629C	EEPROM: Błąd CRC
+00629D	Dane z kodami: niezkodzone
+00629E	Wypłata zewnętrzna: CRASH/+wyłączenie baterii
+00629F	ASIC: Wyłączenie
+0062A0	Dane kodujące: EKPM lub DDE/DME błędne
+00CEC7	Wypłata zewnętrzna: CAN-bus-off
+00CED4	Wypłata zewnętrzna: brakuje CAN-ID 0xAA (TORQUE_3)
+00FFFF	nieznane miejsce błędu

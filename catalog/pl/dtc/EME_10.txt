@@ -1,0 +1,607 @@
+023A00	Metoda oszczędności energii: aktywna
+02FF3A	Wpis błędu: tylko do testowania
+220000	Maszyny elektryczne, rozpuszczalniki, elektryczne: krótki
+220001	Maszyna elektryczna, rozdzielcze, obszar pracy: zbyt duża amplituda
+220002	Maszyna elektryczna, rozdzielcze, obszar pracy: zbyt niska amplituda
+220003	Maszyna elektryczna, rozdzielcze, plazybilność: zbyt duże odchylenie poziomu sygnału
+220004	Maszyna elektryczna, rozdzielcze, plazybilność: odchylenie z zakresem fazy
+220005	Maszyna elektryczna, rozdzielcze, plazybilność: nie można je wykorzystać
+220006	Maszyna elektryczna, rozdzielcze: wykryto prędkość obrotu
+220020	Maszyna elektryczna, czujnik temperatury, elektryczny: krótki po plus
+220021	Maszyna elektryczna, czujnik temperatury, elektryczny: krótki wstrzyknięcie według masy
+220022	Maszyna elektryczna, czujnik temperatury, obszar pracy: zbyt wysoka temperatura
+220023	Maszyna elektryczna, czujnik temperatury, obszar pracy: zbyt niska temperatura
+220024	EME, błędy wewnętrzne: czujnik temperatury w maszynie elektrycznej nie jest wiarygodny
+220040	Maszyna elektryczna: wykryto nadrzędność
+220060	Maszyna elektryczna, ochrona części: wyłączenie z powodu nadtemperatury
+220080	Maszyna elektryczna, sterowanie faza U: przerwanie przewodów
+220081	Podróż elektryczna V: przerwanie przewodu
+220082	W fazie sterowania elektryczną: przerwanie przewodu
+220083	Wysokiego napięcia, wiarygodności: napięcie niewiarygodne
+2200E0	Przewód DC/DC, czujnik wysokiego napięcia, elektryczny: krótki przewód do Plus
+2200E1	Przewód DC/DC, czujnik napięcia wysokiego napięcia, elektryczny: krótki przewód po masie
+2200E2	Wykorzystanie energii elektrycznej i energii elektryczna
+2200E3	Wykorzystany w oparciu o urządzenia objęte niniejszym rozporządzeniem (WE) nr 1370/2008
+2200E4	Przekaźnik DC/DC, czujnik napięcia wysokiego napięcia, możliwość wprowadzenia: napięcie nie jest wprowadzane
+220100	Przewód DC/DC, czujnik prądu wysokiego napięcia, elektryczny: skrót do Plus
+220101	Przewód DC/DC, czujnik prądu wysokiego napięcia, elektryczny: krótki przewód po masie
+220102	Wykładnik DC/DC, czujnik prądu wysokiego napięcia
+220103	Przewód DC/DC, prąd wysokiego napięcia, możliwość wprowadzenia: prąd zbyt wysoki
+220120	Przewód DC/DC, czujnik niskich napięć, elektryczny: krótki przewód do plus
+220121	Przewód DC/DC, czujnik niskiego napięcia, elektryczny: krótki przewód po masie
+220122	Przekaźnik DC/DC, czujnik napięcia niskiego napięcia, możliwość wprowadzenia: napięcie nie jest wprowadzane
+220123	Wykorzystany w oparciu o urządzenia objęte niniejszym rozporządzeniem (WE) nr 1370/2008
+220124	Przekaźnik DC/DC, czujnik napięcia niskiego, obszar pracy: zbyt niski napięcie
+220140	Wykorzystanie elektrycznego: krótkotrwałe po Plus
+220141	Transkutor DC/DC, czujnik prądu o niskim napięciu, elektryczny: krótki przewód po masie
+220142	Wykorzystanie energii elektrycznej w granicach prądu i prądu
+220143	Przewód DC/DC, niskiej napięcia, możliwość wprowadzenia: prąd jest zbyt wysoki
+220160	Przekaźnik DC/DC, czujnik napięcia międzyokołowego, elektryczny: krótki przewód do plus
+220161	Przewód DC/DC, czujnik napięcia obwodu pośredniego, elektryczny: krótki przewód po masie
+220162	Wykorzystany w oparciu o urządzenia objęte niniejszym rozporządzeniem (WE) nr 1370/2009
+220163	Przekaźnik DC/DC, czujnik napięcia obwodu pośredniego, obszar pracy: zbyt niski napięcie
+220165	Przekaźnik DC/DC, czujnik napięcia międzykręgowego, możliwość wprowadzenia: napięcie nie jest wprowadzane
+220170	Wysokiego napięcia, przepływ: niewłaściwy rozładowanie
+220180	Transkulator DC/DC, czujnik prądu międzykręgowego, elektryczny: krótki przewód do Plus
+220181	Transkutor DC/DC, czujnik prądu międzykręgowego, elektryczny: krótki przewód po masie
+220182	Wykorzystany w oparciu o systemy elektryczne, urządzenie do przechowywania i przenoszenia energii
+2201A0	Przełącznik DC/DC, element sterujący, czujnik temperatury, elektryczny: krótki przewód do plus
+2201A1	Przełącznik DC/DC, część sterująca, czujnik temperatury, elektryczny: krótki bieg po masie
+2201A2	Przewód DC/DC, element sterujący: wykryto nadtemperaturę
+2201A3	Przełącznik DC/DC, element sterujący, możliwość włączenia, uruchomienie na zimno: temperatura nie jest włączona
+2201C0	Przełącznik DC/DC, część napędowa, czujnik temperatury, elektryczny: krótki przewód do plus
+2201C1	Transkutor DC/DC, część napędowa, czujnik temperatury, elektryczny: krótki przewód w masie
+2201C2	Przełącznik DC/DC, część napędowa, możliwość wprowadzenia do pracy, start na zimno: temperatura nie jest w stanie wprowadzenia w życie
+2201C3	Przełącznik DC/DC, część mocy: wykryto nadtemperaturę
+2201E0	Przewód DC/DC, wewnętrzny przewodnik diagnostyczny 1, elektryczny: krótki zakres masy
+2201E1	Przewód DC/DC, wewnętrzny przewodnik diagnostyczny 1, elektryczny: krótki przewód do Plus
+2201E2	Przewód DC/DC, wewnętrzny przewodnik diagnostyczny 2, elektryczny: krótki zakres masy
+2201E3	Przełącznik DC/DC, wewnętrzny przewodnik diagnostyczny 2, elektryczny: krótki bieg do Plus
+2201E4	Przełącznik DC/DC: niewykorzystany
+2201E5	Przekaźnik DC/DC, napięcie międzykręgowe, placybilność: docelowa wartość poza zakresem złotych
+2201E6	Przesunięcie z powodu zbyt szybkiego wzrostu prądu
+2201E7	Przełącznik DC/DC, prąd wysokiego napięcia: docelowy poza zakresem złota
+2201E8	Przewód DC/DC, prąd niskiej napięcia: docelowa wartość poza zakresem złotego
+2201E9	Transkulator DC/DC: wykryto niewłaściwą polerowanie na stronie o niskiej mocy
+2201EA	Przełącznik DC/DC, badanie ścieżki wyłączenia: nieprawidłowy
+2201EB	Przewód DC/DC, parametry docelowe: nieprawidłowy
+2201EC	Przewód DC/DC, obciążenie międzykręgowe: czas rozładowania przekroczony 1
+2201ED	Przełącznik DC/DC, tryb pracy: awaria
+2201EE	Przewód DC/DC, ładowanie międzykręgowe: czas rozładowania przekroczony 2 kroki
+2201EF	Wykorzystanie urządzeń do przenoszenia energii elektrycznej
+2201F0	Przewód DC/DC, diagnoza własna: Niski napięcie wielokrotnie zbyt wysokie
+2201F1	Przekaźnik DC/DC, wysokiego napięcia, placybilność: docelowa wartość poniżej złotego zakresu
+2201F2	Przekaźnik DC/DC, niski napięcie: docelowa wartość poza zakresem złotych
+2201F3	Przełącznik DC/DC, napęd zasilania: nieprawidłowy
+2201F4	Przewód DC/DC: osiągnięte maksymalne próby reset
+2201F5	Przełącznik DC/DC: nie udało się monitorować mocy
+220240	Inwerter, maszyna elektryczna, czujniki prądu, plazybilność: suma prądu nie jest wiarygodna
+220241	Inwerter, maszyna elektryczna, czujnik prądu faza U, obszar pracy: nadmiar prądu
+220242	Inwerter, maszyna elektryczna, czujnik prądu faza V, obszar pracy: nadmiar prądu
+220243	Inwerter, maszyna elektryczna, czujnik prądu faza W, obszar pracy: prąd zbyt wysoki
+220244	Inwertery, maszyny elektryczne, czujniki prądu: nadprzestrzeń lub działanie czujnika
+220245	Inwerter, maszyna elektryczna, czujnik prądu faza U, elektryczny: krótki po plus
+220246	Inwerter, maszyna elektryczna, czujnik prądu faza U, elektryczny: krótki przewód według masy
+220247	Inwerter, maszyna elektryczna, czujnik prądu faza V, elektryczny: krótki po plus
+220248	Inwerter, maszyna elektryczna, czujnik prądu faza V, elektryczny: krótki przewód według masy
+220249	Inwerter, maszyna elektryczna, czujnik prądu faza W, elektryczny: krótki po plus
+22024A	Inwersta, maszyna elektryczna, czujnik prądu faza W, elektryczna: krótki przewód według masy
+220260	EME, napędowy o niskim napięciu, elektryczny: krótki po Plus
+220261	Inwerter, maszyna elektryczna, IGBT (górny): nieprawidłowy
+220262	Inwerter, maszyna elektryczna, IGBT (płaszczyzna): awaria
+220263	EME, obniżenie napięcia, możliwość włączenia: nadmiar napięcia
+220265	Inwerter, maszyna elektryczna, sieć o wysokim napięciu, placybilność: zbyt niski napięcie
+220266	Inwerter, maszyna elektryczna, ochrona przed nadpłynem
+220267	Inwerter, maszyna elektryczna, czujnik napięcia wysokiego napięcia, elektryczny: krótki przewód do plus
+220268	Inwerter, maszyna elektryczna, IGBT: nieprawidłowe działanie napięcia zasilania
+220269	Inwerter, maszyna elektryczna, sieć o wysokim napięciu, możliwość włączenia: nadmiar napięcia
+22026A	Inwersta, maszyna elektryczna, aktywowana i zresetowana diagnostyka IGBT
+220270	Inwerter, maszyna elektryczna, IGBT, przepływ lub odwrót: nieprawidłowy napęd zasilania
+220280	Inwersta, maszyna elektryczna, fazy V,W i U, plazybilność: temperatury nie są wzajemnie wiarygodne
+220281	Inwerter, maszyna elektryczna, faza U, czujnik temperatury, plazybilność: temperatura nie jest prawdopodobna
+220282	Inwersta, maszyna elektryczna, faza V, czujnik temperatury, plazybilność: temperatura nie jest plazybilna
+220283	Inwerter, maszyna elektryczna, faza W, czujnik temperatury, plazybilność: temperatura nie jest prawdopodobna
+220284	Inwerter, maszyna elektryczna, faza U, czujnik temperatury, elektryczny: krótki przewód do plus
+220285	Inwerter, maszyna elektryczna, faza U, czujnik temperatury, elektryczny: krótki przewód po masie
+220286	Inwerter, maszyna elektryczna, faza V, czujnik temperatury, elektryczny: krótki przewód po plus
+220287	Inwerter, maszyna elektryczna, faza V, czujnik temperatury, elektryczny: krótki wstrzyknięcie według masy
+220288	Inwersta, maszyna elektryczna, faza W, czujnik temperatury, elektryczny: krótki przewód po plus
+220289	Inwerter, maszyna elektryczna, faza W, czujnik temperatury, elektryczny: krótki przewód według masy
+2202E0	Pompa hamowania pod ciśnieniem, sterowanie: krótki zakres po plusie
+2202E1	Pompę hamowania pod ciśnieniem, sterowanie: krótki zakres w masie
+2202E2	Pompa hamowania pod ciśnieniem, sterowanie: przerwanie przewodów
+2202E3	Wzmocnienie siły hamowania: niewłaściwe poddawanie się ciśnieniu
+2202E4	Wzmocnienie siły hamowania: sygnał obniżenia ciśnienia hamulcowego nieważny
+2202E5	Zwiększenie siły hamowania: wykryto wyciek
+2202E6	Wzmocnienie siły hamowania, ochrona części: Wyłączenie pompy z powodu ciągłej pracy
+2202E8	Pompa hamowania, zabezpieczenie: uszkodzona
+2202E9	Wzmocnienie siły hamowania: pompa hamulcowa jest zablokowana, przejście przez progę czasu 3.
+2202EA	Zwiększenie siły hamulcowej: wykryto rozbicie
+2202EB	Zwiększenie siły hamulcowej, ochrona części: wyłączenie pompy z powodu nadmiernego napięcia
+2202EC	Wzmocnienie siły hamowania: pompa hamulcowa jest zablokowana, przewyższa granicę czasu 1.
+2202ED	Zwiększenie siły hamulcowej: pompa hamulcowa jest zablokowana, przewyższa granicę czasu 2.
+2202EF	Elektryczne pompy podciskowe, kierownictwo: nie zamykają się węzły z tyłu
+220341	EME system chłodniczy, o zmniejszonej mocy pracy: pompę chłodniczą przekroczona poziomem temperatury
+220342	EME system chłodniczy, zredukowany: pompę do chłodzenia przekroczona poziomem temperatury
+220343	EME system chłodniczy: prędkość pompy chłodniczej poza tolerancją
+220344	EME system chłodniczy, działanie zmniejszone: wykryto stratę chłodniczej przez pompę chłodzącą
+220345	EME system chłodniczy: wyłączenie pompy chłodniczej z powodu nadpływu
+220346	EME system chłodniczy: wyłączenie pompy chłodniczej z powodu nadprzemiany
+220347	EME system chłodniczy: wyłączanie pompy chłodniczej z powodu nadtemperatury
+220348	EME system chłodniczy, zredukowana eksploatacja: napięcie napędu pompa chłodnicze jest zbyt niskie
+2203A0	Przeciwkość: węże elektryczne: krótkoterminowe po Plus
+2203A1	Częstość obciążenia:
+2203A2	Częstość obciążenia elektryczna: przerwa przewodów
+220420	Inteligentny czujnik baterii, drugi akumulator, obszar pracy: nadmiar prądu
+220421	Inteligentny czujnik baterii, 2. bateria, obszar pracy: prąd zbyt niski
+220422	Inteligentny czujnik baterii, drugi akumulator, obszar pracy: temperatura zbyt wysoka
+220423	Inteligentny czujnik baterii, 2. bateria, obszar pracy: zbyt niska temperatura
+220424	Inteligentny czujnik baterii, drugi akumulator, obszar pracy: nadmiar napięcia
+220425	Inteligentny czujnik baterii, drugi akumulator, obszar pracy: zbyt niski napięcie
+220426	Inteligentny czujnik baterii, drugi akumulator, wiarygodność: prąd nie wiarygodny
+220427	Inteligentny czujnik baterii, drugi akumulator, kompatybilność: wersja nie jest wiarygodna
+220428	Inteligentny czujnik baterii, 2. bateria, diagnostyka własna: błędy w systemie
+220429	Inteligentny czujnik akumulatora, drugi akumulator, wiarygodność: temperatura nie wiarygodna
+22042A	Inteligentny czujnik akumulatora, drugi akumulator, plazybilność: napięcie nie do wiedzy
+220440	Urządzenie startowe, bateria: starone
+220441	Urządzenie do przechowywania, bateria: uszkodzona
+220460	Urządzenie wstępne, relaj, sterowanie: krótkie po Plus
+220461	Urządzenie startowe, relaj, sterowanie: krótki zakres masy
+220462	Urządzenie do przechowywania, relaj, sterowanie: przerwanie przewodu
+220463	Urządzenie wstępne, relie: zamknięte
+220464	Urządzenie wstępne, relaj: przyciska się otwarte
+220470	Klem 15, przyjmowanie danych: nieprawidłowe działanie
+2204B0	EME, błędy wewnętrzne, czujnik: częstotliwość sygnału 1 poza zasięgiem
+2204B1	EME, błędy wewnętrzne, czujnik: częstotliwość sygnału 2 poza zasięgiem słynnego
+2204B2	EME, błędy wewnętrzne: monitorowanie komunikacji SPI
+2204B6	Wpis błędu: pełny puffer nadawczy
+2204B7	Nieprawidłowy zapis zapisu: niepowodzone przesyłanie
+2204B8	System hybrydowy: wymóg wyłączenie elektrycznej maszyny
+2204BD	EME, obniżenie napięcia, placybilność: nadmiar napięcia
+2204BE	EME, błędy wewnętrzne, Watchdog: wymóg wyłączenia maszyny elektrycznej
+2204BF	EME, błędy wewnętrzne, elementy wyjściowe: błędy inicjacyjne
+2204C0	EME, błędy wewnętrzne, konstrukcja wyrobów: niepowodzony test pamięci
+2204C1	EME, błędy wewnętrzne, konstrukcja wyświetlacza
+2204C2	EME, błędy wewnętrzne, pompa hamowania pod ciśnieniem, stopnia końcowa: przepływ prądu w stanie wyłączonym
+2204C3	EME, uszkodzenie wewnętrzne, pompa hamowania pod ciśnieniem, stopnia końcowa: uszkodzony
+2204C4	EME, błędy wewnętrzne, pompa hamowania pod ciśnieniem, stopnia końcowa: wykrycie nadtemperatury
+2204C6	EME, błędy wewnętrzne, monitorowanie 5V
+2204C7	EME, błędy wewnętrzne, monitorowanie 5V
+2204CE	EME, błędy wewnętrzne, bieg programu: naruszenie przepisów dotyczących elektroniki napędowej
+2204D0	EME, błędy wewnętrzne, monitorowanie 5V zasilanie czujnika 4: wykryto nadpłynność w konstrukcji CY320
+2204D1	EME, błędy wewnętrzne, monitorowanie 5V zasilanie czujnika 4: wykryto pod napięciem w konstrukcji CY320
+2204D2	EME, błędy wewnętrzne, monitorowanie 5V
+2204D3	EME, błędy wewnętrzne, monitorowanie 5V
+220500	Zarządzanie mocą wysokiego napięcia, obserwacja sygnału: sygnały wysokiego napędu nieprawidłowe lub nieprzyjmujące
+220501	Zarządzanie mocą wysokiego napięcia, monitorowanie sygnałów: sygnały wysokiej napięcia sieci pokładowej nie są dopuszczone lub nie są odbierane
+220502	Zarządzanie mocą wysokiego napięcia, monitorowanie sygnałów: sygnały baterie wysokiego napędu nieważne lub nieprzyjmujące
+220503	Wysokiego napięcia, elektryczny kompresor chłodniczy: redukcja mocy
+220505	Władze energetyczne, Niedervolt-Bordnetz: Enlastung wegen Launch Control
+220506	Wysokiej napięcia, bateria wysokiej napiętności, ochrona części: wyłączenie z powodu niskiego stanu ładowania
+220507	Zarządzanie mocą wysokiego napięcia, niski napięcie sieci pokładowej: wykorzystanie w razie potrzeby
+220508	Zarządzanie mocą wysokiego napięcia, funkcje stacjonarne: wyłączenie z powodu niskiego stanu ładowania Bateria wysokiego napędu
+220509	Główne efektywności, wyłączenie: silne uderzenie wykryte przez czujnik uderzenia
+220510	Główne źródło energii elektrycznej
+220511	Wysokiej napięcia, zarządzanie mocą, chłodzenie Bateria wysokiego napięcia: awaria
+220512	Główne źródło energii elektrycznej, monitorowanie izolacji: nieprawidłowe działanie
+220513	Główne źródło energii elektrycznej, monitorowanie izolacji: ostrzeżenie
+220514	Zarządzanie mocą wysokiego napięcia: brak wyłączenia wysokiego napędu mimo wymogu
+220515	Zarządzanie mocą wysokiej napięcia: brak uwalniania energii wysokiej napędu mimo wymogu
+220516	Wysokiego napięcia, wyłączenie: lekki uderzenie wykryte przez czujnik uderzenia
+220517	Wysokiego napięcia, silnik kontaktowy (High Voltage Interlock Loop): nie działa
+220518	Gospodarstwo energii wysokiej napięcia, sieć przybrzeżna niskiej napięcie: niedostępne zasoby
+220519	Główne źródło energii elektrycznej, bateria o wysokiej napięciu, ochrona: kontakt przyczepiony/przypalony
+220520	Wysokonapętowe zarządzanie energią, bateria wysokonapętowa, ochrona: dwa kontakty przyczepione/pełnione
+220521	Większy napięcie, bezbatteryjne działanie: uniemożliwia przyczepienie/pełne spażenie kontaktu zabezpieczającego
+220560	Emergency run manager: wymóg wyłączenie maszyny elektrycznej z powodu błędów w DME, która w odpowiedzi na zamian wymaga AKS na EME.
+220561	Emergency run manager: wymóg działania generatora elektrycznej maszyny z powodu błędów w DME, która jako reakcja zastępcza żąda regulacji zerowej prądu (UCTL) na EME.
+220562	Komunikacja: Sygnał (BA_MCTL_IST) wykonany lub niewykorzystany; Betriebsart Elektromaschine unplausibel
+220563	Właściwe informacje: Antrieb gestort. Achtung, ab SOP 7/12 Anderung auf:
+220564	Zarządzający awaryjnym ruchem: wymóg EGS (wysoki) z powodu błędów w DME
+220565	Zarządzający awaryjnym ruchem: wymóg EGS (niższy) z powodu błędów w DME
+220567	Zarządzający awaryjnym przebiegiem: wymóg zmniejszenia mocy elektrycznych kompresorów chłodniczych z powodu błędów w DME
+220568	Zarządzający operacjami awaryjnymi, bateria o wysokiej napięciu: wymóg obsługi.
+220569	Zarządzający awaryjnym przebiegiem, bateria wysokiego napięcia: natychmiastowe otwieranie.
+22056A	Zarządzający awaryjnym biegiem, akumulator wysokiego napięcia: wymagane otwieranie zabezpieczające.
+22056B	Zarządzający awaryjnym działaniem, bateria o wysokiej napięciu: błędy baterii.
+22056C	Komunikacja: Sygnał (I_BATT_SME) w A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112) ausgefallen oder ungultig
+22056D	Komunikacja: Sygnał (MD_BREMS_REIB_FW) w FA-CAN, wiadomość (jest sumą momentu hamulcowego, 0xEF) nie spełniony lub nieprawidłowy
+22056E	Komunikacja: Signal (MD_EM1_IST) nie działa lub jest nieprawidłowy; błędy w czujniku rotora lub błędy czujnika prądu
+22056F	Komunikacja: Signal (MD_EM1_MAX_DYN) nie działa lub jest nieprawidłowy; błędy czujnika rotora lub błędy w czujniku prądu
+220570	Komunikacja: Signal (MD_EM1_MIN_DYN) nie działa lub jest nieprawidłowy; błędy czujnika rotora lub błędy w czujniku prądu
+220571	Komunikacja: sygnał (MD_EM1_MXMN_XCTL_DME) w FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2) ausgefallen oder ungultig
+220572	Komunikacja: sygnał (MD_EM1_SOLL_DME) w A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+220573	Komunikacja: Signal (MD_EM1_WUNSCH_SOCR) nie działa lub jest nieprawidłowy; błędy w czujniku rotora lub błędy czujnika prądu
+220574	Komunikacja: Sygnał (MD_RAD_RSOLL) w FlexRay, Botschaft (Radmoment Antrieb 4, 40.3.4) lub (Rad Moment Antryb 5, 40.3.4) ausgefallen oder ungultig
+220575	Komunikacja: sygnał (MD_RADI_KSOLL) w A-CAN, Botschaft (Drehmoment Kurbelwelle 3, 0xA7) ausgefallen oder ungultig
+220576	Komunikacja: Sygnał (MDK_IST_VM) w A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+220578	Komunikacja: Sygnał (MDK_SOLL) w FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2) ausgefallen oder ungultig
+220579	Komunikacja: sygnał (MDK_WUNSCH_LADMX) w A-CAN, Botschaft (OBD Anfrage Begrenzung Drehmoment, 0x41D) ausgefallen oder ungultig
+22057A	Komunikacja: Sygnał (N_ABTRIEB) w A-CAN, Botschaft (Status Hochvoltspeicher 1, 0x1FA) lub A-CHAN, Botschaft
+22057B	Komunikacja: Signal (N_EM1_IST) nie działa lub jest nieprawidłowy; błędy czujnika rotora lub błędy w czujniku prądu
+22057C	Komunikacja: sygnał (N_EM1_SOLL_DME) w A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+22057D	Komunikacja: Sygnał (N_RAD_H) w FlexRay, wiadomość (jest koła prędkości, 46.0.1) nie działa lub jest niedopuszczalny
+22057E	Komunikacja: Signal (NKW) w A-CAN, Botschaft (Drehmoment Kurbelwelle 1, 0xA5) ausgefallen oder ungultig
+220580	Komunikacja: sygnał (PWG_IST) w FlexRay, Botschaft (Winkel Fahrpedal, 40.1.4) ausgefallen oder ungultig
+220581	Zarządzający awaryjnym przebiegiem: wymóg otwierania urządzenia releta z powodu błędów w DME
+220582	Zarządzanie mocą wysokiego napięcia: wymóg prędkości generatorów startowych przez kierowców awaryjnych
+220583	Komunikacja: sygnał (SOC_HVB_IST) w A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112) ausgefallen oder ungultig
+220584	Komunikacja: Sygnał (SOC_HVB_MXMN) w FA-CAN, wiadomość (jest sumą momentu hamulcowego, 0xEF) niewykonane lub nieprawidłowe
+220586	Komunikacja: Sygnał (ST_ABLAUF_EGS) w A-CAN, Botschaft (Status Getriebe Hybrid, 0x409) ausgefallen oder ungultig
+220587	Komunikacja: sygnał (ST_ANF_NL_DME) w A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+220588	Komunikacja: sygnał (ST_ANTRIEB_FAHRZEUG) w FlexRay, wiadomość (danych linii napędowej 2, 230.0.2) nie działa lub jest nieprawidłowy
+220589	Komunikacja: sygnał (ST_BREMS) w FlexRay, wiadomość (status stabilizacji DSC / status stabilizacji
+22058A	Komunikacja: sygnał (ST_ERR_EGS) w A-CAN, Botschaft (Status Getriebe Hybrid, 0x409) ausgefallen oder ungultig
+22058B	Komunikacja: Sygnał (ST_K0) w A-CAN, Botschaft (Status Getriebe Hybrid, 0x409) ausgefallen oder ungultig
+22058C	Komunikacja: Sygnał (ST_Q_PBREMSU) w FlexRay, wiadomość (danych systemu hamulcowego sterowania silnikiem, 102.0.2) nie działa lub jest nieprawidłowy
+22058D	Komunikacja: Sygnał (ST_Q_V_FZG) w FlexRay, wiadomość (prędkość pojazdu, 55.3.4) nie działa lub jest nieprawidłowy
+22058E	Komunikacja: Sygnał (U_BATT_SME) w A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112) ausgefallen oder ungultig
+22058F	Komunikacja: Sygnał (V_FZG) w FlexRay, wiadomość (prędkość pojazdu, 55.3.4) nie działa lub jest niezdolny
+220590	Komunikacja: sygnał (N_RAD_H) w FlexRay, wiadomość (jest prędkość koła, 46.0.1) nie działa lub jest niedopuszczalny OR sensor prędkości koła z tyłu na lewo uszkodzony
+220591	Komunikacja: sygnał (N_RAD_H) w FlexRay, wiadomość (jest to ruch koła, 46.0.1) nie działa lub jest niedopuszczalny OR sensor ruchu koła z tyłu na prawej stronie jest uszkodzony
+220592	Zarządzający awaryjnym biegiem: wymóg aktywnej awaryjności generatorów z powodu awaryjnych działań generatorów
+220601	System hybrydowy, wyłączenie zabezpieczenia: wymóg wyłączenie maszyny elektrycznej
+220602	System hybrydowy, wyłączenie zabezpieczenia: wymóg szybkiego wyłączenia maszyny elektrycznej
+220604	EME, błędy wewnętrzne, funkcja zabezpieczająca: przekroczenie granic prądu elektrycznego
+220606	EME, błędy wewnętrzne, funkcja bezpieczeństwa: błędy w procesorach
+220607	EME, błędy wewnętrzne, funkcja bezpieczeństwa: sumę prądu
+220608	EME, błędy wewnętrzne, funkcja zabezpieczająca
+220609	EME, błędy wewnętrzne, funkcja bezpieczeństwa: błędy w pamięci
+22060A	EME, błędy wewnętrzne, funkcja zabezpieczająca: prędkość elektryczna
+22060B	EME, błędy wewnętrzne, funkcja zabezpieczenia: obliczona jest-moment elektryczna nieprawdopodobna
+22060C	EME, błędy wewnętrzne, funkcja zabezpieczająca: jest-moment elektryczny nie do wiedzy
+22060D	EME, błędy wewnętrzne, funkcja bezpieczeństwa: napięcie wejściowe nie do wiedzy
+22060E	EME, wewnętrzne błędy, Watchdog:
+22060F	EME, błędy wewnętrzne, badanie ścieżki przełączenia: nieprawidłowe działanie
+220610	EME, błędy wewnętrzne, badanie ścieżki przełączenia: wyłącz 15 podczas badania ścieżki przyłączenia
+220611	EME, błędy wewnętrzne, monitorowanie
+220612	EME, błędy wewnętrzne, monitorowanie
+220620	EME, ochrona przed manipulacjami: wykryte manipulowanie programem lub danymi
+220660	CCM606 jest wprowadzony w czasie, a następnie sprawdzany.
+220700	Mód montażu: aktywny
+22070A	Obliczenie cyklu RBM: nie jest możliwe (oświadczenie DME)
+220710	Wysokiego napięcia interlock loop, elektryczny: nie działa
+220720	Brak autoryzacji klienta EWS4 mimo wymagania biegów.
+220730	System hybrydowy, wyłączenie zabezpieczenia: wykryto sygnał uderzenia
+220740	Historia reset: wymóg reset BMW
+220741	Historia reset: wymóg reset grupy reset
+220742	Historia reset: wymóg reset ID reset
+220743	Historia reset: wymóg reset rejon reset-ID
+220744	Historia reset: wymóg reset od BMW z powodu komplementu
+220745	Historia reset: wymóg reset ZFS z powodu komplementy awarii
+220746	Historia reset: wymóg reset monitorowania MOCADC
+220747	Historyczna reseta: wymóg reseta nadzoru MOCMEM
+220748	Historia reset: wymóg reset traps
+220749	Historia reset: wymóg reset z ZFS
+221000	Hochvolt-Batterie, Schutzaktivierung: Signal ungultig (gemeldet vom MŚP)
+221001	Bateria wysokiej napięcia, ochrona minuspol, sterowanie: krótki zakres w masie (zgłoszony przez MŚP)
+221002	Bateria wysokiej napięcia, ochrona minuspol, sterowanie: krótki okres po Plus (zgłoszony przez MŚP)
+221003	Bateria wysokiego napięcia, ochrona minuspol, sterowanie: przerwanie przewodów (zgłoszone przez MŚP)
+221004	Bateria wysokiego napięcia, czujnik napięcia i prądu, ścieżka pomiaru napięcia 1: nadmiar (zgłoszony przez MŚP)
+221005	Bateria o wysokiej napięciu, czujnik napięcia i prądu, ścieżka pomiaru napięcia 1: zbyt niski (zgłoszony przez MŚP)
+221006	Bateria wysokiego napięcia, czujnik napięcia i prądu, sterownik: nieprawidłowy (zgłoszony przez MŚP)
+221007	Bateria wysokiego napięcia, czujnik napięcia i prądu: błędy wewnętrzne czujnika (zgłoszone przez MŚP)
+221008	Bateria wysokiej napięcia, obwód obserwacyjny nad napięciem 1: Nadmiar napięcia (zgłoszony przez MŚP)
+22100A	Bateria wysokiego napięcia, obwód obserwacyjny 1: zbyt niski napięcie (zgłoszony przez MŚP)
+22100B	Bateria wysokiej napięcia, obwód obserwacyjny nad napięciem 2: Nadmiar napięcia (zgłoszony przez MŚP)
+22100C	Bateria wysokiej napięcia, obwód obserwacyjny nad napięciem 2: zbyt niski napięcie (zgłoszony przez MŚP)
+22100D	Bateria wysokiej napięcia, obwód obserwacyjny nad napięciem 3: Nadmiar napięcia (zgłoszony przez MŚP)
+22100E	Bateria wysokiej napięcia, obwód obserwacyjny nad napięciem 3: zbyt niskie napięcie (zgłoszone przez MŚP)
+22100F	Bateria wysokiej napięcia, obwód monitorowania napięcia 4: nadmiar napięcia (zgłoszony przez MŚP)
+221010	Bateria wysokiej napięcia, obwód monitorowania napięcia 4: zbyt niski napięcie (zgłoszony przez MŚP)
+221011	Bateria wysokiej napięcia, obwód obserwacyjny 5: nadmiar napięcia (zgłoszony przez MŚP)
+221012	Bateria wysokiego napięcia, obwód obserwacyjny 5: zbyt niski napięcie (zgłoszony przez MŚP)
+221013	Bateria wysokiej napięcia, obwód monitorowania napięcia 6: Nadmiar napięcia (zgłoszony przez MŚP)
+221014	Bateria wysokiej napięcia, obwód monitorowania nad napięciem 6: zbyt niskie napięcie (zapowiedziane przez MŚP)
+221015	Bateria wysokiej napięcia, obwód obserwacji nad napięciem 7: Nadmiar napięcia (zgłoszony przez MŚP)
+221016	Bateria wysokiego napięcia, obwód obserwacyjny 7: zbyt niskie napięcie (zapowiedziane przez MŚP)
+221017	Bateria wysokiej napięcia, obwód monitorowania nad napięciem 8: Nadmiar napięcia (zgłoszony przez MŚP)
+221018	Bateria wysokiej napięcia, obwód monitorowania nad napięciem 8: zbyt niskie napięcie (zgłoszone przez MŚP)
+221019	Bateria wysokiej napięcia, blok 1, obwód monitorowania napięcia: nadwyżka napięcia (głoszona przez MŚP)
+22101A	Bateria wysokiego napięcia, blok 1, obwód monitorowania napięcia: zbyt niski napięcie (zgłoszony przez MŚP)
+22101B	Bateria wysokiego napięcia, blok komórkowy 2, obwód obserwacyjny nad napięciem: zbyt wysoki napięcie (zgłoszony przez MŚP)
+22101C	Bateria wysokiego napięcia, blok komórkowy 2, obwód monitorowania napięcia: zbyt niskie napięcie (zgłoszone przez MŚP)
+22101D	Bateria wysokiego napięcia, blok komórkowy 3, obwód monitorowania napięcia: nadmiar napięcia (zgłoszony przez MŚP)
+22101E	Bateria wysokiego napięcia, blok 3, obwód obserwacyjny nad napięciem: zbyt niski napięcie (zgłoszony przez MŚP)
+22101F	Bateria wysokiego napięcia, blok czwarty, obwód monitorowania napięcia: nadmiar napięcia (zgłoszony przez MŚP)
+221020	Bateria wysokiej napięcia, blok czwarty, obwód monitorowania napięcia: zbyt niski (zgłoszony przez MŚP)
+221021	Bateria wysokiego napięcia, blok 5, obwód monitorowania nad napięciem: nadmiar napięcia (zgłoszony przez MŚP)
+221022	Bateria wysokiego napięcia, blok komórkowy 5, obwód monitorowania napięcia: zbyt niski napięcie (zgłoszony przez MŚP)
+221023	Bateria wysokiego napięcia, blok 6, obwód monitorowania napięcia: nadmiar napięcia (zgłoszony przez MŚP)
+221024	Bateria wysokiego napięcia, blok 6, obwód monitorowania napięcia: zbyt niski napięcie (zgłoszony przez MŚP)
+221025	Bateria wysokiego napięcia, blok 7, obwód obserwacyjny nad napięciem: zbyt wysoki napięcie (zgłoszony przez MŚP)
+221026	Bateria wysokiego napięcia, blok 7, obwód obserwacyjny nad napięciem: zbyt niski napięcie (zgłoszony przez MŚP)
+221027	Bateria wysokiego napięcia, blok 8, obwód monitorowania napięcia: nadmiar napięcia (zgłoszony przez MŚP)
+221028	Bateria wysokiego napięcia, blok 8, obwód obserwacyjny nad napięciem: zbyt niski napięcie (zgłoszony przez MŚP)
+221029	Bateria wysokiego napięcia, obwód monitorowania napięcia nadprzedziału, diagnostyka przepływu: przerwanie przewodu (zgłoszone przez MŚP)
+22102A	W przypadku, w których systemy zabezpieczające są niewłaściwe do użytkowania, należy uwzględnić:
+22102B	Sensor uderzenia: wykrywający lekki wpływ (zgłoszony przez MŚP) (zgłoszony przez MŚI)
+22102C	Sensor uderzenia: wykryto ciężki uderzenie (zgłoszony przez MŚP)
+22102D	Bateria wysokiej napięcia, ochrona Pluspol, sterowanie: krótki zakres po masie (zgłoszony przez MŚP)
+22102E	Bateria wysokiej napięcia, ochrona Pluspol, sterowanie: krótki okres po Plus (zgłoszony przez MŚP)
+22102F	Bateria wysokiego napięcia, ochrona Pluspol, sterowanie: przerwanie przewodów (zgłoszone przez MŚP)
+221030	Bateria wysokiego napięcia, zabezpieczenie przed obciążeniem, sterowanie: krótki zakres masy (zgłoszony przez MŚP)
+221031	14V sieć pokładowa: pod napięciem (zgłoszony przez MŚP)
+221032	Sensor uderzenia: pod napięciem (zgłoszony przez MŚP)
+221033	Bateria wysokiego napięcia, obwodówkowy, obwodek biegówkowy: zatłoczony otwarty (zgłoszony przez MŚP)
+221034	Bateria wysokiej napięcia, obwodówkowy, obwodek biegówkowy: zamknięty (zgłoszony przez MŚP)
+221035	Bateria wysokiego napięcia, czujnik napięcia i prądu, odbiór wartości pomiarowej: błędny (zgłoszony przez MŚP)
+221036	Bateria wysokiego napięcia, ochrona minuspol: kontakt przyczepiony/pełny w stanie zamkniętym (zgłoszony przez MŚP)
+221037	Bateria wysokiej napięcia, ochrona minuspol: kontakt przyczepiony/przypalony w stanie otwartym (zgłoszony przez MŚP)
+221038	Bateria wysokiej napięcia, ochrona Pluspol: kontakt przyczepiony/zapalony w stanie zamkniętym (zgłoszony przez MŚP)
+221039	Bateria wysokiej napięcia, ochrona Pluspol: kontakt przyczepiony/pełny w stanie otwartym (zgłoszony przez MŚP)
+22103A	Bateria wysokiej napięcia, prąd rozładowy: zbyt wysoki (zgłoszony przez MŚP)
+22103B	Bateria wysokiej napięcia, prąd ładowania: zbyt wysoki (zgłoszony przez MŚP)
+22103C	Władza baterii wysokiej napięcia, napędowa ładowania: zbyt wysoka (zgłoszona przez MŚP)
+22103D	Wysokiej napięcia baterii, opuszczalność: zbyt niska (zgłoszona przez MŚP)
+22103E	Bateria wysokiej napięcia, napięcie ładowania: zbyt wysokie (zapowiedziane przez MŚP)
+22103F	Bateria wysokiej napięcia, spalania: zbyt niskie (zgłoszone przez MŚP)
+221040	SME, błędy wewnętrzne: nie generowany sygnał wysokiego napięcia interlock (zgłoszony przez SME)
+221041	Wysokiego napięcia interlock loop, elektryczny: przerwanie przewodów (zgłoszone przez MŚP)
+221042	Wysokiego napięcia interlock loop, elektryczny: krótkie połączenie przewodów (zgłoszone przez MŚP)
+221043	Wysokiego napięcia interlock loop, elektryczny: krótki po Plus (zgłoszony przez MŚP)
+221044	Wysokiego napięcia interlock loop, elektryczny: krótki zakres w masie (zgłoszony przez MŚP)
+221045	Bateria wysokiej napięcia, prędkość przeładunku: zbyt wysoka (zgłoszona przez MŚP)
+221046	Bateria wysokiej napięcia, czas ładowania: zbyt długi (zgłoszony przez MŚP)
+221048	Wysokoprzętowe sieci, przeładowanie, elektryczne: krótkie połączenie linii między sobą (zgłoszone przez MŚP)
+221049	Bateria o wysokiej napięciu. Elektrowość: nieprawdopodobna (zapowiedziana przez MŚP)
+22104A	Wyników w przypadku, gdy systemy elektryczne nie są wykorzystywane do obsługi urządzeń o wysokiej mocy napędowej:
+22104B	Bateria wysokiego napięcia, elektronika do wykrywania bloku komórkowego: brak napięcia pojedynczej komórki (zgłoszony przez MŚP)
+22104C	Bateria wysokiej napięcia, napięcie: nieprawdopodobne, brak wartości zamiennego (zgłoszony przez MŚP)
+22104D	Bateria wysokiej napięcia, czujnik temperatury 1: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+22104E	Bateria wysokiej napięcia, czujnik temperatury 2: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+22104F	Bateria wysokiej napięcia, czujnik temperatury 3: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+221050	Bateria o wysokiej napięciu, czujnik temperatury 4: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+221051	Bateria wysokiej napięcia, czujnik temperatury 5: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+221052	Bateria wysokiej napięcia, czujnik temperatury 6: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+221053	Bateria o wysokiej napięciu, czujnik temperatury 7: Temperatura nie do wiedzy (głoszona przez MŚP)
+221054	Bateria o wysokiej napięciu, czujnik temperatury 8: Temperatura nie do wiedzy (zgłoszona przez MŚP)
+221055	Bateria wysokiej napięcia, czujniki temperatury: wielokrotne spadek (zgłoszone przez MŚP)
+221056	Bateria wysokiej napięcia, czujnik temperatury 1: nieprawidłowa (zgłoszona przez MŚP)
+221057	Bateria wysokiej napięcia, czujnik temperatury 2: nieprawidłowa (zgłoszona przez MŚP)
+221058	Bateria wysokiej napięcia, czujnik temperatury 3: nieprawidłowa (zgłoszona przez MŚP)
+221059	Bateria wysokiego napięcia, zabezpieczenie przed obciążeniem, sterowanie: krótki okres po Plus (zgłoszony przez MŚP)
+22105A	Bateria wysokiego napięcia, ochrona przed obciążeniem, sterowanie: przerwanie przewodów (zgłoszone przez MŚP)
+22105B	Bateria wysokiego napięcia, ochrona minuspol, sterownik: nieprawidłowy (zgłoszony przez MŚP)
+22105C	Bateria wysokiego napięcia, ochrona Pluspol, sterownik: nieprawidłowy (zgłoszony przez MŚP)
+22105D	Bateria wysokiej napięcia, czujnik temperatury 4: nieprawidłowa (zgłoszona przez MŚP)
+22105E	Bateria wysokiej napięcia, czujnik temperatury 5: nieprawidłowa (zgłoszona przez MŚP)
+22105F	Bateria wysokiej napięcia, czujnik temperatury 6: nieprawidłowa (zgłoszona przez MŚP)
+221060	Bateria wysokiej napięcia, czujnik temperatury 7: nieprawidłowa (zgłoszona przez MŚP)
+221061	Bateria wysokiej napięcia, czujnik temperatury 8: nieprawidłowa (zgłoszona przez MŚP)
+221062	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 1 (zgłoszona przez MŚP)
+221063	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 2 (zgłoszona przez MŚP)
+221064	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 3 (zgłoszona przez MŚP)
+221065	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 4 (zgłoszona przez MŚP)
+221066	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 5 (zgłoszona przez MŚP)
+221067	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 6 (zgłoszona przez MŚP)
+221068	Bateria o wysokiej napięciu: nadtemperatura wykryta przez czujnik temperatury 7 (zgłoszona przez MŚP)
+221069	Bateria wysokiej napięcia: nadtemperatura wykryta przez czujnik temperatury 8 (zgłoszona przez MŚP)
+22106A	Bateria wysokiej napięcia, starzenie się: potrzebna wymiana (zapowiedziana przez MŚP)
+22106B	Bateria wysokiej napięcia, stan ładowania: wysoki (zgłoszony przez MŚP)
+22106C	Bateria wysokiej napięcia, stan ładowania: niski (zgłoszony przez MŚP)
+22106D	Bateria wysokiego napięcia, monitorowanie komórek: defekt co najmniej jednej komórki (zgłoszony przez MŚP)
+22106E	Bateria wysokiego napięcia, monitorowanie komórek: niski rozładunek (zgłoszony przez MŚP)
+22106F	Bateria wysokiego napięcia: wykryto nadtemperaturę, ograniczenie mocy (zgłoszone przez MŚP)
+221070	Bateria wysokiego napięcia, elektronika do oceny bloku komórkowego: uszkodzony sprzęt (zgłoszony przez MŚP)
+221071	Bateria wysokiej napięcia, ochrona w dółach, sterowanie: krótki zakres masy (zgłoszony przez MŚP)
+221072	Koncepcja bezpieczeństwa: Wielokrotne błędy poziomu 2 (zapowiedziane przez MŚP)
+221074	MŚP, A-Can: błędy w komunikacji (zgłaszane przez MŚP)
+221075	Brakuje wiadomości (status silnika elektrycznego): odbiorca MŚP, nadawca EME (zgłoszony przez MŚP)
+221076	Wiadomość (temperatura zewnętrzna): brak (zgłoszony przez MŚP)
+221077	Brakuje wiadomości: odbiorca SME, nadawca IHKA (zgłoszony przez SME)
+221078	Wiadomość (prędkość pojazdu): brak (zgłoszony przez MŚP)
+221079	Przesłanie: brakuje (zapowiedziane przez MŚP)
+22107A	SME, wewnętrzna S-CAN: błędy w komunikacji (zgłaszane przez SME)
+22107B	Wiadomość (bateria wysokiej napięcia, czujnik napięcia i prądu): błędy wewnętrzne w badaniu (zgłoszone przez MŚP)
+22107C	SME, błędy wewnętrzne: wewnętrzna CSC-CAN, brakuje komunikacji z elektroniką oceny dla bloku komórkowego (zapowiedziane przez SME)
+22107D	Bateria wysokiego napięcia, zabezpieczenie przed obciążeniem, sterownik: nieprawidłowy (zgłoszony przez MŚP)
+22107E	SME, błędy wewnętrzne: 5 volt napięcie napędowe (zgłoszony przez SME)
+22107F	Bateria wysokiego napięcia, elektronika do oceny bloku komórkowego, elektryczna: krótki zakres masy (zgłoszony przez MŚP)
+221080	Bateria wysokiego napięcia, elektronika do wykrywania bloku komórkowego, elektryczna: krótki po Plus (zgłoszony przez MŚP)
+221081	Bateria wysokiego napięcia, elektronika do wykrywania bloku komórkowego, elektryczna: przerwanie przewodu (zgłoszone przez MŚP)
+221082	Bateria wysokiego napięcia, elektronika do wykrywania bloku komórkowego, sterownik: nieprawidłowy (zgłoszony przez MŚP)
+221083	Bateria wysokiego napięcia, czujnik napięcia i prądu, elektryczny: krótki zakres masy (zgłoszony przez MŚP)
+221084	Bateria wysokiego napięcia, czujnik napięcia i prądu, elektryczny: krótki po Plus (zgłoszony przez MŚP)
+221085	Bateria wysokiego napięcia, czujnik napięcia i prądu, elektryczny: przerwanie przewodów (zgłoszone przez MŚP)
+221086	Bateria wysokiego napięcia, obwodówkowy, obwodek biegówkowy - obwodówka biegówcowa, sterowanie: krótki zakres masy (zgłoszony przez MŚP)
+221087	Bateria wysokiej napięcia, krążenie bieżącego w kółku, oszczędzacz ciepła: sterowanie po Plus (zgłoszone przez MŚP)
+221088	Bateria wysokiego napięcia, obwodówkowy, osłonowa osłona, osłona osłony, sterowanie: przerwanie przewodu (zgłoszone przez MŚP)
+221089	Bateria wysokiego napięcia, obwodówkowy, osłonecznik, sprzęt sterujący, sterownik: nieprawidłowy (zgłoszony przez MŚP)
+22108A	Bateria wysokiego napięcia, krążenie kołowe czujników temperatury: temperatura zbyt wysoka (zgłoszona przez MŚP)
+22108B	Bateria wysokiego napięcia, krążenie kołowe czujników temperatury: zbyt niskie (zgłoszone przez MŚP)
+22108C	Bateria wysokiego napięcia, czujnik ciepła, elektryczny: krótki zakres masy (zgłoszony przez MŚP)
+22108D	Bateria wysokiego napięcia, czujnik ciepła, elektryczny: krótki bieg po Plus (zgłoszony przez MŚP)
+22108E	MŚP, błędy wewnętrzne: nieoczekiwany reset (zgłoszony przez MŚP)
+22108F	MŚP, błędy wewnętrzne: wystąpiły błędy RAM w pracy (zgłaszane przez MŚP)
+221090	MŚP, błędy wewnętrzne: błędy ROM wystąpiły w eksploatacji (zgłaszane przez MŚP)
+221091	Bateria wysokiego napięcia, czujnik napięcia i prądu, ścieżka prądu: wartości pomiarowe nieważne (zgłoszone przez MŚP)
+221092	Bateria wysokiego napięcia, czujnik napięcia i prądu, ścieżka pomiaru napięcia 1: wartości pomiarowe nieważne (zgłoszone przez MŚP)
+221093	Bateria wysokiego napięcia, czujnik napięcia i prądu, ścieżka prądu: wartości pomiarowe zbyt wysokie (zgłoszone przez MŚP)
+221094	Bateria wysokiego napięcia, czujnik napięcia i prądu, ścieżka prądu: zbyt niski (głoszony przez MŚP)
+221200	DSC, błędy wewnętrzne: błędy w sprzęcie (zgłoszone przez DSC)
+221201	Sensor ścieżki hamowania, elektryczny: przerwanie przewodów (zgłoszone przez DSC)
+221202	Sensor ścieżki hamowania: Niskiej napięcia (głoszony przez DSC)
+221203	Sensor ścieżki hamowania - usterka elektryczna lub uszkodzenie czujnika (głoszony przez DSC)
+221204	Sensor ścieżki hamowania: nadpływ (zgłoszony przez DSC)
+221205	Sensor ścieżki hamowania, elektryczny: krótki zakres masy (zgłoszony przez DSC)
+221206	Sensor ścieżki hamowania, elektryczny: krótki wstrzyknięcie po Plus (zgłoszony przez DSC)
+221209	Prężny czujnik zwiększający siłę hamulcową: pod napięciem (głoszony przez DSC)
+22120A	Prężny czujnik zwiększający siłę hamulcową: nadpłyn (zgłoszony przez DSC)
+22120B	System hamulcowy: monitorowanie DSC (zapowiedziane przez DSC)
+22120C	DSC: Brak komunikacji z urzędem sterowania silnikiem (zgłoszony przez DSC)
+22120D	Sensor ścieżki hamowania, plazybilność: sygnał poza zakresem gośćności (zgłoszony przez DSC)
+22120E	DSC urządzenie sterujące nie jest zakodowane
+221210	Sensor ciśnienia zwiększający siłę hamulcową, wiarygodność: sygnał poza zakresem gładkości (zgłoszony przez DSC)
+221211	Sensor ciśnienia zwiększający siłę hamulcową, puls testowy: zbyt wysoki (zgłoszony przez DSC)
+221212	Sensor ciśnienia wzmacniający siłę hamulcową, puls testowy: zbyt niski (zgłoszony przez DSC)
+221213	Nie kalibruje się czujnik prędkości.
+221214	Sensor prędkości kół - Przednia prawica - Niewłaściwe rozpoznawanie kierowcy
+221215	Sensor biegów - Przednia prawica - błędy w miejscu
+221216	Sensor prędkości kół - Z tyłu - niewłaściwe rozpoznawanie kierowcy
+221217	Sensor liczby kół - Lewy tylne - błędy w miejscu
+221218	Sensor prędkości kół - Po prawej stronie - nieprawidłowe rozpoznanie pojazdu
+221219	Sensor biegów - Po prawej tyłce - błędy w miejscu
+221220	Sensor prędkości kół - Przednie lewy - Przegląd alkoholu
+221221	Sensor prędkości kół - Przednie prawo - Przegląd nad alkoholem
+221222	Sensor prędkości kół - Lewy od tyłu - Przegląd alkoholu
+221223	Sensor prędkości kół - Po prawej stronie - Przegląd nad alkoholem
+221224	Czujnik ciśnienia - monitorowanie alkoholu
+221225	Sensor ciśnienia - główny cylinder - niepowodzony test impulsów
+221226	Czujnik ciśnienia - plawilizacja Temperatura wewnętrzna
+221227	Szencer ciśnienia - niewydolność wewnętrzna plawilizacji
+221228	Czujnik ciśnienia - cylindry główne - błędy w przewodzie
+221229	Czujnik ciśnienia - cylindry główne - błędy w przewodzie
+22122A	Czujnik ciśnienia - główny cylinder - błędy w prądzie napędowej
+22122B	Czujnik ciśnienia - nie kalibrowany
+22122C	Sensor prędkości kół - Przednie lewy - Niewłaściwy rodzaj czujnika
+22122D	Sensor prędkości kół - Przednia prawica - Niewłaściwy rodzaj czujnika
+22122E	Sensor prędkości kół - Lewy tylny - Niewłaściwy rodzaj czujnika
+22122F	Sensor biegówki - Po prawej stronie - Niewłaściwy rodzaj czujnika
+221230	Wykrycie fizyczny autobusu (krótko zakończone w przewodzie autobusowym)
+221231	Wykrycie fizyczny autobusu (krótko zakończone w przewodzie autobusowym)
+221232	Wykrycie fizyczny autobusu (krótko zakończone w przewodzie autobusowym)
+221233	Wykrycie fizyczny autobusu (krótko zakończone w przewodzie autobusowym)
+221234	Wykrycie fizyczny autobusu (krótko zakończone w przewodzie autobusowym)
+221235	Wykrycie fizyczny autobusu (krótko zakończone w przewodzie autobusowym)
+221236	DSC wewnętrzny, błędy w kontrolerze Flexray
+221237	Mieszanie, przesłania na koła w pojazdie z kodem 2WD
+221238	DSC błędy wewnętrzne
+221239	DSC błędy wewnętrzne
+22123A	DSC błędy wewnętrzne
+22123B	DSC błędy wewnętrzne
+22123C	DSC błędy wewnętrzne, błędy zaworu
+22123D	DSC błędy wewnętrzne, błędy zaworu
+22123E	DSC błędy wewnętrzne, błędy zaworu
+22123F	DSC błędy wewnętrzne, błędy zaworu
+221240	DSC błędy wewnętrzne, błędy zaworu
+221241	DSC błędy wewnętrzne, błędy zaworu
+221242	DSC błędy wewnętrzne, błędy zaworu
+221243	DSC błędy wewnętrzne, błędy zaworu
+221244	DSC błędy wewnętrzne, błędy zaworu
+221245	DSC błędy wewnętrzne, błędy zaworu
+221246	DSC błędy wewnętrzne, błędy zaworu
+221247	DSC błędy wewnętrzne, błędy zaworu
+221248	DSC błędy wewnętrzne, błędy w pompie
+221249	DSC błędy wewnętrzne, błędy w pompie
+22125A	Sensor prędkości kół - Z prawej strony przedniej - niewłaściwe rozpoznanie kierowcy
+22125B	Czujnik biegów - Z prawej strony przedniej - błędy w miejscu
+22125C	Po zastosowalnej liczbie pytań (challenges) odpowiedź (response) nie jest zgodna z fakturą kontrolną.
+D78402	Hardware CAN: uszkodzone
+D78405	FlexRay Hardware: uszkodzone
+D7840A	FA-CAN: błędy w komunikacji
+D78420	FlexRay: błędy komunikacyjne
+D78486	A-CAN: błędy komunikacyjne
+D78BFF	Błąd sieci: tylko do testowania
+D78C01	H-LIN 1: błędy komunikacyjne
+D78C02	H-LIN 2: błędy w komunikacji
+D78C03	LIN: Błąd w konfiguracji
+D79400	FlexRay, wiadomość (dane o układzie hamowania, 102.0.2): brakuje
+D79401	FlexRay, przesłanie (ZV i stanu zapału, 116.1.2): brak
+D79402	FlexRay, wiadomość (danych linii napędowej 2, 230.0.2):
+D79403	FlexRay, przesłanie (danych linii napędowej 2, 230.0.2):
+D79404	FlexRay, przesłanie (danych linii napędowej 2, 230.0.2): brakuje
+D79405	FlexRay, wiadomość (Status silnika Start Auto, 230.1.2):
+D79406	FlexRay, przesłanie (Status silnika Start Auto, 230.1.2): nieprawidłowy wynik próby
+D79407	FlexRay, wiadomość (status silnika Start Auto, 230.1.2): brakuje
+D79408	FlexRay, wiadomość (Status produkcji energii, 232.1.2): brakuje
+D79409	FlexRay, przesłanie (danych linii napędowej 3, 251.1.4): brakuje
+D7940A	FlexRay, przesłanie (współczynnik napięcia, 251.2.4): brakuje
+D7940B	FlexRay, wiadomość (diagnoza OBD hybrydy 1, 263.3.4):
+D7940C	FlexRay, wiadomość (diagnoza OBD Hybrid 1, 263.3.4): brak
+D7940D	FlexRay, wiadomość (konfiguracja przełącznika ruchów/konfiguracja ruchów ruchów 2, 272.4.8): brakuje
+D7940E	FlexRay, przesłanie (względny czas BN2020, 276.2.8): brakuje
+D7940F	FlexRay, przesłanie (pod kątem pedalu, 40.1.4): testowanie żywe
+D79410	FlexRay, wiadomość (pod kątem pedalu 40.1.4): nieprawidłowa suma dowodu
+D79411	FlexRay, wiadomość (pod kątem pedalu 40.1.4): brakuje
+D79412	FlexRay, wiadomość (Radmoment Drive 5, 40.3.4): Live test
+D79413	FlexRay, wiadomość (prędkość 5, 40.3.4):
+D79414	FlexRay, wiadomość (prędkość 5, 40.3.4): brakuje
+D79415	FlexRay, wiadomość (prędkość biegów 4, 40.3.4): live test
+D79416	FlexRay, wiadomość (prędkość biegów 4, 40.3.4):
+D79417	FlexRay, wiadomość (prędkość 4, 40.3.4): brakuje
+D79418	FlexRay, wiadomość (jest prędkość koła, 46.0.1): testowanie żywe
+D79419	FlexRay, przesłanie (jest koło prędkości, 46.0.1): nieprawda kwota dowodu
+D7941A	FlexRay, wiadomość (jest koła obrotowa, 46.0.1): brakuje
+D7941B	FlexRay, wiadomość (Status stabilizacji DSC / Status stabilizacji
+D7941C	FlexRay, przesłanie (Status stabilizacji DSC / Status stabilizacja DSC 2, 47.1.2):
+D7941D	FlexRay, wiadomość (status stabilizacji DSC / status stabilizacji
+D7941E	FlexRay, przesłanie (światłość długoterminowa, 55.0.2): testowanie żywe
+D7941F	FlexRay, przesłanie (światłość prędkości, 55.0.2): nieprawidłowa suma dowodu
+D79420	FlexRay, przesłanie (przyjaśnienie długoterminowe, 55.0.2): brakuje
+D79421	FlexRay, wiadomość (świat pośredni, 55.0.2): brakuje
+D79422	FlexRay, wiadomość (prędkość pojazdu, 55.3.4): test żywy
+D79423	FlexRay, przesłanie (prędkość pojazdu, 55.3.4): Kłamna suma próby
+D79424	FlexRay, wiadomość (prędkość pojazdu, 55.3.4): brak
+D79425	FlexRay, przesłanie (zdolność trasy, 56.1.2): testowanie żywe
+D79426	FlexRay, przesłanie (zdolność trasy, 56.1.2): fałszywa suma dowodu
+D79427	FlexRay, przesłanie (zdolność trasy, 56.1.2): brakuje
+D79428	FlexRay, przesłanie (przychodni kąt efekt, 56.1.2): brakuje
+D79429	FlexRay, wiadomość (podłoga torówka danych hybrydowych, 74.0.2): testowanie żywe
+D7942A	FlexRay, przesłanie (hybrydyczne dane torsowe, 74.0.2): fałszywa suma dowodu
+D7942B	FlexRay, wiadomość (Hydrydne dane torsowe, 74.0.2): brak
+D7942C	FlexRay, przesłanie (Nav-Graph 2 Aktuelny segment, 252.2.4): brakuje
+D7942E	FlexRay, przesłanie (nav-graf 2 Route Offset, 261.2.4): brakuje
+D7942F	Flexray, przesłanie (powinięcie biegów biegów napędowych sumy FAS, 33.1.4): brakuje
+D79800	FA-CAN, przesłanie (przekładniki, 0x12F): brak
+D79801	FA-CAN, wiadomość (kontrola awarii EKP, 0x135): brakuje
+D79802	FA-CAN, wiadomość (wartość napięcia sieci pokładowej, 0x281): brakuje
+D79803	FA-CAN, wiadomość (status pasa kontaktowego, 0x297): brakuje
+D79804	FA-CAN, wiadomość (powinięcie klimatyczne hybrydowe, 0x299): brakuje
+D79805	FA-CAN, wiadomość (temperatura zewnętrzna, 0x2CA): brak
+D79806	FA-CAN, wiadomość (godzina/data, 0x2F8): brakuje
+D79807	FA-CAN, wiadomość (pozycja klimatyzacji, 0x2F9): brakuje
+D79808	FA-CAN, wiadomość (km/obszary, 0x330): brak
+D79809	FA-CAN, wiadomość (informacja o systemie nawigacyjnym, 0x34E): brakuje
+D7980A	FA-CAN, wiadomość (diagnozowy silnik OBD, 0x397): brakuje
+D7980B	FA-CAN, wiadomość (statunek pojazdu, 0x3A0): brakuje
+D7980C	FA-CAN, wiadomość (danych linii napędowej 1, 0x3FB): brakuje
+D7980D	FA-CAN, wiadomość (służby, 0x5F8): brakuje, nadawca IHKA
+D7980E	FA-CAN, wiadomość (Hydryczny napęd prędkości, 0x8D): testowanie na żywo
+D7980F	FA-CAN, wiadomość (Hydryczny napęd prędkości, 0x8D): Kłamna suma próby
+D79810	FA-CAN, wiadomość (Hydryczny napęd prędkości, 0x8D): brakuje
+D79811	FA-CAN, wiadomość (podać dane przewodów E-Motor 1, 0x91): testowanie żywe
+D79812	FA-CAN, przesłanie (musimy podać dane o przewodzie E-Motor 1, 0x91): Kłamna kwota dowodu
+D79813	FA-CAN, wiadomość (muszą być dane przewodów 1, 0x91): brakuje
+D79814	FA-CAN, wiadomość (jest sumą momentu hamulcowego, 0xEF): brakuje
+D79C00	A-CAN, komunikacja (DME): brak
+D79C01	A-CAN, wiadomość (status pamięci wysokiej napięcia 2, 0x112): brakuje
+D79C02	A-CAN, wiadomość (hybrydowe specyfikacje, 0x113): testowanie żywe
+D79C03	A-CAN, przesłanie (hybrydowe specyfikacje, 0x113): nieprawidłowa suma dowodu
+D79C04	A-CAN, wiadomość (hybrydowe specyfikacje, 0x113): brak
+D79C05	A-CAN, wiadomość (dane napędu, 0x1AF): testowanie żywe
+D79C06	A-CAN, wiadomość (danych napędu napędowego, 0x1AF): nieprawidłowy wynik próby
+D79C07	A-CAN, wiadomość (danych napędu, 0x1AF): brak
+D79C08	A-CAN, wiadomość (status pamięci wysokiej napięcia 1, 0x1FA): brakuje
+D79C09	A-CAN, wiadomość (obniżenie ładunku wyładowania pamięci wysokiego napięcia, 0x2F5): brakuje
+D79C0A	A-CAN, wiadomość (kontrola pogon elektryczny, 0x340): brakuje
+D79C0B	A-CAN, wiadomość (identyfikacja pamięci wysokiej napięcia, 0x363): brakuje
+D79C0C	A-CAN, wiadomość (przekazanie ogrzewania pamięci wysokiej napięcia, 0x37B): brakuje
+D79C0D	A-CAN, wiadomość (diagnoza silnika OBD, 0x397): brak
+D79C0E	A-CAN, wiadomość (status urządzenia sterowania napędem, 0x39A): brakuje
+D79C0F	A-CAN, wiadomość (power management Niski napięcie, 0x3C9): brakuje
+D79C10	A-CAN, wiadomość (dany pokazujące napęd, 0x3FD): brakuje
+D79C11	A-CAN, przesłanie (status biegów hybrydowych, 0x409): testowanie na żywo
+D79C12	A-CAN, przesłanie (status przewodu hybrydowego, 0x409): nieprawidłowy wynik próby
+D79C13	A-CAN, wiadomość (status przewodu hybrydowego, 0x409): brakuje
+D79C14	A-CAN, wiadomość (status ładunku pamięci wysokiej napięcia 1, 0x40D): brakuje
+D79C15	A-CAN, wiadomość (diagnoza OBD hybrydowej 2, 0x417): testowanie żywe
+D79C16	A-CAN, wiadomość (diagnoza OBD hybrydowej 2, 0x417): brakuje
+D79C17	A-CAN, wiadomość (status hybrydowy 2, 0x418): brakuje
+D79C18	A-CAN, wiadomość (status operacyjny Hybrid 2, 0x41C): brakuje
+D79C19	A-CAN, wiadomość (OBD zapytanie ograniczenie biegu, 0x41D): brakuje
+D79C1A	A-CAN, wiadomość (status ładunku pamięci wysokiej napięcia 2, 0x430): brakuje
+D79C1B	A-CAN, wiadomość (data pamięci wysokiej napięcia, 0x431): brak
+D79C1C	A-CAN, wiadomość (modu sterowanego napięciem, 0x432): brakuje
+D79C1D	A-CAN, wiadomość (prędkość biegów 1, 0x8F): testowanie żywe
+D79C1E	A-CAN, wiadomość (prędkość biegów 1, 0x8F): nieprawidłowy wynik próby
+D79C1F	A-CAN, wiadomość (prędkość biegów 1, 0x8F): brakuje
+D79C20	A-CAN, przesłanie (powinięcie biegówkowe przepływu skrętów 2, 0xA0): brakuje
+D79C21	A-CAN, wiadomość (prędkość biegów 1, 0xA5): testowanie żywe
+D79C22	A-CAN, wiadomość (tłumienie tortu 1, 0xA5): nieprawidłowy wynik próby
+D79C23	A-CAN, wiadomość (przyrządek biegów 1, 0xA5): brakuje
+D79C24	A-CAN, wiadomość (tłumienie węgla 3, 0xA7): brakuje
+D7A402	LIN, komunikacja (pompa chłodnicze EME): brakuje
+D7A800	LIN, komunikacja (inteligentny czujnik baterii, 2 bateria): brakuje
+D7A801	LIN, zaawansowana komunikacja, inteligentny czujnik baterii, 2. bateria: awaria
+FFFFFF	nieznane miejsce błędu

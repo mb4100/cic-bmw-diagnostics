@@ -1,0 +1,22 @@
+009CE8	Wady w pamięci RAM
+009CE9	Wady w pamięci flash
+009CEA	Wady w EEPROM
+009CEB	"Elektryczny modusz" aktywny
+009CF9	Wady w LED
+009D00	Wady w DWABUS
+009D01	Nieprawdopodobne
+009D12	Wady wewnętrznej baterii
+009D14	Wady w obwodzie ochrony
+009D15	Błąd w okręgu budzenia
+009D16	Wady w układzie dźwiękowym
+009D17	Maksymalna temperatura pracy przekroczona
+009D18	General default data use
+009D19	Aplikacja default data use
+009D1A	SIREN default data use
+009D1B	TILTSENSOR default data use
+009D1C	Min. Temperatura pracy przekroczona
+009D1D	MUW default data use
+009D1F	Załamanie obwodu czujnika skłonności
+00D944	CAN physical error: single wire
+00D947	CAN physical error: bus off
+00FFFF	nieznane miejsce błędu

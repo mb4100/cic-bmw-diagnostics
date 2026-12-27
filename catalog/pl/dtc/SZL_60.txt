@@ -1,0 +1,65 @@
+0094C1	Kodyzacja danych CRC błędy
+0094EC	Wielkofunkcyjny tor sterowniczy (MFL) Analog port Links Shortcut
+0094ED	Wielkofunkcyjny ster ster (MFL) Analog port Prawo krótki
+0094EE	Wielkofunkcyjny ster ster sterujący (MFL) Przełącznik Linki niewyraźne
+0094EF	Wielkofunkcyjny ster ster (MFL) Przełącznik prawy nie do wiedzy
+0094F0	Ogrzewanie kierownic (LHZ) Maty cieplarniane przerwane
+0094F1	Ogrzewanie kierownicze (LHZ) Maty ciepłowe krótki zakres masy
+0094F3	Sprzątanie błędów ogrzewania kierownic (LHZ)
+0094F4	Ogrzewanie kierownicą (LHZ) Temperatura wypełniacz przerwana
+0094F5	Wykład statku kierowcy (LSV) Port analogiczny Krótki zakres według masy
+0094F6	Przepływ sterów (LSV) Analog port krótki po plus
+0094F7	Nieprawdopodobne przekształcenie koloru kierowniczego (LSV)
+0094F8	Głupie błędy Hochtoner
+0094F9	Główne błędy
+009501	Sensor kątowy kierownicy: Sensor nie zrównany
+00950B	Aktywny sposób oszczędności energii
+00951A	System pod napięciem
+00951B	System napięcia
+00951D	Przełączniki oświetlenia kierunku jazdy (FAS) Przełączniki niewyraźne
+00951E	Przełącznik oświetlenia kierunku jazdy (FAS)
+00951F	Wielkofunkcyjny ster ster sterujący (MFL)
+009520	Wielkofunkcyjny ster ster sterujący (MFL)
+009521	Wykrętki (SMG) Wykręty
+00A848	Przesłaniacz czasu (FGR/ACC)
+00A849	Przesunięcie czasu (FGR/ACC) Horyzontalnie nie do wykrycia
+00A84A	Przesunięcie czasu (FGR/ACC) Wersyjnie nie do wiedzy
+00A84B	Przesunięcie czasu (ACC) ACC brzeg / osi typy niewyraźne
+00A84C	Przesunięcie czasu (FGR/ACC) Analog port
+00A84D	Przesunięcie włącza (FGR/ACC) Port analogiczny
+00A84E	FGR redundant analog port krótko zamknięty według masy
+00A84F	Przesunięcie czasu (FGR/ACC) redundanckiego portu analogowego
+00A850	Przełącznik przełącznika (SWS) zawieszony
+00A851	Przełącznik do przełączania płytek (SWS) niewyraźny
+00A852	Przełączniki przełącznikowe (SWS) Analog port krótki przełącznik według masy
+00A853	Przełącznik przełącznikowy (SWS) Port analogiczny
+00A854	Przełącznik przełącznika (SWS) Interval brzeg niewyraźny
+00A855	Ogrzewanie kierownicza (LHZ)
+00A856	Przełącznik zawiesza się
+00A857	Wykręty przełącznik
+00A858	Kodujący blok danych w syntetycznym kącie kierowniczym jest niezgodny z wariantem
+00A859	Indeks oprogramowania sub nie jest zgodny
+00A85A	Indeks oprogramowania Eprom jest niezgodny
+00A85B	Software Index Main jest niezgodny
+00A85C	PT-przekazywanie krótkoterminowe
+00A85D	Szybki czujnik skrętu
+00A85E	Numer kierowcy nie jest wiarygodny
+00A85F	PowerOn po wyłączeniu kl30F
+00C987	PT-CAN SZL żadnych wiadomości
+00C98B	F-CAN SZL nie wiadomości Bus-off
+00C994	F-CAN SZL prędkość roweru, komunikacja z DSC, Timeout
+00C995	F-CAN SZL prędkość rowerowa, możliwość komunikacji z DSC, prędkości rowerowe > 320 km/h
+00C996	F-CAN SZL prędkość roweru Placybilność, komunikacja z DSC, prędkości roweru < -320 km/h
+00C998	F-CAN SZL Tolerancja rowerowa - 5%, komunikacja z DSC
+00C99A	F-CAN SZL Tolerancja rowerowa = 5%
+00C99B	F-CAN SZL Sync, brak komunikacji z DSC, Timeout...
+00C99C	FCAN wiadomość: Exchange AFS DSC-timeout
+00C9A4	PTCAN: Temperatura zewnętrzna / Relacyjny czas
+00C9A5	PTCAN wiadomość: obsługa specjalna funkcja Timeout
+00C9A6	PTCAN: Kilometrowy Timeout
+00C9A7	/PTCAN /Skazanie: Dyming Timeout
+00C9A8	Przesłanie PTCAN: Powermanagement
+00C9A9	PT-CAN SZL, status przyczepy, brak komunikacji z CAS, Timeout
+00C9AA	PT-CAN Message: Timeout porównania toleracji
+00C9AB	PT-CAN wiadomość: przewlekły czas Klemme 30 błędnie sterowany timeout
+00FFFF	nieznane miejsce błędu

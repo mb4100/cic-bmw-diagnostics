@@ -1,0 +1,18 @@
+00A6A4	Wewnętrzne błędy urządzenia podatkowego
+00A6A5	Dane kodujące (sumowość czekowa)
+00A6A6	Dane kodujące (nie kodujące urządzenie podatkowe)
+00A6A7	Wykład 1 uszkodzony
+00A6A8	Relais 2 jest uszkodzony
+00A6A9	Strona zabezpieczająca 1
+00A6AA	Opieka oddziały elektryczne 2
+00A6AB	Przycisnąć 30 bez napięcia
+00A6AC	Aktywny sposób oszczędności energii
+00D9C4	K-CAN Bus Low
+00D9C5	K-CAN Bus High
+00D9C6	K-CAN błędy komunikacyjne
+00D9C7	K-CAN błędy komunikacyjne
+00D9D4	Powermanagement, 3B3h
+00D9D5	Wykorzystanie energii elektrycznej w ciągu dnia, 3BEh
+00D9D6	Stan przyczepności, 130h
+00D9D7	ZV i stan zapału, 2FCh
+00FFFF	nieprawidłowe miejsce błędu

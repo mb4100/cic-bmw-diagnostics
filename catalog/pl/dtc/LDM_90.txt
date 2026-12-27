@@ -1,0 +1,65 @@
+0062CC	0x62CC - Błędy w opiece podatkowej
+0062CD	0x62CD - Błędy w danych kodujących
+0062CE	0x62CE - Niewykorzystanie nadpłynów
+0062CF	0x62CF - Niewykorzystanie napięcia
+0062D0	0x62D0 - Wyłączenie nadgrzewania hamulca
+0062D1	0x62D1 - Wyłączenie przez komputery monitorujące
+0062D2	0x62D2 - Kodując ACC/DCC nie do wiedzy
+0062D3	0x62D3 - V_dsc i V_anz nie do wiedzy
+0062D4	0x62D4 - Wyłączenie z silnika kierowcy
+0062D5	0x62D5 - Wyłączenie z napędu napędowego
+0062D6	0x62D6 - Wyłączenie zestawu sterowania hamulcami
+0062D7	0x62D7 - Odłączanie przez czujnik ACC
+0062D8	0x62D8 - Wyłączenie kombowe
+0062D9	0x62D9 - Wykonanie wyłączenia przez FFP
+0062DA	0x62DA - Wykręcenie napędu
+0062DB	0x62DB - Wykręcenie bezpieczeństwa hamulca
+0062DC	0x62DC - Głupy SG (przewodnictwo do przepływu)
+0062DE	0x62DE - Błąd SG (złączenie HL CAN)
+0062DF	0x62DF - Błąd SG (Startup)
+0062E0	0x62E0 - Błąd SG (SCI)
+0062E1	0x62E1 - Błąd SG (stack/task main computers)
+0062E2	0x62E2 - Błąd SG (internie główne komputery)
+0062E3	0x62E3 - Błąd SG (wyłączenie głównych komputerów)
+0062E4	0x62E4 - Głupy SG (reset głównego komputera)
+0062E5	0x62E5 - Głupy SG (stack/task monitoringu)
+0062E6	0x62E6 - Błąd SG (inteligentny komputer monitoringu)
+0062E7	0x62E7 - Błąd SG (reset monitoringu)
+0062E8	0x62E8 - Fałszywy numer jazdy
+0062E9	0x62E9 - Nieudokumentowane błędne odłączenie
+0062EA	0x62EA - Ostrzeganie przyspieszania
+0062EB	0x62EB - Ostrzeganie opóźnienia
+0063CC	0x63CC - ACC docelowe wartości nieprawdopodobne
+00D007	0xD007 - Autobus błędy w komunikacji PT-CAN
+00D00B	0xD00B - Autobus błędy komunikacyjne S-CAN
+00D014	0xD014 - Wiadomość wyświetlanie danych napędowych, ID 1D2h
+00D015	0xD015 - Wiadomość temperatura zewnętrzna/czas względny, ID 310h
+00D016	0xD016 - Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 4 ust. 1 lit. b).
+00D017	0xD017 - Wiadomość Blinken, ID 1F6h
+00D018	0xD018 - Przesłanie Drement 1 PT-CAN, ID A8h
+00D019	0xD019 - Przesłanie torem 2, ID A9h
+00D01A	0xD01A - Przesłanie obrotowe 3 PT-CAN, ID AAh
+00D01B	0xD01B - Wiadomość w trybie pojazdu, ID 315h
+00D01C	0xD01C - Przesłanie prędkości PT-CAN, ID 1A0h
+00D01D	0xD01D - Wiadomość danych napędowych, ID BAh
+00D01E	0xD01E - Przesłanie Kilometrość/Dolność, ID 330h
+00D01F	0xD01F - Powiadomienie o statusie przyczepności, ID 130h
+00D020	0xD020 - Powiadomienie w kącie kierowniczym PT-CAN, ID C4h
+00D021	0xD021 - Przesłanie danych obiektów ACC, ID 159h
+00D022	0xD022 - Prasowy, ID 2B2h
+00D023	0xD023 - Przesłanie prędkości roweru PT-CAN, ID CEh
+00D024	0xD024 - Przesłanie moment koła napędowy 1, ID B4h
+00D025	0xD025 - /Mówienie moment kołowy, napęd 2, ID ACh
+00D026	0xD026 - Większość bramek, ID E1h
+00D027	0xD027 - Wielkość ruchu, ID 374h
+00D028	0xD028 - Przesłanie Zeszytowanie pasy kontaktów, ID 2FAh
+00D029	0xD029 - Powiadomienie status ACC, ID 15Ch
+00D02A	0xD02A - /Przepowiedź Status Anhaenger
+00D02B	0xD02B - Powiadomienie o statusie DSC, ID 19Eh
+00D02D	0xD02D - Powiadomienie status FFP, ID 162h
+00D02E	0xD02E - /Słowo status Gang Rueckwaerts, ID 3B0h
+00D02F	0xD02F - Wiadomość wymaganie momentu docelowego, ID BBh
+00D030	0xD030 - /Przepowiedź Status Kombi, ID 1B4h
+00D031	0xD031 - Wiadomość numer jazdy, ID 380h
+00D032	0xD032 - Powiadomienie typu pojazdu, ID 388h
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,52 @@
+002711	Kodowanie: Urządzenie podatkowe nie kodowane
+002712	Kodowanie: wystąpiły błędy w kodowaniu
+002713	Kodyzacja: nielegalne podpisywanie danych
+002714	Kodowanie: Kodowanie nie pasuje do pojazdu
+002715	Kodowanie: nieprawdopodobne dane podczas transakcji
+025F00	Aktywny sposób oszczędności energii
+027E00	Wymagania w sprawie wprowadzenia do obrotu
+02FF5F	DUMMY_APPLICATION_DTC
+800600	Właściwości wewnętrznych elementów urządzenia sterującego
+800601	Władze wewnętrzne kamery
+800603	Wewnętrzne błędy w oprogramowaniu
+800604	Temperatura poniżej obszaru pracy
+800605	Temperatura nad obszarem pracy
+800606	Wykryte pod napięciem
+800607	Wykryte nadpłynność
+800608	Poziom widzenia czujnika ukryty
+800609	Wykryte poziome poziomy
+80060A	Wykrycie poziomu wzorcowego
+80060B	Wykorzystanie wrażliwości
+80060C	Wewnętrzne błędy komponentów sensor ALS
+800611	Kodowanie: Urządzenie podatkowe nie kodowane
+800612	Kodowanie: wystąpiły błędy w kodowaniu
+800613	Kodyzacja: nielegalne podpisywanie danych
+800614	Kodowanie: Kodowanie nie pasuje do pojazdu
+800615	Kodowanie: nieprawdopodobne dane podczas transakcji
+E0C40B	K-CAN Bus: wykryto wadę
+E0C414	Autobus modułu sterowania K-CAN
+E0CBFF	DUMMY_NETWORK_DTC
+E0D400	/ Przesłanie (0x2ca , temperatura zewnętrzna):
+E0D401	Wiadomość (0x1ee ,Używanie klawiatury: Wypadek
+E0D402	0x3f9 , dane napędu 2): Wypadek
+E0D403	Przesłanie (0x202 , dimming): Wypadek
+E0D404	Przesłanie (0x380 , numer jazdy): Wyłączenie
+E0D405	Wiadomość (0x3a0 , stan pojazdu): Wypadek
+E0D406	Wiadomość (0x1a1 , prędkość pojazdu): Wypadek
+E0D407	Wiadomość (0x19f , prędkość pojazdu): Wypadek
+E0D408	Powiadomienie (0x330 , odległość kilometry): Wypadek
+E0D409	Przesłanie (0x21a , stan lampy): Wypadek
+E0D40A	Wiadomość (0x199 , długoterminowe przyspieszanie główne):
+E0D40B	Wiadomość (0x226 , czujnik deszczowy: Wypadek
+E0D40C	Przesłanie (0x328 , czas względny):
+E0D40D	Przesłanie (0x36a, status FLA): Wyłączenie
+E0D40E	0x3b0 , status Gang Rueckwaerts: Wypadek
+E0D40F	Wiadomość (0x12f, status przyczepy): Wypadek
+E0EC00	Sygnał (0x1ee) unultig empfangen: Bedienung Lenkstocktaster
+E0EC01	Sygnał (0x3f9) impfangen ungultig: Status
+E0EC02	Sygnał (0x202) impfangen: Steuerung Beleuchtung Schalter
+E0EC03	Sygnał (0x1a1) niewłaściwy: stan pojazdu
+E0EC04	Sygnał (0x1a1) nieprawidłowy: prędkość pojazdu
+E0EC05	Sygnał (0x19f) nieprawidłowy: prędkość pojazdu
+E0EC06	Sygnał (0x3b0) ungultig empfangen: Status Gang Ruckwarts
+FFFFFF	nieznane miejsce błędu

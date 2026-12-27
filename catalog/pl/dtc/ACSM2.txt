@@ -1,0 +1,152 @@
+0093A8	ZK0 / driver airbag 1st stage
+0093A9	ZK1 / belt tightener driver
+0093AA	ZK 2 / belt tightener passenger
+0093AB	ZK3 / pasażerski airbag 1st stage
+0093AC	ZK4 / przednia siedziba Airbag Links
+0093AD	ZK5 / przednia siedziba airbag Right
+0093AE	ZK6 / headrest left
+0093AF	ZK7 / headrest right
+0093B0	ZK8 / zasłona linki airbagów (E70. E84)
+0093B1	ZK9 / curtain airbag law (E70, E84)
+0093B2	ZK10 / terminal baterii bezpieczeństwa
+0093B3	ZK11 / pasażerski airbag II etap
+0093B4	ZK12 / driver airbag 2nd stage
+0093B5	ZK13 / belt tensioner rear left
+0093B6	ZK14 / belt tensioner rear right
+0093B7	ZK15 / kierowca przyczepowy
+0093B8	ZK16 / adaptive belt force limiters Driver
+0093B9	ZK17 / adaptive belt force limiters passenger
+0093BA	buckle driver
+0093BB	buckle passenger
+0093BC	Wracaj w lewo
+0093BD	Buckle rear right
+0093BE	Przełącznik Passenger Airbag Off (POS)
+0093BF	Sensor pozycji siedzenia kierowcy
+0093C0	Sensor pozycji siedzenia pasażera
+0093C1	SBE passenger
+0093C2	SBE seat mat
+0093C3	OC3
+0093C4	OC3 - Data pamięć pełna
+0093C5	OC3 - System jeszcze nie wydany
+0093C6	Moduł SLV / siedzenia kierowcy
+0093C7	SLV pasażer
+0093C8	W górę w lewo
+0093C9	Upfront law
+0093CA	MRSA B-pillar X direction Left
+0093CB	MRSA B-pillar X direction Right
+0093CC	MRSA B-pillar Y direction Left
+0093CD	MRSA B- pillar Y direction Right
+0093CE	MRSA po lewej stronie
+0093CF	MRSA Door Right
+0093D0	Wpływ zasilania - napięcie pod napięciem
+0093D1	Wpływ zasilania - nadpłyn
+0093D2	Lampa paszynowa (POL)
+0093D3	Blok CBD - błąd CRC w pisaniu kodów
+0093D4	Pamięć wiadomości awarii - przechowywana jest przynajmniej jedna telegrama awarii
+0093D5	Pamięć do wiadomości awarii - przechowywane są trzy wiadomości awaryjne
+0093D6	Centralny system podatkowy - SG is not locked
+0093D7	Systemy regulacyjne - błęd wewnętrzny
+0093D8	OC3 - system nie mógł zostać uwolniony
+0093D9	Linki na przód - niewłaściwy zakres pomiaru / brak lub niewłaściwa identyfikacja
+0093DA	łącza na górę - dane nieprawdopodobne
+0093DB	WYJSKOWE prawo - niewłaściwy zakres pomiaru / brak lub wadliwy identyfikator
+0093DC	Prawo UPFRONT - Dane nieprawdopodobne
+0093DD	MRSA B-filar X kierunek lewo - niewłaściwy zakres pomiaru / brak lub niewłaściwa identyfikacja
+0093DE	W kierunku X kolumny B MRSA po lewej - dane nieprawdopodobne
+0093DF	MRSA B-filar X kierunek prawy - nieprawidłowy zakres pomiaru / brak lub wadliwy ID
+0093E0	MRSA B-pilar X kierunek prawe - dane nieprawdopodobne
+0093E1	W kierunku MRSA kolumna B kierunek Y Po lewej - nieprawidłowy zakres pomiaru / brak lub wadliwy identyfikator
+0093E2	W kierunku MRSA B-filar Y po lewej - dane nieprawdopodobne
+0093E3	MRSA B-filar Y kierunek prawy - nieprawidłowy zakres pomiaru / brak lub wadliwy ID
+0093E4	Prawo MRSA B-pillar Y - dane pomiarowe czujników niewiarygodne
+0093E5	Drzwi MRSA Linki - niewłaściwy zakres pomiaru / brak lub niewłaściwa identyfikacja
+0093E6	Linki drzwi MRSA - Dane niewiarygodne
+0093E7	MRSA Drzwi Prawda - niewłaściwy zakres pomiaru / brak lub wadliwy identyfikator
+0093E8	MRSA Droga drzwi - dane nieprawdopodobne
+0093E9	Światło ostrzegawcze airbagów STL
+0093EB	TCU output
+0093EC	Rozmieszczenie EEPROM nie pasuje do wersji oprogramowania
+0093ED	Centralny system podatkowy / satelitarny - nieznany błąd
+0093EE	Linki drzwi MRSA - czujnik ciśnienia poza zasięgiem pomiaru
+0093EF	łącze drzwi MRSA - ciśnienie absolutne poza zakresem pomiaru
+0093F0	Linki drzwi MRSA - różnica pomiędzy ciśnieniem absolutnym poza zakresem pomiaru
+0093F1	MRSA Droga drzwi - czujnik ciśnienia poza zasięgiem pomiaru
+0093F2	MRSA Droga drzwi - ciśnienie absolutne poza zakresem pomiaru
+0093F3	MRSA Droga drzwi - różnica pomiędzy ciśnieniem absolutnym poza zakresem pomiaru
+0093F6	Wartość ekspozycji na kredyt
+0093FB	SBR - Funkcja - brak sygnału prędkości
+0093FE	nieprzekładany czujnik - funkcja przejścia
+0093FF	Kontrolator Rollover
+009400	SBE_BF - Nieprawidłowe wykorzystanie SBE - typ pasażera
+009401	Kontrolator przemieszczania - niewłaściwe liczniki żywe
+009402	Kontroler Rollover - błędy wewnętrzne
+009403	Kontrolator Rollover - obwód wyjściowy left
+009404	Kontrolator rowerowy - obwód wyjściowy right
+009405	Rollover controller Data memory full
+009406	Kontrolator Rollover - pod napięciem
+009407	Kontrolator Rollover - PDC takes too long
+009408	napięcie napędowe - napięcie w PDC
+009409	Kontroler przemieszczania - Dalsze PDC w normalnej pracy
+00940A	Wpływ zasilania - nadpłyn w PDC
+00940D	z informacjami o jasności nie otrzymane telegram - światło LCD
+009410	ZK18 / Anchor-fitting passenger
+009411	ZK19 / wyłączenie bezpieczeństwa wysokiego napięcia (Pyrofuse, E72)
+009412	Sprzęt do powietrza na kolanach (E88, E93, E84)
+009413	Knee airbag pasażera (E88, E93, E84)
+009414	CLU2VDA - Telegram CLU2VDA z F-CAN nie otrzymuje treści lub jest nieważny
+009415	Nie dostałem danych czujnika wjazdu telegramy wzrosła z F-CAN lub nieprawidłowa treść - dane czujnika wejścia wzrosła
+009418	Przechowywanie pasażerskich airbagów (E84)
+009419	Kierowca napędowy
+00941A	Wykręcanie prądu pasażera
+00941C	kodujące
+00941D	Reserve E88 / ZK15
+00941E	Reserve E88 / ZK17
+00941F	Knee airbag pasażer E84 US ZK 18 / ZK 18 Reserve E88
+009420	SBE_BF - SBE mat-driver nie pasuje do kodowania
+009421	Wstrzymanie strumieni left
+009422	Wstrząs do góry right
+009423	Adaptive belt strength limiters left
+009424	Adapcyjne ograniczenia siły pasa right
+009425	System ochrony stóp front left
+009426	System ochrony stóp przed prawicem
+009427	System ochrony stóp rear left
+009428	System ochrony stóp rear right
+009429	FGS_SB czujnik ochrony pieszych prędkość pojazdu w czasie przedawnienia
+00942A	FGS_SB czujnik ochrony pieszych danych dynamicznych dotyczących wyprzedzania normalnego
+00942B	FGS_SB czujnik ochrony pieszych
+00942C	Dane statyczne z czujnika ochrony pieszych FGS_SB
+00942D	FGS_SB czujnik ochrony pieszych temperatura wyprzedzania
+00942E	FGS_SB czujnik ochrony pieszych
+00942F	Dane dynamiczne dotyczące wiarygodności czujnika ochrony pieszych FGS_SB
+009430	FGS_SB czujnik ochrony pieszych Taśma czujnika - Niewłaściwy zakres pomiaru / brak lub wadliwy identyfikator
+009431	FGS_SB czujnik ochrony pieszych Szensowa taśma - czujnik Dane niewiarygodne
+009432	Sensor ochrony pieszych FGS_SB
+009433	Sensor ochrony pieszych FGS_SB dane PAS4 Init2 nieprawidłowe
+009434	Matka CIS - skrót lub przerwa
+009435	Matka CIS - skrót lub przerwa z powodu wilgoci
+009436	CIS mat - błędy CIS 3
+009437	Matka CIS - odczyty CIS nieprawdopodobne
+009438	Matka CIS - odczyty CIS nieprawdopodobne ze względu na wilgotność
+009439	CIS mat - błędy CIS 6
+00943A	Wartości IQ CIS mat CIS poza zakresem pomiaru
+00943B	CIS mat - błędy CIS 8
+00943C	CIS mat - wewnętrzny hardware error
+00943D	CIS mat - CIS internal hardware error due to moisture
+00943E	CIS mat - CIS wewnętrzne ECU hardware error
+00943F	CIS mat - błędy wewnętrznej pamięci CIS
+009440	CIS mat - CIS error coding
+009441	CIS mat - CIS błędy producenta
+009442	CIS mat - błęd CIS 15
+009443	CIS mat - CIS Vbat overvoltage / undervoltage
+00944E	CIS
+00944F	System ochrony stóp: crash message saved
+009452	FGS_SB Sensor ochrony pieszych
+009453	Sensor ochrony pieszych FGS_SS - Nieprawidłowy zakres pomiaru / brak lub wadliwy identyfikator
+009454	Sensor ochrony pieszych FGS_SS - nieprawdopodobny czujnik
+009455	Sensor zabezpieczający FGS
+009456	FGS_SB Sensor Fussgaegerschutz Brak zbrojów
+00C944	Złamanie linii autobusowej.
+00C947	Błąd komunikacji autobusowej
+00C948	Złamanie linii autobusowej.
+00C94B	Błąd komunikacji autobusowej
+00FFFF	nieznana wina

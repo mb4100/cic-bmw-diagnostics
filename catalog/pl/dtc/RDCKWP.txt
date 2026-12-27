@@ -1,0 +1,20 @@
+00604C	Aktywny tryb taśmowy
+00604D	Błąd podatkowy
+00604E	Błąd w systemie RDC
+006053	Błąd w kanale przesyłowym Ant
+006054	Wady czujnika rad VL
+006055	Wady czujnika VR
+006056	Nieprawidłowy czujnik rad HL
+006057	Błąd czujnika Radsensor HR
+006059	Nie zdefiniowany czujnik
+00D104	Błąd CAN łączna obsługa
+00D107	Błąd CAN Bus Off
+00D110	Błąd CAN Telegram Timeout STATUS Klimatyczny
+00D111	Błąd CAN Telegram Timeout A_TEMP
+00D112	Błąd CAN Telegram Timeout KILOMETERSTAND
+00D113	Błąd CAN Telegram Timeout ENGINE_1
+00D114	Błąd CAN Telegram Timeout SPECIED
+00D115	Błąd CAN Telegram Timeout STAT_GANG_RUECKWALERTS
+00D116	Błąd CAN Telegram Timeout STAT_GANG
+00D13E	Błąd CAN Telegram Timeout podczas przyjmowania
+00FFFF	nieznane miejsce błędu

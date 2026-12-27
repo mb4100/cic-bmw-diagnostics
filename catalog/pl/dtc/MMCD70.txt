@@ -1,0 +1,10 @@
+009D48	Załadowanie błędów mechanicznych
+009D49	Wypłaty mechaniczne błędów
+009D4A	Załamania mechaniczne
+009D4B	błędy Eject
+00D54E	Błąd Light_Not_Off
+00D550	Błąd diagnostyczny
+00D551	Błąd Unlock_Long
+00D552	Błąd Temp_Shut_Down
+00D553	Błąd MOST Channel
+00FFFF	nieznane miejsce błędu

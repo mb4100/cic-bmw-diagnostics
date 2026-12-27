@@ -1,0 +1,14 @@
+009DE8	BEHO SG_FEHLER
+00E004	K_CAN_LOW
+00E005	K_CAN_HIGH
+00E006	GroundShift
+00E007	Wykonawcy
+00E03C	Używanie wartości błędnej
+00E03D	Nieprawdopodobne_sygnały
+00E03E	Telegramm_Timeout_beim_reach
+00E03F	Wystąpił błąd w odbiciu wiadomości
+00E040	Wyróżnienie_ wysłane
+00E041	Nieprawdopodobne_sygnały
+00E042	Telegramm_Timeout_beim_sending
+00E043	Wysyłanie błędu
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,138 @@
+00648C	H2-alarmowe złączenie napędowe
+00648D	Kapsuł do systemu ubocznego H2-alarm
+00648E	Urządzenie kontrolne, błędy wewnętrzne
+00648F	Bateria 2
+006490	Bateria 1
+006491	Nadwyżka ciśnienia tankowego
+006492	Przewody dostaw
+006493	Boil-Off punkt pracy
+006494	Wystarczy
+006495	Wykładnik napędowy
+006496	DME Komunikacja
+006497	Wymień ciepła
+006498	Szybkość, temperatura i temperatura
+00649A	Czujnik temperatury Wydawanie środków do przechowywania
+00649B	Czujnik temperatury wprowadzanie środków do ciepła
+00649C	Szybkość wody
+00649D	Część zestawu silnikowego
+00649E	Sensor temperatury wysiłek wymiennik ciepła
+00649F	Szencer ciśnienia wysiłek węzeł biegów częściowych
+0064A0	Szencer ciśnienia wysiłek zapalniczka
+0064A1	Wypływ czujnika ciśnienia
+0064A2	Przetrwanie czujnika ciśnienia
+0064A3	Prężny czujnik wejście łącznika do odpływu
+0064A4	Sensor Hall 1, do zakrycia paliwa
+0064A5	Sensor Hall 2, włączony do napędowego przyczepu
+0064A6	Sensor Hall 3, otwarty na zakładce napędowej
+0064A7	Nadwyżka zabezpieczenia 1
+0064A8	Nadwlekłe zabezpieczenie 2
+0064A9	Wjazd 1 Starter Interlock
+0064AA	Wjazd 2 Starter Interlock
+0064AB	Przełączniki do wyboru paliwa
+0064AD	H2-Sensor Passagierraum
+0064AE	Szafę motoryzacyjną H2-Sensor
+0064AF	H2-Sensor Tankkupplung
+0064B0	Kapsuł do układu nerwowego H2-sensora
+0064B1	H2-Sensor Kofferraum
+0064B2	Sensor ciśnienia powietrza
+0064B3	H2-alarm pasażerski
+0064B4	Zarządzanie energią bateria 1
+0064B5	Zarządzanie energią bateria 2
+0064B6	Częściowo prądowy zawór
+0064B7	Węzeł silnikowy
+0064B8	Wykładnik napędowy
+0064B9	Ośrodek wyjściowy pompy dodatkowej wody
+0064BA	Zbyt niskie ciśnienie napędu
+0064BB	Wypłynęta ścieżka startu Interlock
+0064BC	Wpływ sieci pokładowej
+0064BD	CE-SG, kanał 1, wyłączenie zasilania
+0064BE	CE-SG, kanał 2, wyłączenie zasilania
+0064BF	Czujnik awarii
+0064C0	Badanie gęstości zawórów
+0064C1	Baterie 1 i 2
+0064C2	Bateria 1
+0064C3	Wyposażenie w wodę
+0064C4	Badanie gęstości zaworu jest niewłaściwe
+0064C5	Wypływ czujnika temperatury
+0064C6	Kompresor czujnika temperatury
+0064C7	Sensor temperatury wejścia węzła węgla
+0064C8	Czujnik ciśnienia w przewodzie sterowania dla gazowych H2
+0064C9	Czujnik ciśnienia w ruchu sterującym dla płynnych H2
+0064CA	Prężny czujnik wejścia PRS
+0064CB	Węzeł do wyboju
+0064CC	TSE-CAN wiadomość ciśnienie
+0064CD	Dodatkowy zawór wentylacyjny
+0064CE	Sprzęt prasowy PRS
+0064CF	Sprzęt do opracowywania
+0064D0	Regeneracja PRS
+0064D1	Węzeł sterujący do wydobycia płynącego H2
+0064D2	Węzeł sterujący do wydobycia gazowego H2
+0064D3	Pneumatyka, zwiększanie lub obniżanie ciśnienia
+0064D4	Nieprawidłowe drukowanie pamięci prasowej
+0064D5	Błąd w składowaniu prasowym
+0064D6	Niepowodzone wyeczkowanie
+0064D7	PRS nie udało się
+0064D8	Wykładnik czujnika temperatury
+0064D9	Komunikacja IBS Bateria 1
+0064DA	Główny termostat
+0064DB	Wyciek węgla odciskowego
+0064DC	Zablokowany węzeł odciskowy
+0064DD	TSE nie kalibrowany/defektowany
+0064DE	TSE obliczenie masy
+0064DF	TSE czujnik stacjonarny kanał 1
+0064E0	TSE czujnik stacjonarny kanał 2
+0064E2	TSE czujnik temperatury kanał 1
+0064E3	TSE czujnik temperatury kanał 2
+0064E4	Komunikacja z IBS Bateria 2
+0064E5	Bateria 2
+0064E6	Węzeł bezpieczeństwa
+0064E7	Wypełniacz i wyciągacz płynnego H2
+0064E8	Nieprawidłowy próżni na podłodze lub otwarcie zablokowany węzeł wypełniający i odciągający podczas napędu
+0064E9	Nieprawidłowe działanie próżni na podłodze lub otwarcie zablokowanej fali wypełniającej i wyciągającej podczas eksploatacji H2
+0064EA	Niewłaściwa próżnia na zasilanie lub otwarcie zablokowana węża wypełniająca i wyciągająca podczas niepewności tankowania i nieprzetwarzania paliwa H2
+0064EB	H2-alarmowe pomieszczenie motoryzacyjne
+0064EC	Prężnik prądu, sterowanie silnikiem
+0064ED	Bateria 1
+0064EE	Bateria 2
+0064F0	Szencer H2 bagażnik ciężkich błędów
+0064F1	Szybki alarm H2
+0064F2	H2 czujnik silnik ciężkie błędy
+0064F3	Szybki alarm H2
+0064F4	H2-sensor napędowy z ciężkimi błędami
+0064F5	H2-High-Alarm napędowe łączenie
+0064F6	H2 czujnik pasażerski ciężkie błędy
+0064F7	H2 High Alarm Passenger Room
+0064F8	H2 czujnik podsłuch systemu ciężkich błędów
+0064F9	H2-High-Alarm podsumowanie systemów ubocznych
+006500	Wypełniacz i wyciągacz płynnego H2
+006501	H2-alarm bagażnika
+006502	Węzeł sterujący dla płynnej wody H2
+006503	Węglowodporny H2
+006504	Częściowo prądowy zawór
+006505	Węzeł silnikowy
+006506	IBS na baterii 1
+006507	IBS na baterii 2
+006508	Władza wypełniająca i wyciągająca gazowy H2
+006509	Wymień ciepła
+00CE07	PT-CAN błędy w komunikacji
+00CE0B	Działalność w systemie Fullstands CAN
+00CE0F	H2-CAN 1 błędy w komunikacji
+00CE13	H2-CAN 2 błędy w komunikacji
+00CE14	Przekazanie (ENGINE_HVEH, 1D3)
+00CE15	/Przepowiedź (TORQUE_3, AA)
+00CE16	Przesłanie (KLEMMENSTATUS, 130)
+00CE18	Przesłanie (SPREDENCE, 1A0)
+00CE19	/Przepowiedź (STAT_ZV_KLAPPEN, 2FC)
+00CE1A	Wiadomość (ZAŻYTAJENIE_ANF_EMF)
+00CE1B	Wiadomość (ENGINE_1, 1D0)
+00CE1C	Przesłanie (GETRIEBEDATEN, BA)
+00CE1D	Przekaz (KILOMETERSTAND, 330)
+00CE1E	Informacja (HS_PSCMP, H2-CAN 1, 648)
+00CE1F	Informacja (HS_ENG, H2-CAN 1, 658)
+00CE20	Informacja (HS_FUTA_CLT, H2-CAN 1, 660)
+00CE21	Informacja o przeprowadzeniu postępowania (HS_SCAP, H2-CAN 2, 640)
+00CE22	Wskazówka (HS_BOOT, H2-CAN 2, 650)
+00CE24	Przekazanie (MM_M, Fuel-CAN, 258)
+00CE25	Przesłanie (MM_T, Fuel-CAN, 258)
+00CE26	Przesłanie (PROZYTANIE_AUDIO_TEL, 1D6)
+00FFFF	nieznane miejsce błędu

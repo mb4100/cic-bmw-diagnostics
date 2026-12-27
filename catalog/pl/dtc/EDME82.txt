@@ -1,0 +1,251 @@
+002710	Brake Light Switch
+002711	Ładowanie umożliwia kontrolę
+002712	światło ładowania
+002713	Wykład elektryczny
+002714	Pompę cząsteczkową
+002715	input MSA
+002716	terminal 50
+002717	sterowanie Elektroluefter
+002718	Obserwacja możliwości wykonywania funkcji FGR (WMOM_PT_ENB / ST_DRASY_PT)
+00271A	CEC Proximity
+00271B	Kontrola relé 12V
+002725	Wpływ włączony do systemu kontrolnego
+002726	Władze państwowe włączyły się do systemu EEPROM access not possible
+002727	Wskazówki o błędach wewnętrznych niezgodne
+00272E	Kontrolor napięcia błędnego wewnętrznego Steuergeraet 1 napięcie poza zakresem ważności
+00272F	Główny system kontrolny wewnętrznej błędy
+002731	Główny system sterowania napędem
+002742	LIN BUS - Globaler awaria czujnika bobiny lub pompy wodnej
+002743	zakłócenie LIN BUS - komunikacja czujnik akumulacyjny
+002744	LIN BUS - Komunikacja zakłóciła pompę wodną
+002745	LIN BUS -Komunikacja z pompą wodną nieprawdopodobna
+00274C	Inteligentny czujnik baterii - komunikacja
+00274D	Inteligentny czujnik baterii prądu ma niewiarygodne
+00274E	Inteligentny czujnik baterii firmware niewiarygodne
+00274F	Inteligentny system czujnika baterii
+002750	Inteligentny czujnik akumulatora - temperatura niewiarygodna
+002751	Inteligentny czujnik baterii -Spannungsmessung nieprawdopodobne
+002752	Inteligentny czujnik akumulatora - przełamać linię rur
+002753	Inteligentny czujnik baterii - linia budzenia powyżej lub poniżej progu
+00275B	Pompa płynu chłodzącego -Komunikacja
+00275C	Temperatury pompy coolant 1 exceeded
+00275D	Temperatura pompy coolant 2 exceeded
+00275E	Coolant pump communication - napływ awaryjny błędy w zakresie możliwości
+00275F	Referencja na pompę chłodniczą poza zakresem ważności
+002760	Sprzęt drogowy
+002761	Sprężenie nad napięciem pompy coolant
+002762	Sprzęt nadprzemiany
+002763	Pompy coolant - nadtemperatura
+002764	Sprzęt do przepływu wody
+002774	Konwerter DCDC dla nadprzemian
+002775	Konwerter DCDC dla błędu HW
+002776	Notlaufmanager - DCDC wyłączone w związku z nadtemperaturą
+002777	Notlaufmanager - Wyłączenie przełącznika DCDC ze względu na kryterium stresu
+002779	Notlaufmanager referencja do zbiornika silnika elektrycznego przekroczyła limit
+002780	Emergency run manager -High-volt battery service Request (error category 3)
+002781	Notlaufmanager -Wyśliczenie baterii wysokiego napięcia Schuetze otwarte (kategoria błędu 6)
+002782	Notlaufmanager - bateria pieców o wysokim napięciu żąda bezpośrednich kontaktów (kategoria błędu 7)
+002783	Główne informacje o systemie obsługi awaryjnej - High-volt battery zero current request (error Category 5)
+002784	Sprawdź Kontrola nadtemperatury napędu China
+002785	Maszyna E ustawiania momentu obrotowego i trybu pracy
+002786	Notlaufmanager - wyłączenie z powodu błędu związanego z kontrolą momentu obrotowego zerowego
+002787	Notlaufmanager - wyłączenie z powodu błędów związanych z AKS
+002788	Notlaufmanager - wyłączenie z powodu błędu związanego z wolnym kołem
+0027A6	Ograniczenie określonej strategii eksploatacyjnej napędowej etapu 1
+0027A7	Ograniczenie określonej strategii działania napędu w etapie 2
+0027A8	Ograniczenie strategii operacyjnej przewiduje odzyskanie
+0027A9	Brake pedal - błędy w płynności
+0027AA	Strategia operacyjna -Uzwrócenie obsługi samochodu nie jest możliwe ze względu na podłączony kabel ładowania
+0027AB	Pozycja pedalu gazowego i hamulca - błędy w płynności
+0027AC	Strategia operacyjna -Odnowienie obsługi samochodu z powodu nieprawdopodobnego stanu kabli ładowania dopiero po możliwym opóźnieniu
+0027AD	BEV13
+0027AE	BEV13
+0027AF	BEV13
+0027B0	BEV13
+0027B1	Sprawdź kontrolę 174 -Zdobądź pozycję P tylko w stanie zatrzymaniu
+0027B2	Sprawdź kontrolę 175 - Pozycja P została zaburzona
+0027B3	Sprawdź kontrolę 203 w funkcji N Waschstrasse
+0027B4	Sprawdź Kontrol 220 - zwiększone wyładowanie baterii
+0027B5	Kontrolna kontrola pojawiła się 244 - Do hamulca złączenia biegów
+0027B6	Kontrola kontrolna 250 - prędkość bez hamulca
+0027B7	Sprawdź kontrolę 251 - Pozycja P jest włączona
+0027B8	Sprawdź kontrolę 252 -Gong z niewystarczającą aktywacją P
+0027B9	Kontrola zaburzona 394 - Waehlhebel
+0027BA	Bezpieczna kontrola kontroli 557 - pojazd przed walczeniem
+0027BB	Sprawdź kontrolę 565 -Zdobądź pozycję P tylko w stanie zatrzymaniu
+0027BC	Sprawdź Wyłączenie sterowania 636 - System wysokiego napięcia
+0027BD	Sprawdź kontrolny sprawdź kabel ładowania 802
+0027BE	Sprawdź kontrolę 803 -Netzleistung zbyt niska
+0027BF	Sprawdź kontrolę 804 - nie można ładować
+0027C0	Wstawić kontrolę kontroli 809 - do przechowywania P
+0027C1	Sprawdź kontrolę nadprzemiany Parkaktuator.
+0027D8	Moduł pedału przyspieszającego -ESM
+0027D9	Moduł pedałowy przyspieszacza - błąd korelacji czujnika pedaluwertgeber
+0027DB	Pozycja pedalu gazowego i hamulca - błędy zgodności
+0027DC	Pozycja pedalu gazowego i hamulca - błędy zgodności
+0027DD	Pedał modułu pedału przyspieszającego zablokowany
+0027DE	Moduł pedałowy przyspiesznika 1 -Pedalwertgeber błędy w konwersorze analogowo-cyfrowym
+0027E1	Moduł pedałowy przyspieszacza -Pedalwertgeber dwa próby przewodu przewodu do przewodu cyfrowo-analogowego
+0027E2	Moduł pedałowy przyspieszacza -Pedalwertgeber 2 błęd analogiczny do cyfrowego przełącznika
+0027E3	Elektryczna pompa próżniowa - zablokowana
+0027E4	Elektryczne pompy próżniowe - błędy czujnika ciśnienia
+0027E5	uznany elektryczny pompę próżniową wyciek
+0027E6	Elektryczna pompa próżniowa - błęd biegów
+0027E7	Pompa próżniowa elektryczna - Kontrola przez AE nie jest możliwa, usterka elektryczna lub tryb montażu aktywny
+0027F1	Wewnętrzne monitorowanie przepływu - pozycja parkingowa obecnie niewykrywalna
+0027F2	Wewnętrzne Getriebeueberwachung -Park pozycja obecnie załadowana obecnie brak wniosku kierowcy
+0027F3	Wewnętrzne Getriebeueberwachung -Parkpozycja nie załadowana obecnie żądanie bieżącego kierowcy Parking Dostępny
+0027F4	Wewnętrzny błąd Monitoring ShiftbyWire -Prędkość
+0027F5	Błąd wewnętrzny Monitoring ShiftbyWire - nieprawidłowe oświadczenie
+0027F6	Błąd wewnętrzny Monitoring ShiftbyWire -Nieprawidłowy wskaźnik pozycji
+0027F7	- W porządku.
+00280A	Power management - bateria z niską napięciem uszkodzona podczas transportu
+00280B	Power management - bateria niskowolucyjna rozładowana podczas transportu
+00280C	Zarządzanie energią - bateria o niskim napięciu stabilność sieci na pokładzie
+00280D	Wykorzystanie mocy - naruszenie trąby w czasie przerwy
+00280E	Zarządzanie energią w głębokim lądzie - bateria o niskiej mocy
+00280F	Zarządzanie energią - Niskiej napięcia
+002810	Zarządzanie prądem - Niskiej napięcia
+002811	Zarządzanie energią elektryczną - ograniczone konsumencje energii elektrycznej
+002812	Wartość podaży napięcia nieprawdopodobna
+002815	Bateria niskiego napięcia jest wadliwa.
+002816	baterie niskiego napięcia tiefentlanden
+002817	Zarządzanie energią - bateria nisko napięcia nie jest naładowana
+002820	Produkcja basenu silnikowego nie jest możliwa z powodu zbyt wysokiej temperatury baterii HV
+002821	Bateria wysokiego napięcia - Temperatura opuszcza zakres normalny
+002822	Bateria wysokiego napięcia - temperatura wraca do normy
+002823	Zarządzanie ładowaniem - zaginięcie napięcia AC po rozpoczęciu ładowania
+002824	Zarządzanie ładowaniem - napięcie prądu ciągle niestabilne
+002825	Zarządzanie ładowaniem -SLE / KLE w Failsafe
+002826	Zarządzanie ładowaniem - błędy ładowania
+002827	Zarządzanie ładowaniem -Celem ładowania nieosiągalny (SLE power too low)
+002828	Zarządzanie ładowaniem - Cel ładowania nieosiągalny (discharging NV BN)
+002829	Zarządzanie ładowaniem
+00282A	Zarządzanie opłatą -Sygnał pilota nieważny
+00282B	Zarządzanie opłatą - Nie jest możliwe warunki pracy
+00282C	HV Zarządzanie zasilaniem -HV wyłącza się z powodu niskiego poziomu ładunku baterii HV
+00282D	HV bateria - błędy w izolacji
+00282E	HV bateria - ostrzeżenie o izolacji
+00282F	Środkowy obwód HV -HV nie zasilany, chociaż wymagany
+002830	HV Power Management - nie HV zwolniony pomimo wniosku
+002831	Zarządzanie zasilaniem HV - Zatrzymał się zamek
+002832	HV battery -easy przylepka do butów
+002833	Dropout -HV Power Management
+002834	Dropout - elektronika napędowa
+002835	Dropout baterii -HV
+002836	Zarządzanie ładowaniem stan wtyczki ładowania nieznane
+002837	Zarządzanie ładowaniem -Sygnał pilota nieważny poza gotowością ładowania
+002838	Bateria AEP -12V nie jest naładowana
+002839	Bateria AEP -12V nie jest naładowana
+00283A	Bateria AEP wysokiej wyładowania -12 V
+00283B	Zarządzanie ładowaniem - brakuje napięcia prądu przenośnego.
+00283C	Poziom 2 monitorowania -Służba nadzorcza PIC ds. komunikacji
+002840	Poziom 2 monitoring code checksums error
+002841	Poziom 2 monitoring data checksums
+002842	Poziom 2 monitoringu błędu RAM
+002843	Level 2 monitoring - No clock by the watchdog
+002844	Poziom 2 błąd w wykonywaniu programu nadzoru
+002845	Wskazówka o błędzie wewnętrznym - napięcie odniesienia zbyt wysokie
+002847	b) błędy monitorowania - wystąpienia
+002848	Pojęcie bezpieczeństwa błędów nadzoru poziomu 2
+002849	Poziom 2 nadzoru - Nieprawdopodobnienie ciśnienia hamulcowego
+00284A	Monitoring poziomu 2 - Dwa błędy w przechowywaniu
+00284B	Poziom 2 błędu nadzoru
+00284C	Monitoring błędów nadzoru poziomu 2
+00284D	Poziom 2 nadzoru błędu
+00284E	Poziom 2 nadzoru błędu Akceleracja nadzoru
+00284F	Poziom 2 nadzoru błędu
+002850	Obecność operatora monitorowania poziomu 2 - błąd Ustawić kierunek rotacji
+002851	Obecność operatora monitorowania poziomu 2 - Poziom silników wytwarzających błędy
+002852	Monitoring Layer2: Error actual torque of AE
+002855	Bateria wysokiego napięcia - wartość krytyczna dla temperatury
+002856	Wpływ wewnętrzny - stuck relay
+002857	System sterowania wewnętrznego błędu - główny relay dropout error
+002858	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie ESM
+002859	Właściwe informacje dotyczące danych osobowych i ich wykorzystania
+00285A	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie kontrolnym
+00285B	Władze włączające się do systemu kontroli - ESM L2 trip error
+00285C	Wpływ wewnętrzny w systemie sterowania - ESM L3 trip error
+00285D	Wykrycie włączenia wewnętrznego - Moduł monitorowania ESM
+00285E	System kontrolny wewnętrzny error - error ESM trip
+00285F	ESM fault power off CAN shutdown - napęd sterowania błędem wewnętrznym
+002860	System sterowania włącza wewnętrznego - ESM power off reset fault
+002861	System sterowania - błęd wewnętrzny - ESM L3 Shutoff path test error
+002862	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie obsługującym urządzenie
+00286E	Data wewnętrzna błędu EWS:
+00286F	Ambasada EWS-DME nieprawidłowo: czas przekroczony
+002870	Embassy EWS-DME do błędu: błęd ramy
+002871	Ochrona przed manipulacją EWS: brak zaprojektowanej wartości początkowej
+002872	Ochrona przed manipulacją EWS: oczekiwana reakcja jest nieprawdopodobna
+002873	Embassy EWS-DME do błędu: błęd ramy
+002874	Data wewnętrzna błędu EWS: Typo Secret Key
+002904	Modu montażu aktywny
+002905	Modu energetycznego aktywnego
+00290F	1 usterka dla funkcji badania FSP
+002910	Wypłata 2 dla funkcji badania FSP
+002968	N / A
+002969	N / A
+00296A	N / A
+00296B	N / A
+00296C	N / A
+00296D	N / A
+00296E	N / A
+00296F	N / A
+002970	N / A
+002971	N / A
+002972	N / A
+002973	N / A
+002974	N / A
+002975	N / A
+002976	Elektryczna pompa próżniowa - błąd elektryczny
+00CD86	A_CAN -CAN blokada wyłączenia
+00CD87	PT_CAN -CAN block shutdown
+00CD88	PT_CAN -Kommunikationsstoerung wiadomość (poza temperaturą / czas względny 0x310 wagon stacjonarny)
+00CD89	PT_CAN -Sprawa komunikacyjna message (request wheel torques powertrain 0xBF transmitter DSC)
+00CD8A	PT_CAN -Szkodzenie komunikacji message (operation gear selector 0x198 stations GWS)
+00CD8B	PT_CAN -Kommunikationsstoerung wiadomość (konfiguracja ładowania baterii wysokiego napięcia 0x340 nadajnika CIC)
+00CD8C	PT_CAN -Kommunikationsstoerung wiadomość (kontrolne wyłączenie awarii przekaźnika EKP 0x135 MRSZ)
+00CD8D	PT_CAN -Sprawa komunikacyjna message (torque demand DSC 0xB6 transmitter DSC)
+00CD8E	PT_CAN -Message (lag time power supply 0x3BE transmitter CAS)
+00CD8F	PT_CAN - komunikacyjna dyskryminacja message (speed 0x1A0 transmitter DSC)
+00CD90	PT_CAN -Sprawa komunikacyjna message (wheel speed 0xCE transmitter DSC)
+00CD91	PT_CAN -Sprawa komunikacyjna message (mileage 0x330 station wagon)
+00CD92	PT_CAN -Utrudnienie komunikacji message (0x130 terminal status transmitter CAS)
+00CD93	PT_CAN -Message zakłócenia komunikacji (steering wheel angle 0xC4 transmitter DSC)
+00CD94	PT_CAN -Message zakłócenia komunikacji (status driver recognition 0x2F1 stations MRSZ)
+00CD95	PT_CAN -Message zakłócania komunikacji (status czujników torer Fused BN2000 0x1E1 stations FRMFA)
+00CD96	PT_CAN -Message zakłócenia komunikacji (status DSC 0x19E transmitter DSC)
+00CD97	A_CAN -Kommunikationsstoerung wiadomość (status baterii wysokiego napięcia 2 0x112 stacji MŚP)
+00CD98	PT_CAN - komunikacyjna dyskryminacja message (ZV and door status 0x2FC transmitter CAS)
+00CD99	PT_CAN - komunikacja zakłócania message (time / date 0x2F8 station wagon)
+00CD9A	PT_CAN - komunikacyjna dyskretność message (HEAT FLOW air 0x1B5 transmitter IHKA)
+00CD9B	PT_CAN - komunikacja zakłócania message (operation button MSA 0x195 stations IHKA)
+00CD9D	PT_CAN -Message zakłócenia komunikacji (status trailerów 0x2E4 stations AHM)
+00CD9E	PT_CAN -Sprawa komunikacyjna message (steering wheel angle at the top 0xC8 transmitter SZL_LWS)
+00CD9F	PT_CAN -Message zakłócenia komunikacji (coding power management 0x395 transmitter CAS)
+00CDA0	PT_CAN -Sprawa komunikacyjna message (status Teleservice 0x436 stations COMBOXMAIN)
+00CDA1	A_CAN -Message zakłócenia komunikacji (actual data DC / DC converter charging electronics long 0x2C8 transmitter AE)
+00CDA2	A_CAN -Sprawa komunikacyjna message (actual data charging electronics 0x108 transmitter AE)
+00CDA3	A_CAN -Sprawa komunikacyjna message (actual data E motor traction 0x100 transmitter AE)
+00CDA4	A_CAN -Sprawa komunikacyjna message (actual data E motor traction long 0x2C9 transmitter AE)
+00CDA5	A_CAN -Sprawa komunikacyjna message (actual data parking lock 0x35B transmitter AE)
+00CDA6	A_CAN -Kommunikationsstoerung message (przekaźnik 0x206 AE systemu hamulcowego danych)
+00CDA7	A_CAN -Sprawa komunikacyjna message (data drive Electrically 0x32F transmitter AE)
+00CDA8	A_CAN -Kommunikationsstoerung message (danych wysokiego napięcia baterii 0x431 nadajnika MŚP)
+00CDA9	A_CAN -Szkodzenie komunikacji message (energy consumption charging electronics 0x354 transmitter AE)
+00CDAA	A_CAN -Message zakłócenia komunikacji (error status charging electronics 0x359 transmitter AE)
+00CDAB	A_CAN -Kommunikationsstoerung wiadomość (identifikacja wysokonapętowej baterii 0x363 stacji MŚP)
+00CDAC	A_CAN -Kommunikationsstoerung message (ograniczenie ładowania i rozładowania wysokiego napięcia akumulatora 0x2F5 nadajnika dla MŚP)
+00CDAD	A_CAN -Message (limiting charge electronics 0x1F5 transmitter AE)
+00CDAE	A_CAN -Kommunikationsstoerung wiadomość (przekaźnik sterowany napięciem w trybie 0x432 MSP)
+00CDB1	A_CAN -Kommunikationsstoerung wiadomość (status ładowania baterii wysokiego napięcia nadajnik 2 0x430 MSP)
+00CDB2	A_CAN -Kommunikationsstoerung wiadomość (status ładowania akumulatora wysokiego napięcia 3 0x3EB nadajnika MŚP)
+00CDB3	A_CAN -Message zakłócenia komunikacji (status DCDC 0x429 transmitter AE)
+00CDB5	A_CAN -Kommunikationsstoerung wiadomość (status ogrzewania akumulatorów wysokiego napięcia 0x2FF stacje MŚP)
+00CDB6	A_CAN -Kommunikationsstoerung wiadomość (status akumulatorów wysokiego napięcia 1 0x1AF stacje MŚP)
+00CDB7	A_CAN -Streżka komunikacyjna message (status limitation E motor traction 0x2E8 transmitter AE)
+00CDB9	A_CAN -Message (status charging interface 0x3B4 stations KLE)
+00CDBA	A_CAN -Message (actual data comfort charging electronics Long 0x211 stations KLE)
+00CDC2	PT_CAN -Message zakłócenia komunikacji (stations de service 0x5F8 IHX)
+00CDC3	PT_CAN -Message zakłócenia komunikacji (stations de service 0x5E0 COMBI)
+00FFFF	Nieznana lokalizacja błędu

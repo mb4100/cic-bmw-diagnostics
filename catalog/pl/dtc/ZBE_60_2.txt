@@ -1,0 +1,12 @@
+00A2C9	Klippebel nieważna pozycja
+00A2CB	Parametry kodujące nieważne
+00A2CD	Pod napięciem
+00A2CE	Nadmiar napięcia
+00A2CF	Aktywny sposób oszczędności energii
+00E2C4	Autobus błędy w przewodzie CAN
+00E2C7	Autobus błędy komunikacyjne CAN
+00E2D4	0x130 Nieprawidłowy status przyczepy
+00E2D5	0x202 Dymnizacja błędna
+00E2D6	/Mysł 0x330 km / odległość błędna
+00E2D7	Przesłanie 0x273 Profil zwrotnik nieprawidłowy
+00FFFF	nieznane miejsce błędu

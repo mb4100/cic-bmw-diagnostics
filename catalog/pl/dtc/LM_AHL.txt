@@ -1,0 +1,45 @@
+009CA8	wewnętrzny błąd LM-AHL
+009CA9	Włączenie z terminalu 30A jest wadliwe
+009CAA	Terminal 30B łącze błędne
+009CAB	Brak terminalu 15.
+009CAC	Wypłynny przełącznik światła hamulcowego
+009CAD	Wady komunikacyjne AHM
+009CAE	Nieprawidłowość kontroli
+009CAF	Nieprawidłowa pozycja przełącznika światła 1
+009CB0	Wykładnik światła pozycja 2 jest wadliwa
+009CB1	Dymer pot defektny
+009CB2	Wypłynny czujnik wysokości przedniego poziomu jazdy
+009CB3	Niewłaściwy z tyłu czujnik wysokości poziomu jazdy
+009CB4	energetyczny modus aktywny
+009CB5	XIRQ (PWM dimming) defekt
+009CB6	błąd krótkotruki 4
+009CB7	błąd krótkotruki 3
+009CB8	błąd obwodu krótkiego 2
+009CB9	błąd krótkotruki 1
+009CBA	Całkowita ochrona akumulatora przed wyłączeniem: światła oświetleniowe boczne
+009CBB	Całkowita ochrona akumulatora przed wyłączeniem: światło zaparkowe
+009CBC	Komunikacja z StepperEngineBox została zaburzona
+009CBD	Komunikacja z StepperEngineBox zaburzona
+009CBE	Uwaga: Electronic at the left headlights (SMC) zgłasza błąd
+009CBF	Uwaga: Electronic at the rigth headlights (SMC) zgłasza błąd
+009CC0	Porównanie numeru identyfikacyjnego pojazdu ALC z SMC po lewej stronie różni się
+009CC1	Porównanie numeru identyfikacyjnego pojazdu ALC z SMC na szczycie różni się
+009CC2	Brakuje linii sprzętowej do SZL
+009CC3	Bateria jest głęboko rozpuszczona.
+009CC4	niespójność: wersja oprogramowania i indeks kodowania
+00E504	Niski poziom CAN, wadę fizyczna
+00E505	Wyrzuty węglowe
+00E506	Zmiana ziemi, zbyt wysoka.
+00E507	Kontrolator K-CAN, wyłączona.
+00E508	Kontrolator PT-CAN, autobus wyłączony
+00E50B	Kontrolator PT-CAN, autobus wyłączony
+00E514	Węg kierownicy Telegram Timeout lub nieważny
+00E515	Telegram Status AHM Timeout
+00E516	Telegraficzna obsługa kolumny kierowniczej Timeout
+00E517	Status Telegram DSC Timeout
+00E518	Telegram Status driving ligth Timeout
+00E519	Prędkość telegramu nieważna
+00E51A	Telegramowy czas przedawnienia lub nieważny
+00E51B	Status włącza Telegram Timeout lub nieważny
+00E51C	Telegramowy asystent wysokiego promienia Timeout
+00FFFF	Nieznana lokalizacja błędu

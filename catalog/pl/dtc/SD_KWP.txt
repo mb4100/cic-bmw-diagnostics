@@ -1,0 +1,14 @@
+00A088	Błąd przełącznika
+00A08A	Błąd zamykania
+00A08D	Błąd w kodowaniu
+00A090	Wypłaty jednostki pokrywającej SHD
+00A091	Załamanie napędu SHD
+00A092	Błąd normalizacji SHD
+00A0A0	Błąd jednostki pokroju SoS
+00A0A1	Nieprawidłowy napęd SoS
+00A0A2	Błąd normalizacji SoS
+00A40D	Błąd Eeprom błędy w pisaniu
+00A40E	Aktywny sposób oszczędności energii
+00DA04	K_CAN_LOW
+00DA07	Błąd CAN_Controller
+00FFFF	nieznane miejsce błędu

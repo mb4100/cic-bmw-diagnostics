@@ -1,0 +1,13 @@
+00A368	Error_Memory_Failure.
+00A36A	Error_Stuck_Cradle_Key.
+00A36B	Error_Bluetooth_Failure.
+00A36C	Error_Bluetooth_Antenna_Fault.
+00A36D	Error_Battey_Voltage_Fault.
+00A36E	Error_FOT_Temperature_Fault.
+00A36F	Error_Failed_Power_On_Self_Test.
+00A370	Error_DSP_Failure.
+00D68E	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D690	Ring diagnosis check done (error_Ring_diagnose).
+00D691	to long or/and to much unlock (error_unlock_long)
+00D692	Jedno urządzenie zostało wyłączone przez nadtemp.
+00FFFF	nieznane miejsce awarii

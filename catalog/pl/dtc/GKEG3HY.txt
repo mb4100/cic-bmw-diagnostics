@@ -1,0 +1,352 @@
+021800	SysFunkcja: VSM-Energy mode (lub też mode operacyjny) nierówny NORMAL
+02FF18	SysFunkcja: dla celów testowych funkcja testowa DM (ApplDcmRoutineControlDmTest).
+44CCD1	EDS A: Krótki termin według masy
+44CCD2	EDS A: Krótki kurs po Plus
+44CCD3	EDS A: Przerwanie
+44CCD4	EDS A: Obserwacja elektryczna jest bardzo ważna
+44CCD5	EDS A: Przegląd elektryczny wykrył zbyt małą wartość w trakcie pracy
+44CCD6	EDS A: Krótkie zamknięcie po masie, niedośmierzone zamek po masie lub przerwie
+44CCD7	EDS A: Główne błędy, sygnał zwrotu nie jest wiarygodny
+44CCD8	EDS A: statyczny obudowa - przy 0mA sterowanie
+44CCD9	EDS A: dynamiczna zamykacz - przy sterowaniu >=50mA
+44CCE1	EDS D: Krótki termin według masy
+44CCE2	EDS D: Krótki kurs po Plus
+44CCE3	EDS D: Przerwanie
+44CCE4	EDS D: Monitoring elektryczny wykazał dużą wartość podczas pracy
+44CCE5	EDS D: Przegląd elektryczny wykazał zbyt małą wartość
+44CCE6	EDS D: Krótkie zamknięcie po masie, niedochwytane zamek po masie lub przerwie
+44CCE7	EDS D: Główne błędy, sygnał zwrotu nie jest wiarygodny
+44CCE8	EDS D: statyczny podsłuch - przy 0mA sterowanie
+44CCE9	EDS D: dynamiczne zamknięcie dodatkowe - przy sterowaniu >=50mA
+44CCF1	EDS B: Krótki termin według masy
+44CCF2	EDS B: Krótki kurs po Plus
+44CCF3	EDS B: Przerwanie
+44CCF4	EDS B: Uważająca wartość w zakresie nadzoru nad prądem
+44CCF5	EDS B: Przegląd elektryczny wykrył zbyt małą wartość w trakcie pracy
+44CCF6	EDS B: Krótkie zamknięcie po masie, niedośmierzone zamykanie po masie lub przerwie
+44CCF7	EDS B: Powszechne błędy, sygnał zwrotny nie jest wiarygodny
+44CCF8	EDS B: statyczny podsłuch - w przypadku 0mA sterowanie
+44CCF9	EDS B: dynamiczne zamknięcie dodatkowe - przy sterowaniu >=50mA
+44CD01	EDS E: Krótki termin według masy
+44CD02	EDS E: Krótki kurs po Plus
+44CD03	EDS E: Przerwanie
+44CD04	EDS E: Monitoring elektryczny wykazał dużą wartość w trakcie pracy
+44CD05	EDS E: Przegląd elektryczny wykazał zbyt małą wartość
+44CD06	EDS E: Krótkie zamknięcie po masie, niedośmierzone zamek po masie lub przerwie
+44CD07	EDS E: ogólne błędy, sygnał odnowy nie jest wiarygodny
+44CD08	EDS E: statyczny podsłuch - przy 0mA sterowanie
+44CD09	EDS E: dynamiczne zamknąć - przy sterowaniu >=50mA
+44CD11	EDS C: Krótki termin według masy
+44CD12	EDS C: Krótki kurs po Plus
+44CD13	EDS C: Przerwanie
+44CD14	EDS C: Monitoring elektryczny wykazał dużą wartość podczas pracy
+44CD15	EDS C: Przegląd elektryczny wykazał zbyt małą wartość
+44CD16	EDS C: Krótkie zamknięcie po masie, niedośmierzone zamek po masie lub przerwie
+44CD17	EDS C: Powszechne błędy, sygnał zwrotu nie jest wiarygodny
+44CD18	EDS C: statyczny obudowa - przy 0mA sterowanie
+44CD19	EDS C: dynamiczne zamknięcie - przy sterowaniu >=50mA
+44CD21	EDS K0: Krótki zakres według masy
+44CD22	EDS K0: krótki kurs po plus
+44CD23	EDS K0: Przerwanie
+44CD24	EDS K0: Monitoring elektryczny wykrył dużą wartość podczas pracy
+44CD25	EDS K0: Przegląd elektryczny wykrył zbyt małą wartość w trakcie pracy
+44CD26	EDS K0: Krótki zakres po masie, niedokrętny dodatkowy zakres po masowej lub przerwie
+44CD27	EDS K0: Powszechne błędy, sygnał zwrotu nie jest wiarygodny
+44CD28	EDS K0: statyczny obudowa - przy 0mA sterowanie
+44CD29	EDS K0: dynamiczne zamek - przy sterowaniu >=50mA
+44CD31	EDS SYS: Krótki kurs według masy
+44CD32	EDS SYS: Krótki kurs po Plus
+44CD33	EDS SYS: Przerwanie
+44CD34	EDS SYS: Monitoring elektryczny wykazał dużą wartość w czasie pracy
+44CD35	EDS SYS: Przegląd elektryczny wykrył zbyt małą wartość w trakcie pracy
+44CD36	EDS SYS: Krótki zamek po masie, niedokrętny zamek po masowej lub przerwie
+44CD37	EDS SYS: Powszechne błędy, sygnał zwrotu nie jest wiarygodny
+44CD38	EDS SYS: statyczny przyczep - przy sterowaniu 0mA
+44CD39	EDS SYS: dynamiczny zamek dodatkowy - przy sterowaniu >=50mA
+44CD41	Pozycja EDS: Krótki zakres po masie
+44CD42	EDS Pos: Krótki kurs po Plus
+44CD43	Pos: Przerwanie
+44CD46	Pozycja EDS: krótkie po masie, niedrogie po masie lub przerwie
+44CD47	EDS Pos: Powszechne błędy, sygnał zwrotu nie jest wiarygodny
+44CD48	Pozycja EDS: statyczny obudowa - przy 0mA sterowanie
+44CD49	Pozycja EDS: dynamiczne zamknięcie - przy sterowaniu >=50mA
+44CD81	MV Magnet utrzymania zaparkowania: krótki wstrzyknięcie według masy
+44CD82	MV magnesie zaparkowania: krótki wstrzyknięcie po plus
+44CD83	MV Magnet zaparkowania: przerwanie
+44CD86	MV Magnet utrzymania zaparków: krótki zamek po masie, niski zamek podłączny po masie lub przerwie
+44CD87	MV Magnet zaparkowania: Powszechne błędy, sygnał zwrotu nie jest wiarygodny
+44CEE6	Logika EDS: sterowanie aktywatorem / pozycja docelowa (D/R) niewłaściwa
+44CFB1	Przeglądanie przeładunków: łącze A, D i E nie są wiarygodne
+44CFC1	Przegląd przeładunku: łącze A, B i D nie są wiarygodne
+44CFE1	Przeglądanie przeładunku: obwód 1 -> x nie do wiedzy
+44CFF1	Przegląd przeładunku: włączenie 2 -> x nie do wiedzy
+44D001	Przeglądanie przeładunku: ścieżka 3 -> x nie do wiedzy
+44D011	Przeglądanie przeniesienia: przełączenie 4 -> x niewiarygodne
+44D021	Przeglądanie przełożenia: włączenie 5 -> x niewiarygodne
+44D031	Przegląd przeładunku: obwód 6 -> x nie do wiedzy
+44D041	Przeglądanie przeładunku: linię 7 -> x nie do wiedzy
+44D051	Przegląd przeładunku: ścieżka 8 -> x nie do wiedzy
+44D061	Przegląd przeładunku: łącze A, B i C nie są wiarygodne
+44D071	Przegląd przeładunku: łączniki A, B i E nie są wiarygodne
+44D081	Przegląd przeładunku: łącze B, C i E nie są wiarygodne
+44D091	Przegląd przeładunku: łączniki B, D i E nie są wiarygodne
+44D0A1	Przegląd przeładunku: łącze B, C i D nie są wiarygodne
+44D0B1	Przeglądanie przeładunku: łącze C, D i E nie są wiarygodne
+44D0D1	Przeglądanie przeładunku: Związek A nie jest wiarygodne
+44D0E1	Przeglądanie przeładunku: łącze B nie do wiedzy
+44D0F1	Przeglądanie przeładunku: Związek C niewykonalny
+44D101	Przeglądanie przełożenia: łącze D nie do wiedzy
+44D111	Przeglądanie przełożenia: łącze E nie do wiedzy
+44D121	Przeglądanie przewozu: łączniki A i B nie są wiarygodne
+44D131	Przeglądanie przewozu: łączniki A i C nie są wiarygodne
+44D141	Przegląd przeładunku: łącze A i D nie są wiarygodne
+44D151	Przegląd przeładunku: łączniki A i E nie są wiarygodne
+44D161	Przeglądanie przełożenia: łączniki B i D nie są wiarygodne
+44D171	Przegląd przeładunku: łączniki B i E nie są wiarygodne
+44D181	Przegląd przeładunku: łącze C i E nie są wiarygodne
+44D191	Przeglądanie przeładunku: połączenia C i D nie są wiarygodne
+44D1A1	Przeglądanie przeładunku: łącze B i C nie są wiarygodne
+44D1B1	Przeglądanie przeładunków: łącze D i E nie są wiarygodne
+44D1C1	Przegląd przeładunku: łącze A, C i D nie są wiarygodne
+44D1D1	ETS napędowe: poniżej minimum napięcia (< 7V)
+44D1E1	ETS napędowy: zbyt małe napięcie (7 do 9 V)
+44D1F1	Wpływ napędu EGS: nadmiar napięcia (> 17V)
+44D201	Podstawy końcowe zasilania napięcia: krótki zakończenie według masy
+44D202	Okres końcowy węglowy: krótki koniec po Plus
+44D203	Ostatnie etapy zasilania: przerwanie
+44D207	Okres końcowy: FET nie może być włączony ze względu na wadę HW lub błędy SW w modułie UDRMV
+44D214	Sensor zasilanie: krótki przełączenie po plusie / nadmiernie duże lub zasilanie nie mogło zostać wyłączone w celu ponownego uruchomienia czujników
+44D215	Sensor napędowy: krótki zakres po masie lub przerwie lub zbyt małe napięcie
+44D251	ETS napędowe: niższe niż napięcie (< 6,5 V)
+44D268	Nieprawdopodobny gradient prędkości ruchu
+44D2D2	Sensor prędkości napędu: krótki wstrzyknięcie do plus
+44D2D6	Sensor prędkości ruchu: Przesłonięcie po masie lub przerwie
+44D2E1	Interfejs DSC (tłumaczenie kół): nie dopuszczalne odchylenie z liczby kół (AVL_RPM_WHL_xxx, 0x254) od liczby kółek i liczby turbin
+44D303	Sensor pozycji: nie do wiedzy
+44D304	Sensor pozycji: zbyt długie zatrzymywanie parkingu w pozycji pośredniej
+44D305	Sensor pozycji: błędy elektryczne w L3
+44D306	Sensor pozycji: błędy elektryczne w L4
+44D311	Parking lock: błędnie wprowadzony
+44D321	Parking lock: po upływie czasu niewłaściwie zdefiniowany
+44D331	Kierownictwo: Analogiczny wejście krótkotrwałe według masy
+44D332	Kierownicę: analogiczny wejście krótkotrwałe po plus
+44D334	Wykładnika kierowcy: analogiczny wejście niewyraźnego stanu elektrycznego
+44D335	Lenkradtipp: CAN Paddle Signal ungultig
+44D341	Węzeł pozycyjny: otwarty w pozycji prądu
+44D371	Wady magnesu zaparkowania
+44D381	Wypłynął magnet parkingowy w przypadku awarii ABS
+44D3D1	Sensor okresu temperatury: krótki zakres w masie
+44D3D2	Sensor okresu temperatury: krótki wstrzyknięcie do plus
+44D3D3	Sensor temperatury: Przerwanie
+44D3D8	Czujnik temperatury: Timeout podczas inicjalizacji lub podłączania elektrycznego
+44D3E4	Sensor temperatury substratu: CG130 - przekroczenie górnego progu
+44D3E5	Sensor temperatury podłoża: CG130 - Podchodzenie poniżej progu
+44D3E6	Czujnik temperatury substratu: CG130 - uszkodzony
+44D3E7	Sensor temperatury podłoża: CG130 - błędy w tworzeniu plików wewnętrznych wyłączonych przez komparat.
+44D3F1	Czujnik temperatury podłoża: nadtemperatura w przekładniku (około 145C)
+44D404	Czujnik temperatury substratu: LM71 - przekroczenie górnego progu
+44D405	Sensor temperatury substratu: LM71 - Podchodzenie poniżej progu
+44D406	Sensor temperatury substratu: LM71 - ogólny błąd czujnika
+44D407	Substratowy czujnik temperatury: LM71 - Timeout podczas inicjalizacji lub ogólnego błędu czujnika
+44D5D1	Watchdog: Obserwacja zegarkowa - wykryto odchylenie częstotliwości
+44D5D2	Watchdog: Output Safety System - Reset wszystkich komponentów sprzętu EGS przez Watchdog na ścieżkę bezpieczeństwa, z powodu błędnej obsługi Watchdog
+44D5D3	Watchdog: Problemy z SW komponentami lub błędy w przeglądzie
+44D5D6	Watchdog: Output Safety System - Jeden lub więcej testów w końcowej fazie testowej wykazały błąd podczas inicjalizacji
+44D5D7	Watchdog: Program Flow Control zauważył odchylenie w przebiegu
+44D5D9	Watchdog: Problem w komunikacji watchdog lub wewnętrznej watchdog
+44D5E1	EPROM: Kontrola zbrojna wykazała odstępstwo w bloku danych, programu, statku, danych porównawczych lub danych produkcyjnych
+44D5F1	EEPROM: Dane nie mogą być odczytywane (w przypadku inicjalizacji EGS) lub w sumie jest tylko 1 blok opisany
+44D611	Odresetowanie: pod napięciem podczas jazdy
+44D642	Szybko przekazywanie pozycji na przepływie łącza
+44D643	Shift-By-Wire: zmiana pozycji z D/P/N do R lub R/P/ N do D bez woli kierowcy
+44D644	Shift-By-Wire: brak zmiany pozycji z N do P / Auto-P lub R/D do P lub R/ D do N pomimo woli kierowcy
+44D645	Shift-By-Wire: Pozycja wskazana położona nierównie (N lub P zamiast D lub R / R zamiast D albo D zamiast R)
+44D646	Shift-by-wire: błędna aplikacja danych
+44D651	Interwencja silnikowa: sterowanie przepływem pętli - uzupełnienie niewiarygodne lub gradient niewiaryhodne lub nieuprawnione pozytywne interwencje silnikowe
+44D653	Interwencja motoryczna: wymóg jest nieprawdopodobnie zbyt wysoki w procesie przetwarzania sygnału po przetwarzaniu wewnętrznym
+44D661	Płuszczalność pozycji: przejście od N lub P do D lub R niewykryte bez żądania kierowcy (więcej niż 2 złączenia wyłączone pod ciśnieniem)
+44D663	Udowodnienie pozycji: przejścia z N lub P do D lub R niewykryte bez żądania kierowcy (więcej niż 2 złączenia poddawane ciśnieniu i najwyższy wielkość złącza C)
+44D664	Utrzymanie pozycji: przechylanie z N lub P do D lub R wykryte bez żądania kierowcy (więcej niż 2 złączenia poddawane prędkości i maksymalnie wielkość złącza D)
+44D665	Płuszczalność pozycji: przejścia od N lub P do D lub R niewykryte bez żądania kierowcy (więcej niż 2 złączenia poddawane prasowi i najwyższy wielkość złącza E)
+44D671	Sensor temperatury: Hotmode 1 z możliwością dostosowania programu przełącznika
+44D672	Sensor temperatury: Hotmode 2 z redukcją momentów
+44D673	Sensor temperatury: Hotmode 2 z pomyślnym zgłoszeniem kierowcy
+44D674	Sensor temperatury: Hotmode 3 - wykrycie nadtemperatury z możliwym uszkodzeniem przewodów biegów przekładni
+44D675	Sensor temperatury: Hot mode 4 - nadmiar temperatury z wyłączeniem przyczepy przez przegrzewanie, przerwanie zamykania mocy i ewentualne uszkodzenie przyczepy przy częstym wystąpieniu, przy częstych wystąpieniach konieczna wymiana przyczepy i zmiana biegówki
+44D6B1	Pozytywny zabieg silnika: błędy w odczytaniu ruchu CAN na FA-CAN
+44D6B2	Pozytywny zabieg motoryczny: błędy w odczytaniu ruchów CAN na A-CAN
+44DCE2	Kolizja działań klasy 2 priorytetowej (więcej niż jednocześnie aktywny program elektryczny)
+44DD01	Nie można programować: nieprzesunięcia w P lub N
+44DD02	Nie można programować: wyłącz 15
+44DD03	Niemożliwe do programowania: prędkość pojazdu lub wycofanie > progi
+44DD04	Program nie jest możliwy: EWS nie udostępniony
+44DD05	Nie można programować: silnik spalania włączony lub przystanek MSA lub prędkość turbiny > progu
+44DE51	Safety Reaction Manager: Nie wywołano reakcji błędu, której żądał operator błędu w określonym terminie.
+44DE61	Komponenty mikrokontrolera: pomiary z Analog Digital Converter nie są już wiarygodne, błędy w komunikacji między procesorami / ASIC; błędy logiczne ECC, błędów w kontrolce rejestru
+44DE64	Komponenty mikrokontrolerów: wdrożenie poziomów 1 i 2 funkcji krytycznych dla bezpieczeństwa (przekaźnika HW) daje różne wyniki.
+44DED1	Wskaźnik pozycji: błędy w odczytaniu ruchów CAN w wiadomości DT_DISP_GRDT (3FDh) na A-CAN
+44DED2	Wskaźnik pozycji: błędy w odczytaniu CAN w wiadomości DT_DISP_GRDT (3FDh) na FA-CAN
+44DEE2	Wskaźnik pozycji: błędy wewnętrznego przebiegu sygnału EGS w wiadomości DT_DISP_GRDT (3FDh)
+44DEF1	Interfejs DME/DDE: (TAR_RPM_IDLG_DRV / TAR_R PM_IDL G_DRV_EXT, 0x3FB) Sygnał nieważny
+44DF01	Logika EDS: przekształcenie w kółko
+44DF48	Sensor prędkości napędu: nie dopuszczalne odchylenie prędkość napędu od prędkością pojazdu nad CAN i od wewnętrznej prędkowości turbiny
+44DFD2	Nieprawidłowe użytkowanie: niezgodność pomiędzy hydraulicznym urządzeniem do sterowania i oprogramowaniem urządzeń sterowania
+44DFF2	SysFunkcja: Odwołanie usługi Kodowanie danych/CPS (WriteDataByIdentifier)
+44DFF3	SysFunkcja: nie udało się sprawdzić podpisów danych w sieci przez urządzenie kontrolne
+44DFF4	SysFunkcja: Niepowodzone porównanie pomiędzy CPS (kodujący znak) a VIN (VehicleIdentifcationNumber)
+44DFF6	SysFunkcja: urządzenie sterujące jest przeprogramowane i nie jest jeszcze kodowane
+44E032	Przeglądanie przeładunku: wszystkie łączenia nie są w stanie być wykryte
+44E062	Logika EDS: zabezpieczenie ruchu R przy nadmiernej prędkości pojazdu
+44E0D2	Logika EDS: nieuprawnione wprowadzanie P przy niewyraźnej prędkości pojazdu
+44E0E2	Logika EDS: sterowanie aktywatorem w stosunku do pozycji docelowej P jest nieprawdopodobna
+44E141	Sensoryzacja: podwójny wygasek czujnika temperatury substratu i czujnika wolnej temperatury
+44E142	Sensoryzacja: brak co najmniej dwóch numerów obrotu (sensor prędkości ruchu, sensor prędkość turbiny lub numer obrotu koła)
+44E143	Sensoryzacja: dwukrotny wygasek czujnika prędkości turbiny i prędkość silnika
+44E144	Sensoryzacja: nie dopuszczalne odchylenie od biegów i biegów
+44E145	Sensoryzacja: Nie dozwolone odchylenie od prędkości obrotowej i prędkość turbiny przy niewykształconej tylnej osi
+44E152	Szybkość pojazdu: brak blokujący przy większej prędkości nad przekroceniem stopnia w sygnale prędkościowym zniszczonym funkcjonowaniem ABS
+44E171	Nie otwiera się przyczepnicę IAE
+44E181	Wykluczenie IAE nie obejmuje
+44E191	Przyłączenie IAE nieoczekiwanie zamknięte
+44E1A1	Przyczepnowy kopel IAE gorący
+44E1E1	Liczby obrotowe: błędy w odczytaniu RPM_GRDT_TURB / RPM_ GRDT_NEGL w wiadomości DT_GRDt (1AFh) na FA-CAN
+44E1E2	Liczby obrotowe: błędy w odczytaniu ruchów CAN w sygnale RPM_GRDT_TURB / RPM_ GRDT_NEGL w wiadomości DT_GRDt (1AFh) na A-CAN
+44E1F7	Czujnik temperatury: wykrywa przejście temperatury, czyli różnica temperatury pomiędzy dwoma pomiarami większymi niż dopuszczalny zakres
+44E207	Czujnik temperatury: temperatura olei do temperatury podłoża LM71 i temperatura podłoża CG130 niewyraźnie
+44E217	Czujnik temperatury podłoża: temperatura podłoża LM71 do podłoża CG130 i temperatura ole niewyraźna
+44E227	Czujnik temperatury podłoża: temperatura podłoża CG130 do temperatury podłogi LM71 i temperatura ole niewyraźna
+44E237	Błąd w obliczaniu prędkości wirtualnej turbiny: poziom 2
+44E247	N6 czujnik prędkości: nie dopuszczalne odchylenie prędkość N6 od prędkością pojazdu nad CAN i od wewnętrznego prędkościa odrzutowego
+44E252	N6 czujnik prędkości: krótki wstrzyknięcie do Plus
+44E256	N6 czujnik prędkości obrotowej: krótki zakres po masie lub przerwie
+44E257	N6 czujnik prędkości obrotu: kierunek obrotu nieprzyzwoity
+44E267	CAN: (A-CAN) CAN błędy odczytu ruchów - Negatywny zabieg silnika (Status wymagania biegów biegów / Soll biegów szybkie, 0xB0)
+44E271	Zintegrowana pompa elektryczna (IEP): ciągła awaria (złapówka węglowa)
+44E297	Płuszczność ruchu wymagania silnika spalinowego
+44E2A7	Plausbilizacja wymagania odwrotu silnika elektrycznego
+44E2B7	Plausbilizacja wymagania zwrotu do minimalnej wartości prędkości elektrycznego silnika
+44E2D1	K0: nie dozwolone przepływ poziom 1
+44E2E1	K0: nie dozwolona ślepka poziom 2
+44E2F1	K0: nie dozwolona ślepka poziom 3
+44E327	K0: zbyt gorąca
+44E337	Poziom 2: łącze rozdzielcze K0: Niepożądane zamykanie siły
+44E341	Poziom 2: Komplementarne monitorowanie minimalnej prędkości EM
+44E357	CAN Przeczytanie ruchów: prędkość torów EM (A-CAN; RQ_TORQ_CRSH_GRB)
+44E367	CAN ruck reading: Poświetlność docelowa VM (FA-CAN; TAR_DT_GRB_MOT_1)
+44E377	CAN Przeczytanie ruchów: moment przyjmowania biegów (A-CAN; RQ_TORQ_CRSH_GRB)
+44E387	Przesłania biegów: moment jest zbyt duży po przetwarzaniu wewnętrznym
+44E3D1	CAN Przeczytanie ruchów: minimalna prędkość obrotu EM (FA-CAN; ST_GRB_HYB, ST_ GRB_ECU)
+44E3D7	CAN Przeczytanie ruchów: minimalna prędkość obrotu EM (A-CAN; ST_GRB_ECU, ST_GRG_ECU)
+44E3E1	Przegląd temperatury wodnej węgla silnika: (temperatura_motora_prędkości, 0x3F9)
+44E3F1	Urządzenie Fahrdynamików: (Qualifier_Funktion_FDR, 0x173) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals (Qualifiator_Funkcja_ABS, 0x163) Signal ungultig oder Signal-Qualifierer signalisiert une schlechte Quality des Nutzsignales (Qualificator_Fonkcja_ASC, 0x183) Signal
+44E401	Integracyjna pompa elektryczna (IEP): ciągła awaria (nieprawidłowe komunikacje)
+44E412	Negatywne zakłócenia silnika: wymóg jest nieprawdopodobnie zbyt wysoki po przetwarzaniu wewnętrznym w procesie przetwarzania sygnału
+44E417	Negatywne zaburzenia silnika: sterowanie przepływem przewodów - intensywność niewiarygodnie duża lub nieuprawnione negatywne zabiegi silnika
+44E432	Przeglądanie przeładunku: błędy Pompy elektryczne zintegrowane (IEP)
+44E482	K0: funkcja ograniczona (nie zamyka)
+44E492	Oddzielnia kopulacja K0: ograniczona funkcja (nie otwiera)
+44E4A2	Interfejs DME/DDE: Przetwarzanie wymagane przez nadtemperaturę silnika lub sygnału nieważne (status przełącznika napędu napędowego, 0x3FB)
+44E4B1	Hybrydowe sterowanie przepływem (HAS):: nie może się uruchomić, rozdzielczość kopu (K0) jest zbyt duża
+44E4C1	Hybrydowe sterowanie przepływem (HAS): sterowanie przejściem nie może się rozłączać, prędkość elektrycznego silnika jest zbyt mała
+44E4D1	Hybrydowe sterowanie przepływem (HAS): monitorowanie prędkości EM w celu zapewnienia zasilania oleju
+44E4E1	System sterowania biegiem hybrydowym (HAS): monitorowanie maksymalnego momentu sumowego na nie dozwolone opóźnienia
+44E511	CAN: (FA-CAN) błędy w odczytaniu ruchu CAN - Aktywne uruchomienie awaryjne
+44E521	CAN: (FA-CAN) Błąd w odczytaniu ruchu CAN - Utrudnione działanie silnika (Status wymagania biegów biegów / Soll biegów szybki, 0xB0)
+44E541	Sygnał czuwania: status_clamp, 0x12F
+CF0403	CAN: (FA-CAN) błędy komunikacyjne
+CF040A	CAN: (FA-CAN) Niewykorzystane elementy budowlane lub uszkodzenia elektryczne
+CF047F	CAN: (A-CAN) błędy komunikacyjne
+CF0486	CAN: (A-CAN) Niewykonane elementy konstrukcyjne lub błędy elektryczne
+CF0BFF	SysFunkcja: dla celów testowych funkcja testowa DM (ApplDcmRoutineControlDmTest).
+CF1461	Brak wiadomości (diagnoza OBD silnika, 397) dla (EGS_EL, A-CAN i FA-CAN) z (DME1, A-CHAN i FA- CAN)
+CF14D1	CAN Ruckreading: operacyjny ruch Kontrola biegu/prędkość obrotu DME przez EGS (A-CAN; RQ_TORQ_CRSH_GRB)
+CF1511	Powiadomienie (TORQ_GRB_HYB, 0x8D) dla (DME1, FA-CAN) z (EGS_HY, FA-CANN) sygnału (ERRT_HY B_CTR_UNIT) Aktywny awaryjny ruch
+CF1521	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźnie) Brak wiadomości, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1522	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźne) Nieobecny komunikat, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1523	Błąd grupy wiadomości 1 (działanie w ruchu: wyraźne)
+CF1531	Błąd grupy wiadomości 2 (oddziaływanie w ruchu: możliwe) Brak wiadomości, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1532	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) wiadomość nie jest aktualna, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1533	Błąd grupy wiadomości 2 (oddziaływanie w ruchu: możliwe) Błąd wyniku badania, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1541	Błąd grupy wiadomości 3 (działanie w ruchu: brak) Brak wiadomości, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1542	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Nieobecny wiadomość, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF1543	Błąd grupy wiadomości 3 (działanie w trakcie jazdy: brak) Błąd wyniku próby, odbiorca EGS (A-CAN), nadawca DME/DDE (A- CAN)
+CF16B1	Brak wiadomości, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16B2	Błąd grupy wiadomości 1 (działanie w ruchu: wyraźne) Nieprawdopodobna wiadomość, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16B3	Błąd grupy wiadomości 1 (działanie w ruchu: wyraźnie)
+CF16C1	Błąd grupy wiadomości 2 (działalny wpływ: możliwe) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16C2	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) wiadomość nie jest aktualna, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16C3	Błąd grupy wiadomości 2 (działalny wpływ: możliwy) Błąd wyniku próby, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16D1	Błąd grupy wiadomości 3 (działalny wpływ: brak) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16D2	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Nieobecny wiadomość, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF16D3	Błąd grupy wiadomości 3 (działanie w trakcie jazdy: brak) Błąd wyniku dowodu, odbiorca EGS (FA-CAN), nadawca DSC (FA- CAN)
+CF1701	Interfejs GWS: (statysowy przełącznik pamięci, 0x197) Całkowita brak komunikacji
+CF17A1	Brakuje wiadomości (status przełącznika, 0x197), odbiorca EGS (A-CAN), nadawca GWS (A- CAN)
+CF17A2	Powiadomienie (statysowy przełącznik pamięci, 0x197) nie aktualne, odbiorca EGS (A-CAN), nadawca GWS (A- CAN)
+CF17A3	Powiadomienie (statysowy przełącznik numerów, 0x197) Kłudna suma dowodu, odbiorca EGS (A-CAN), nadawca GWS (A- CAN)
+CF17B1	Brakuje wiadomości (status przełącznika, 0x197), odbiorca EGS (FA-CAN), nadawca GWS (FA- CAN)
+CF17B2	Powiadomienie (statysowy przełącznik pamięci, 0x197) nie aktualne, odbiorca EGS (FA-CAN), nadawca GWS (FA- CAN)
+CF17B3	Powiadomienie (statysowy przełącznik numerów, 0x197) Kłamna kwota dowodu, odbiorca EGS (FA-CAN), nadawca GWS (FA- CAN)
+CF18C1	Błąd grupy wiadomości 1 (działanie w ruchu: wyraźnie) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18C2	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźne) Nieobecny komunikat, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18C3	Błąd grupy wiadomości 1 (działanie w trakcie jazdy: wyraźne) Błąd wiadomości sumy dowodu, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18D1	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18D2	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) Nieobecny przekaz, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18D3	Błąd grupy wiadomości 2 (działalny wpływ: możliwy) Błąd wyniku próby, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18E1	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18E2	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Nieprawdopodobna wiadomość, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF18E3	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: nie) Błąd wiadomości Kwota dowodu, odbiorca EGS (FA-CAN), nadawca ICM (FA- CAN)
+CF19A1	Błąd grupy wiadomości 1 (działanie w ruchu: wyraźnie) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca kombo (FA- CAN)
+CF19B1	Błąd grupy wiadomości 2 (oddziaływanie w ruchu: możliwe) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca kombi (FA- CAN)
+CF19C1	Błąd grupy wiadomości 3 (oddziaływanie w ruchu: brak) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca kombowy (FA- CAN)
+CF20A1	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźnie) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20A2	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźnie) Nieprawdopodobne wiadomość, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20A3	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźne) Błąd wyniku badania, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20B1	Błąd grupy wiadomości 2 (oddziaływanie w trakcie jazdy: możliwe) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20B2	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) wiadomość nie aktualna, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20B3	Błąd grupy wiadomości 2 (oddziaływanie w ruchu: możliwe) Błąd wyniku badania, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20C1	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Brak wiadomości, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20C2	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Nieprawdopodobna wiadomość, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF20C3	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Błąd wyniku dowodu, odbiorca EGS (FA-CAN), nadawca CAS/FEM/JBBF/FRMFA (FA- CAN)
+CF2101	Przesłanie (przetwarzanie pętli, 0x207) brakuje, odbiorca EGS (FA-CAN), nadawca FEM/SZL_LWS/SCR (FA- CAN)
+CF2102	Wiadomość (przetwarzanie podłącza, 0x207) nie aktualna, odbiorca EGS (FA-CAN), nadawca FEM/SZL_LWS/SCR (FA- CAN)
+CF2103	Wiadomość (przetwarzanie podłącza, 0x207) Kłudna suma dowodu, odbiorca EGS (FA-CAN), nadawca FEM/SZL_LWS/SCR (FA- CAN)
+CF2301	Przesłanie (Status Belt Contact Seat Reservation, 0x297) brakuje, odbiorca EGS (FA-CAN), nadawca ACSM (FA- CAN)
+CF2302	Powiadomienie (status paszportu kontakt rezerwacja, 0x297) nie jest aktualne, odbiorca EGS (FA-CAN), nadawca ACSM (FA- CAN)
+CF2303	Informacja (status paszportu kontaktowego, rezerwacja miejsca, 0x297) Kładka dowodu jest fałszywa, odbiorca EGS (FA-CAN), nadawca ACSM (FA- CAN)
+CF2501	Brak wiadomości (status załącznika, 0x2E4), odbiorca EGS (FA-CAN), nadawca AHM (FA- CAN)
+CF26A1	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźnie) Brak wiadomości, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26A2	Błąd grupy wiadomości 1 (oddziaływanie w trakcie jazdy: wyraźne) Nieobecny komunikat, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26A3	Błąd grupy wiadomości 1 (oddziaływanie w ruchu: wyraźne)
+CF26B1	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) Brak wiadomości, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26B2	Błąd grupy wiadomości 2 (Działanie w ruchu: możliwe) Nieobecny komunikat, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26B3	Błąd grupy wiadomości 2 (działanie w ruchu: możliwe) Błąd wyników testowych, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26C1	Błąd grupy wiadomości 3 (działalny wpływ: brak) Brak wiadomości, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26C2	Błąd grupy wiadomości 3 (działalny wpływ: brak) Nieobecna wiadomość, odbiorca EGS (A-CAN), nadawca EME (A- CAN)
+CF26C3	Błąd grupy wiadomości 3 (działanie w ruchu: brak)
+CF2801	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: nie) Brak wiadomości, odbiorca EGS (A-CAN), nadawca SME (A- CAN)
+CF2802	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: brak) Nieobecny wiadomość, odbiorca EGS (A-CAN), nadawca SME (A- CAN)
+CF2803	Błąd grupy wiadomości 3 (oddziaływanie w trakcie jazdy: nie) Błąd wyniku próby, odbiorca EGS (A-CAN), nadawca SME (A- CAN)
+CF2C01	Schnittstelle DME/DDE (Soll Betriebsart Antriebstrang Getriebe, 0xA7) Signal ungultig
+CF2C21	Schnittstelle DME/DDE (Drehzahl): (Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) Signal ungultig oder Signal-Qualifier sygnalizuje eine schlechte Qualitat des Nutzsignals (Qualifier_Ist_Drohzahl_Moter_KurbelWelle, 0XA5)
+CF2CA1	Schnittstelle DME/DDE (Anforderung Betriebsart Getriebestrang FAS, 0xA7) Signal ungultig
+CF2CE1	Schnittstelle DME/DDE (Fahrpedal): (AVL_ANG_ACPD, 0xD9) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals
+CF2D01	Schnittstelle DME/DDE: (Status OBD Zyklus, 0x397) Signal ungultig
+CF2E01	Interfejs DSC: (jest sumą momentu hamulcowego, 0xEF) Sygnał nieważny
+CF2F02	Interfejs DSC (numer obrotu): (AVL_RPM_WHL_xxx, 0x254) Signal nieważny
+CF2FA1	Schnittstelle CAS/FEM: (Status Turkontakt Fahrertur, 0x2FC - Status Turkontakt Fahrertur Abgesichert, 0x1E1) Signal ungultig
+CF3101	Schnittstelle GWS: (FA-CAN) (OP_GWS_REL/OP_GMS, 0x197): Signal ungultig
+CF3102	Schnittstelle GWS: (A-CAN) (OP_GWS_REL / OP_GWS, 0x197): Signal ungultig
+CF3103	Interfejs GWS: Komplementarne błędy w sygnale GWS FA-CAN
+CF3104	Interfejs GWS: błędy uzupełniające sygnału GWS A-CAN
+CF3141	Schnittstelle GWS: (Bedienung Getriebewahltaster P 1 2 / Bedienung Getreebewahl Taster P 2 2 / Bediiung Gangwahlschalter Taster Parken, 0x197) Signal ungultig
+CF3192	Schnittstelle ACSM: (Status Gurtschloss Schalter Fahrer, 0x297) Signal ungultig
+CF31C1	Interfejs EME/DME (prędkość jazdy silnika): prędkość obrotu silnika
+CF3501	Interfejs DSC: (status hamulca kierowcy, 0x173) Signal nieważny
+CF3538	Sygnały silnika (jednostki moment): (Soll_dream_combustion engine_unlimited, 0x18E) Sygnał nieważny
+CF35B8	Sygnały silnika monitorujące (przewody napędowe): Ist_spec_E-motor_1_P2, 0x90) Sygnał jest niezgodny i K0 otwarty
+CF35C8	Monitoring sygnałów silnika (przekazówka): Ist_turn speed_E-motor_1_P2, 0x90) sygnał niezgodny z prawem i zamknięty K0
+CF3818	Uberwachung Motorsignale zur Dokumentation: (Ist_Drehmoment_E-Motor_1_P2, 0x90) Signal ungultig (Ist_drehmomend_Kurbelwelle_Minimal, 0xA6) Signal ungoltig (Ist _Drehmorent_Kurbel welle_Fahrerwunsch_FAS, 0x A7) Signal ungulatig
+CF3828	Uberwachung Motorsignale (Einzelmomente): Ist_Drehmoment_Motorstart, 0x8E) Signal ungultig Ist_Direhmoment _Verbrennungsmotor_P2, 0x113) Signal ungoltig P2_Soll_Drehmaoment_E-Motor_1_Motorsteuerung, 0x113).
+CF3838	Uberwachung Motorsignale (Summenmomente): (Ist_Drehmoment_Kurbelwelle, 0xA5) Sygnał nieprzyjemny (Ist_ Drehmomend_Kurbel welle_DME/EGS, 0x A5) Sygnal nieprzytomny
+CF3841	Hybrydowe sterowanie przepływem (HAS): HAS ma błędy zbiorowe
+FFFFFF	nieznane miejsce błędu

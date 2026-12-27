@@ -1,0 +1,106 @@
+026300	Aktywny sposób oszczędności energii
+02FF63	Wykres błędów w zakresie błędów składników tylko do celów testowych
+B7F805	Połączenie Head Unit do DAB L-band antenna: przerwanie przewodów
+B7F807	łączenie głowicy do DAB L-band antenny: krótki zakres
+B7F809	Połączenie głowicy do DAB Band III antenna: przerwanie przewodów
+B7F80B	Połączenie Head Unit do DAB Band III antenowego stopnia: krótki zakres
+B7F81D	łączenie głowicy do skrzyni Aux-In: przerwanie przewodu
+B7F81E	łączenie głowicy do skrzynki Aux-In: krótko połączone z plusem
+B7F81F	Połączenie jednostki głowy do pudełka Aux-In: krótkie po masie
+B7F821	Wypływy głośnika z przodu na lewo: przerwanie przewodu
+B7F822	Przewodniki wyjściowe głośnika z przodu na lewo: krótki wstrzyknięcie do Plus
+B7F823	Przewodniki wyjściowe głośnika z przodu do lewej: krótki wstrzyknięcie według masy
+B7F824	Wypływy głośnika przednie lewo: krótkie przełączenie między dwoma liniami
+B7F825	Wypływy głośnika z przodu do prawej strony: przerwanie przewodu
+B7F826	Przewodniki wyjściowe głośnika w przód do prawej strony: krótki koniec po Plus
+B7F827	Przewodniki wyjściowe głośnika w przód do prawej strony: krótki wstrzyknięcie według masy
+B7F828	Przewody wyjściowe głośnika z przodu do prawej strony: krótkie przełączenie między dwoma przewodami
+B7F829	Wypływy głośnika tylnie w lewo: przerwanie przewodu
+B7F82A	Głosówka wyjściowa w tylnej lewej części: skrót do Plus
+B7F82B	Wypływy dźwiękowe tylne na lewo: krótki wstrzyknięcie według masy
+B7F82C	Wypływy głośnika tylne w lewo: krótkie połączenie między dwoma przewodami
+B7F82D	Wypływy głośnika tylnie w prawo: przerwanie przewodu
+B7F82E	Wypływy głośnika z tyłu na prawo: krótki koniec po Plus
+B7F82F	Wypływy głośnika w prawo od tyłu: krótki wstrzyknięcie według masy
+B7F830	Głosówka wyjściowa w tylnej prawej części: krótkie przełączenie między dwoma przewodami
+B7F843	FBAS-Eingang 3: kein Video- oder Sync-Signal vorhanden
+B7F846	FBAS-Eingang 3: Sygnał ausserhalb Toleranz
+B7F849	RAD ON przewód: krótki kurs po plus
+B7F84A	RAD ON przewód: krótki termin po masie
+B7F84D	łączenie głowicy do mikrofonu 1: przerwanie przewodu
+B7F84E	łączenie głowicy do mikrofonu 1: krótki po Plus
+B7F84F	łączenie głowicy do mikrofonu 1: krótkość po masie
+B7F85A	Połączenie HU z wzmacniaczem anten - przerwanie przewodów FM1 antenna
+B7F85B	Połączenie wzmacniacza anten - Przerwanie przewodu FM1 antenna
+B7F85C	Połączenie HU z wzmacniaczem anten - Przesłanie krótkie po masie anteny FM1
+B7F85E	KISU błędy w zastosowaniu
+B7F85F	KISU Klienci błędy w zastosowaniu
+B7F865	Nieprawidłowości lotnicze
+B7F867	Włączenia temperatur wewnętrznych
+B7F86A	Zapobieganie śpieniu z jednostki głównej
+B7F86B	Pod napięciem zewnętrznym
+B7F86C	Wpływ nadprzyrządowy zewnętrzny
+B7F86E	Sygnatura pliku portingowego do przywozu jest skorumpowana
+B7F86F	Korruptowa struktura pliku portingowego do przywozu
+B7F870	Wersja pliku portingowego do przywozu nieznana
+B7F872	PIA błędy oprogramowania
+B7F874	Błąd w pisaniu na zewnętrzną pamięć
+B7F875	Błąd w odczytaniu zewnętrznego środka pamięci
+B7F87E	Obecny numer profilowy dostarczany przez funkcję PIA różni się od numeru profilowego zaznaczonego w jednostce głównej.
+B7F87F	Kodowanie błędów w obszarze pracy
+B7F880	Kodowanie błędów Master
+B7F881	Niekodujące wydarzenie
+B7F882	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F883	Główny płytek hardware błędy
+B7F884	Nieprawidłowy system plików flash
+B7F885	Ciężkie błędy w oprogramowaniu: nowy błysk oprogramowania
+B7F886	KISU Niespecyfikowany błąd systemu lub niekonsekwentny stan systemu
+B7F888	KISU system monitor: Deinstallacja po dalszym odbudowie
+B7F889	KISU Uszkodzony system pamięci lub plików
+B7F8A9	Kodowanie: wystąpiły błędy w kodowaniu
+B7F8AA	Kodowanie: nielegalne podpisywanie danych
+B7F8AB	Informacje o zdarzeniu kodującym nieprawdziwe
+B7F8AD	Połączenie Ethernet Head Unit do ZGW_FEM: Status łącza z sterownikiem Ethernet nie ok
+B7F8AF	USB-VBUS połączenie Head-Unit do interfejsu użytkownika USB: krótki przełączenie według masy
+B7F8B2	Połączenie wideo: brak lub nieprawidłowa informacja o kodujących danych dla żądanego połączenia Źródło %s do usunięcia %s. Połączenie nie utworzone
+B7F8B4	Połączenie głowicy do podnóża anteny SDARS: przerwanie przewodów
+B7F8B5	łączność głowicy do podnóża anten SDARS: krótki przełączenie
+B7F8B8	łączność głowicy do podnóża anten Bluetooth: przerwanie przewodu
+B7F8BB	Chip Bluetooth: uszkodzony
+B7F8BC	CD dysk hardware błędy
+B7F8BD	Media błędy w dysku CD
+B7F8BE	ATC test negatywny: dysk CD uszkodzony
+B7F8C0	Sensor temperatury: oświetlenie w tle: wykryto wadę (eror sprzętu: brak czujnika temperatury)
+B7F8C1	Sensor środowiskowy: wykryty błąd (eror sprzętu: uszkodzenie czujnika środowiskowego)
+B7F8C2	Nieprawidłowy pomiar napięcia zasilania (nieprawidłowa trasa pomiaru napięcia operacyjnego)
+B7F8C3	CID nie zgłasza się (eror sprzętu: brak komunikacji CID)
+B7F8C4	Oświetlenie w tle (erory sprzętu: uszkodzenie światła latarnia LED)
+B7F8C5	Wiadomości flash CID nieprawidłowe (erory sprzętowe: błędy w sprawdzaniu danych flash CID)
+B7F8C6	Zmniejszenie świetlności ze względu na nadtemperaturę (nadtemperatura: zmniejszenie świetle w tle)
+B7F8C7	Wyłączenie Display ze względu na nadtemperaturę (nadtemperatura: wyłączenie latarni)
+B7F8C8	Przekręcenie (przekręcanie Vcc)
+B7F8C9	Podpłyn (podpłyn Vcc)
+B7F8CA	Niezgodny z wersją CID (eror konfiguracyjny: niezgodny ze wersją C ID)
+B7F8CB	Dane obrazowe nieważne lub błędne
+B7F8CD	Połączenie HU z wzmacniaczem anten - przerwanie przewodu FM2 antenna
+B7F8CE	Włączenie wzmacniacza do anten - przerwanie przewodów anten FM2
+B7F8CF	Połączenie HU z wzmacniaczem anten - Przesłanie krótkie po masie anteny FM2
+B7F8DC	Moduł SDARS nie działa
+B7F8E7	APIX: Triggered inicjalizacja
+B7F8FF	UWB Dummy HU
+E1C43F	MOST: Odbiorca nie odebrał wiadomości
+E1C440	Odresetowanie
+E1C441	MOST: Złamanie pierścienia
+E1C442	Wyłączenie nadtemperatury
+E1C443	MOST-Sterownik: Wyłączenie nadtemperatury
+E1C444	MOST: Ring nie budzi się.
+E1C445	MOST: Odresetowanie
+E1C446	MOST: Urząd podatkowy nie odpowiedział na wiadomość o nadzorowaniu
+E1C447	MOST: Urząd podatkowy zarejestrował się
+E1C448	MOST: Czy konfiguracja jest niepełna?
+E1C449	MOST nody: Ta sama kombinacja FBlockID i InstID jest zgłaszana przez dwa różne MOST SG podwójnie do NWM
+E1C45F	BODY-CAN Fizyczne błędy autobusowe
+E1C468	Autobusz z modułu sterowania BODY-CAN
+E1CBFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+E1CC0B	Status_Funkcyjny klucz nie otrzymał od Urzędu Kontroli CAS
+FFFFFF	nieznane miejsce błędu

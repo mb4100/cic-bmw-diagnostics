@@ -1,0 +1,6 @@
+00D7CE	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D7D0	Ring diagnosis check done (error_Ring_diagnose).
+00D7D1	to long or/and to much unlock (error_unlock_long)
+00D7D2	Jedno urządzenie zostało wyłączone przez nadtemp.
+00D7E4	Navi odłączono z napędu.
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,6 @@
+00A2C8	Nieprawidłowy silnik
+00A2CB	Włączenie błędu
+00A2CC	FaTraWe active
+00E2C4	błędy CAN physical error
+00E2C7	błędy CAN logical error
+00FFFF	nieznane miejsce błędu

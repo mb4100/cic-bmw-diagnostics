@@ -1,0 +1,40 @@
+009C08	Niewłaściwy procesor
+009C09	Nieprawidłowy blok przełącznika
+009C0A	Stałe niskie napięcie
+009C0B	Modu oszczędzania energii aktywny
+009C0E	CAN_Low, awaria fizyczna
+009C0F	Kontrolator, wyłącz bus.
+009C10	Centralny blokada silnika ER defekt
+009C11	Centralny silnik zamykający COM defekt
+009C12	Centralny silnik VR/ZS wadliwy
+009C13	Otwarcie elektryczne: wad motorycznych
+009C14	SCA motor wadliwy
+009C15	Sensor zamknięcia bezpieczeństwa dla dzieci wadliwy
+009C16	Senzor centralnego blokowania ER jest wadliwy
+009C17	SCA sensor jest wadliwy
+009C18	Otwarcie elektryczne: uszkodzony czujnik
+009C19	Otwarcie elektryczne: odblokowanie bez TAG
+009C1A	Niewłaściwe światło do chodnika
+009C1B	Warning lamp door defective
+009C1C	Światło środowiskowe
+009C1D	Światło z pączkiem niewłaściwe
+009C20	Power window defect hold out
+009C21	Power window defect hold out
+009C22	Mechaniczność okna mocno ściśle
+009C23	Wykluczone czujnik Hall
+009C24	Transistor bridge wadliwy
+009C25	Właszczność przyczepy silnika nie jest wiarygodna
+009C26	Pozycja okna nieważna
+009C27	Nieważna linia charakterystyczna
+009C28	Wartość temperatury nie jest wiarygodna
+009C29	Widrość słupów koła magnetycznego nieważna
+009C2F	uszkodzona ochrona przed zmiażdżaniem
+009C30	Horyzontalny lustro silnik wadliwy
+009C31	Motor węgla pionowego wadliwy
+009C32	Flap motor wadliwy
+009C33	Niewłaściwe ogrzewanie w lustrze
+009C34	Przecinek ogrzewania w lustrze
+009C35	Pozycja lustra pionowego poti wadliwy
+009C36	Pozicja lustra poziom poti defective
+00DCC4	CAN_Low, awaria fizyczna
+00DCC7	Kontrolator, wyłącz bus.

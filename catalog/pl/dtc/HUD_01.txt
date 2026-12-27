@@ -1,0 +1,38 @@
+023D00	Aktywny sposób oszczędności energii
+02FF3D	DM_TEST_APPL
+800181	Wewnętrzne błędy elementów: uszkodzenie oświetlenia
+800182	Wykryte pod napięciem
+800183	Wewnętrzne błędy: uszkodzone LED
+800184	Wewnętrzne błędy komponentów: uszkodzony silnik stopniowy
+800185	Wewnętrzne błędy w komponentach: nieprawidłowy ruch ruchu obrazowego
+800192	LVDS-Leitung: kein Video- oder Sync-Signal rozpoznany
+800198	Wykryte nadpłynność
+8001A1	Nadtemperatura wykryta przez LED
+8001B7	CODING_EVENT_NOT_CODED
+8001B8	CODING_EVENT_TRANSACTION_FAILED
+8001B9	Właściwie to jest to, że nie ma żadnych informacji.
+8001BA	CODING_EVENT_WRONG_VEHICLE
+8001BB	Właściwy organ odpowiedzialny za:
+D8440B	Wykryto wadę autobusu K-CAN
+D84414	Autobus modułu sterowania K-CAN
+D84BFF	DM_TEST_COM
+D85400	Przesłanie (0x23A, status przełącznika radiowego): Wypadek
+D85402	Wiadomość (0x12F, przyczepy): Wypadek
+D85404	Wiadomość (0x393, regulacja jasności LCD): Wypadek
+D85405	0x202, zmarszczka: Wypadek
+D85406	Przesłanie (0x314, status oświetlenia):
+D85407	Przesłanie (0x330, odległość kilometru): Wypadek
+D85409	Przesłanie (0x1B3, status oglądania kombi): żywe
+D8540A	Wiadomość (0x3A0, stan pojazdu): Wypadek
+D8540C	Wiadomość (3F9h, dane linii napędowej 2): Wypadek
+D86C00	Sygnał (0x314): nieprzyjemny: Status Wert Fahrlicht
+D86C01	Sygnał (0x296): nieprzewidywalny: Bilddaten HUD
+D86C02	Sygnał (0x12F): nieprzyjemny: Status Klemme
+D86C03	Sygnał (0x296): nieprzewidywalny
+D86C04	Sygnał (0x393): nieprzyjemny: Umgebungshelligkeit
+D86C05	Sygnał (0x202): nieprzyjemny: Steuerung Beleuchtung Schalter
+D86C06	Sygnał (0x314): nieprzyjemny: Status Fahrlicht Grund
+D86C07	Sygnał (0x330): nieprzyjemny: Wegstrecke Kilometer
+D86C08	Sygnał (0x1B3): nieprzewidywalny: żywo-sygnał von Instrument
+D86C09	Sygnał: ST_DRV_VEH
+FFFFFF	nieznane miejsce błędu

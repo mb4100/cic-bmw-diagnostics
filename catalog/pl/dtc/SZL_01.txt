@@ -1,0 +1,80 @@
+020200	Aktywny sposób oszczędności energii
+02FF02	DM_TEST_APPL
+030360	Hands OFF Detection (HOD) (LIN): napięcie zasilania
+030361	Hands OFF Detection (HOD) (LIN): uszkodzone urządzenie sterowania
+030362	Hands OFF Detection (HOD) (LIN): uszkodzony czujnik
+030364	Hands OFF Detection (HOD) (LIN): brakująca lin-slave
+030365	Hands OFF Detection (HOD) (LIN): nieoczekiwana niewolnica LIN
+030410	Wielofunkcyjny kierownicę (MFL): brakująca lin-slave
+030411	Wielkofunkcyjny kierownicę (MFL): nieprawidłowa wersja
+030490	Elektronika kierownicza (LRE) (LIN): brakująca lin-slave
+030491	Elektronika sterów (LRE) (LIN): nieprawidłowa wersja
+030492	Elektronika kierownicza (LRE) (LIN): nieoczekiwana klawiatura LIN
+803400	Kierownicę blinker/telewizja, klawisze komputer: klawiszek zawieszony
+803401	Kierownictwo Blinker/Remote Light, redundancyjna przewódka do modułu podnóżkowego: przerwanie przewodu
+803402	Kierownicę blinker/wiatr: przyciska się klawiszek
+803403	Kierownicę blinker/wiatr: klawiszek niewypowiedzialny
+803404	Wykręty przełącznik
+803405	Wewnętrzne błędy w układzie podatkowym
+803406	Szybkie, nieprzekraczające
+803407	Elektryczny przewód sterów (ELSV), przewód do klawisza: krótki wstrzyknięcie po przekroczeniu lub przerwaniu przewodu
+803408	Elektryczny przewód sterów kierowniczych (ELSV), przewód do klawisza: krótki przewód według masy
+80340A	Elektryczna zmiana sterowania (ELSV): klawiszek jest włączony
+80340B	Sensor kąta jazdy: kąt jazdy nad maksymalną dopuszczalną wartością
+80340C	Sensor kąta jazdy: prędkość kąta jazdi nad maksymalną dopuszczalną wartością
+80340D	Sensor kątowy kierowcy: nieokreślony
+80340E	Sensor węglowy: uszkodzony
+803422	Sztok sterujący Wischer, obrzeż interwałowy: przełom
+803423	Wischer, odcinek interwałowy: nie do wiedzy
+803424	Kierownicę wioski: zawieszona klawisza aksyalna (sensor deszczowy)
+803425	Wischer: Wioska kierownicza zawiesza
+803426	Lenkstock Wischer: Sygnał jest nieprawdopodobny
+803427	Nad napięciem LIN
+803428	Pod napięciem LIN
+803429	Przesłania wstrzykiwacza (15 WUP) Przesłana krótka po masie
+80342A	Wytwarzanie (15WUP) nie do wiedzy
+80342B	Przełącznik (SMG), port analogiczny: przełączanie krótkie według masy
+80342C	Przełącznik (SMG), port analogiczny: przełączenie krótkie po przekroczeniu lub przerwaniu przewodu
+80342D	Światła (SMG): Wietła zawieszona
+803430	Lin Master KL30b Przekaz elektryczny LIN Slaves
+803431	Lin Master KL30b Strom LIN Slaves Krótki kurs po Plus
+803433	Przetłumaczenie SZL
+803434	Pod napięciem SZL
+803435	SZL zbyt wysoki
+803437	Kierownik Blinker/Remote Light, przyciski: Przyciski zawieszone
+803440	Urządzenie podatkowe nie jest zakodowane
+803441	Błąd wystąpił podczas transakcji w zakresie kodów danych
+803442	Sygnacja na danych sieciowych jest nieważna
+803443	Urządzenie sterujące nie jest kodowane dla pojazdu, w którym jest zainstalowane
+803444	Dane przesyłane w trakcie transakcji z kodami danych są niewiarygodne
+C98401	FlexRay Message (CTR_VIB_STW): błędy w załodze
+C98402	Przesłanie FlexRay (CTR_VIB_STW): Wypadek
+C98403	FlexRay Message (CTR_VIB_STW): błędy wyników próby
+C9841F	FlexRay physical bus error on BUS
+C98420	FlexRay controller error on BUS
+C98421	FlexRay Message (DISP_DRASY): Wypadek
+C98BFF	DM_TEST_COM
+C98C00	K_LIN_11 Wiadomość (ST_STW_LIN): błąd wyników próby
+C98C01	K_LIN_11 Wiadomość (ST_STW_LIN): błędy w zaliczeniu
+C98C02	K_LIN_11 Przesłanie (ST_STW_LIN): Wypadek
+C98C03	K_LIN_11 Przesłanie (ERR_ST_LRE_LIN): Wypadek
+C98C04	K_LIN_11 Przesłanie (ST_LRE_LIN): Wypadek
+C9AC00	K_LIN_11 Signal Error_Status_Power supply_Vibration_Lenkrad_LIN: Aktuator nie podłączony
+C9AC01	K_LIN_11 Signal Error_Status_Intern_Lenkrad_LIN: wewnętrzny błąd MFL Slave
+C9AC02	K_LIN_11 Signal Error_Status_Overtemperature_Vibration_Lenkrad_LIN: OVERtemperature
+C9AC03	K_LIN_11 Signal Error_Status_Uberström_Vibration_Lenkrad_LIN: Uberström
+C9AC04	K_LIN_11 Signal Error_Status_Vibration_Lenkrad_LIN: napęd zasilania jest błędny
+C9AC05	K_LIN_11 Signal Error_Status_Blocking_Vibration_Lenkrad_LIN: Aktuator zablokowany
+C9AC06	K_LIN_11 Signal Error_Status_Power supply_Vibration_Lenkrad_LIN: Aktuator
+C9AC07	K_LIN_11 Signal Error_Status_Intern_LRE_LIN: błędy wewnętrzne
+C9AC08	K_LIN_11 Signal Error_Status_Shortcut_Lane heating_LIN: Słone heating Shortcut
+C9AC09	K_LIN_11 Signal Error_Status_Contact_NTC_Lenkarne ogrzewanie_LIN: włączenie wypełniacza temperatury
+C9AC0A	K_LIN_11 Signal Error_Status_Undervoltage_Lenkarne ogrzewanie_LIN: Undervoltage
+C9AC0B	K_LIN_11 Signal Error_Status_Overvoltage_Lenkarne ogrzewanie_LIN: nadpłynność
+C9AC0C	K_LIN_11 Signal Error_Status_Last_Lane heating_LIN: Zatrzymała się ogrzewanie kierownicza
+C9AC0D	K_LIN_11 Signal Error_Status_Lenkrad_LIN: MFL Blok przełącznika w lewo uszkodzony
+C9AC0E	K_LIN_11 Signal Error_Status_Lenkrad_LIN: MFL Blok przełącznika na prawo uszkodzony
+C9AC0F	K_LIN_11 Sygnał błęd_Status_Lenkrad_LIN: MFL Przebieg wcisku
+C9AC10	K_LIN_11 Signal Error_Status_Lenkrad_LIN: MFL
+C9AC11	K_LIN_11 Signal Error_Status_Lenkrad_LIN: MFL Wippe Widok
+FFFFFF	nieznane miejsce błędu

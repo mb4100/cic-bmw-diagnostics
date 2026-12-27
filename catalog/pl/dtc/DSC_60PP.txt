@@ -1,0 +1,545 @@
+005D8C	- pompę zwrotną (RFP): RFP działa stale (choć nie jest sterowana)
+005D90	- Węzeł relajny: VR otwarty. błędy spowodowane przez zbyt wiele wykrytych błędów pojedynczych wentylatorów.
+005D91	Relais nie zamyka próby startowej.
+005D92	- Relaje węzłowe: Informacja o sterowaniu VR za pośrednictwem interfejsu SP nie wykazuje żadnego efektu.
+005D93	- Relaje węzłowe: średnie lub wysoce niesprawiedliwe krótkie zamknięcie zasilania prądu lub węzła po masie wykryte na badaniu startowym.
+005D94	VR jest w zamkniętej pozycji, ale nie wyłącza testów startowych.
+005D95	- Relaje łącznika: VR otwarty, zasilanie łącza łączenia łącza w trakcie testu startowego zbyt niskie (w porównaniu z uz zasilanie) łącze łącza); zabezpieczenie uszkodzone?
+005D96	- Relaje węzłowe: krótki przewód do napięcia podawania uz_klem_15 wykryty w cyklicznym badaniu węzła.
+005D97	- Relaje węzłowe: średnie lub bardzo nieprzewidywalne krótkie zamknięcie zasilania pod napięciem VR lub węzła na masowym przebiegu cyklicznego testowania relaju węzłu.
+005D98	- Wjazd (EV) Z przodu na lewo: błędy w badaniu węzłów i odruchów cyklicznych.
+005D99	- Wypływowy zawór (EV) Z prawej strony: ogólne błędy.
+005D9A	- czujnik prędkości: DRS wysyła sygnał DrsAX1 = błędy stanu INIT.
+005D9B	- Wypływowy zawór (EV) Z przodu na lewo: złamany napięcie zaworu (złącze napędowe) - złamane łączność przewodu czy końcowy etap ?
+005D9C	- czujnik prędkości: DRS wysyła sygnał DrsAY1=INIT (typu MM 3.x).
+005D9D	5D9E - Wypuszczalnia (AV) Z przodu na lewo: błędy w cyklicznych testowaniach węzłowych i relajów.
+005D9E	- Wypuszczalnia (AV) Z przodu na lewo: ogólne błędy.
+005D9F	- czujnik prędkości: DRS nadaje sygnał DrsAY2=INIT (typu MM 3.x).
+005DA0	- czujnik prędkości: DRS wysyła sygnał DrsPSIP1=INIT błędy statusu (typu DRS MM 3.x).
+005DA1	- Wypływowy zawór (EV) Wypływy z przedniej strony w cyklicznych próbach węzłowych i odruchowych.
+005DA2	- Wypływ (EV) przednia prawa błędy ogólne.
+005DA3	- czujnik prędkości: DRS wysyła sygnał DrsPSIP2=INIT błędy stanu.
+005DA4	- czujnik prędkości: DRS nadaje sygnał DrsAX1 = błąd sygnału.
+005DA5	- czujnik prędkości: DRS nadaje sygnał DrsAY1 = błędy sygnałowe.
+005DA6	- Wypuszczalnia (AV) Przednia prawica: błędy w cyklicznych testowaniach węzłów i relajów.
+005DA7	- Wypuszczalnia (AV) Poniżej do prawej: ogólne błędy.
+005DA8	- czujnik prędkości: DRS nadaje sygnał DrsAY2 = błędy sygnałowe.
+005DA9	- czujnik prędkości: DRS wysyła sygnał DrsPSIP1 = błędy sygnałowe.
+005DAA	- Wypływowy zawór (EV) Po lewej stronie: błędy w cyklicznych testowaniach węzłowych i odruchowych.
+005DAB	- Wypływowy zawór (EV) Po lewej stronie: ogólne błędy.
+005DAC	- Sensor biegów: DRS wysyła sygnał DrsPSIP2=Sygnał błędny.
+005DAD	- Wypływowy zawór (EV) Po lewej stronie: napędowy zawór jest uszkodzony (niewłaściwy w obsłudze) - łącze przewodów lub końcowy poziom uszkodzone ?
+005DAE	- Sensor drogowy: DRS wysyła sygnał AX1=ungeltig. (DRS-Type MM 3.x).
+005DAF	- Wypuszczalnia (AV) Po lewej stronie: błędy podczas cyklicznych testów węzłowych i odruchowych.
+005DB0	- Wylot (AV) Po lewej stronie: ogólne błędy.
+005DB1	- Sensor drogowy: DRS nadaje sygnał AY1=ungeltig. (DRS-Type MM 3.x).
+005DB2	- Sensor drogowy: DRS nadaje sygnał AY2=ungeltig. (DRS-Type MM 3.x).
+005DB3	- Wypływowy zawór (EV) Po prawej stronie: błędy w cyklicznych testowaniach węzłowych i odruchowych.
+005DB4	- Wypływowy zawór (EV) Po prawej stronie: ogólne błędy.
+005DB5	- Drehratensensor: DRS wysyła sygnał PSIP!=ungeltig. (DRS-Type MM 3.x).
+005DB6	- Drehratensensor: DRS wysyła sygnał PSIP2=unueltig. (DRS-Type MM 3.x)
+005DB8	- Wypuszczalny zawór (AV) Po prawej stronie: błędy w cyklicznych testowaniach węzłów i relajów.
+005DB9	- Wypuszczalnia (AV) Po prawej stronie: ogólne błędy.
+005DBA	- czujnik biegów: błędy wewnętrzne.
+005DBB	- czujnik biegów: błędy wewnętrzne.
+005DBC	- Wentila USV1: błędy podczas cyklicznych testów wentil i relajów.
+005DBD	- Wentila USV1: ogólne błędy.
+005DBE	- czujnik prędkości: błędy wewnętrzne.
+005DC0	- czujnik prędkości: błędy wewnętrzne. PSIP1SensNotAvailable.
+005DC1	- Wentila USV2: błędy podczas cyklicznych testów wentil i relajów.
+005DC2	- Wentila USV2: ogólne błędy.
+005DC3	- czujnik prędkości: błędy wewnętrzne. PSIP2SensNotAvailable.
+005DC6	- Ventila HSV1: błędy podczas cyklicznych testów węzłowych i odruchowych.
+005DC7	- Wentila HSV1: ogólny błąd.
+005DC8	- Wentila (HSV1): wykryto masę krótkoterminową.
+005DC9	- Ventila (HSV1): niewłaściwe błędy
+005DCA	- Ventila HSV2: błędy podczas cyklicznych testów węzłowych i relajów.
+005DCB	- Wentila HSV2: Powszechne błędy.
+005DCC	- Ventila (HSV2): wykryto masę krótkoterminową.
+005DCD	- Ventila (HSV2): niewłaściwe błędy.
+005DCE	- Uz napędowy napędowe_klemy_15 błąd: lekki pod napięciem (zbyt niski napięcie).
+005DCF	- UZ napędowy prądu_15 błędy: ciężki pod napięciem (napędowy zbyt niski).
+005DD0	- Uz napędowy napędowe: nadmiar napięcia (nadmiar napienia).
+005DD1	- UZ napędowy napędu: błędy: przełączenie węzła napędowego podmuchnika prędkości koła na UBatt (przepływ prądów przez ASPxx pinu podmuchniku prędkościowego)
+005DD2	- Uz napięcie napędowe_przęg_15 błęd:
+005DD3	- DSC-ECU: ECU wewnętrzny: Mierzone uz napięcie zasilania_15 zbyt niskie (błąd biegów napięcia).
+005DD5	- DSC-ECU: ECU wewnętrzny: nie można włączyć sterowania Enable (start test Enable high).
+005DD6	- DSC-ECU: ECU wewnętrzny: nie można wyłączyć sterowania Enable (start test Enable low).
+005DD8	- DSC-ECU: ECU wewnętrzna: system rozpoczęcia synchronizacji
+005DD9	- DSC-ECU: ECU wewnętrzny: SP interfejs: wykrycie błędów sprzętowych.
+005DDA	- wjazd (EV) przedniej lewej: wykryto masę krótkoterminową.
+005DDB	- Wypływowy zawór (EV) przedniej lewej strony: niewłaściwy.
+005DDC	- DSC-ECU: ECU wewnętrzny: Interfejs Het-SP nie przekazuje błędnej wiadomości.
+005DDE	- DSC-ECU: ECU wewnętrzny: Monitoring Watchdog: błędy w danych.
+005DDF	- DSC-ECU: ECU wewnętrzny: Obserwacja Watchdog: Status nieprawidłowy.
+005DE0	- DSC-ECU: ECU wewnętrzna: wiarygodność VASP-U_bit w stosunku do uz
+005DE2	- DSC-ECU: ECU wewnętrzny: DePwm Status: Konfiguracje oprogramowania/hardwaru nie są zgodne (DF11i/s).
+005DE3	- DSC-ECU: ECU wewnętrzny: Status_współczynniki ruchów SP nie pasuje do konfiguracji.
+005DE5	- Wypuszczalnia (AV) Z przodu na lewo: wykryto masę krótkoterminową.
+005DE6	- Wypuszczalnia (AV) Z przodu na lewo: niewyraźne błędy.
+005DE8	- EKU dystrybucyjnego: łączenie z diagnostyką jest wyłączone.
+005DE9	- Info Eintrag: Verteilergetriebe-ECU: VG-ECU meldetekomfortowe VG-Kupplungsregelung. (PT-CAN, 0xBC, Signal ST_TXU_ERR)
+005DEA	- Info wpis: EKU biegów dystrybucyjnych: Redukcja momentów przepływowych z powodu trzęsienia w VG.
+005DEC	- ECU zespołu dystrybucyjnego: zawieszone (tympornie) łączenie.
+005DEE	- DSC-ECU: ECU wewnętrzny: błędy w systemie rozpoznawania błędów w stanie/przeniesieniu: błędem w interfecie SP w algorytmie serwera
+005DEF	- DSC-ECU: ECU wewnętrzny: ROM
+005DF0	- DSC-ECU: ECU wewnętrzna: RAM-error testu adresowania.
+005DF1	- DSC-ECU: ECU wewnętrzny: błędy w badaniu ramy.
+005DF2	- DSC-ECU: ECU wewnętrzny: HET RAM
+005DF3	- DSC-ECU: ECU wewnętrzny: HET RAM
+005DF5	- DSC-ECU: ECU wewnętrzny: błędy w testowaniu wzoru Can RAM.
+005DF6	- DSC-ECU: ECU wewnętrzny: system operacyjny - czas cyklu danych zbyt wysoki - błędne czasy cyklu danych (task).
+005DF7	- DSC-ECU: ECU wewnętrzny: system operacyjny: krótki cyklus obliczeniowy w tle;
+005DF8	- DSC-ECU: ECU wewnętrzny: system operacyjny
+005DF9	- DSC-ECU: ECU wewnętrzny: system operacyjny: brak lub nieaktywowany cykl danych (task).
+005DFC	- DSC-ECU: ECU wewnętrzny: program wycofania -> tryb mikrokontrolera: paboard.
+005DFE	- DSC-ECU: ECU wewnętrzny: ROM
+005DFF	- DSC-ECU: ECU wewnętrzna: RAM-error testu adresowania.
+005E00	- DSC-ECU: ECU wewnętrzny: błędy w badaniu ramy.
+005E01	- DSC-ECU: ECU wewnętrzny: HET RAM
+005E02	- DSC-ECU: ECU wewnętrzny: HET RAM
+005E04	- DSC-ECU: ECU wewnętrzny: błędy w stałej monitorowaniu sterowania włączeniem (zainstalowanie jest niskie w wyniku testu startowego).
+005E05	- DSC-ECU: ECU wewnętrzna: nie można zaplanować transferu interfejsu SP.
+005E06	- DSC-ECU: ECU wewnętrzny: nie można przeprowadzić przepływu danych w ramach planu.
+005E07	- DSC-ECU: ECU wewnętrzny: błędy w przeprowadzaniu danych (odpowiedź interfejsu SP-Hendlera).
+005E08	- DSC-ECU: ECU wewnętrzny: nieprawidłowe wprowadzenie w planowanie testu samodzielnego (BIST) (kontynuacja BIST).
+005E09	- DSC-ECU: ECU wewnętrzny: różne podpisy BIST, błędy w procesorze lub serwerze systemu.
+005E0A	- DSC-ECU: ECU wewnętrzna: ogólne błędy w systemie podatkowym.
+005E0B	- DSC-ECU: ECU wewnętrzny: błędy w FPS i status transferu: wystąpił przepływ pierwszego w pierwszym na serwerze systemu.
+005E0C	- DSC-ECU: ECU wewnętrzny: wbudowany w sobie test, różne sygnały BIST.
+005E0D	- DSC-ECU: ECU-intern: Timeout build-in self-test (BIST). Odpowiedź z serwera algorytmu.
+005E0E	- DSC-ECU: ECU wewnętrzny: system operacyjny: czas cyklu danych zbyt wysoki - błędny cyklus danych (task)
+005E0F	- DSC-ECU: ECU wewnętrzny: system operacyjny cyklu obliczeniowego (task) brakuje lub nie jest aktywowany.
+005E10	- DSC-ECU: ECU wewnętrzny: system operacyjny: krótki cyklus obliczeniowy
+005E11	- DSC-ECU: ECU wewnętrzny: wystąpił nieodpowiedni wniosek o szybką przerwę (FIQ).
+005E12	- DSC-ECU: ECU wewnętrzny: nielegalny opcode znaleziony -> Mikrocontroller mode: undefined.
+005E13	- DSC-ECU: ECU wewnętrzny: program przerywania -> Mikrokontroler
+005E14	- DSC-ECU: ECU wewnętrzny: Data wyłączenia -> Mikrokontroler
+005E15	- DSC-ECU: ECU wewnętrzny: FPS status transfer: SP interfejs timeout na serwerze systemu.
+005E16	- DSC-ECU: ECU wewnętrzny: FPS przepływ błędów: SP interfejs timeout w serwerze systemu.
+005E17	- DSC-ECU: ECU wewnętrzny: FPS Status Transfer: SP Interface błędy w serwerze systemu.
+005E18	- DSC-ECU: ECU wewnętrzny: ilość danych dla interfejsu SP przekracza długość buforową.
+005E19	- DSC-ECU: ECU wewnętrzny: Interfejs seryjny (SPI): ID nie akceptowany.
+005E1A	- DSC-ECU: ECU wewnętrzny: Interfejs seryjny (SPI): błędy w wymianie wielokrotnych IC.
+005E1B	- DSC-ECU: ECU wewnętrzny: Serial peripheral interface (SPI): błędy w wymianie EEPROM.
+005E1C	- DSC-ECU: ECU wewnętrzny: przeciąganie napięcia poza obszarem wolnym.
+005E1D	- DSC-ECU: ECU wewnętrzny: ADC przekształcenie
+005E20	- DSC-ECU: powszechne błędy w systemie podatkowym.
+005E21	- DSC-ECU: ECU wewnętrzny: system operacyjny
+005E23	- błędy w kółach przedniej lewej strony: Długotrwałe (więcej sek.) podejrzenia o wystąpienie błędu doprowadziły do przejścia w tryb błędu.
+005E24	- Wypłynność biegów przedniej lewej strony: brakuje flanu sygnałowego (typu RDF 11i).
+005E25	- błędny przebieg sygnału (> 2 ms) - Korekty typu RDF ?
+005E26	- Z przodu na lewo: zbyt duża przepaść.
+005E27	- błędy w ruchu przedniego: dynamiczna strata sygnału zarejestrowana - konieczne jest sprawdzenie, czy usprawniono wadę!
+005E28	- błędy w ruchu przedniej: błędy - monitorowanie wprowadzania sygnału (noise monitor) - konieczne jest sprawdzenie, czy usprawniono błąd!
+005E29	- wjazd (EV) przednie prawo: masowy zakres wykryty.
+005E2A	- Wypływowy zawór (EV) przedni prawno: błędy niedostępne.
+005E2B	- Wypuszczalnia (AV) Z prawej przodu: wykryto masę krótkoterminową.
+005E2C	- czujnik prędkości: typ DRS otrzymany na autobusie CAN nie pasuje do konfiguracji (typ MM 3.x).
+005E2D	- Nieprawidłowy zęb RAD VL - konieczne jest sprawdzenie usunięcia defektu!
+005E2E	- Wypłaty biegów przedniej i lewej: monitorowanie ruchu koła VL - konieczne jest sprawdzenie, czy wadę naprawiono!
+005E2F	- błędy w ruchu przedniej: błęd identyfikacji kierowcy RAD VL (nieważny RDF) - konieczne jest sprawdzenie poprawki!
+005E31	- błędy w kółach z tyłu: Długotrwałe (więcej sek.) podejrzenia o wystąpienie błędu doprowadziły do przejścia w tryb błędu.
+005E32	- zwrotów w kółach z tyłu: brakuje skrzydła sygnałowego (typu RDF 11i).
+005E33	- błędy w bieganiu, z tyłu: niewłaściwy kierunek sygnału (> 2 ms) - poprawiony typ RDF ?
+005E34	- Z tyłu na lewo: zbyt duża szczelnia.
+005E35	- błędy w biegówce z tyłu: rejestrowana dynamiczna utrata sygnału - konieczne jest sprawdzenie, czy usprawniono wadę!
+005E36	- błędy w biegówkach z tyłu: błędy - monitorowanie wprowadzania sygnałów (noise monitor) - konieczne jest sprawdzenie, czy usprawiedliwiono błąd!
+005E37	- czujnik biegów: niewłaściwy typ DRS lub niewłączony CluType ID7 (typ MM 3.x)
+005E39	- czujnik biegów: błędy wewnętrzne.
+005E3A	- Sensor obrotowy: błędy wewnętrzne.
+005E3B	- błędy w kółkach z tyłu: Brak zęba RAD HL - konieczne jest sprawdzenie, czy usprawniono wadę!
+005E3C	- Wypłaty biegów z powrotem na lewo: monitorowanie ruchu koła Koło HL - konieczne jest sprawdzenie usprawiedliwienia!
+005E3D	- błędy w ruchu kółkowym na lewo: błęd identyfikacyjny kierowcy RAD HL (nieważne wartości sygnału RDF) - konieczne jest sprawdzenie poprawki!
+005E3F	- błędy w kółkach z tyłu: Długotrwałe (więcej sek.) istniejące podejrzenia błędu prowadziły do trybu błędu.
+005E40	- Pęknięcie biegów z tyłu: brakuje flanu sygnałowego (typu RDF 11i).
+005E41	- błędy w biegówce z tyłu: niewłaściwy kierunek sygnału (> 2 ms) - poprawiony typ RDF ?
+005E42	- Płynność skrętu, tylna prawica.
+005E43	- błędy w biegówce z tyłu: dynamiczna utrata sygnału zarejestrowana - konieczne jest sprawdzenie, czy usprawiedliwiono błąd!
+005E44	- błędy w obrębie prawnej: błędy monitorowanie sygnału (noise monitor) - konieczne jest sprawdzenie, czy usprawiedliwiono błąd!
+005E45	- czujnik biegów: błędy wewnętrzne.
+005E46	- F-CAN: wiadomość SYNC (ID 0x80, synchronizacja czujników) nie mogła być wysłana (przesłana przez DSC-SG).
+005E47	- Wylotowy zawór (EV) Po lewej stronie: wykryto masę krótkoterminową.
+005E48	- Wypływowy zawór (EV) Po lewej stronie: niewyraźne błędy.
+005E49	- błędy w kółku biegów z tyłu: Brak zęba RAD HR - konieczne jest sprawdzenie usunięcia defektu!
+005E4A	- błędy w biegów tylnej prawej części: monitorowanie ruchu kołowego HR - konieczne jest sprawdzenie, czy usprawiedliwiono wadę!
+005E4B	- błędy w obrębie prawnej: błęd identyfikacji kierowcy RAD HR (nieważny RDF) - konieczne jest sprawdzenie poprawki!
+005E4D	- błędy w kółach z przodu na prawej stronie: Długotrwałe (więcej sek.) istniejące podejrzenia błędu prowadziły do trybu błędu.
+005E4E	- Płucz biegów, z przodu na prawo: brakuje flanu sygnałowego (typu RDF 11i).
+005E4F	- Płynność ruchu przednia prawica: niewłaściwy kierunek sygnału (> 2 ms) Korekty typu RDF?
+005E50	- Płynność skrętu w przód do prawej strony.
+005E51	- błędy w ruchu kół: dynamiczna utrata sygnału zarejestrowana - konieczne jest sprawdzenie, czy usprawiedliwiono błąd.
+005E52	- błędy w obrębie prawej: błąd - monitorowanie wprowadzania sygnałów (noise monitor) - konieczne jest sprawdzanie, czy usprawniono błąd.
+005E53	- Informacja wpis: Hydrauliczna kontrola zanieczyszczenia: HFC jest aktywna dłużej niż 500 ms i temperatura dysku hamulcowego powyżej granicy 600°
+005E54	- Info wpis: Hydrauliczna kontrola zanieczyszczeń: HFC jest aktywna i temperatura dyski hamulcowej powyżej granicy 700 stopni
+005E55	- błęd CAN: wiadomość LDM_powinięcie_Radmoment_Solwert nieważny
+005E57	- błędy w kółach, z prawej przodu: Brak zęba RAD VR - konieczne jest sprawdzenie usprawiedliwienia.
+005E58	- Wypłynność biegów przed prawej stronie: obserwacja ruchu koła Koło VR - konieczne jest sprawdzenie usunięcia.
+005E59	- błędy w ruchu kół: błęd identyfikacji kierowcy RAD VR (nieważny RDF) - konieczne jest sprawdzenie poprawki.
+005E5A	- błędy w kółkach w ogólnym zakresie: w dłuższej (wiele sekund) obecne podejrzenie błędu z 2 RDF doprowadziło do trybu błędu.
+005E5B	- błędy w kółkach w ogólnym zakresie: w dłuższej kolejności (więcej sek.) istniejący podejrzenie błędu 3-4 RDF prowadziło do trybu błędu.
+005E5C	- błędy biegów w ogólnym zakresie:
+005E5D	- błędy w biegówce ogólne: nieprawdopodobność regulacji ABS.
+005E5E	- błędy w biegówkach: ogólne błędy podczas obserwacji śluzu (lambda).
+005E5F	- błędy w kółkach ogólne: krótkotrwałe (małe sek.) podejrzenie występowania błędów od 2-3 RDF.
+005E60	- Przełącznik hamulcowy: czy sygnał BLS jest prawdopodobny w stosunku do sygnału BS zgłoszonego przez DME - przewód krótki?
+005E63	- Przesłania hamulcowe: monitorowanie BLS stale wysokie.
+005E68	- błędy biegów w kółko: wymiana zamienionych błędów biegów na przedniej osi - konieczne jest sprawdzenie usunięcia!
+005E69	- błędy biegów w kółko: wymiana błędów biegów na tylnej osi - konieczne jest sprawdzenie usunięcia!
+005E6A	- PT-CAN: wiadomość DREHMOMENT_ANF_DSC (ID 0x0B6) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E6B	- PT-Can: wiadomość LENKRADWINKEL (ID 0x0C4) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E6C	- PT-CAN: wiadomość SOLL_MOM_ANF (0xBB) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E6E	- Wypuszczalnia (AV) Po lewej stronie: wykryto masę krótkoterminową.
+005E6F	- Wypuszczalnia (AV) Po lewej stronie: niewyraźne błędy.
+005E71	- Wylotowy zawór (EV) Po prawej stronie: wykryto masowe zamknięcie.
+005E72	- PT-Can: Wiadomość SPECIENCE_RAD (ID 0x0CE) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E73	- Wypływowy zawór (EV) Po prawej stronie: błędy niedostępne.
+005E74	- PT-Can: wiadomość STAT_DSC (ID 0x19E, status DSC) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E75	- PT-Can: Wiadomość PRECZYTA (ID 0x1A0) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E76	- PT-Can: wiadomość WEGSTRECKE (ID 0x1A6) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E77	- PT-Can: wiadomość STAT_RPA (ID 0x31D wyświetlanie napięcia opon) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E78	- Wypuszczalnia (AV) Przednie prawo: niewyraźne błędy
+005E7A	- PT-Can: wiadomość BREMSDRUCK_RAD (ID 0x2B2) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E7B	- PT-Can: wiadomość RADMOM_BREMSE (0xE1) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E7C	5E7F - Wypuszczalnia (AV) Po prawej stronie: wykryto masę krótkoterminową.
+005E7D	- Wypuszczalnia (AV) Po prawej stronie: błędy niewyraźne.
+005E7E	- PT-Can: Wiadomość RAD_TOLERANZ (ID 0x374Rad Tolerance) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E7F	- Wentila (USV1): wykryto masę krótkiego zamknięcia.
+005E80	- Wentila (USV1): niewłaściwy.
+005E81	- Wentila (USV2): wykryto masę krótkiego zamknięcia.
+005E82	- Ventila (USV2): niewłaściwy.
+005E83	- PT-Can: wiadomość NETWORKMANAGEMENT_DSC (ID 0x5A9) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E84	- PT-Can: wiadomość BOS_MELDING_DSC (ID 0x5A9, opakowanie hamulcowe) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E86	- czujnik ciśnienia Mc1: błędy w prądzie napędowej (okoła 1).
+005E8A	- F-CAN: wiadomość REGELEINGRIFF_DSC_AFS (ID 0x11E) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E8B	- F-CAN: Wiadomość SPECIENCE_RAD (ID 0x0CE) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005E8C	- PT-CAN: wiadomość STATUS_ANHAENGER (ID 0x2E4) nie otrzymała
+005E8D	- Senzor: Langzeit-Offsetwert ausserhalb Wertebereich.
+005E8E	- czujnik skrzyżowego przyspieszania: przekroczono zakres pomiaru.
+005E8F	- Sensor nisko przyspieszający: błędy w monitorowaniu wiarygodności
+005E90	- Sensor skrzyżowania: długotrwały ofset przekracza limit.
+005E91	- Sensor skrzyżowego przyspieszenia: wartość, gdy stan jest zbyt duży.
+005E92	- Czerwone czujnik przyspieszenia: błędy w wiarygodności, chociaż jest to nieprawidłowość modelu.
+005E93	- czujnik skrzyżowego przyspieszenia: błędy w możliwości wykonania sygnału podczas obserwacji sygnału (zguba modelu).
+005E96	- Sensor skrzyżowania: oprogramowanie platformy (PSW) - podejrzenie błędu.
+005E97	- Sensor przyspieszania: system uwalniania kontrolera (CRS) - podejrzenie błędu w przejściu pomiaru.
+005E9A	- czujnik prędkości: błędy wskazujące - konieczne jest sprawdzenie usprawnienia.
+005E9C	- czujnik biegów: błędy w wiarygodności w odniesieniu do czujnika skrętu.
+005E9D	- czujnik biegów: przejście pomiarowe.
+005E9F	- Sensor obrotowy: offset przekracza limit podczas zatrzymania.
+005EA0	- Sensor obrotowy: DRS.
+005EA2	- Sensor obrotowy: offset przekracza limit szybkiej rekompensaty.
+005EA3	- Sensor obrotowy: wrażliwość (Gain) przekracza limit.
+005EA4	- Sensor prędkości: offset przekracza limit, w wyniku powolnego odszkodowania.
+005EA5	- Sensor obrotowy: błędy w wiarygodności, mimo że jest to nieprawidłowe.
+005EA6	- czujnik prędkości: błędy w wiarygodności podczas obserwacji sygnału (zguba modelu nie istnieje).
+005EA7	- czujnik biegów: błędy redundancji
+005EA8	- czujnik prędkości: system uwalniania kontrolera (CRS) - podejrzenie błędu w zakresie pomiaru DRS.
+005EA9	- czujnik prędkości: system uwalniania kontrolera (CRS) - podejrzenie błędu w przypadku zamierzonego zakłócenia sygnału (Static BITE).
+005EAC	- czujnik biegów: oprogramowanie platformy (PSW) - podejrzany błąd DRS.
+005EB6	- Szenzor dyskryminacji: w każdym zakresie jest wykryto.
+005EBA	- Lenkwinkelsensor: Lenkwinkel-Signal nur relativ.Rad-Mittenstellung unknown.Lernquadrant aktiv,(Auf Anschlag lenken).ODER LW Signal ungueltig, ODER LW-Status Fehler
+005EBB	- czujnik kątowy kierowcy: potrzebne jest sprawdzenie błędu sygnału.
+005EBD	- Lenkwinkelsensor: sygnał verbleibt auf konstanten Wert.
+005EBE	- Sensor węglowy kierowcy: obszar LWS.
+005EBF	- Sensor z zakrętów, LWS.
+005EC0	- Sensor węglowy: długoterminowa wartość offsetu przekracza limit.
+005EC1	- czujnik skrętu: błędy w wiarygodności z czujnikiem skrętu.
+005EC2	- Informacja: CAN: Oprogramowanie Allrad jest załadowane.
+005EC5	- Sensor skrętu: CAN-messenger, zgłasza błędy
+005EC8	- Sygnał STWA_TOP=ungeltig empfangen.
+005ECB	- Lenkwinkelsensor: sygnał STWA_TOP_COMP w F-CAN-Botschaft LENKRADWINKEL_OBEN (ID C9h) nieprzyjemny.
+005ECC	- Kontrola zejścia wzgórza: MASK/CCC sendet Operation_HDC=ungueltig. (PT-CAN, Bedienung_Fahrwerk ID 398h, Signal OP_HDC).
+005ECD	- Kontrola zejścia wzgórza: MASK/CCC sendet Signal=ungueltig. (PT-CAN, Bedienung_Sonderfunktion ID 228h, Signal ID_SPFN).
+005ECE	- Kontrola zejścia wzgórza: SZL przesyła Signal_Checksumme oder Signal_Alive=ungueltig. (Bedienung_Tempomat ID 194h, Signal CHKSM_CCTR, ALIV_CCTR).
+005ECF	- Kontrola zejścia wzgórza: SZL przesyła Signal_OpPUshButtonAcc=ungueltig. (Bedienung_Tempomat ID 194h, Signal OpPushButtonACC).
+005ED0	- Kontrola zejścia wzgórza: SZL przesyła Signal_OpGapcAcc=ungueltig. (Bedienung_Tempomat ID 194h, Signal OpGapc Acc).
+005ED2	RLS wysyła nieprawidłowe sygnały do wiadomości REGENSOR_WISCHERGESPREEDENCE (PT-CAN, ID 0x226).
+005ED3	- Bremsscheiben-Wischer: SZL wysyła sygnał OP_WISW=ungueltig.
+005ED4	- Nieprawdopodobne regulacje DSC: nieprawdopodatkowość w regulacji wskaźników chciwości (FZR-controlling).
+005ED5	- Nieprzewidywalne ustawienie DSC: brak funkcji awaryjnej hamowania (z powodu nieprzewidywawalnego ustawienia: blokowanie kierowcy jest utrudnione).
+005ED6	- Informacja Eintrag: Langzeitabgleich: LWS-, DRS- und ay-Sensor-Langzeitabgleiche deaktiviert.
+005ED7	- przełącznik wchodzący do ruchu: obserwacja informuje: przełącznik permanent Rueckwaerts.
+005ED8	- Przełącznik do odwrotu wartości: monitorowanie zgłasza: przełącznik permanent preorwaerts.
+005ED9	- PT-CAN: Sygnał STATUS_GEAR_BACKWARDS w Botschaft STATUS/GANG_RUECKWAERTS (ID 3B0h) nieprzewidywalny (verwendet fuer Hill-Hold-Funktion).
+005EDA	- Kodujące warianty: wartość kodująca w EEPROM nie jest dopuszczalna.
+005EDB	- Kodujące odmiany: wartość kodująca poza zakresem wartości.
+005EDC	- Kodowanie wariantów: nie ujawniono wartości kodowania w tym projekcie.
+005EDE	- Wewnętrzny czujnik ciśnienia Mc1: błędy w przewodzie kanał 1.
+005EF9	- Oprogramowanie DSC: ECU-intern: Timeout w fazie uruchomienia oprogramowania.
+005EFA	- Oprogramowanie DSC: ECU-intern: asynchroniczny cykl obliczeniowy (Task)
+005EFB	- Kodowanie wariantów: nie udało się odczytać przełącznika wariantów z EEPROM
+005EFC	- Kodowanie wariantów: brak danych typu pojazdu
+005EFD	- Info wpis: Kodowanie wariantów: Wprowadzono nową wartość kodowania wariantu
+005F06	- DSC-ECU: ECU wewnętrzny: błędny dostęp do wyjścia sterowania wentylem.
+005F10	- Szensownik nie sprawdził przedniej osi.
+005F11	- Szencer nie sprawdza tylnej osi.
+005F12	- łącze z zakładami hamulcowymi: osiągnięcie granicy łączenia przedniej osi
+005F13	- Szybkość opakowania: osiągnięcie granicy opakowania tylnego osi.
+005F14	- osłabienie powłoki hamowania: błędy w wiarygodności. stan osłabienia przedniej siły BBV nie odpowiada obliczonemu wartościom osłabieniu lub wymaganiom zwrotu.
+005F15	- osłabienie opakowania: błędy w wiarygodności. stan osłabienia czujnika BBV nie pasuje do obliczonego osłabiania lub wymaganego odwrotu.
+005F16	- DSC-ECU: ECU wewnętrzny: prędkość kół głównego procesora i koprocesora nie pasuje do siebie
+005F17	- DSC-ECU: ECU błędy: High-end timer (HET) - wystąpił błąd
+005F18	- Kodowanie wariantów: konfiguracja EEPROM FZR: Anhaenger-Schlinger logic_value nieważny w EEPROM.
+005F1A	- Informacja: Zmniejszenie mocy jazdy za pomocą polecenia DSC.
+005F1B	- Informacja: Zmniejszenie mocy jazdy wyłączone przez polecenie DSC.
+005F1C	- Informacja wpis: Aktywne zabiegi hamulcowe w przypadku nadgrzewanych dysków hamulcowych
+005F1E	- Info wpis: Kodowanie wariantów: nie działa logika stabilizacji antenowej na EEPROM
+005F1F	- ARS-ECU: ARS meldet Status ungueltig (Botschaft ID 0x1AC, Signal ST_ARS)
+005F26	- ARS-ECU: błędy ARS alive (powiadomienie ID 0x1AC, sygnał ALIV_COU_ARS)
+005F2B	- PT-Can: wiadomość ANZEIGE_HDC (ID 0x32D) nie mogła zostać wysłana (przesłana przez DSC-SG).
+005F2C	- Kodyzacja wariantów: EEPROM
+005F2F	- EGS-Fehler: EGS przesyła Getriebe_Status=ungueltig ODER Schalthebel=ungueldig ODER Getriebe=negativelift=ungueltige (PT-CAN, ID 0xBA, Signal RPM_GRB_NEGL, ST_GRLV_ACV, ST_GR_GRB).
+005F34	- błąd DME: błąd czasowy lub timeout wiadomości TORQUE_1.
+005F35	- błąd DME: błąd czekowania lub wycofania wiadomości TORQUE_2.
+005F36	- błędy w DME: błąd w sumie czasowej lub wyłączeniu czasu w wiadomości TORQUE_3.
+005F37	DME zgłasza nieprawidłowy status sygnału BREMSSCHALTER.
+005F39	- EKU zespołu rozdzielającego: VG - Pozycja łączenia nieznana.
+005F3A	- Węzeł rozdzielający - ECU: VG - łącze jest w otwartym położeniu - napęd tylny!
+005F3B	- Info wpis: VG-ECU informuje o wstrząskach w dokładności pozycji.
+005F3E	- EKU napędu dystrybucyjnego: wiadomość ST_WEAR_DISK (ID 0x376h): Signal_Lamelle wysyła kod błędu.
+005F41	- Info wpis: EKU dystrybucyjnego napędu: aktywna regulacja awaryjna złączenia z napędem dystrybucyjnym.
+005F44	- łącze: łącze łączące nigdy nie są drukowane
+005F45	- zbyt niski poziom płynności hamulcowej
+005F46	- łączenie: łącze w ciągłym drukowaniu
+005F48	- Kombi: Kombi nadaje czas lub temperaturę = nieważne (PT-CAN, ID 0x310, signal TEMP_EX,T_SEC_COU_REL).
+005F49	- Kombi: Kombi sendet Kilometerstand unweltig (PT-CAN, ID 0x330, Signal MILE_KM)
+005F4A	- Kombi: kombi przesyłają obciążenie przednie lub tylne bez znaczenia.
+005F4B	- Kombi: Kombi przesyła status_handbrake_switch=falsowy (PT-CAN, ID 0x1B4, signal ST_IDLI_HABR).
+005F4F	- Węzeł (USV2): uszkodzony napięcie węża (nieprawidłowe działanie) - uszkodzone łączenie przewodu czy końcowy etap ?
+005F50	- Wentiły ogólne: błędy nadtemperatury.
+005F51	- Hydrauliczny asystent hamulcowy: wpis EEPROM nieważny (HPS, HVV).
+005F52	- błąd CCC/MASK: CCC zgłasza nieprawidłowe sterowanie_kontrolę ciśnienia opon
+005F53	- HFC: HFC jest aktywny dłużej niż 500 ms, a temperatura dysku hamulcowego jest powyżej granicy.
+005F54	- HFC: HFC jest aktywny i dysk hamulcowy jest powyżej granicy.
+005F55	- Sygnał WMOM_BRK_DIFF_TAR nieprzyjemny.
+005F56	- CAS: CAS sendet Signal KL_15 ungueltig oder Signal KL _R ungueltig or Unplausibilitaet zwischen Signal KL__15 und Wakeup Signal (PT-Can (ID 0x130h),Signal ST_KL_R,ST_KL _15).
+005F5D	- elektron. wypełnienie hamulca: wpis EEPROM funkcji EVB nieważny
+005F5E	- Wyświetlacze dysków hamulcowych: EEPROM wpis nieważny
+005F5F	- Asystent jazdy górskiej: EEPROM wpis nieważny
+005F60	- Wartość kodowania nie pasuje do pojazdu
+005F61	- AFS: AFS meldet Status ungueltig (Botschaft ID 0x1FC, Signal ST_FN_AFS))
+005F6F	- błąd DME: DME przesyła bieżący moment bez wartości (PT-CAN, ID 0xA8, signal TORQ_AVL).
+005F70	- błąd DME: status przełącznika jest nieprawidłowy (PT-CAN, ID 0xA8, sygnał ST_SW_CLT).
+005F71	- błąd DME: DME przesyła torem_aktuelles_minimum=nieważny (PT-CAN,ID 0xA9, Signal TORQ_AVL_MIN).
+005F72	- błąd DME: DME wysyła torę_aktuelles_maximum=nieprawidłowa (PT-CAN,ID 0xA9, signal TORQ_AVL_MAX)
+005F73	- błąd DME: DME przesyła wartość biegu (PT-CAN, ID 0xA9, Signal TORQ_AVL_SPAR_POS).
+005F74	- błąd DME: DME przesyła wątek gazowy (PT-CAN, ID 0xAA, signal ANG_ACPD).
+005F75	- błąd DME: DME wysyła torem torów (PT-CAN, ID 0xAA, Signal TORQ_DVCH)
+005F76	- błąd DME: DME przesyła wartość prędkości = nieprawidłowy (PT-CAN ID 0x0AA, sygnał RPM_ENG).
+005F77	- błąd DME: DME przesyła wartość biegu (PT-CAN, ID 0xA8, sygnał ST_RCPT_ENG_DSC).
+005F78	- błąd DME: DME nadaje status silnika = nieprawidłowy (PT-CAN, ID 0xA8, sygnał ST_RCPT_ENG_DSC).
+005F79	- Moduł przyczepowy: Anhaenger-Signal ungueltig
+005F7A	- czujnik prędkości: błąd DRS związany z DRS_1.
+005F7B	- czujnik prędkości: błąd DRS związany z DRS_2.
+005F7C	- DSC-ECU: ECU wewnętrzny: procesor VAFS: interfejs VAFS SP
+005F7D	- DSC-ECU: ECU wewnętrzny: procesor VAFS: błędny dostęp do pamięci do kontrolera VAFS.
+005F7E	- DSC-ECU: ECU wewnętrzny: procesor VAFS: ADC błędy kalibracyjne kontrolera VAFS
+005F7F	- DSC-SG: wewnętrzny SG: procesor VAFS: ADC konwersja startowa w kontrolerze VAFS.
+005F80	- DSC-ECU: ECU wewnętrzny: procesor VAFS: ADC
+005F81	- DSC-ECU: ECU wewnętrzny: procesor VAFS: błędy w przenoszeniu oprogramowania (ASW-PSW).
+005F82	- DSC-ECU: ECU wewnętrzny: procesor VAFS: ogólny błąd HSW z kontrolerem VAFS.
+005F83	- DSC-ECU: ECU wewnętrzny: procesor VAFS: błędy w sprzęcie CAN kontrolera VAFS.
+005F84	- DSC-ECU: ECU wewnętrzny: procesor VAFS: CAN
+005F85	- DSC-ECU: ECU wewnętrzny: procesor VAFS: CAN błędy sygnałowe z kontrolera VAFS.
+005F86	- DSC-ECU: ECU wewnętrzny: procesor VAFS: Całkowity błąd VAFS w kontrolerze VAFS
+0060AC	- Wyświetlanie napięcia opon: nieprawdopodobne dane kodujące RPA
+0060AD	- wyświetlenie napięcia opon: dane standaryzacyjne RPA nie są wiarygodne
+0060AE	- Wyświetlenie napięcia: dane RPA-FASTA nie są wiarygodne.
+0060AF	- Wykaz napięcia: RPA nie działa z powodu zbyt dużej różnicy wiatru na przedniej osi.
+0060B0	- Wynik napięcia: RPA nie działa z powodu dużej różnicy wiatru na tylnej linii.
+006D8D	- pompę do ruchów: wykryto krótki zakres silnikowych na masie (MRsc)
+006D8E	- pompę do ruchu: wykryto nadciśnienie silnika (MRol)
+006D94	- DSC-ECU: wewnętrzny ECU:
+006D95	- DSC-ECU: wewnętrzny ECU:
+006D96	- DSC-ECU: wewnętrzny ECU:
+006D97	- DSC-ECU: wewnętrzny ECU:
+006D9A	- przednie lewice: przewód napędowy: krótki przewód po masie lub uszkodzonym czujniku
+006D9B	- przednie lewice: przewód czujnika: przełączenie po masie, przerwanie przewodu, brak zasilania, uszkodzony czujnik
+006D9C	- przednia lewica: przewód czujnika: przełączenie do UBatt, uszkodzony czujnik
+006D9D	- Z tyłu: przewód napędowy: krótki przełączenie po masie lub uszkodzonym czujniku
+006D9E	- Z tyłu: przewód czujnika: wstrzymanie się po masie, przerwanie przewodu, brak napędu, uszkodzenie czujnika
+006D9F	- Z tyłu: przewód czujnika: przełączenie do UBatt, sensor uszkodzony
+006DA0	- Płynność biegów z tyłu na prawo: przewód napędowy: krótki zakres po masie lub uszkodzonym czujniku
+006DA1	- Węzeł obrotowy z tyłu na prawo: przewód czujnika: przełączenie po masie, przerwanie przewodu, brak napędu, uszkodzenie czujnika
+006DA2	- Węzeł obrotowy z tyłu na prawo: przewód czujnika: przełączenie do UBatt, uszkodzony czujnik
+006DA3	- przednia prawica: przewód napędowy: krótki zakres po masie lub uszkodzonym czujniku
+006DA4	- przednia prawica: przewód czujnika: przełączenie po masie, przerwanie przewodu, brak zasilania, uszkodzenie czujnika
+006DA5	- Płucznik z przedniej prawej strony: przewodnik czujnika: przełączenie do UBatt, uszkodzony czujnik
+006DAB	- Sensor ciśnienia przedniej lewej: błędy w prądzie napędowej.
+006DAD	- Czujnik ciśnienia przedniej lewej: błędy w przewodzie 1.
+006DB5	- Sensor ciśnienia, wstecz: błędy w prądzie.
+006DB7	- Czujnik ciśnienia.
+006DC0	- czujnik prędkości: nie jest możliwe kalibracja offsetu, ponieważ wartość prędkościowa znajduje się poza zasięgiem wartości (typu DRS MM3x).
+006DC1	- czujnik prędkości: wystąpił błąd przy użyciu dostępu EEProm (typu MM3x DRS).
+006DC2	- czujnik prędkości obrotowej: wystąpiło zbyt wiele nieprzyzwoitych wartości prędkościowych w czasie kalibracji prędkość prędkościa (typu MM3x DRS).
+006DC3	- czujnik drogowy: nowy czujnik DRS- rozpoznawany.
+006DC4	- Kodowanie wariantów: nieważne.
+006DC8	- Lenkwinkelsensor: sygnał ALIV_COU_STWA_TOP w F-CAN-Botschaft LENKRADWINKEL_OBEN2 (ID 0xC9) empfangen.
+006DC9	- Informacja: CCC Testujący oprawę taśm aktywny (puszcz)
+006DCA	- InfoWpis: Nie udało się przeprowadzić badania CCC (Bosch)
+006DCB	- CAN: Botschaft TORQUE_3 (ID 0xAA) Sygnał ST_CLCTR_V nieprzejemny.
+006DCF	- CAN-Botschaft/ Luftfeder: sygnał HGLV_RH_AISP w CAN-Boschaft HOEHENSTAND_LUFTFEDER ungueltig.
+006DD0	- CAN-Botschaft/ Luftfeder: sygnał ALIV_AISP w CAN-Batschaft HOEHENSTAND_LUFTFEDER nieprzyjemny.
+006DD1	- ECU: niedobór prędkości przejazdu z High End Timer HET (np. spowodowany niewłaściwymi czynnikami wstępnie skalowanymi z HET).
+006DD2	- ECU: nieprzyjemny cykl pracy High End Timer HET (HetPin 14 został przetestowany za pomocą testu operacyjnego.
+006DD3	- skręty z przodu na lewo: błędy w porównaniu prędkości skrętu z przodu (MonCTM) i drugiej ścieżki (AS/SCON).
+006DD4	- Pogoda z tyłu na lewo: błędy w porównaniu prędkości z tyłu (MonCTM) i drugiej ścieżki (AS/SCON).
+006DD5	- Pogoda z tyłu: błędy w porównaniu prędkości z tyłu (MonCTM) i drugiej ścieżki (AS/SCON).
+006DD6	- przednia prawica: błędy w porównaniu prędkości przedniej prawicy (MonCTM) i drugiej ścieżki (AS/SCON).
+006DD7	Signal ST_RSTA w CAN Bostchaft GETRIEBEDATEN nieprzyjemny.
+006DE7	- Błąd: sygnał osadzania siedzeń.
+006DE8	- błąd AFS: wiadomość EXCH_AFS_DSC sumy czekowej lub liczebności nieprawidłowa.
+006DEC	- błąd AFS: sygnał RTR_PO_AVL w wiadomości wymiana_AFS_DSC (ID: 0x118)
+006DF1	- Kodujące warianty EEPROM Konfiguracja VHC nieprawidłowa
+006DF2	- błędy napędu: sygnał ST_MOD_GRB w CAN wiadomość dane napędu nie do wiedzy
+006DF3	- ECU wewnętrzny: niezgodne z wersjami VAFS (Value Added Function Server)
+006DF4	- stażystka ECU: VAFS (Serwer funkcji dodanej wartości) Transfer Timeout
+006DF5	- ECU wewnętrzny: VAFS (Value Added Function Server)
+006DF6	- ECU wewnętrzne: VAFS (value added function server) ogólne błędy
+006DF7	- CanSysMessageBESCHL_DATENTimeOut CanSys - wiadomość 0x2B3 nie wysłana (XMT)
+006DF8	- pompę zwrotną: wykryto błędy w szybkim przejściu (FWsc)
+006DF9	- pompę przewodową (RFP): średnia prędkość obrotu jest zbyt niska mimo sterowania (RFP nie działa).
+006DFA	- pompę ruchów (RFP): zmierzona prędkość obrotu przy nadmiernym sterowaniu.
+006DFB	- Pompa odwrotowa: MRD
+006DFC	- DSC-ECU: ECU wewnętrzny: System IC konfiguracja do sterowania CCC nie jest możliwa
+006DFF	- DSC-ECU: ECU wewnętrzny: pufer RAM dla parametrów nieważny
+006E00	- CAN: Wiadomość AFS_DSC_2 (ID 0x120) Sygnał StatusWiele wartości_AFS_DSc_2 błędy
+006E01	- CAN: Botschaft AFS_DSC_2 (ID 0x120) Sygnał TARVL_VARI nieprzyjazny.
+006E03	- CAN: Botschaft AFS_DSC_2 (ID 0x120) Sygnał ST_INFO_AFS nieprzyjazny.
+006E04	- czujnik biegów: niewłaściwy typ DRS (DRSMM3.22 z AFS lub DRSMM3.8 bez AFS)
+006E05	- błąd VarCod: wykrycie AFS: nie można inicjować AFS (kod Var nie został przeczytany w odpowiednim czasie).
+006E0D	- Wewnętrzny czujnik ciśnienia Mc1: Temperatura czujnika ciśnienia na głównym cylindrze 1 poza wolnym obszarem
+006E0E	- czujnik temperatury wewnętrznej: wiarygodność pomiędzy MC1 a NTC
+006E0F	- DCC: błędy w interfejsie z instrumentem kombinowym
+006E11	- DCC: Prędkość nadmiaru
+006E12	- DCC: Uprawnienie się w trakcie przejścia
+006E13	- DCC: brak obowiązujący w chwili obecnej
+006E14	- DCC: żądanie przyspieszenia nie jest obecnie dozwolone
+006E15	- DCC: Regulator nie zareagował na warunek wyłączenia
+006E16	- DCC: błędy parametrowe
+006E17	- DCC: Gradient brak wymóg zbyt duży
+006E18	- DCC: Gradyent zwiększenie wymogu przyspieszenia
+006E19	- DCC: Nie oczekuje się zgody
+006E1B	- PT-CAN: wiadomość ANF_RADMOM_PT (ID 0xBF) nie mogła zostać wysłana (przesłana przez DSC-SG).
+006E1C	- PT-CAN: wiadomość ANZEIGE_ACC_DCC (ID 0x193) nie mogła zostać wysłana (przesłana przez DSC-SG).
+006E1D	- błąd DME: nieprawidłowy kontynent otrzymanej wiadomości DME RADMOM_PT_1.
+006E1E	- błąd w DME: nieprawidłowa suma czekowania otrzymanej wiadomości DME RADMOM_PT_1.
+006E1F	- błąd DME: nieprawidłowy odbiór otrzymanej wiadomości DME RADMOM_PT_2.
+006E20	- błąd w DME: nieprawidłowa suma czekowania otrzymanej wiadomości DME RADMOM_PT_2.
+006E21	- błąd DME: DME nadaje ST_INTF_PT=nieprawidłowy (PT-CAN, RADMOM_PT_1, ID 0xB4).
+006E22	- błąd DME: DME nadaje ST_PENG=nieprawidłowy (PT-CAN, RADMOM_PT_1, ID 0xB4).
+006E23	- błąd DME: DME przesyła WMOM_PT_AVL=nieprawidłowy (PT-CAN, RADMOM_CT_1, ID 0xB4).
+006E24	- DME-error: DME nadaje ANG_ACPED_REAL=nieprawidłowy (PT-CAN, RADMOM_PT_1, ID 0xB4).
+006E25	- DME-error: DME nadaje WMOM_PT_MAX=nieprawidłowy (PT-CAN, RADMOM_CT_2, ID 0xAC).
+006E26	- błąd DME: DME przesyła WMOM_PT_MIN_LOW=nieprawidłowy (PT-CAN, RADMOM_CT_2, ID0xAC).
+006E30	- Wewnętrzny czujnik ciśnienia, Mc1: nieprawidłowa wiarygodność czujnika ciśnienia z BLS.
+006E31	- Wewnętrzny czujnik ciśnienia Mc1: nieprawidłowa plawizybilność trzech czujników ciśnienia BLS.
+006E32	- Wewnętrzny czujnik ciśnienia, Mc1: błędy offsetowe.
+006E33	- Wewnętrzny czujnik ciśnienia, Mc1.
+006E34	- Czujnik ciśnienia przedniej lewej AcmMonPs
+006E36	- Sensor ciśnienia z tyłu na lewo
+006E38	- błęd CAN: ECBA wiadomość SCHWELLWORT ZAŁACZENIE Bremsy nieprawidłowe (ID 0x0D5)
+006E41	- Sensor druku łączy wirusy AcmMonPsTpFL
+006E42	- Sensor draku wskazuje linki Testpuls AcmMonPsTpRL
+006E48	- PT-CAN: wiadomość DREHMOMENT_ANF_STE (ID 0x0B1) nie mogła zostać wysłana (przesłana przez DSC-SG).
+006E49	- PT-CAN: sygnał ST_BDOW_TYR w Botschaft STAT_RDC (ID 0x31C)
+006E4A	- Wentila relea: VR nie wyłączona, podczas gdy watchdog jest zatłoczony (FSA)
+006E4B	- Wentila USV2: krótkie zakończenie VPRE.
+006E4C	- ECU wewnętrzny: System IC Watchdog Oscillator błędy
+006E4D	- Rueckfoerderpumpe: fałszywe rozpoznanie sygnału MRAuC
+006E4E	- pompę zwrotną: błędów przełącznika do otwarcia (FWS)
+006E4F	- Pompa odwrotna: nie udało się przeprowadzić badania MRG
+006E50	- pompę odwrotną: błąd przeciążenia (FWol)
+006E51	- pompę zwrotną: wyłączenie wyłączone (FWint)
+006E52	- DCC: poziom 2 wyłączenia ( brak reakcji na poziom 1 wyłączenia)
+006E53	- DCC: błędy w przyczepie sterowym (SZL)?
+006E54	- Kodowanie wariantów: nieważna wartość wariantów powoduje wygaszenie czasu podczas wymiany parametrów
+006E55	- Kontrola zapału hamulcowego Ventil Driver IC wykrywa błędy w przewodzie (line short to Ubatt, GND or open line)
+006E56	- Sensor z lewej strony błędy w przewodzie (line short to Ubatt, GND or open line)
+006E57	- czujnik z prawej strony (line short to Ubatt, GND or open line)
+006E58	- czujnik prędkości: blok informacyjny nie jest w pełni odbierany (DRS Typ MM 3.x)
+006E59	- Płuszczność pomiędzy pedałem jazdy a LDM nieważna
+006E60	- błąd CAN: ECBA przesłanie wymaganie biegów brak nieprawidłowy (ID 0x0D5)
+006E61	- EEPROM Konfiguracja zapału hamulcowego nieprzydatne
+006E62	- błędy w trakcie obserwacji zapału hamulcowego
+006E63	- błąd w ścieżce monitorowania czujnika w klatce powietrza hamulcowej po lewej stronie
+006E64	- błędy w śledzieniu czujnika z prawej skrzyni powietrza hamulca
+006E65	- ACSM podpowiada, że matka z siedzibą jest uszkodzona.
+006E66	- ACSM kierownicy zgłaszają uszkodzoną siedzibę.
+006E67	- ACSM kierowcy zgłaszają uszkodzoną siedzibę, przerwę w przewodzie lub krótki wykończenie.
+006E68	- system sterowania ACSM: nieodefiniowane kodowanie w sygnale ERR_MT_SEAT_DR (przesłanie SITZBELEGATION_GURTKONTAGE, 0x2FA).
+006E69	- ACSM podpowiada, że matracy kierowcy są uszkodzone.
+006E6A	- ACSM kierownictwo zgłasza wadę pasażera.
+006E6B	- nieważne w sygnale CLAS_WGH_SEAT_DRV. ACSM Urząd kontrolny informuje o nieistnieciu błędów w identyfikacji siedzeń w sygnałie ERR_MT_SEAT _DR (message SITZBELEGATION_GURT CONTAGES, 0x2FA).
+006E6C	- system sterowania ACSM: nieważny w sygnale ERR_MT_SEAT_DR (sms SITZBELEGATION_GURTKONTAGE, 0x2FA).
+006E75	- Ldm LdmAnfRadmomBremseCtrTaoSsmInvalid LDM - Wiadomość sterowanie_przejmowanie SSM nieważne
+006E76	- ABP LdmAnfRadmomBremseCtrRducAiclBrsyInvalid LDM - Wiadomość Cntr_RDUC_AICL_BRSY_nieważna
+006E77	- ABA LdmAnfRadmomBremseDbcParmtrEnb DbcParamtrEnb Signal nieważny
+006E78	- ECU wewnętrzny: oprogramowanie resetowe w czasie wyłączania lub wyłączania
+006E79	- UZ napędowy napędu: zbyt niski na próbkę.
+006E7B	- DSC-ECU: ECU wewnętrzny: procesor VAFS: ADC samotestowanie kontrolera VAFS
+006E80	- DCC: nadgrzewanie hamulca podczas hamowania ECBA
+006E81	- błędy w przewodzie z kolei
+006E82	- błędy w przewodzie, opakowanie hamulcowe
+006E83	- PT-CAN: sygnał ST_IND_FLTR w wiadomości STAT_RDC (ID 0x31C) nieważny (przekaźnik RDC)
+006E84	- DCC: błędy w czytaniu danych EEPROM
+006E85	- LDM wymóg biegówki hamulca błędy
+006E86	- LDM: USV podgrzewany węzeł w czasie ECBA regulacja
+006E92	- Informacja o podatkach została zakodowana na DCC, ale otrzymała wiadomości z LDM
+006E94	- Jednostka hydrauliczna wewnętrzna:
+006E9B	- EEPROM Configuration FZR Fdb wartość EEPROM nieprzyzwoita (interwencja hamulcowa)
+006E9C	- ABA/ABP: EEPROM - Wpis nieważny
+006F4B	- LDM błędy: żywe błędy.
+006F50	- CAN-message SITCELATION_GURTCONTACTS (ID 0x2FA) nieprzyjmuje lub fałszywy przekaz
+006F51	- CAN-message/ Air Feeder: Nieprzyjmuje wiadomości HOEHENSTAND_LUFTFEDER
+006F53	- F-CAN: wiadomość status_parts_AFS_DSC_2 (ID 0x120) fałszywa długość wiadomości (DLC) ][przekaźnik: AFS].
+006F54	- F-CAN: wiadomość status_parts_AFS_DSC_2 (ID 0x120) Alivecounter fałszywa. ][Sender: AFS].
+006F56	- PT-CAN: wiadomość RADMOM_PT_1 (ID (0xB4) nie otrzymała
+006F57	- PT-CAN: Przesłanie RADMOM_PT_2 (ID (0xAC) nie otrzymało [przekaźnik: DME]
+006F63	- PT-CAN: Przesłanie STAT_RDC (ID 0x31C) Przesłana nieprzejęta lub błędna długość przesłania (przesyłka RDC)
+006F64	- PT-CAN: Podejrzewa się, że przewody zostały przerwane
+006F65	- PT-CAN: Wiadomość STAT_KOMBI (ID 0x1B4) fałszywa kwotę czekową lub błędy w zaliczeniu
+00D347	- Autobus-Off lub błędy inicjacji.
+00D34B	- F-CAN: "BusOff" lub "eror inicjalizacji".
+00D34C	- Całkowity błąd CAN.
+00D34D	- F-CAN: Cały błąd CAN.
+00D354	- PT-CAN: nieprzyjmuje wiadomości TORQUE_1 (ID 0xA8) lub błędna długość przekazu (DLC) ][przekaźnik: DME].
+00D355	- PT-CAN: nieprzyjmuje wiadomości TORQUE_2 (ID 0x0A9) lub fałszywy dług przekazu (DLC) ][przekaźnik: DME].
+00D356	- PT-CAN: wiadomość TORQUE_3 (ID 0xAA) nie otrzymana lub fałszywa długość przekazu (DLC) ][przekaźnik: DME].
+00D358	- PT-CAN: wiadomość GETRIEBEDATEN (ID 0xBA) nie otrzymała (od DSC-SG).
+00D359	- F-CAN: Przesłanie LENKRADWINKEL_OBEN (ID 0x0C9) nie otrzymało (od DSC-SG).
+00D35A	- PT-CAN: Nie otrzymujemy wiadomości KLEMMENSTATUS (ID 0x130).
+00D35C	- PT-CAN: Nie otrzymujemy wiadomości STAT_KOMBI (ID 0x1B4).
+00D35D	- PT-CAN: nie otrzymujemy wiadomości STAT_AFS (ID 0x1FC).
+00D35E	- PT-CAN: wiadomość A_TEMP_RELATIVZEIT (ID 0x310) nie otrzymuje [przekaźnik: Kombi].
+00D35F	- PT-CAN: nie otrzymujemy wiadomości STAT_ARS (ID 0x1AC).
+00D360	- PT-CAN: wiadomość KILOMETERSTAND (ID 0x330) nie otrzymuje.
+00D361	- PT-CAN: Nie otrzymujemy wiadomości PRAWDZENIE NUMER (ID 0x380) [przesyłkownik:CAS]
+00D362	- błęd CAN: nie otrzymuje wiadomości FAHRZEUGTYP (ID 0x388).
+00D363	- PT-CAN: Wiadomość PRZYTAJĄCY ĆWERK (ID 0x398) nie otrzymała (od DSC-SG).
+00D364	- PT-CAN: wiadomość NETWORKMANAGEMENT (ID 0x480) nieprzyjmuje lub błędna długość wiadomości (DLC).
+00D365	- PT-CAN: Nie otrzymujemy wiadomości BOS_RUECKSTELLING (ID 0x5E0)
+00D367	- F-CAN: Nie otrzymuje wiadomości EXCH_AFS_DSC (ID 0x118) (od DSC-SG).
+00D36A	- PT-CAN: Przesłanie STAT_SOLL_MOM_UMSETZING (ID 0x0BC) nieprzyjmuje lub fałszywa długość przesłania (DLC).
+00D36B	- PT-CAN: Przesłanie ST_WEAR_DISK (0x376) nie otrzymała lub błędna długość przesłania.
+00D36D	- CAN: Przesłanie BEDIENING_TEMPOMAT (ID 0x194) nie otrzymała lub błędna długość przesłania (DLC).
+00D36E	- CAN: Wiadomość BEDIENING_WISCHER (ID 0x2A6) nieprzyjmuje lub błędna długość wiadomości (DLC).
+00D36F	- F-CAN: Przesłanie CLU1_VDA (ID 0x0D8) nieprzejęte lub błędne długoterminowe przesyłanie (DLC)
+00D370	- F-CAN: Przesłanie CLU2_VDA (0x0E3) nieprzejęte lub błędna długość przesłania (DLC).
+00D371	- F-CAN: Przesłanie CLU3_VDA (0x0F4) nie otrzymało się lub błędna długość przesłania.
+00D372	- F-CAN: Przesłanie CLU_St_VDA (ID 0x165) nieprzejęte lub błędna długość przesłania (DLC).
+00D374	- PT-CAN: wiadomość STAT_GANG_RUECKWAERTS (ID 0x3B0) nieprzyjmująca lub fałszywa długość przekazu (DLC). [SenderLM]
+00D375	- czujnik prędkości: nadajnik CAN informuje o błędach. (DRS Typ MM 3.x)
+00D376	- czujnik prędkości: nadajnik CAN informuje o błędach. (DRS Typ MM 3.x)
+00D377	- czujnik prędkości: nadajnik CAN informuje o błędach. (DRS Typ MM 3.x)
+00D378	- czujnik prędkości: nadajnik CAN informuje o błędach. (DRS Typ MM 3.x)
+00D379	- Czujnik prędkości: sumę czekową wiadomości jest fałszywa.
+00D37A	- Czujnik prędkości: sumę czekową wiadomości jest fałszywa.
+00D37B	- Czujnik prędkości: sumę czekową wiadomości jest fałszywa.
+00D37C	- Czujnik prędkości: sumę czekową wiadomości jest fałszywa.
+00D37D	- PT-CAN: Przesłanie PRZEDNIE (0x226) nieprzyjmuje lub błędna długość przesyłania (DLC) [wyśląca: czujnik deszczu]
+00D37E	- PT-CAN: wiadomość BEDIENING_SONDERFUNKTION (0x228) nieprzyjmuje lub błędna długość wiadomości (DLC) [transmitter: CCC,MASK]
+00D382	- PT-CAN: wiadomość ANF_RADMOM_BREMSE (ID 0xD5) nieprzyjmuje lub fałszywa długość przekazu (DLC)
+00D383	- LDM: błędy w sumie czekowej
+00FFFF	nieznane miejsce błędu

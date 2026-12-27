@@ -1,0 +1,53 @@
+440000	DSM: Nieprawidłowe przewody.
+440001	DSM: Nieprawidłowe przewody.
+440002	DSM: Niewłaściwe przepływy.
+440010	DSM: błędy wewnętrzne.
+440011	DSM: błędy wewnętrzne.
+440012	DSM: błędy wewnętrzne.
+440013	DSM: Wewnętrzne błędy.
+440014	DSM: Wewnętrzne błędy.
+440015	DSM: wewnętrzne błędy.
+440016	DSM: błędy wewnętrzne. błędne modulacje częstotliwości lub rozmiaru pulsu
+440017	DSM: błędy wewnętrzne.
+440018	DSM: Władze wewnętrzne.
+440019	DSM: wewnętrzne błędy.
+440020	DSM: wewnętrzne błędy. brak wartości porównywalnych
+440021	DSM: wewnętrzny błąd.
+440022	DSM: Władze wewnętrzne.
+440030	DSM: Nie można dotrzeć do pozycji docelowej.
+440031	DSM: Nie można dotrzeć do pozycji docelowej.
+440032	DSM: Pozycja docelowa nie jest osiągalna.
+440033	DSM: Pozycja docelowa nie jest dostępna.
+440034	DSM: Pozycja docelowa nie jest osiągalna.
+440040	DSM: Nieprawidłowe zdarzenie.
+440041	DSM: Nie spełnione warunki programowania
+440042	DSM: Błąd zdarzenia: własne wpisanie P w wyniku braku informacji HCP
+440043	DSM: DSM błędy w trakcie trwania treningu
+440044	DSM: Błąd zdarzenia. EWS nieuprawnione
+440045	DSM: Niewykonane kalibracja lub niewykonanie rutyny.
+440046	DSM: Wpadki zdarzenia: napięcie podczas przeniesienia bloku parkingowego
+440047	DSM: Niewykonalny wynik zdarzenia.
+EE4400	DSM: HL-CAN: błędy w komunikacji
+EE5401	Przesłanie (dane HCP, 0x300) brakuje, odbiorca DSM, nadawca HCP
+EE5402	Przekaz (dane HCP, 0x300) nie aktualny, odbiorca DSM, nadawca HCP
+EE5403	Wiadomość (dane HCP, 0x300) Kłamna kwota dowodu, odbiorca DSM, nadawca HCP
+EE5404	Brakuje wiadomości (Hydryka, 0xB2), odbiorca DSM, nadawca HIM
+EE5405	Brak wiadomości (ETEI Hybrid General Status 1, 0xB4) odbiorca DSM, nadawca HCP
+EE5406	Brakuje wiadomości (status klawiatury hybrydowej, 0x130) odbiorca DSM, nadawca HIM
+EE5407	Wiadomość (statucja klawiatury hybrydowej, 0x130) nie aktualna, odbiorca DSM, nadawca HIM
+EE5408	Wiadomość (statu hybrydowego klementu, 0x130) Kłamna suma dowodu, odbiorca DSM, nadawca HIM
+EE5409	Brakuje wiadomości (PPEI_Vehicle_Speed_and_Distance, 0x3E9), odbiorca DSM, nadawca DME
+EE5410	Przesłanie (KOMBI_39Fh, 0x39F) brakuje, odbiorca DSM, nadawca HIM
+EE5411	Brak wiadomości (HGM100, 0x396), odbiorca DSM, nadawca HIM
+EE6C00	Schnittstelle HCP (SL_POSN_RQ, 0x300): Signal ungultig
+EE6C01	Schnittstelle HIM (KM_KI, 0x396): Signal ungultig
+EE6C02	Schnittstelle HIM (ST_KL_15_HYB, 0x130): Signal ungultig
+EE6C03	Schnittstelle HIM (DAT_ZEIT_JAHR, 0x39F): Signal ungultig
+EE6C04	Schnittstelle HIM (DAT_ZEIT_MONAT, 0x39F): Signal ungultig
+EE6C05	Schnittstelle HIM (DAT_ZEIT_TAG, 0x39F): Signal ungultig
+EE6C06	Schnittstelle HIM (V_WHL_RRH_HYB, 0xB2): Signal ungultig
+EE6C07	Schnittstelle HIM (V_WHL_RLH_HYB, 0xB2): Signal ungultig
+EE6C08	Schnittstelle HIM (V_WHL_FRH_HYB, 0xB2): Signal ungultig
+EE6C09	Schnittstelle HIM (V_WHL_FLH_HYB, 0xB2): Signal ungultig
+EE6C10	Schnittstelle DME (VehSpdAvgNDrvnV, 0x3E9): Signal ungultig
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,357 @@
+005D8C	Pompa powrotowa: - błąd w potwierdzeniu z UM: RFP ON ale exp. OFF-line przerwanie ?
+005D8D	Pompa powrotna: - zatrzymaj. błąd przy uzyskaniu potwierdzenia poza UM: RFP OFF ale exp. ON - def.
+005D8E	pompa powrotna: - spowolnienie czasu zbyt krótkie.
+005D8F	Pompa zwrotna: - Uwolnienie cyklu napędu pompy, brak wad: dowód dobrego testu.
+005D90	Wypłata z powodu zbyt wielu awarii zaworu (monitor zaworu) - Wypłatanie bezpiecznika ?
+005D91	węzeł Relay: FR wyłączony, Relay nie włącza się podczas badania FSA.
+005D92	Relaj zaworu: informacje z VRA za pośrednictwem SPI nie mają wpływu podczas badania FSA.
+005D93	podłączenie zaworu: średni lub wysoki obwód krótki ohmiczny UVR lub zaworu po uzyskaniu znaczenia w badaniu FSA.
+005D94	Węzeł Relay: FR przyłączony. Relay nie wyłącza się podczas badania FSA.
+005D95	Relaj zaworu: FR wyłączony, UVR podczas badania FSA zbyt niskie (w porównaniu z UZ); Wady w bezpieczniku!
+005D96	Węzeł Relay: wykryto zbyt krótki UZ w cyklicznym badaniu zaworu i relaje (cvrt).
+005D97	podłączenie zaworu: średnie lub wysokie krótkość oświetlenia UVR lub podłączenia zaworu na ziemi podczas badania cyklicznego podłączenia awaryjnego (cvrt).
+005D98	Inlet valve (IV) front left - cyclic valve and relais test.
+005D99	inlet valve (IV) front left - general error.
+005D9B	zawór wejściowy (IV) przedni lewej - napięcie zaworu wadliwe (głupie odpływające) - łączenie drutu lub uszkodzenie wyjścia ?
+005D9D	Outlet valve (OV) front left - Error on (CVRT) cyclish valve and relais test.
+005D9E	outlet valve (OV) front left - general error.
+005DA1	Inlet valve (IV) front right - Error on (CVRT) cyclish valve and relais test.
+005DA2	wjazd (IV) przednia prawica - ogólny błąd.
+005DA6	Outlet valve (OV) front right - Error on (CVRT) cyclish valve and relais test.
+005DA7	outlet valve (OV) front right - general error.
+005DAA	zawór wejściowy (IV) tylna lewej - błęd włączony (CVRT) próba przepływu zaworu i odruchu.
+005DAB	inlet valve (IV) rear left - general error.
+005DAD	zawór wejściowy (IV) tylny lewy - napięcie zaworu wadliwe (błąd drukowania) - wiązanie drutu lub wadliwy wyjście ?
+005DAF	zawór wyjściowy (OV) tylna lewej strony - błąd włączony (CVRT) próba cyklicznego zaworu i odruchu.
+005DB0	outlet valve (OV) rear left - general error.
+005DB3	zawór wejściowy (IV) tylna prawica - błąd włączony w (CVRT) badanie zaworu cyklicznego i przekaźnika.
+005DB4	zawór wejściowy (IV) tylne prawo - ogólny błąd.
+005DB8	Węzeł wyjściowy (OV) tylna prawica - błąd włączony (CVRT) próba przepływu zaworu cyklicznego i odruchu.
+005DB9	zawór wyjściowy (OV) tylna prawica - ogólny błąd.
+005DBC	węzeł (USV1): Error on (CVRT) cyclish valve and relais test.
+005DBD	węzeł (USV1): general error.
+005DBF	zaworu (USV1): - wadę napięcia zaworu (błąd w odpływie) - łączenie drutu lub wadę wyjściową ?
+005DC1	węzeł (USV2): Error on (CVRT) cyclish valve and relais test.
+005DC2	węzeł (USV2): general error.
+005DC6	węzeł (HSV1): Error on (CVRT) cyclish valve and relais test.
+005DC7	węzeł (HSV1): general error.
+005DCA	węzeł (HSV2): Error on (CVRT) cyclish valve and relais test.
+005DCB	węzeł (HSV2): general error.
+005DCE	UZ-Error: miękkie napięcie (zbyt niskie napięcie).
+005DCF	UZ-Error: sard Pod napięciem (zbyt niskie napięcie).
+005DD0	Błąd UZ: nadpłynność (zbyt wysoka napięcia).
+005DD1	UZ-Error: Każda linia zasilania WSS skrócona na UBatt (przemiany prądu w ASPxx Pin amplifikatora wejścia WSS).
+005DD2	Błąd UZ: spike on UZ.
+005DD3	DSC-ECU: mierzona UZ zbyt niska (wyłamanie podziału napięcia).
+005DD4	DSC-ECU: ECU-internal: Wss Wypłata żądrówki kierowcy/GND uszła, test odpowiadania na ponowne ustawienie.
+005DD5	DSC-ECU: ECU-intern: Nie można włączyć linii aktywacyjnej (test FSA Enable High).
+005DD6	DSC-ECU: ECU-intern: Nie można wyłączyć linii aktywności (test FSA Enable low).
+005DD8	DSC-ECU: ECU-intern: nastąpił czas synchronizacji uruchomienia systemu.
+005DD9	DSC-ECU: ECU-intern: SP-Interface: wykrywanie wad sprzętowych.
+005DDC	DSC-ECU: ECU-intern: Het-SP-Interface wysyła błędy; wiadomość nieprzesyłana jest prawidłowa.
+005DDD	DSC-ECU: ECU-intern: wpis w tabeli przesyłowej interfejsu Het-SP nie jest możliwy.
+005DDE	DSC-ECU: ECU-intern: Raporty obserwatora: wystąpił błąd danych.
+005DDF	DSC-ECU: ECU wewnętrzny: sprawozdania obserwatora: nieprawidłowy status.
+005DE0	DSC-ECU: ECU-internal: plausibility of VASP-U_bit versus UZ.
+005DE1	DSC-ECU: ECU-intern: Status zegara SP-Interface wskazuje na brak zegara.
+005DE2	DSC-ECU: ECU-internal: Status DePwm: Konfiguracja oprogramowania/ sprzętu nie pasuje do siebie (DF11i/s).
+005DE3	DSC-ECU: ECU-intern: czujnik prędkości koła status_w Interface SP nie odpowiada konfiguracji.
+005DE4	DSC-ECU: ECU wewnętrzny: boot block checksum Error
+005DEE	DSC-ECU: ECU-intern: FPS Fault Transfer SysServ->AlgoSrv: Fifo Overflow wystąpił lub niepowodzony system przetwarzania-błąd i statustransfer: Transfer w serwerze algorytmowym nie uruchomiony w AS lub SPI błąd w AS
+005DEF	DSC-ECU: ECU wewnętrzny: ROM checksum test-error.
+005DF0	DSC-ECU: ECU wewnętrzny: RAM adresing test error.
+005DF1	DSC-ECU: ECU wewnętrzny: RAM checkpattern test error.
+005DF2	DSC-ECU: ECU wewnętrzny: HET RAM adresing test error.
+005DF3	DSC-ECU: ECU wewnętrzny: HET RAM checkpattern test error.
+005DF5	DSC-ECU: ECU wewnętrzny: Can RAM checkpattern test error.
+005DF6	DSC-ECU: ECU-internal: zbyt wysoki napięcie zadań systemu operacyjnego - niewłaściwe zadanie (zadania) - czas.
+005DF7	DSC-ECU: ECU-intern: System operacyjny: niska aktywność zadaniowa z zapleczenia (task) - System przeciążony !
+005DF8	DSC-ECU: ECU-intern: Wyłączenie systemu operacyjnego.
+005DF9	DSC-ECU: ECU-intern: System operacyjny: zadanie (zadanie) pominięte (nie aktywowane).
+005DFA	DSC-ECU: ECU-internal: wystąpił nieodpowiedni wniosek o szybkie przerwanie (FIQ).
+005DFB	DSC-ECU: ECU wewnętrzny: data out -> microcontroller Mode: Daboard.
+005DFC	DSC-ECU: ECU wewnętrzny: abort programu -> mikrocontroller
+005DFD	DSC-ECU: ECU-internal: illegal Opcode found -> microcontroller Mode: undef.
+005DFE	DSC-ECU: ECU wewnętrzny: ROM checksum test-error.
+005DFF	DSC-ECU: ECU wewnętrzny: RAM adresing test error.
+005E00	DSC-ECU: ECU wewnętrzny: RAM checkpattern test error.
+005E01	DSC-ECU: ECU wewnętrzny: HET RAM adresing test error.
+005E02	DSC-ECU: ECU wewnętrzny: HET RAM checkpattern test error.
+005E03	DSC-ECU: ECU-internal: ogólny błąd w stanie sterownika zaworu lub -aktywacji z cyklicznego testu reliewu zaworu.
+005E04	DSC-ECU: ECU-internal: błąd ciągłego monitorowania włączonej linii (włączona jest niska po badaniu FSA).
+005E05	DSC-ECU: ECU-internal: nie można zaplanować przeniesienia SPI.
+005E06	DSC-ECU: ECU-intern: systematyczna transmisja danych nie obsługiwana.
+005E07	DSC-ECU: ECU-intern: nieprawidłowe przesyłanie danych (odpowiedź operatora interfejsu SP).
+005E08	DSC-ECU: ECU-internal: systematyczny test wbudowy (BIST) nieprawidłowy (kontynuacja BIST).
+005E09	DSC-ECU: ECU-intern: Autotest wbudowany (BIST) - różne sygnały, błąd procesora w algorytmie lub serwerze systemowym.
+005E0A	DSC-ECU: ECU-wewnętrzny: ogólne jednostki sterowania - błąd.
+005E0B	DSC-ECU: ECU-intern: błędy w systemie przetwarzania awarii i przeniesienie statusu: wystąpił pierwszy w pierwszej przepływ z systemu serwera.
+005E0C	DSC-ECU: ECU-internal: Autotest wbudowany (BIST) - podpisy różne. błąd procesora w algorytmie lub serwerze systemu.
+005E0D	DSC-ECU: ECU-intern: Timeout of Build-in-self-test (BIST). odpowiedź z algorytmu-serwera.
+005E0E	DSC-ECU: ECU-intern: zbyt wysoki napięcie zadań systemu operacyjnego - niewłaściwy czas zadań (zadania).
+005E0F	DSC-ECU: ECU-intern: zadanie systemu operacyjnego (Task) pominięte (nie aktywowane).
+005E10	DSC-ECU: ECU-intern: System operacyjny: niska aktywność zadań (zadania) - System przeciążony !
+005E11	DSC-ECU: ECU-internal: wystąpił nieodpowiedni wniosek o szybkie przerwanie (FIQ).
+005E12	DSC-ECU: ECU-internal: illegal Opcode found -> microcontroller Mode: undef.
+005E13	DSC-ECU: ECU wewnętrzny: abort programu -> mikrocontroller
+005E14	DSC-ECU: ECU wewnętrzny: data out -> microcontroller Mode: Daboard.
+005E15	DSC-ECU: ECU-intern: Transfer stanu systemu przetwarzania awarii: SP-Interface timeout w system-serwerze.
+005E16	DSC-ECU: ECU-intern: nieprawidłowy system przetwarzania
+005E17	DSC-ECU: ECU-intern: nieprawidłowy przekaz stanu systemu przetwarzania: SP-interfejs błędu w serwerze systemowym.
+005E18	DSC-ECU: ECU-intern: liczba danych zewnętrznych SP-Interface przekracza długość bufora.
+005E19	DSC-ECU: ECU-intern: Interfejs seryjny-periferyczny (SPI): wniosek o identyfikację nie został zaakceptowany.
+005E1A	DSC-ECU: ECU-intern: Interfejs seryjny-periferyczny (SPI): awaria przesyłowa wielokrotnie.
+005E1B	DSC-ECU: ECU-wewnętrzny: Interfejs seryjny-periferyczny (SPI): awaria przenoszenia w EEPROM.
+005E1C	DSC-ECU: ECU wewnętrzny: napięcie przepływowe poza zasięgiem.
+005E1D	DSC-ECU: ECU wewnętrzny: ADC konwersja start-error.
+005E1E	DSC-ECU: ECU-intern: błyskawiczny cykl reprogramowania nie działa (komórka nie jest reprogromowana)
+005E1F	DSC-ECU: ECU-internal: Z powodzeniem zrealizowano cykl reprogramowania flash (Info)
+005E20	DSC-ECU: ECU-wewnętrzny: ogólne jednostki sterowania - błąd.
+005E21	DSC-ECU: ECU-intern: Wyłączenie systemu operacyjnego.
+005E22	czujnik prędkości koła przedniej lewej: przerwanie linii lub krótka.
+005E24	czujnik prędkości koła przedniej lewej: brzegi pominięte (DF11i).
+005E25	Czujnik prędkości koła przedni lewej: nieprawidłowa szerokość sygnału (> 2 ms) DF11.
+005E26	czujnik prędkości koła przedniej lewej: nadmierna przepaść powietrza.
+005E27	czujnik prędkości koła przedniej lewej: wykryto utratę sygnału dynamicznego.
+005E28	czujnik prędkości koła przedniej lewej: Monitor hałasu błędu (Monitor hałasu).
+005E2D	czujnik prędkości koła przedniej lewej: brakujące zęby koła FL.
+005E2E	czujnik prędkości koła przedniej lewej: Lambda FL.
+005E2F	czujnik prędkości koła przedniej lewej strony: błąd z napędu z koła FL (wartość sygnału wws nieważna).
+005E30	czujnik prędkości koła z tyłu w lewo: przerwanie linii lub krótka.
+005E32	czujnik prędkości koła z tyłu w lewo: brzegi pominięte.
+005E33	Sensor prędkości koła z tyłu w lewo: nieprawidłowa szerokość sygnału (> 2 ms) DF11.
+005E34	czujnik prędkości koła z tyłu w lewo: nadmierna przepaść powietrza.
+005E35	czujnik prędkości koła w tylnej lewej części: wykryto utratę sygnału dynamicznego.
+005E36	czujnik prędkości koła z tyłu w lewo: Monitor hałasu błędu (Monitor hałasu).
+005E3B	czujnik prędkości koła z tyłu w lewo: brakujące zęby koła RL.
+005E3C	czujnik prędkości koła z tyłu w lewo: Lambda RL.
+005E3D	czujnik prędkości koła z tyłu w lewej stronie: błąd napędu z koła RL (wartość sygnału wws nieważna).
+005E3E	czujnik prędkości koła z tyłu w prawo: przerwanie linii lub krótko.
+005E40	Sensor prędkości koła z tyłu w prawo: brzegi pominięte.
+005E41	Sensor prędkości koła z tyłu po prawej stronie: nieprawidłowa szerokość sygnału (> 2 ms) DF11.
+005E42	czujnik prędkości koła z tyłu w prawo: nadmierna przepaść powietrza.
+005E43	czujnik prędkości koła w tylnej prawej części: wykryto utratę sygnału dynamicznego
+005E44	czujnik prędkości koła z tyłu w prawo: Monitor hałasu błędu (Monitor hałasu).
+005E49	czujnik prędkości koła z tyłu w prawo: brakujące zęby koła RR.
+005E4A	czujnik prędkości koła z tyłu w prawo: Lambda RR.
+005E4B	czujnik prędkości koła z tyłu w prawo: błąd napędu z koła RR (wartość sygnału wws nieważna).
+005E4C	czujnik prędkości koła z przodu w prawo: przerwanie linii lub krótka.
+005E4E	czujnik prędkości koła z przodu w prawo: brzegi pominięte.
+005E4F	Czujnik prędkości koła z przodu na prawej stronie: nieprawidłowa szerokość sygnału (> 2 ms) DF11.
+005E50	czujnik prędkości koła z przodu w prawo: nadmierna przepaść powietrza.
+005E51	czujnik prędkości koła z przodu w prawo: wykryto utratę sygnału dynamicznego.
+005E52	czujnik prędkości koła z przodu po prawej stronie: Monitor hałasu błędu (Monitor hałasu).
+005E57	czujnik prędkości koła z przodu w prawo: brakujące zęby koła FR.
+005E58	czujnik prędkości koła przednia prawica: lambda FR.
+005E59	czujnik prędkości koła z przodu w prawo: błąd napędu z koła FR (wartość sygnału WS nieważna).
+005E5C	czujnik prędkości kół ogólny: rotacja wiarygodności.
+005E5D	czujnik prędkości koła ogólny: implausibility na sterowaniu BSC.
+005E5E	czujnik prędkości kół ogólny: lambda (Lambda) ogólny.
+005E60	brake light switch BLS błąd: plausibility BLS versus BS
+005E62	przełącznik światła hamulcowego BLS-Error: monitor BLS stały wysoki
+005E6A	CAN-Error: wiadomość TORQUE-START UP-DSC (ID 0x0B6) nie wysłana !
+005E6B	Nie można: wiadomość UZWORZĄCY ZOBROK (ID 0x0C4) nie wysyłana !
+005E72	CAN-Error: wiadomość SPEED_wheel (ID 0x0CE) nie wysyła !
+005E74	CAN-Error: wiadomość STAT_DSC (ID 0x19E) nie wysłana !
+005E75	CAN-Error: wiadomość SPEED (ID 0x1A0) nie wysłana !
+005E76	CAN-Error: message STRECH OF WAY (ID 0x1A6) ominęły !
+005E77	CAN-Error: wiadomość STAT_RPA (ID 0x31D) nie wysłana !
+005E7A	CAN-Error: wiadomość BRAKE PRESSURE_wheel (ID 0x2B2) nie wysłana !
+005E7E	CAN-Error: wiadomość wheel_TOLERANCE (ID 0x374) nie wysłana !
+005E83	CAN-Error: wiadomość NM_PT_CAN_DSC (ID 0x4A9) nie wysłana !
+005E84	CAN-Error: wiadomość BOS_MESSAGE_DSC (ID 0x5A9) nie wysłana !
+005E85	CAN-Error: wiadomość YAW_REQUEST (ID 0x0C5) nie wysłana !
+005E89	CAN-Error: wiadomość YAW_REQUEST_2 (ID 0x0CA) nie wysłana !
+005E8A	CAN-Error: wiadomość CONTROL INTERVENTION_DSC_AFS (ID 0x11E) nie wysłana !
+005E8B	CAN-Error: wiadomość SPEED_wheel (ID 0x0CE) nie wysyła !
+005E8C	CAN-error: message STATUS_TRAILER (ID 0x2E4) ominęły !
+005E8E	Sensor przyspieszania bocznego: - zasięg Sensor przyspieszenia bocznego.
+005E90	Sensor przyspieszania bocznego: - długoterminowy ofset przekracza limit.
+005E91	Sensor przyspieszania bocznego: - wartość podczas zatrzymania zbyt duża.
+005E92	Sensor przyspieszania bocznego: - usterka wiarygodności, podczas ważności modelu.
+005E93	Sensor akceleracji bocznej: - usterka wiarygodności podczas obserwacji (prawidłowość modelu nie jest już dostępna).
+005E95	Sensor przyspieszania bocznego: - System uwalniania sterownika (CRS) - podejrzany gradient awarii.
+005E96	Czujnik przyspieszania bocznego: - Oprogramowanie platformy (PSW) - podejrzaną awarię.
+005E97	Sensor przyspieszenia bocznego: - System uwalniania sterownika (CRS) - podejrzaną awarię w zakresie.
+005E98	Sensor przyspieszania bocznego: - DrsERRN02 - wartość wewnętrzna AYS poza zasięgiem
+005E99	Sensor przyspieszania bocznego: - DrsERRN04 - wewnętrzny test automatyczny AYS nie działał
+005E9A	Sensor prędkości żarcia: - Sygnalizacja awarii z SilaMemory.
+005E9B	Sensor prędkości żaw: - uszkodzenie sygnału (Static Bite)
+005E9C	czujnik prędkości żarcia: - błędy wiarygodności w porównaniu z czujnikiem kąta kierownictwa.
+005E9D	- DRS zasięgu.
+005E9E	Sensor prędkości żarcia: - Sign Error (bez SilaMemory)
+005E9F	Sensor prędkości żałania: - Oferta przekracza limit podczas zatrzymania.
+005EA0	czujnik prędkości żarcia: - gradient DRS.
+005EA1	Sensor prędkości żacia: - uszkodzenie sygnału (Dynamic Bite) nieprawidłowe.
+005EA2	Sensor prędkości żarcia: - Oferta przekracza limit podczas szybkiej rekompensaty.
+005EA3	- przyrost przekracza limit.
+005EA4	Sensor prędkości żarcia: - Oferta przekracza limit podczas powolnej rekompensaty.
+005EA5	- usterka wiarygodności, podczas ważności modelu.
+005EA6	Sensor prędkości żarcia: - usterka wiarygodności podczas obserwacji (prawidłowość modelu nie jest już dostępna).
+005EA7	Sensor prędkości żarcia: - redundancja
+005EA8	Czujnik prędkości żarcia: - System uwalniania sterownika (CRS) - podejrzaną awarię w DRS zasięgu.
+005EA9	Sensor prędkości żarcia: - System uwalniania sterownika (CRS) - podejrzenie awarii DRS Static BITE.
+005EAA	Czujnik prędkości żarcia: - System uwalniania sterownika (CRS) - podejrzaną awarię DRS na gradient.
+005EAB	Czujnik prędkości żarcia: - System uwalniania sterownika (CRS) - podejrzenie awarii YDRS Dynamic BITE.
+005EAC	czujnik prędkości żarcia: - Oprogramowanie platformy (PSW) - podejrzaną awarię DRS.
+005EAD	Sensor prędkości żarcia: - ID lekarza nie pasuje do wniosku
+005EAE	czujnik prędkości żaw: niepoprawna suma wiadomości odbieranego czujnika
+005EAF	czujnik prędkości żarcia: ERR lub TERR Bit. bez dodatkowych informacji (ERRNO = 0)
+005EB0	czujnik prędkości żarcia: NO1: wartość wewnętrzna YRS poza zasięgiem
+005EB1	czujnik prędkości żarcia: NO3: wewnętrzna wartość ref poza zasięgiem
+005EB2	czujnik prędkości żałania: NO5: przedawkowanie czasu do otrzymania wiadomości
+005EB3	czujnik prędkości żarcia: NO6: napięcie napędowe zbyt niskie
+005EB4	czujnik prędkości żarcia: NO7: napięcie napędowe zbyt wysokie
+005EB5	czujnik prędkości żarcia: NO8: czujnik w inicjacji
+005EBA	czujnik kąta kierownictwa:
+005EBB	Sensor kąta kierownictwa: - Sygnalizacja awarii z SilaMemory.
+005EBC	Sensor kąta kierownictwa: - Sign Error (bez SilaMemory)
+005EBD	czujnik kąta kierownictwa: - sygnał pozostaje na stałej wartości.
+005EBE	czujnik kąta kierownictwa: - zasięg LWS.
+005EBF	czujnik kąta kierownictwa:
+005EC0	czujnik kąta kierowania: - wartość offsetu długoterminowego przekracza limit.
+005EC1	czujnik kąta kierownictwa: - uszkodzenie wiarygodności - w porównaniu z czujnikiem prędkości żaw.
+005EC5	czujnik kąta kierowania: - Kontrola wiadomości CAN zgłasza błędy.
+005ED4	nieprawdopodobne kontrolowanie DSC: nieprawdobodne kontrolowanie prędkości żacia.
+005ED5	nieprawdopodobne sterowanie DSC: funkcja hamowania awaryjnego uruchomiona.
+005ED6	Błąd LZA: SIC-długoterminowa rekompensata wyłączona.
+005EDA	kod wariantu: wartość kodująca w EEPROM nie jest ważna.
+005EDB	Wariant kod: wartość kodu poza zasięgiem.
+005EDC	kod wariantu: wartość kodująca nie ujawniona w niniejszym projekcie.
+005EE2	czujnik ciśnienia: linie sygnału ciśnienia wiarygodności- DS5 :DSLine+DSLine2 = 5Volt.
+005EE4	czujnik ciśnienia: błędny napędowy czujnik.
+005EE5	Czujnik ciśnienia:
+005EE6	czujnik ciśnienia: - Wady linii: sygnał odwrócony.
+005EE7	Sensor ciśnienia: - błąd w samodzielnym testie Power Up (POS).
+005EED	czujnik ciśnienia: - czujnik Ciśnienia-Offset nieważny.
+005EEE	Przełącznik światła hamulcowego BLS: - wiarygodność 1 - czujnik ciśnienia wiarygodności w stosunku do przełącznika światła hamulowego.
+005EEF	Przełącznik światła hamulcowego BLS: - wiarygodność 2 - czujnik ciśnienia wiarygodności w stosunku do przełącznika światła hamulacza.
+005EF0	Przełącznik światła hamulcowego BLS: - wiarygodność 3 - czujnik ciśnienia wiarygodności w stosunku do przełącznika światła hamulowego.
+005EF2	DS Sensor_ACC_front: - Odstąpienie czujnika ciśnienia
+005EF3	DS Sensor_ACC_rear: - Wyłączenie błędu czujnika ciśnienia
+005EF4	DS Sensor_ACC_front: - wiarygodność
+005EF5	DS Sensor_ACC_rear: - wiarygodność
+005EF6	DS Sensor_ACC_front: - DS2Add1- np. czujnik ciśnienia Ti
+005EF7	DS Sensor_ACC_rear: - DS2Add2-e.g. Sensor ciśnienia Ti
+005EF8	DS Sensor_ACC_front: - DS2Add-e.g. czujnik ciśnienia Ti
+005EF9	Oprogramowanie DSC: ECU-internal: Timeout w fazie uruchomienia oprogramowania.
+005EFA	Oprogramowanie DSC: ECU-internal: asynchronny zestaw zadań w oprogramowaniu.
+005EFB	Przełącznik wariantu nie odłączony EEPROM
+005EFC	nie ma typu pojazdu Dotychczane dane
+005EFD	new variant code - wartość ustawiona
+005EFE	czujnik prędkości koła przedniej lewej: maksymalnie.
+005EFF	czujnik prędkości koła tylna lewej: maksymalnie.
+005F00	czujnik prędkości koła tylne prawe: maks. czas InplRad koło FL przekroczył
+005F01	czujnik prędkości koła przedni prawy: maks. czas InplRad koło FL przekroczył
+005F02	czujnik prędkości koła ogólny: maksymalna liczba InplRad przekroczona
+005F03	DSC-ECU: ECU-internal: błąd w odczytaniu wartości oprogramowania-EEPROM: wadliwy komórek EEPROM.
+005F04	DSC-ECU: ECU-internal: czas na odczyt wartości Software-EEPROM.
+005F05	DSC-ECU: ECU-internal: Testpin line-out za pośrednictwem ValveDriftCheck dla U467.
+005F06	DSC-ECU: ECU-internal: sprzeczne dostępy do wyjścia zaworu (diagnoza x inne).
+005F07	AccEcd-Error: Przerwanie czasu przy odbiciu wiadomości CAN dla ACC (ID 0x0AD),
+005F08	AccEcd-error: ACC, ECD alive-error (ID 0x0AD,(ALIV_DCRN_BRP_ACC))
+005F09	AccEcd-Error: sprawdzenie weryfikacji wartości ustawionej nie powiodło się (ID 0x0AD,(ST_DCRN_BRP_TAR_ACC)
+005F0A	AccEcd-error: ACC sends error Bit(ID 0x0AD,(ST_ACC_SWO_SYS_DSC))
+005F0D	czujnik kąta kierownictwa: - algorytm Segment-Finder wykrył zły Segment
+005F0E	Sensor kąta kierownictwa: - SFA nie znalazł segmentu i vfzref > 25 km/h, Temp.
+005F10	Upadek hamulcowy - błąd: uszkodzenie przedniej osi kontroli czujnika
+005F11	Upadek hamulcowy - błąd: uszkodzenie tylnej osi kontroli czujnika
+005F12	brake pad wear-error: front axle limit reached
+005F13	Upadek hamulcowy - błąd: osiągnięte ograniczenie tylnej osi
+005F14	Upadek hamulcowy - błąd: wartości przedniej osi - nie są aktualizowane
+005F15	Upadek hamulcowy - błąd: wartości osi tylnej - nie są aktualizowane
+005F16	DSC-ECU: ECU-intern: prędkość kół AS i SS nie jest równa
+005F17	DSC-ECU: ECU-intern: High-end timer (HET) - wystąpił błąd
+005F18	kod wariantu: konfiguracja EEPROM FZR Tol w EEPROM nieważna
+005F1A	Oprogramowanie DSC-ECU: CUS-Block: ograniczony moment obrotowy silnika
+005F1B	Oprogramowanie DSC-ECU: CUS-Block: wyłączanie ograniczonego momentu obrotowego silnika
+005F1E	kod variant: TOL przez EEPROM wyłączony
+005F1F	ARS-ECU-Error: Status nieważny (ID 0x1AC,(ST_ARS))
+005F20	ASW ASW-Error: żąda całkowitego wyłączenia systemu
+005F21	ASW ASW-Error: żąda funkcji EBD tylko
+005F22	ASW ASW-Error: żąda funkcji ABS tylko
+005F23	Konfiguracja EEPROM Wartość ACB Hba w EEPROM nieważna
+005F24	switch off ACB HBA HPS HVV from EEPROM
+005F25	ARS-ECU-Error:Przerwanie czasu podczas otrzymywania wiadomości CAN dla ARS (odwracalne!)
+005F26	ARS-ECU-error: ARS alive-error (ID 0x1AC,(ALIV_COU_ARS))
+005F2C	Zawartość EEPROM nieważna
+005F2D	AccEcd-Error: sumę sprawdzania otrzymanej wiadomości ACC niepoprawna (ID 0x0AD,(CHKSM_DCRN_BRP_ACC)
+005F2E	Błąd z skrzynki biegów: brak wiadomości o skrzynce biegów lub nieprawidłowa suma kontrolna (ID 0x0BA,(ALIV_GRB)(CHKSM_GRB))
+005F2F	Skrzynka biegów-błąd: Status skrzynki biegów nieważny lub dźwignia biegów niważny lub skrzynka biegań nieważna (ID 0x0BA,(RPM_GRB_NEGL)(ST_GRLV_ACV)(ST _GR_GRB))
+005F30	DME-Error: prędkość silnika nieważna
+005F31	DME-Error: nieważny średni skuteczny moment obrotowy
+005F32	DME-Error: nieprawidłowy pedal surowy
+005F33	DME-Error: uznanie ASR/MSR wynosi zero
+005F34	DME-Error: sumę czekową lub żywą-Error wiadomości TORQUE_1 nieważny
+005F35	DME-Error: suma czekowa lub żywa wiadomości TORQUE_2 nieważna
+005F36	DME-Error: sumę czekową lub żywe wiadomości TORQUE_3 nieważne
+005F37	przełącznik światła hamulcowego BLS-Error: DME zgłasza BLS-error w pedale hamulcowym kontaktowym.
+005F40	AccEcd-Error: Nieważne ciśnienie hamulcowe w stanie spowolnienia lub system wyłączania ACC w stanie , nieważny sygnał w wiadomości (ID 0x0AD,(ST_ACC_SWO_SYS_DSC)(ST_DCRN_BRP_TAR_ACC))
+005F45	level brake fluid too low
+005F47	instrument cluster-error: instrument cluster alive-error
+005F48	klaster instrumentów - błąd: nieważny czas lub temperatura (ID 0x310,(TEMP_EX,T_SEC_COU_REL)
+005F49	klaster instrumentów - błąd: kilometry odbiegu nieważne (ID 0x330,(MILE_KM))
+005F4A	klaster urządzeń - błąd: zużycie płytki hamulcowej z przodu lub z tyłu: dane nieważne
+005F4B	klaster instrumentów - błąd: wskaźnik stanu nieprawidłowy hamulc ręczny łączący się ze światłem ((ID 0x1B4,(ST_IDLI_HABR))
+005F4C	instrument cluster-error: CANSys - time out of all instrument cluster messages (0x1B4,0x310,0x330,0x5E0)
+005F50	Wady: ValveGen overheat Error
+005F52	CCC/MASK-Error: kontrola ciśnienia opony nieważna
+005F54	CAS-Error: nieważny numer podwozia pojazdu (ID 0x380,(NO_VECH_1)
+005F55	CAS-Error: nieważny silnik typu (ID 0x388,(TYP_VEH,TYP_ENG,TYP _GRP,TYP @CAPA)
+005F56	CAS-Error: nieważny sygnał KL-15 lub nieważny signal KL-R lub nieprawidłowy test wiarygodności KL-15 w porównaniu z próbą wiarygodność Waulna (ID 0x130,(ST_KL_R,ST_Kl_15)
+005F57	Błąd CAS: CANSys - timeout of all CAS messages (ID 0x130.0x380,0x388)
+005F60	kod wariantu nie pasuje do systemu pojazdu
+005F61	AFS-Status nieważny (ID 0x1FC,(ST_FN_AFS))
+005F62	Wymiana sygnałów AFS-DSC nieważna
+005F63	czujnik kąta kierownictwa: - LWS4 (RWDT_STEA_WHL) niekalibrowany
+005F64	Czujnik przyspieszania bocznego: - Drs2ERRN02 - Wartość wewnętrzna AYS poza zasięgiem (DRS2 AFS)
+005F65	Sensor przyspieszania bocznego: - Drs2ERRN04 - wewnętrzny test samodzielny AYS nie działa (DRS2 AFS)
+005F66	Czujnik prędkości żarcia: ID DRS2- Drs nie pasuje do wniosku
+005F67	czujnik prędkości żarcia: niepoprawna suma kontrolna DRS2 otrzymanej wiadomości czujnika
+005F68	czujnik prędkości żarcia: DRS2 ERR lub TERR Bit. bez dodatkowych informacji (ERRNO = 0)
+005F69	czujnik prędkości żarcia: DRS2: wartość wewnętrzna NO1 YRS poza zasięgiem
+005F6A	czujnik prędkości żarcia: DRS2: wartość wewnętrzna Ref NO3 poza zasięgiem
+005F6B	czujnik prędkości żarcia: DRS2: NO5 Timeout dla otrzymanej wiadomości
+005F6C	czujnik prędkości żarcia: DRS2: napięcie zasilania NO6 zbyt niskie
+005F6D	czujnik prędkości żarcia: DRS2: napięcie zasilania NO7 zbyt wysokie
+005F6E	Czujnik prędkości żarcia: DRS2: NO8 Czujniki w inicjacji
+005F6F	DME-Error: rzeczywista wartość momentu obrotowego nieważna (ID 0x0A8,(TORQ_AVL))
+005F70	DME-Error: nieważny przełącznik złącza (ID 0x0A8,(ST_SW_CLT))
+005F71	DME-Error: rzeczywisty minimalny momentu obrotowy nieważny (ID 0x0A9,(TORQ_AVL_MIN))
+005F72	DME-Error: maksymalny faktyczny moment obrotowy nieważny (ID 0x0A9,(TORQ_AVL_MAX))
+005F73	DME-Error: rzeczywista pozycja zapasowa momentu obrotowego nieważna (ID 0x0A9,(TORQ_AVL_SPAR_POS))
+005F74	DME-Error: nieprawidłowy pedał kątowy (ID 0x0AA,(ANG_ACPD))
+005F75	DME-Error: nieważny wybór kierowcy momentu obrotowego (ID 0x0AA,(TORQ_DVCH))
+005F76	DME-Error: wartość rewolucji nieważna (ID 0x0AA,(RPM_ENG))
+005F77	DME-Error: Status momentu obrotowego rzeczywista wartość nieważna (ID 0x0A8,(ST_RCPT_ENG_DSC))
+005F78	DME-Error: nieważny silnik odbioru stanu (ID 0x0A8,(ST_RCPT_ENG_DSC))
+005F79	trailer błędy; trailer Signal nieważny
+005F7A	Większość błędów przypisanych do pierwszego czujnika przyspieszania.
+005F7B	Większość błędów przypisanych do drugiego czujnika przyspieszenia.
+0060AC	RPA-Error: system deflacji wykrycia: dane kodujące są nieprawdopodobne
+0060AD	RPA-Error: system wykrywania deflacji: standaryzowane dane nie są wiarygodne
+0060AE	RPA-Error: system deflacji wykrycia: dane RPA-FASTA nieprawdopodobne
+00D347	CAN-Error: BusOff Error CAN1 = PT_CAN or CANSys - Init or generic error
+00D34B	CAN-error: BusOff Error CAN2 = F_CAN
+00D354	CAN-error: message TORQUE_1 (ID 0x0A8) ominęły !
+00D355	CAN-error: message TORQUE_2 (ID 0x0A9) ominęły !
+00D356	CAN-error: message TORQUE_3 (ID 0x0AA) ominęły !
+00D357	CAN-Error: wiadomość DECELERATION_START UP-ACC (ID 0x0AD,(ST_DCRN_BRP_TAR_ACC)) pominięta !
+00D358	CAN-Error: wiadomość GEARBOX DATA (ID 0x0BA) pominięta !
+00D359	/ Zguba CAN-Error: wiadomość steering ANGLE_TOP (ID 0x0C8) pominięta !
+00D35A	CAN-error: message STATUS CLAMP (ID 0x130) ominęły !
+00D35C	CAN-Error: message STAT_KOMBI (ID 0x1B4) ominęły !
+00D35D	CAN-error: message STAT_AFS (ID 0x1FC) ominęły !
+00D35E	CAN-Error: wiadomość A_TEMP_RELATIVE TIME (ID 0x310) pominięta !
+00D35F	CAN-Error: wiadomość STAT_ARS (ID 0x1AC) pominięta !
+00D360	CAN-error: message MILAGE (ID 0x330) ominęły !
+00D361	Nie można się dopasować: wiadomość brakowała numeru chasis (ID 0x380) !
+00D362	/ Zgłoszenie / / / / Brak identyfikacji pojazdu .
+00D363	CAN-Error: wiadomość OPERATION_CHASSIS (ID 0x398) pominięta !
+00D364	CAN-Error: message NM_PT_CAN (ID 0x480) ominęły !
+00D365	BOS_RESET DEVICE (ID 0x5E0) pominięto !
+00D366	CAN-Error: wiadomość YAW_ANSWER (ID 0x0C7) pominięta !
+00D367	Błąd CAN: wiadomość EXCH_AFS_DSC (ID 0x118) pominięta !
+00D368	CAN-error: message RWDT_STEA_WHL (ID 0x0C3) ominęły !
+00D369	CAN-Error: wiadomość YAW_ANSWER_2 (ID 0x0CB) pominięta !
+00FFFF	nieznana porażka

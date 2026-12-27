@@ -1,0 +1,31 @@
+00A148	Błąd wewnętrzny ECU
+00A149	Włączenie w 15.00
+00A14A	Nieprawidłowy przełącznik baterii
+00A14B	Błąd w kontakcie ekscentrycznym
+00A14C	Nieprawidłowy czujnik temperatury baterii
+00A14D	Błąd kierowcy o godzinie 30.
+00A14E	Błąd sterownika HHS
+00A14F	Błąd sterownika IB
+00A150	Wypłata kierowcy o 15.00
+00A151	Błąd pilota Kl.R
+00A152	Błąd kierowcy VA
+00A153	Załamanie sterownika VA
+00A154	Załamanie silnika napędowego
+00A155	Załamanie silnika z tylną skrzynią
+00A156	Błąd kontaktowy z tyłką
+00A157	Wady silnika SCA
+00A158	Nieprawidłowe odbywanie przerwy
+00A159	Wypłata odłączenia baterii (Imax)
+00A15A	Błąd odłączenia akumulatora (krótko zamknięty)
+00A15B	Błąd sterownika LM
+00A15C	Aktywny sposób oszczędności energii
+00A15D	Wypłata baterii
+00A15E	Błąd modułu światła
+00A15F	Modu pokazowego
+00A160	Błąd wielokrotnego
+00A161	Nieprawidłowe odłączenie baterii (strum odpoczynkowy)
+00A162	Błąd przyciskając przyciski z tyłu
+00A163	Błąd brak ruchu w ładowaniach LM
+00D9C4	Niskie poziomy CAN, fizyczne błędy autobusowe
+00D9C7	Kontrolator, autobus wyłączony
+00FFFF	nieznane miejsce błędu

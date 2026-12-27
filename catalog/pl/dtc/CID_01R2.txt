@@ -1,0 +1,36 @@
+027500	Aktywny sposób oszczędności energii
+02FF75	Test DTC Appl dla mistrzów diagnostycznych
+803703	Wady sprzętu: Wady łańcucha LED
+803704	Wady w sprzęcie: uszkodzenie zasilania latarni
+803705	Wady sprzętowe: 3,3V defekt napędu
+803706	Wady w sprzęcie: Sensor temperatury dla TFT Display uszkodzony
+803707	Działalność sprzętu: uszkodzony czujnik temperatury dla oświetlenia w tle
+803708	Działalność sprzętu: czujnik temperatury w przypadku uszkodzenia głównej PCB
+80370A	Wady sprzętowe: czujnik środowiskowy jest uszkodzony
+80370B	Działalność sprzętu: ścieżka napędowa sieci jest uszkodzona.
+803731	Nadtemperatura wykryta na głównym PCB
+803732	Nadtemperatura wykryta na wyświetlaczu TFT
+803733	Nadtemperatura wykryta w oświetleniu
+803734	PWM redukcja na nadtemperaturę podłoża
+80374A	Kodowanie: Urządzenie podatkowe nie kodowane
+80374B	Kodowanie: wystąpiły błędy w kodowaniu
+80374C	Kodyzacja: nielegalne podpisywanie danych
+80374D	Kodowanie: Kodowanie nie pasuje do pojazdu
+80374E	Kodowanie: nieprawdopodobne dane podczas transakcji
+803751	Wideo łączność: brak V-SYNC
+803752	Wideo połączenie: brakuje LVDS łącza
+803755	Większość linii nie jest w porządku
+803770	Wykryte pod napięciem
+803771	Wykryte nadpłynność
+E6440B	Autobus K-CAN
+E64414	Autobus modułu sterowania K-CAN
+E64BFF	Test DTC Com dla mistrzów diagnostycznych
+E65402	Przesłanie (0x328, czas względny):
+E65415	Przesłanie (0x2CC, CTR_Monitor_Fond): Wypadek
+E65416	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E65418	Przesłanie (0x12F, KLEMME): Wypadek
+E65420	Wiadomość (0x393, LCD_BRIG_CLCTR): Wypadek
+E66C03	Sygnał (0x393) DSTN_LCD_LUM: nieprzyjemny
+E66C04	Sygnał (0x393) DMPNG_LCD_LUM: nieprzyjemny
+E66C05	Sygnał (0x12F) ST_KL: nieprzyjemny
+FFFFFF	nieznane miejsce błędu

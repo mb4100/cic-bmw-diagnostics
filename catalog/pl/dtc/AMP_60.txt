@@ -1,0 +1,13 @@
+00A1A8	Brak komunikacji z koprocesorem (Error_Coprocessor).
+00A1A9	Krótkie obwody w centrum głośnika (Error_LP_C)
+00A1AA	Krótkie obwody na głośniku Front (Error_LP_F)
+00A1AB	Krótki obwod w głośniku tylnym (Error_LP_R)
+00A1AC	Krótki obwod w głośniku Obok (Error_LP_S)
+00A1AD	Krótki obwod na subwooferze Po lewej stronie (Error_Sub_L)
+00A1AE	Krótki obwod na subwooferie Po prawej stronie (Error_Sub_R)
+00A1AF	Urządzenie zostało nieprawidłowo zakodowane (Error_Wrong_Coded).
+00D6CE	Chociaż wyłączono światło, nie wygasło.
+00D6D0	Wykonano diagnozę błędu pierścienia (Error_Ring_Diagnose).
+00D6D1	Długie i / lub częste odblokowania (Error_Unlock_Long).
+00D6D2	Urządzenie zostało wyłączone z powodu nadtemperatury (Error_Temp_Shutdown).
+00FFFF	nieznana wina

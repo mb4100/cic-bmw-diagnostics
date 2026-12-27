@@ -1,0 +1,6 @@
+00A288	Wystąpił błąd w badaniach samodzielnych.
+00D64E	Error_Light_Not_Off
+00D650	Przeprowadzono diagnozę złamania pierścienia (error_Ring_diagnose).
+00D651	Długie i/lub częste odblokowania (error_Unlock_long).
+00D652	Urządzenie wyłączyło się z powodu nadtemperatury (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

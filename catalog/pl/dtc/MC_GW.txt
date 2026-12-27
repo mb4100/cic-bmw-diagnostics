@@ -1,0 +1,11 @@
+00A168	Błąd MOST/CAN gateway
+00A169	Błąd LCD/inwersta MMIGT
+00A16B	Modu FeTraWe dla łączności MOST jest aktywny
+00E184	Niskie poziomy CAN, fizyczne błędy autobusowe
+00E187	Kontrolator, autobus wyłączony
+00E18D	Urządzenie budzące sieć próbowało 3 razy bezskutecznie budzić sieć (Error_WakeUp_Failed)
+00E18E	Choć wysyłano "Shutdown" nie wyłączyło się światła.
+00E190	Przeprowadzono diagnozę złamania pierścienia (error_ring_diagnose).
+00E191	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00E192	Urządzenie wyłączyło się z powodu nadmiaru temperatur (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,34 @@
+021700	Aktywny sposób oszczędności energii
+02FF17	DM_TEST_APPL
+481B00	Nadmiar napięcia silnikowego
+481B01	Niedobór napięcia silnika
+481B02	Prędkość silnika
+481B03	Moc silnika jest zbyt niska
+481B04	Brak silnika
+481B05	Brak szybkości
+481B06	Prędkość obrotowa
+481B07	Za niska prędkość.
+481B08	Nadtemperatura poziom 3
+481B09	Nadtemperatura poziom 2
+481B0A	Kodujące systemy awaryjne/testujące
+481B0B	Nieprawidłowe kodowające dane (erory CRC)
+481B0C	SG nieokodowany
+481B0D	Wstrzymanie awarii
+481B0E	Rzeczność nieprawdopodobna
+481B13	Wypełnienie paliwa
+481B20	Wykorzystanie energii elektrycznej
+481B21	Wykorzystanie silnika
+481B22	/Motorstrom_B_ZU_HOCH
+481B23	/Przewodnik motoryzacyjny
+481B24	/Motorstrom_B_ZU_NEDRIG
+481B25	/Motorstrom_C_ZU_NEDRIG
+481B26	Wykorzystanie energii elektrycznej
+481B27	Wykorzystujące urządzenia
+481B28	Kodekcja łącza_EC_DC
+481B2B	Nieprawidłowe działanie pompy prądowej
+481B2C	Mody montażowe / blokada pompy
+CEC40A	Wykluczenie modułu sterowania FA-CAN
+CEC486	Autobuz odłączony
+CECBFF	DM_TEST_COM
+CED400	Timeout CAN przesłanie wymagania
+FFFFFF	nieznane miejsce błędu

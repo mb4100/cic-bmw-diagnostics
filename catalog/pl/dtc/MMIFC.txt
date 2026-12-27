@@ -1,0 +1,10 @@
+00A5C8	Błąd MOST/CAN gateway
+00A5C9	Błąd LCD/inwersta MMIGT
+00A5CB	Modu FeTraWe dla łączności MOST jest aktywny
+00D584	Niskie poziomy CAN, fizyczne błędy autobusu
+00D587	Kontrolator, autobus wyłączony
+00D58E	Choć wysyłano wyłączanie, światło nie wygasło.
+00D590	Przeprowadzono diagnostykę złamania pierścienia (error_Ring_diagnose).
+00D591	Długie i/lub trwałe odblokowania (Error_Unlock_Long).
+00D592	Urządzenie wyłączyło się ze względu na nadmierną temperaturę (error_temp_shutdown).
+00FFFF	nieznane miejsce błędu

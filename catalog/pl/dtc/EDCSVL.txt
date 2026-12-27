@@ -1,0 +1,16 @@
+00633C	Wewnętrzne błędy
+00633D	Wybory
+00633E	Informacje o podatku niekodowane lub nieprawdopodobne
+00633F	Daempfer niewłaściwie złożony
+00F244	FlexRay Bus Error (przekaźnik)
+00F247	FlexRay synchronizacja (kontrolator)
+00F254	FlexRay przekaz (Zalecenie Daempfer Strom VDM)
+00F255	FlexRay Message (Zalecenie odporności VDM)
+00F256	FlexRay Message (Wzrost poziomu)
+00F257	FlexRay (prędkość torby)
+00F258	FlexRay (temperatura zewnętrzna/ czas względny)
+00F259	FlexRay (prędkość FlexRay)
+00F25A	FlexRay wiadomość (FlexRay danych motorycznych)
+00F25B	FlexRay Message (zarządzanie siecią)
+00F25C	FlexRay wiadomość (status przyczep)
+00FFFF	nieznane miejsce błędu

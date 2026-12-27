@@ -1,0 +1,31 @@
+00A368	Krótkość w antenie GPS (error_HW_GPS_ANTENNA_SHORT)
+00A369	Antenna GPS nie podłączona (error_HW_GPS_ANTENNA_OPEN)
+00A36A	Większość z nich jest włączona do systemu GPS.
+00A36B	Nieprawidłowa komunikacja z modułem GPS (error_HW_GPS_COMM_FAIL)
+00A36D	Tasty alarmowe błędne lub nie podłączone (error_HW_MAYDAY_SWITCH_DISCONNECTED)
+00A36E	Emergency LED jest bez funkcji (error_HW_MAYDAY_LED_NOK)
+00A370	Przeciwko krótkoterminowego przełączenia 12V w klawiaturze widocznej (error_HW_MAYDAY_SWITCH_SHORT)
+00A373	Większa liczba błędów
+00A374	Krótki zakres w stosunku do masy w klawiszu przy użyciu alarmu (error_HW_MAYDAY_SWITCH_STUCK)
+00A375	Niewłaściwa komunikacja z Airbag-SG (error_IBUS_CONNECTION_FAIL)
+00A376	Niewłaściwa komunikacja z PhoneBoard (error_CAN_TELECOMMANDER_FAIL)
+00A377	Większość z nich jest włączona do serwisu telefonicznego.
+00A379	Większa liczba błędów w interfejsie Bluetooth (error_BT_INTERFACE)
+00A37A	Wykorzystanie energii elektrycznej (error_MTS_MODE_ACTIVE)
+00A37C	Błąd w systemie telematyki (error_TELEMATICS_SIM)
+00A390	Backup Antenna uszkodzona, niełączona lub zamknięta (error_BACKUP_ANTENNA)
+00A391	Główna antena TCU uszkodzona, nieprzełączona lub zamknięta (error_TCU_MAIN_ANTENNA)
+00A392	Backup głośnik uszkodzony lub nie podłączony (Error_BACKUP_LOUDSPEAKER)
+00A397	Błąd przycisku BT Cradle (error_CRADLE_BUTTON_STUCK)
+00A398	Mikrofon 1 jest uszkodzony lub nie jest podłączony (error_MICROPHONE_1)
+00A399	Mikrofon 2 jest uszkodzony lub nie podłączony (error_MICROPHONE_2)
+00A3A0	Nie można uzyskać prefit SIM (error_PREFIT_SIM_NOT_ACCESSABLE)
+00A3A1	b) błędy w odczytaniu prefit SIM (error_READING_SIM_CARD)
+00A3A2	Prefit SIM PIN zamknięty (error_PREFIT_SIM_LOCKED)
+00A3A3	Bluetooth antenna uszkodzona lub nie podłączona (error_BLUETOOTH_ANTENNA)
+00D68D	Urządzenie budzące próbowało trzy razy bezskutecznie budzić sieć (error_WAKEUP_Failed)
+00D68E	Mimo wysłania wyłączania, światło nie wyłączyło się.
+00D690	Zastosowano diagnostykę złamania pierścienia (Error_Ring_Diagnose)
+00D691	Długie i/lub trwałe odblokowania (Error_Unlock_Long)
+00D692	Urządzenie wyłączyło się ze względu na nadmierną temperaturę (error_temp_shutdown)
+00FFFF	nieznane miejsce błędu

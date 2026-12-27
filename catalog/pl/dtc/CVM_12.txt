@@ -1,0 +1,118 @@
+022400	Aktywny sposób oszczędności energii
+02FF24	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805000	Płytkowy dysk od tyłu: zakończenie biegu w wyniku minusu lub przerwy
+805001	Sensor Hall Heckscheibe unten: Sygnał nieprzyjemny
+805002	Płytkowy odcinek odcisku tylnego: kurs końcowy do plus
+805003	Szencer Hall Sensor Motor tylnej szyby: zamknięcie kursu po minusie lub przerwie
+805004	Sensor Hallsensor Heckscheibenmotor: Sygnał nieprzyjemny
+805005	Hallsensor silnik tylny: końcowy kurs po Plus
+805006	Hallsensor końcowa pozycja zakrywająca klapa zamknięta na lewo: zamknięcie kursu po minusie lub przerwie
+805007	Sensor Hall Endposition Verdeckklappe łączy verriegelt: Sygnał nieprzyjemny
+805008	Hallsensor końcowa pozycja zakrywacza zamknięta w lewo: kurs zamknięty po Plus
+805009	Pozycja czujnika HallSensor Otwarty zakrywalnik: zamknięcie kursu po minusie lub przerwie
+80500A	Pozycja odbicia: Signal ungultig
+80500B	Pozycja Hallsensor łącza otwarta: kurs zamknięcia po Plus
+80500C	Hallsensor końcowa pozycja zakrywająca klapa zamknięta na prawo: zakończenie biegu po minus lub przerwę
+80500D	Sensor Hall Endposition Verdeckklappe rechts verriegelt: Signal ungultig
+80500E	Hallsensor końcowa pozycja zamknięta na prawej stronie: kurs końcowy po Plus
+80500F	Hallsensor końcowy stan przepływu węgla zamknięty: zakończenie biegu po minusie lub przerwie
+805010	Sensor Hall Endposition Windlauf geschlossen: Sygnał nieprzyzwoity
+805011	Hallsensor Endposition Windrun zamknięty: kurs końcowy po Plus
+805012	Przełącznik podłączony do zamknięcia: przełączenie krótkie po minusie lub przerwie
+805013	Schalter Verdeckverschlussunterteil: Signal ungultig
+805014	Przełącznik podłączony do zakrycia: krótko zamknięty po plus
+805015	Węgiel węglowy: wstrzymanie po minusie lub przerwie
+805016	Sensor Hallsensor Verriegelungsmotor Windlauf: Sygnał nieprzydatny
+805017	Hallsensor silnik zamykający węgiel przepływ: końca kursów po Plus
+805018	Główna siła skrętu: zakończenie biegu po minusie lub przerwie
+805019	Główna siłowa skrętu obrotowego: zakończenie biegu po plusie
+80501A	Finne: zakończenie biegu po minusie lub przerwie
+80501B	Finne: zakończenie kursów po plusie
+80501C	Hallsensor Endposition Finnen punkt martwy w lewo: krótki wstrzyknięcie po minus lub przerwie
+80501D	Sensor Hall Endposition Finnen Totpunkt linki: Sygnał nieprzyjemny
+80501E	Hallsensor Endposition Finnen punkt martwy w lewo: krótki koniec po Plus
+80501F	Nieprzełączone węzły
+805020	Włączone włączenie: zamknięcie kursów po minusie lub przerwie
+805022	Przełączniki podłączone do końca kursów po plusie
+805023	Przełącznik włączony: zakończenie kursów po minusie lub przerwie
+805028	Hallsensor Endposition Finnen Punkt martwy w prawo: krótki zakończenie po minusie lub przerwie
+805029	Scenzor Hallsensor Endposition Finnen Totpunkt rechts: Signal ungultig
+80502A	Hallsensor Endposition Finnen Punkt martwy w prawo: krótki koniec po plus
+805030	Przekazanie napięcia do czujników pozycji podłącza krótkoterminowego do minusr
+805031	Przekazanie napięcia czujników pozycji podłącza karoserii krótkoterminowego do minusr
+805032	Wypłaty napięcia czujników pozycji końcowej podłącza krótkoterminowego do minusr
+805033	Przekazanie napięcia do czujników końcowych podłączeń karoserii krótkotrwałe do minusr
+805034	Przekazanie napięcia do czujników skrętu krótkoterminowego do minusr
+805035	Przyczep 30 Wpływ błędny
+805036	Wpływ napędu do czujników pozycji podłącza krótkotrwałego po Plus
+805037	Wpływ napędu do czujników pozycji podłączonych do skrzyni krótki do plus
+805038	Przekazanie napięcia czujników pozycji końcowej podłącza krótkoterminowego po Plus
+805039	Wpływ napędu do czujników końcowych podłączonych do skrzyni krótki po Plus
+80503A	Wpływ zasilania czujników skrętowych krótki wstrzymanie po plus
+80503F	Przełączniki do podłogi
+805040	Wentila F1: zamknięcie kursów w pozycji minus
+805041	Wentila F1: Przerwanie
+805042	Wentila F1: zamknięcie kursów po plusie
+805043	Wentila F2: zamknięcie kursów w pozycji minus
+805044	Wentila F2: Przerwanie
+805045	Wentila F2: zamknięcie kursów po Plus
+805046	Wentila F3: zakończenie kursów w pozycji minus
+805047	Wentila F3: Przerwanie
+805048	Wentila F3: zamknięcie kursów po Plus
+805049	Relais PM1: zakończenie kursów po minus
+80504A	Relaj PM1: przerwanie
+80504B	Relais PM1: zakończenie kursów po plusie
+80504C	Relais PM2: zakończenie kursów po minusie
+80504D	Relaj PM2: Przerwanie
+80504E	Relais PM2: zakończenie kursów po plusie
+80504F	Relais 2 tylne płytko (Zu): zakończenie kursów w pozycji minus
+805050	Relaj 2 Płytka tylna (Do): przerwanie
+805051	Relais 2 tylne płytko (Zu): zakończenie kursów po plusie
+805052	Relais 1 Płytka tylna (na górę): zakończenie kursów w pozycji minus
+805053	Relaj 1 Płyty tylne (na górę): przerwanie
+805054	Relais 1 tylna szyba (na górę): zakończenie kursów po plusie
+805055	Silnik zamykający węgiel: krótki zakres do minus
+805056	Silnik zamykający, przepływ wiatrowy: przerwanie
+805057	Silnik zamykający węgiel: krótki zakład po Plus
+805060	Kodowanie: urządzenie sterowania nie jest kodowane
+805061	Kodowanie: Kodowanie nie pasuje do pojazdu
+805062	Kodowanie: wystąpiły błędy w kodowaniu
+805063	Kodowanie: nieprawdopodobne dane podczas transakcji
+805064	Kodyzacja: nielegalne podpisywanie danych
+805065	Niewykonane zegarki skrętowe
+805067	Płyta tylna w środku nie w dół
+805068	Większość błędów pamięci RAM
+805069	Pomyśl o błędach ROM
+80506A	Wykluczone zwrotnie
+80506B	Węzeły z zakrętami
+80506C	Aktywny start automatyczny silnika
+80506D	Aktywne odłączenie stałego konsumenta
+80506F	Prędkość w pozycji pośredniej do hoc
+805070	Temperatura zewnętrzna jest zbyt niska
+805071	Pozycja dźwigni okna nieznana
+805072	Prędkość zbyt wysoka
+805073	Otwarte z tyłu.
+805074	Nieznana pozycja pokrycia
+805075	Uwaga, identyfikator opuścił obszar
+805076	Podłoga z okładki nie obniżona
+805077	Powtarzający się blok hydrauliczny
+805078	Powtórne zamykające silnik
+805079	Wypłaty CAS
+80507A	Przejście czasu na odłożenie i wycofanie pokryw
+80507B	Przekroczenie czasu podnoszenia rozciągania fiń
+80507C	Przebieg czasu odblokowania
+80507D	Przekroczenie czasu otwarcia i zamknięcia przyczepy
+80507E	Wykryte pod napięciem
+80507F	Wykryte nadpłynność
+D20468	Moduł sterowania BODY-CAN
+D20BFF	Wpis błędów w sieci w zakresie błędów tylko do celów testowych
+D21400	Wypadek wiadomość SPECY
+D21401	Wypadek wiadomość klimatyzacja
+D21402	Wyrzuty POWERMGMT_CTR_COS
+D21403	Wykluczenie wiadomości CTR_FH_FAT
+D21404	Wyrzut komunikat CTR_FH_SHD_ZENTRALE
+D21405	Wyłączenie wiadomości STAT_ZV_KLAPPEN
+D21406	A_TEMP
+D21407	Przesłanie awarii DT_PT_2
+D21408	Wiadomość (3A0h, stan pojazdu): Wypadek
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,5 @@
+00A831	PT-CAN bus off
+00A832	PT-CAN Software Driver Error
+00A834	LIN błędy w przewodzie
+00A835	Błąd sterownika lin
+00FFFF	nieznane miejsce błędu

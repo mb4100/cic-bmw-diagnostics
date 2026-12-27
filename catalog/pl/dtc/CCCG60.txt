@@ -1,0 +1,39 @@
+00A168	EEPROM nie odpowiada
+00A169	OLIC nie reaguje.
+00A16A	TDA7563 nie odpowiada
+00A16B	Błąd w zasilaniu źródłem energii
+00A16C	Błąd oświetlenia zewnętrznego
+00A16D	Temperatura (MOST-FOT, PCB) poza zasięgiem
+00A16E	Głośnik nie w porządku
+00A16F	Błąd w K CAN test
+00A170	Sygnał RAD_ON (do rozszerzenia) AMPL.) bez funkcji
+00A171	Czek sumy ERROR Eeprom
+00A172	Sprawdzanie ERROR
+00A174	Data kodująca CRC error
+00A177	Wynik zewnętrzny nie działa
+00A178	Błąd czujnika temperatury
+00A179	Wpływ wewnętrzny nad / poniżej napięcia
+00A17A	Wydajność wzmacniacza I2C
+00A17B	Wypłata zewnętrzna napędu (bateria)
+00A17C	Błąd 0xA17C
+00A17D	Błąd 0xA17D
+00A17E	Błąd 0xA17E
+00A17F	Błąd 0xA17F
+00A180	Błąd 0xA180
+00A181	Błąd 0xA181
+00A182	Błąd 0xA182
+00A183	Błąd 0xA183
+00A184	Błąd 0xA184
+00A185	Błąd 0xA185
+00A186	Błąd 0xA186
+00A187	Aktywne oszczędzanie
+00E184	K-CAN kabel błędy
+00E187	Błąd komunikacji K-CAN
+00E18C	Urządzenie nie usunięło lub nie potwierdziło zgłoszenia monitorowania (Error_Monitoring).
+00E18D	Urządzenie Centrai próbowało 3 razy bezskutecznie obudzić sieć.
+00E18E	Chociaż wyłączenie było wysłane światło nie było.
+00E18F	Centralny rejestr nie pasuje do konfiguracji docelowej (Error_Registry_New).
+00E190	Wykonano diagnozę złamania pierścienia (Error_Ring_Diagnose).
+00E191	Długie lub częste odblokowania (Error_Unlock_Long).
+00E192	Urządzenie wyłączyło się z powodu nadmiaru temperatury (Error_Temp_Shutdown).
+00FFFF	nieznana lokalizacja błędu

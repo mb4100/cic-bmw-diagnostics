@@ -1,0 +1,80 @@
+025700	Aktywny sposób oszczędności energii
+02FF57	Wpis błędu w zakresie błędów składników tylko do celów testowych
+800480	Kierownik NiVi, wyjście FBAS (+): krótki termin po Plus
+800481	NiVi, FBAS (-): krótki termin po plus
+800484	LVDS: wykryto wadę
+800486	NiVi-Steuergerat, Video-Eingangssignal: Kein Sync-Signal oder Video-Signel von Kamera
+800487	Kamera NiVi: wykryto pod napięcie
+800488	Kierownik NiVi: nadwyżka prądu kamery
+80048A	Kierownictwo NiVi: wykryto pod napięciem
+80048B	Kierownictwo NiVi: wykryto nad napięcie
+80048C	Kamera NiVi: wyłączona z powodu nadtemperatury
+80048E	Kamera NiVi: uszkodzony urządzenie ciepłowe
+800490	NiVi-kamera: Kamera wyłączona
+800491	Kamera NiVi: Sensor IR jest uszkodzony
+800492	Kamera NiVi: uszkodzony silnik oświetlenia
+800493	Kamera NiVi: Maksymalna liczba błędnych piksel przewyższonych
+800494	Kamera NiVi: wewnętrzne błędy w oprogramowaniu
+800495	Ochrona przed kradzieżą: niewłaściwe przydzielenie komponentów
+800496	Bezpieczeństwo przed kradzieżą: kod bezprzewodowy dla urządzenia podatkowego nieważny
+800497	Bezpieczeństwo przed kradzieżą: kod bezprzewodowy dla kamery nielegalny
+800498	Kamera NiVi: Zamrożone zdjęcie
+800499	Kierownictwo NiVi: nie dozwolona konfiguracja oprogramowania; nie wykonano kodowania
+80049A	Kierownictwo NiVi: wewnętrzne błędy w oprogramowaniu
+80049B	Kierownik NiVi: wyłączony z powodu nadtemperatury
+80049C	Kierownik NiVi: wewnętrzne błędy w sprzęcie
+80049D	Klawisze NiVi: nie dozwolone klawisze (w przypadku E70)
+80049E	NiVi: Zamrożony obraz
+8004B0	Kodowanie: Urządzenie podatkowe nie kodowane
+8004B1	Kodowanie: wystąpiły błędy w kodowaniu
+8004B2	Kodyzacja: nieważne podpisywanie danych
+8004B3	Kodowanie: Kodowanie nie pasuje do pojazdu
+8004B4	Kodowanie: nieprawdopodobne dane w trakcie transakcji
+8004B5	Nie udało się wykonywać docelowego oświetlenia
+8004B6	Ślepoty wykryte
+8004B7	Bezpieczeństwo przed kradzieżą: nielegalny dla pojazdów bezpieczeństwa
+8004B8	Kamera NiVi: wykryto nadpłynność
+8004B9	Kamera NiVi: błędy EEPROM
+8004BA	NiVi urządzenie sterowania: błędy ECU DSP
+DEC401	FA-CAN Błędy fizyczne
+DEC40A	Autobus wyłączony z modułu kontroli FA-CAN
+DECBFF	Wykrywanie błędów w sieci tylko do celów testowych
+DEE400	Przesłanie (0x28A, operacja klawisza Night-Vision): Wypadek
+DEE402	Wiadomość (0x3A0, stan pojazdu): Wypadek
+DEE403	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+DEE404	Wiadomość (0x19F, prędkość pojazdu): Wypadek
+DEE405	Powiadomienie (0x330, odległość km/obszar): Wypadek
+DEE406	Przesłanie (0x21A, stan lampy): Wypadek
+DEE407	Wiadomość (0x199, przyśpieszenie wędkowania): Wypadek
+DEE409	Przesłanie (0x328, czas względny):
+DEE40A	Przekaz (0x314, status oświetlenia): Wyłączenie
+DEE40B	Przesłanie (0x23A, status podsłuchów): Wyłączenie
+DEE40C	Przesłanie (0x380, numer jazdy): Wypadek
+DEE40D	Przesłanie (0x2A5, status jasności środowiska): Wypadek
+DEE40E	/Mówienie (0x2CA, temperatura zewnętrzna):
+DEE410	0x213, status HUD: Wyłączenie
+DEE411	Wiadomość (0x3F9, dane linii napędowej 2): Wypadek
+DEE412	Przekaz (0x1D7, status GZA Po prawej stronie): Wypadek
+DEE413	Przesłanie (0x1BE, status GZA Links): Wypadek
+DEE414	Wiadomość (0x95, dane obiektywy bezbłonowego asystenta światła odległego): Wypadek
+DEE415	Wiadomość (0x163, przechylenie trasy): Wypadek
+DEE416	Informacja (status obiektu koordynacji, ID: STAT_OBJ_COOR) - Timeout
+DEE41F	Wiadomość (0x12F, przyczepy): Wypadek
+DEEC00	Sygnał (0x21C) impfangen ungultig: Bedienung Night Vision (Bildzustand Ein / Aus)
+DEEC01	Signal (0x12F) ungultig empfangen: Signal Klemmen Fehler (Status Klemme)
+DEEC03	Sygnał (0x21C) impfangen ungultig: Bedienung Night Vision(Objektekennung)
+DEEC04	Sygnał (0x28A) impfangen: Bedienung_Taster_Night-Vision
+DEEC07	Sygnał (0x19F) nieprawidłowy: Głupia_pojazd
+DEEC09	Sygnał (0x199) impfangen ungultig: Langsbeschleunigung_Schwerpunkt
+DEEC0A	Sygnał (0x226) impfangen ungultig: Status_Regensensor
+DEEC0B	Sygnał (0x314) ungaltig empfangen: Status_Sensor_Fahrlicht
+DEEC0C	Signal (0x380) ungultig empfangen: Nummer_Fahrgestell
+DEEC0D	Sygnał (0x2A5): Wert_Helligkeit_Umgebung
+DEEC0E	Nieprzyjemność sygnału (0x2CA): temperatura zewnętrzna
+DEEC0F	Sygnał (0x252) ungultig empfangen: pozycja_Wischerblatt
+DEEC10	Sygnał (0x213) ungultig empfangen: Status_Backlight_HUD
+DEEC11	Sygnał (0x3F9) nieprawidłowy: Status_Propulsory_Wyjazd
+DEEC12	Signal (0x95) ungultig empfangen: Objektdaten blendfreier Fernlicht-Assistent
+DEEC13	Sygnał (0x163) ungultig empfangen: Neigung_Fahrbahn
+DEEC16	Sygnał STAT_OBJ_COOR:ST_AVAI_CHAIN_WARN (0x21F) jest nieważny
+FFFFFF	nieznane miejsce błędu

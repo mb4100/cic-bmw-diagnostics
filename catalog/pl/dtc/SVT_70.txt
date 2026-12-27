@@ -1,0 +1,22 @@
+00656E	Wypadek funkcjonalny ze względu na pod napięcie
+00656F	Przerwanie funkcjonowania przez nadpłyn
+006570	Urządzenie sterowania błędne/niekodujące
+006571	Wypłaty pamięci RAM/ROM
+006573	Kalibracja urządzenia podatkowego jest błędna/nie istnieje
+006574	Serwo_WENTIL_PLUS: krótki zakończenie do klemme31
+006575	Okres obciążenia SERVO_VENTIL_MINUS/SERVO_Ventil_PLUS: krótki zakończenie do zatłoczenia30
+006576	Serwo_WENTIL_MINUS: krótki zakończenie do klemme31
+006577	Obciążenie serwo-ventyl-plus/servo-ventylminus: Openload
+006578	Okres obciążenia SERVO_VENTIL_PLUS/SERVO_Ventil_MINUS: krótki
+006579	Serwo-regulator: prąd niewykonalny podczas inicjalizacji
+006580	Serwo-regulator: prąd niewykorzystany w pracy
+006581	KL15 WakeUp błędny
+00CC87	PT-CAN: Moduł sterowania Autobus-OFF
+00CC94	Przesłanie (status klementu, 130)
+00CC95	Wiadomość (danych silnika, 1D0)
+00CC96	Przesłanie (prędkość, 1A0)
+00CC97	Przesłanie (kolekcja koła, C4)
+00CC98	Przesłanie (kilometry wysokości/rozbiór, 330)
+00CC99	Wiadomość (temperatura zewnętrzna/czas względny, 310)
+00CC9A	Przesłanie (program parowy, 326)
+00FFFF	nieznane miejsce błędu

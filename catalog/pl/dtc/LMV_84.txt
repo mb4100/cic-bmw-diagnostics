@@ -1,0 +1,56 @@
+005209	Przyczepka 30: Pod napięciem
+00520A	Przyczepka 30: nad napięciem
+00520B	Przyczep 30: przerwanie przewodu
+00520C	Przyczepka 30 g: pod napięciem
+00520D	Przyczepka 30g: przerwanie przewodów
+005212	Sensor poglądu silnika: błędny
+005213	Silnik zastępczy: błędy obwodu obciążenia
+005214	Obwodem obciążenia elektrycznego: nieprawidłowy
+005215	Urządzenie sterowania: błędy wewnętrzne (Watchdog)
+005216	Sprzęt sterowania: nadtemperatura
+005219	Urządzenie podatkowe: EEPROM błędy w przeczytaniu
+00521A	Urządzenie podatkowe: EEPROM End of Life
+00521C	Urządzenie podatkowe: nieokodyfikowane
+00521D	Dane kodujące: nieprawdopodobne
+00521E	Urządzenie podatkowe: nieuprawniona wymiana krzyża
+00521F	Okres ustawiony poza linią wyznaczania momentów
+005220	Szukanie ataku: nie do wiary
+005221	Odporność klatki: nieprawdopodobna
+005222	Urządzenie sterowania: błędy ogólnego systemu
+005223	Dotarł do końca trwałości biegów
+005224	VTG: Włosy i pozostałości
+005225	Klasyfikacja: brakuje
+005226	Pierwsza kalibracja: brakuje
+005227	Kalibracja: błędna
+00522A	Urządzenie sterowania: błędy wewnętrzne (obserwator, nieoczekiwany reset)
+00522B	Urządzenie sterowania: błędy wewnętrzne (watchdog, wyłączony)
+00522D	Urządzenie sterowania: błędy wewnętrzne
+00522E	Kompensacja offsetowa: błędna
+005245	Fałszywe opracowanie - nieprzydatne dla wersji pojazdu.
+005246	Fałszywe opracowanie - Płynówki do dystrybucji kołowych ATCx5L nie pasuje do wersji pojazdu
+005247	VTG: Odchylenie zakątki kalibracji poza tolerancją
+005248	VTG: Klasifikacja nie jest w stanie zostać wypełniona lub nie jest wykonalna
+005249	Wszystkie zespoły dystrybucyjne czasowo wyłączone
+00524A	Wszystkie systemy dystrybucyjne na koła czasowo wyłączone - Ochrona aktualizacji
+00524D	Nieoczekiwane wyłączenie PWM
+00524E	Sensor poglądu silnika: błędny
+00524F	Funkcja zabezpieczająca: prędkość napędu wyłączona
+005252	Okres ustawiony poza linią wyznaczania momentów
+00CF4B	PT-CAN błędy w komunikacji
+00CF57	/Mówiciel 1, 1D0: Brak wiadomości
+00CF5D	Wysyłanie (km/dłuż, 330): Brakuje wiadomości
+00CF5E	Przesłanie (status klawiatury, 130): Brakuje przesłania
+00CF60	Wskazówka (pozycja prędkości słonecznej, BB): brakuje wiadomości
+00CF63	Przesłanie (przesłanie 3 PT-CAN, AA): Brakuje przesłania
+00CF6D	Wiadomość (kilometrówka / zasięg, 330): błędy w wiadomości
+00CF6E	Przesłanie (statu klawiatury, 130): błędy w przesłaniu
+00CF70	Wiadomość (pozycja czasowa, BB): błędy w wiadomości
+00CF73	Przesłanie (tramwacyjny moment 3 PT-CAN, AA): błędy w przesłaniu
+00CF77	Botschaft (Motor 1, 1D0): nieprawdopodobne Signal oder Wert
+00CF7D	Sygnał vom Kombiinstrument: Kilometerstand/Reichweite
+00CF7E	Sygnał z CAS: status Klemmen
+00CF80	Sygnał von der DSC: Sollmomentanforderung
+00CF83	Sygnał von der Motorsteuerung: Drehmoment 3
+00CF86	Przesłanie (przesłanie 3 PT-CAN, AA): Brakuje przesłania
+00CF8C	Metoda odległości próbnej
+00FFFF	nieznane miejsce błędu

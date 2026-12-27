@@ -1,0 +1,52 @@
+024400	Aktywny sposób oszczędności energii
+024408	Kodowanie: urządzenie sterowania nie jest kodowane
+024409	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02440A	Kodowanie: podpis danych kodujących nieważne
+02440B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02440C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF44	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805B00	Wady światła reflektornego
+805B01	Niewłaściwe światło
+805B02	Wykrętowy defekt
+805B03	Dnia światło jest uszkodzone
+805B1E	Wypadek czujnika temperatury wewnętrznego
+805B1F	Wypadek czujnika temperatury 1
+805B20	Wypadek czujnika temperatury 2
+805B21	Wypadek czujnika temperatury 3
+805B22	Wypadek czujnika temperatury 4
+805B23	Nadtemperatura
+805B24	Wyłączenie światła osłaniającego nadtemperaturę
+805B29	Wyrzut 1 jest uszkodzony
+805B2A	Wyrzut 2 jest uszkodzony.
+805B46	Niewykonanie rozpoznawania prawej i lewej strony
+805B47	Błąd w kodowaniu sprzętu LED Binning 1
+805B48	wewnętrzne błędy w systemie podatkowym
+805B49	Pod napięciem
+805B4A	Nadpłynność
+805B4B	Dane kodujące nie pasują do miejsca produkcji (strona kierowcy / pasażera)
+805B4C	Błąd w kodowaniu sprzętu LED Binning 3
+805B4D	Błąd w kodowaniu sprzętu LED Binning 4
+805B4E	Błąd w kodowaniu sprzętu LED Binning 5
+805B4F	błędy w kodowaniu sprzętu LED Binning 6
+805B50	Błąd w kodowaniu sprzętu LED Binning 7
+805B51	Danych kodujących błędy CRC
+805B52	Błąd w kodowaniu sprzętu LED Binning 2
+DA050B	B2-CAN Fizyczne błędy autobusowe
+DA0BFF	Wykrywanie błędów w sieci tylko do celów testowych
+DA1400	Wiadomość 0x1E4 (CTR_LP_EX_2)
+DA1401	Wiadomość 0x1E4 (CTR_LP_EX_2) - błęd CRC
+DA1402	Wiadomość 0x1E4 (CTR_LP_EX_2) - błąd live-counter
+DA1403	Wiadomość 0x2EB (CTR_LP_EX)
+DA1406	Botschaft 0x1E4 (CTR_LP_EX_2) - Sygnał CTR_FN_DIPB_LH ungultig
+DA1407	Botschaft 0x1E4 (CTR_LP_EX_2) - Sygnał CTR_LDSTR_LOWB_LH ungultig
+DA1408	/Mysł 0x1A1 (V_VEH) - Timeout
+DA1409	Wiadomość 0x1A1 (V_VEH) - błęd CRC
+DA140A	Wiadomość 0x1A1 (V_VEH) - błąd live counter
+DA140B	Botschaft 0x1A1 (V_VEH) - Signal V_VEH_COG ungultig
+DA140C	0x12F (KLEMEN) - Timeout
+DA140D	Wiadomość 0x12F (KLEMEN) - błęd CRC
+DA140E	Wiadomość 0x12F - błęd Alive-Counter
+DA140F	Botschaft 0x12F (KLEMMEN) - Sygnał ST_KL ungultig
+DA1410	Wiadomość 0x1AE (ST_OP_LP_EX)
+DA1411	Botschaft 0x1AE (ST_OP_LP_EX) - Sygnał ST_LP_SW ungultig
+FFFFFF	nieznane miejsce błędu

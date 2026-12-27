@@ -1,0 +1,18 @@
+00A468	Bez sygnału LVDS
+00A469	EEPROM PR CheckSum Error
+00A46A	LCD-Over Temp
+00A46B	Przekaz energii
+00A46C	Aktywny tryb oszczędności energii
+00A46D	Odresetowanie jednostki głowicowej (bez wad)
+00A46E	błędy czujnika światła
+00A46F	Złama obwodu czujnika temperatury LCD
+00A470	Czujnik temperatury PCB ok/wypadek
+00A471	Przekaz mocy + 10V
+00A472	Przekaz mocy - 10V
+00A473	Przekaz mocy 3V3
+00A474	Przekaz mocy 5V
+00A475	CCFL Z nd error
+00A476	EEPROM Nie dostępne
+00E5C4	Złama linii K_CAN
+00E5C7	K-CAN CAN Error: Bus off
+00FFFF	nieznana lokalizacja błędu

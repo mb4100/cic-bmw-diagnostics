@@ -1,0 +1,147 @@
+024D00	Aktywny sposób oszczędności energii
+02FF4D	Wpis błędu w zakresie błędów składników tylko do celów testowych
+481700	Błąd wewnętrzny w urzędzie podatkowym
+481701	PIA_E_IO_ERROR
+481703	Wewnętrzne błędy w oprogramowaniu
+481704	Kodowanie: nieprawdopodobne dane podczas transakcji
+481705	Kodowanie: Kodowanie nie pasuje do pojazdu
+481706	Kodowanie: wystąpiły błędy w kodowaniu
+481707	Kodowanie: urządzenie sterowania nie jest kodowane
+481708	Kodyzacja: nielegalne podpisywanie danych
+481714	Maksymalna liczba aktywacji osiągnięta przed krachem
+481715	Maksymalna liczba aktywacji bez pasów
+DC440A	Autobus wyłączony z modułu kontroli FA-CAN
+DC4BFF	Wykrywanie błędów w sieci tylko do celów testowych
+DC5400	0x104, wykrycie precrash: Wypadek
+DC5401	0x104, wykrycie przedkrasu: błędy w badaniu
+DC5402	Signal (0x104) ungultig empfangen: Alive_PreCrash_Erkennung
+DC5403	0x104, wykrycie przedkrasu: błędy w liczbach żywych
+DC5404	Signal (0x104) ungultig empfangen: Ist_Verzogerung_I-Brake
+DC5405	Sygnał (0x104) ungaltig empfangen: Qualifier_Funktion_PreCrash_Erkennung
+DC5406	Sygnał (0x104) ungaltig empfangen: Zeit_Kollision_Voraussage
+DC5407	Sygnał (0x104) impfangen ungultig: Annaherungsgeschwindigkeit_PreCrash
+DC5410	Wiadomość (0x19F, prędkość pojazdu): Wypadek
+DC5411	Wiadomość (0x19F, prędkość pojazdu): błędy w badaniu
+DC5412	Sygnał (0x19F) niewłaściwy: żywy_prędkość_pojazd
+DC5413	Wiadomość (0x19F, prędkość pojazdu):
+DC5414	Sygnał (0x19F) nieprawidłowy: Głupka_pojazd
+DC5416	Sygnał (0x19F) nieprawidłowy: Qualifier_speed_vehicle
+DC5420	Wiadomość (0x199, przyśpieszenie wędkowania): Wypadek
+DC5421	Wiadomość (0x199, przyśpieszenie wzdłuż prędkości): błędy w badaniu
+DC5422	Sygnał (0x199) impfangen: Alive_Langsbeschleunigung_Schwerpunkt
+DC5423	Wiadomość (0x199, pośpieszczenie: błędy w liczniku)
+DC5424	Sygnał (0x199) impfangen ungultig: Langsbeschleunigung_Schwerpunkt
+DC5426	Sygnał (0x199) impfangen ungultig: Qualifier_Langsbeschleunigung_Schwerpunkt
+DC5430	Wiadomość (0x19A, skrzyżowanie pocisku):
+DC5431	Wiadomość (0x19A, akcent na skrzyżowaniu): błędy w badaniu
+DC5432	Sygnał (0x19A) impfangen ungultig: Alive_Querbeschleunigung_Schwerpunkt
+DC5433	Przesłanie (0x19A, akcent na skrzyżowaniu): błędy w liczniku
+DC5434	Sygnał (0x19A) impfangen ungultig: Querbeschleunigung_Schwerpunkt
+DC5436	Sygnał (0x19A) impfangen ungultig: Qualifier_Querbeschleunigung_Schwerpunkt
+DC5440	Wiadomość (0x1A1, prędkość pojazdu): Wypadek
+DC5441	Wiadomość (0x1A1, prędkość pojazdu): błędy w badaniu
+DC5442	Sygnał (0x1A1) niewłaściwy: Alive_speed_vehicle
+DC5443	Wiadomość (0x1A1, prędkość pojazdu): błędy żywego numerów
+DC5445	Sygnał (0x1A1) niewłaściwy: prędkość_pojazd_głośność
+DC5446	Sygnał (0x1A1) nieprawidłowy: Qualifier_speed_vehicle_focus
+DC5447	Sygnał (0x1A1) nieprawidłowy: State_vehicle
+DC5450	Przesłanie (0x302, kąt kierowniczy przedniej osi efektywności): Wypadek
+DC5451	Wiadomość (0x302, kąt jazdy przedniej osi efektywny): błędy w testowaniu
+DC5452	Sygnał (0x302) unultig empfangen: żywy_Lenkwinkel_Vorderachse_effektiv
+DC5453	Wiadomość (0x302, kąt jazdy przedniej osi efektywny): błędy w numerze żywym
+DC5454	Sygnał (0x302) ungaltig empfangen: Lenkwinkel_Vorderachse_effektiv
+DC5455	Sygnał (0x302) ungaltig empfangen: Qualifier_Lenkwinkel_Vorderachse_effektiv
+DC5460	Wiadomość (0xEF, jest sumą momentu hamulcowego): Wypadek
+DC5461	Informacja (0xEF, jest sumą momentu hamulcowego): błędy w wyniku badania
+DC5462	Sygnał (0xEF) nieprzewidywany: Alive_Ist_bremsmoment_sum
+DC5463	Wiadomość (0xEF, jest sumą prędkości hamulcowej): błędy w liczniku
+DC5464	Sygnał (0xEF) nieprawidłowy: Ist_bremsmoment_sum
+DC5465	Sygnał (0xEF) nieprzewidywany: Qualifier_Ist_bremsmoment_sum
+DC5468	Sygnał (0xEF) nieprzyjemny: Ist_bremsmoment_sum_driver's request
+DC5469	Sygnał (0xEF) nieprzewidywany: Qualifier_Ist_bremsmoment_sum_driver's request
+DC5470	Wiadomość (0xD9, kąt pedalu): Wypadek
+DC5471	Wskazówka (0xD9, kąt pedalu jazdy): błędy w wyniku próby
+DC5472	Sygnał (0xD9) impfangen ungultig: Żywy_Winkel_Fahrpedal
+DC5473	Przesłanie (0xD9, kąt pedału jazdy): błędy w liczbach żywych
+DC5475	Sygnał (0xD9) impfangen ungultig: Ist_Winkel_Fahrpedal
+DC5476	Sygnał (0xD9) ungaltig empfangen: Qualifier_Ist_Winkel_Fahrpedal
+DC5477	Sygnał (0xD9) impfangen: Ist_Winkel_Fahrpedal_Virtuell
+DC5478	Sygnał (0xD9) impfangen ungultig: Gradient_Ist_Winkel_Fahrpedal
+DC5480	Wiadomość (0x12F, przyczepy): Wypadek
+DC5481	Wiadomość (0x12F, przyczepy): błędy w wyniku badań
+DC5482	Sygnał (0x12F) impfangen ungultig: żywy_Zahler_Klemme
+DC5483	Wiadomość (0x12F, Klemmen): błęd w liczniku
+DC5484	Sygnał (0x12F) nieprawidłowy: Status_pojazd_Stato
+DC5485	Sygnał (0x12F) impfangen ungultig: Status_Klemme
+DC5486	Sygnał (0x12F) impfangen ungultig: Steuerung_Motor_Stop
+DC5487	Sygnał (0x12F) impfangen ungultig: Status_Startbedingung_Kraftchluss
+DC5488	Sygnał (0x12F) impfangen ungultig: Status_Start-Stop-Taster
+DC5490	Przesłanie (0x297, status pasy kontaktowe): Brak
+DC5491	Sygnał (0x297) ungultig empfangen: Status_Gurtschloss_Schalter_FA
+DC5492	Sygnał (0x297) impfangen ungultig: Status_Gurtschloss_Schalter_BF
+DC5493	Przesłanie (0x297, status pasy kontaktowe rezerwacja): błędy w numerze żywo
+DC5494	Przekaz (0x297, status pasy kontaktowe): błędy w testowaniu
+DC549F	Sygnał (0x297) impfangen ungultig: żywy_Zahler_Status_Gurt_Kontakt_Sitzbelegung
+DC54B0	0x1FE, Crash: Wypadek
+DC54B1	Sygnał (0x1FE) impfangen ungultig: Status_Uberschreitung_Schwellwert_Beschleunigung
+DC54B2	Sygnał (0x1FE) impfangen ungultig: Anzahl_Ausgeloste_Zundpillen
+DC54C2	Sygnał (0x3A0) ungaltig empfangen: Status_Energie_FZM
+DC54C3	Sygnał (0x3A0) nieprawidłowy: Status_Slockre_error memory_FZM
+DC54D0	Przesłanie (0x328, czas względny):
+DC54D1	Sygnał (0x328) ungaltig empfangen: Zeit_Sekunde_Zahler_Relativ
+DC54E0	Przesłanie (0x18D, pojazd Dynamika danych szacowane): Wypadek
+DC54E1	Sygnał (0x18D) impfangen ungultig: Schwimmwinkel_Geschatzt
+DC54E2	Sygnał (0x18D) nieprawidłowy: Qualifier_vehicle_dynamics_data_estimat
+DC54E3	Sygnał (0x18D) nieprawidłowy: kąt pływania_Schat_error_amplitude
+DC54E4	Sygnał (0x18D) impfangen ungultig: Schwimmwinkelgeschwindigkeit_Geschatzt
+DC54E5	Sygnał (0x18D) nieprawidłowy: prędkość skrzyżowa_Schat_error_amplitude
+DC54E6	Sygnał (0x18D) nieprawidłowy: prędkość kąta pływania_Szacunek_ błędy_Amplituda
+DC54E7	Sygnał (0x18D) impfangen: Quergeschwindigkeit_Geschatzt
+DC54F0	Przesłanie (0x330, odległość kilometryOsiągnięcie): Wypadek
+DC54F1	Sygnał (0x330) impfangen ungultig: Wegstrecke_Kilometer
+DC5500	/Mówienie (0x2CA, temperatura zewnętrzna): Wypadek
+DC5501	Signal (0x2CA) nieprzewidywalny: Temperatura_za zewnątrz
+DC5530	0x97, Status Precrash Master: Wypadek
+DC5531	0x97, Status Precrash Master: błędy w testowaniu
+DC5532	Sygnał (0x97) ungultig empfangen: Żywy_Status_PreCrash_Master
+DC5533	Wiadomość (0x97, status precrash master): błędy w liczniku
+DC5534	Sygnał (0x97) ungultig empfangen: Status_Objekt_Typ_PreCrash_Master
+DC5535	Sygnał (0x97) ungultig empfangen: Status_Position_Objekt_PreCrash_Master
+DC5536	Sygnał (0x97) ungultig empfangen: Status_Winkel_Objekt_PreCrash_Master
+DC5537	Sygnał (0x97) unkultig empfangen: Status_Annaherungsgeschwindigkeit_Objekt_PreCrash_Master
+DC5538	Signal (0x97) ungultig empfangen: Steuerung_Funktion_PreCrash
+DC5539	Signal (0x97) ungultig empfangen: Vorgabe_Kraft_Kennlinie_Gurt_PreCrash
+DC5540	Wiadomość (0x98, Status Precrash Sensor): Wypadek
+DC5541	Wiadomość (0x98, Status Precrash Sensor): błędy w badaniu
+DC5542	Sygnał (0x98) impfangen ungultig: Żywy_Status_PreCrash_Sensor
+DC5543	Wiadomość (0x98, Status Precrash Sensor):
+DC5544	Sygnał (0x98) ungultig empfangen: Status_Objekt_Typ_PreCrash_Sensor
+DC5545	Sygnał (0x98) ungultig empfangen: Status_Position_Objekt_PreCrash_Sensor
+DC5546	Sygnał (0x98) ungultig empfangen: Status_Winkel_Objekt_PreCrash_Sensor
+DC5547	Sygnał (0x98) impfangen ungultig: Status_Annaherungsgeschwindigkeit_Objekt_PreCrash_Sensor
+DC5548	Sygnał (0x98) impfangen ungultig: Status_Aufprallzeit_Objekt_PreCrash_Sensor
+DC5549	Sygnał (0x98) ungultig empfangen: Qualifier_Funktion_PreCrash
+DC5550	Wiadomość (0x19B, ruch sterowania):
+DC5551	Wiadomość (0x19B, ruch sterowania): błędy w badaniu
+DC5552	Sygnał (0x19B) impfangen ungultig: żywy_Steuerung_Crash
+DC5553	Wiadomość (0x19B, kontrolna awaria): błędy w liczniku
+DC5554	Sygnał (0x19B) impfangen ungultig: Status_Uberschreitung_Beschleunigung_Schwellwert
+DC5555	Sygnał (0x19B) impfangen ungultig: Steuerung_PreCrash_Master
+DC5570	Wiadomość (0x23F, status parametryzacji I-brake): Wypadek
+DC5571	Sygnał (0x23F) impfangen: Alive_Status_Parametrisierung_I-Brake
+DC5573	Wiadomość (0x23F, status parametryzacji I-Brake): błędy w liczniku
+DC5574	Sygnał (0x23F) nieprawidłowy: Qualifier_Service_Pre-fill_Bremse
+DC5575	Sygnał (0x23F) unultig empfangen: Qualifier_Service_Parametrisierung_DBC
+DC557F	Sygnał (0x3A7) ungaltig empfangen: Żywy_Konfiguracja_Schalter_Fahrdynamik
+DC5580	Przesłanie (0x3A7, wymóg konfiguracja przełącznika dynamiki jazdy): Wypadek
+DC5581	Wiadomość (0x3A7, wymóg konfiguracja przełącznika dynamiki jazdy): błędy w badaniu
+DC5583	Wiadomość (0x3A7, wymóg konfiguracja przełącznika dynamiki jazdy): błędy żywego numerów
+DC5584	Sygnał (0x3A7) ungaltig empfangen: Anforderung_Konfiguration_Schalter_Fahrdynamik
+DC558F	Sygnał (0x3F9) impfangen ungultig: Żywy_Zahler_Daten_Antriebstrang_2
+DC5590	0x3B0, Status Gang Ruckwarts: Wypadek
+DC5594	Sygnał (0x3B0) ungultig empfangen: Status_Gang_Ruckwarts
+DC55A0	Wiadomość (0x3F9, dane linii napędowej 2): Wypadek
+DC55A1	Wiadomość (0x3F9, dane linii napędowej 2): błędy w badaniu
+DC55A3	Wiadomość (0x3F9, dane linii napędowej 2):
+DC55A4	Sygnał (0x3F9) ungultig empfangen: Status_Gangwahl_Antrieb
+FFFFFF	nieznane miejsce błędu

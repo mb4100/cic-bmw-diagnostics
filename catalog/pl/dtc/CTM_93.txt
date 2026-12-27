@@ -1,0 +1,33 @@
+00A688	Błąd w przechowywaniu pamięci
+00A689	Szencer Hall VSW1.1
+00A68A	Szenadnik Hall VSW1.2
+00A68B	Szacunek węgla VSW2.1
+00A68C	Szencer Hall VSW2.2
+00A68D	Szencer Hall VSW3
+00A68E	Szenadnik Hall VSW4.1
+00A68F	Szencer Hall VSW4.2
+00A690	Szencer Hall VSW5.1
+00A691	Szencer Hall VSW5.2
+00A692	Szenadło Hall Sensor VSW6.1
+00A693	Szencer Hall VSW6.2
+00A694	Sensor Hall VSW6.3
+00A695	Wykrywacz VSW7
+00A696	Szencer Hall VSW8
+00A697	Wykrywacz VSW9
+00A698	Wykrywacz VSW10
+00A699	Wykrywacz:
+00A69A	Lineryjny czujnik LINS1
+00A69B	Sensor linijny LINS2
+00A69C	Lineryjny czujnik LINS5
+00A69D	@
+00A69E	@
+00A69F	@
+00A6A0	@
+00A6A1	@
+00A6A2	@
+00A6A3	@
+00A6A4	@
+00A6A5	@
+00A6A6	@
+00A6A7	Aktywne oszczędności energii
+00FFFF	nieznana lokalizacja błędu

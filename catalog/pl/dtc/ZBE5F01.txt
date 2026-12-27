@@ -1,0 +1,59 @@
+026800	Aktywny sposób oszczędności energii
+02FF68	Wpis błędu w zakresie błędów składników tylko do celów testowych
+801580	Odpowiedź: Wykryto nieprawdopodobną pozycję.
+801585	Wykryte pod napięciem
+801586	Wykryto nadmierne napięcie
+801590	Kodowanie: urządzenie sterowania nie jest kodowane
+801591	Kodowanie: Kodowanie nie pasuje do pojazdu
+801592	Kodowanie: wystąpiły błędy w kodowaniu
+801593	Kodyzacja: nielegalne podpisywanie danych
+801594	Kodowanie: nieprawdopodobne dane podczas transakcji
+801595	Wewnętrzne błędy w polu dotykowym
+801599	Błąd wewnętrzny w urzędzie podatkowym
+80159A	Jednostka operacyjna Kontrolarz funduszu: błędy wewnętrzne urządzeń kontrolnych
+80159B	Moduł funduszu: uszkodzona oświetlenie poszukiwania
+E30415	IuK-CAN Fizyczne błędy autobusowe
+E3041E	Autobusz modułu sterowania IuK-CAN
+E3045F	BODY-CAN Fizyczne błędy autobusowe
+E30468	Moduł sterowania BODY-CAN
+E30BFF	Wykrywanie błędów w sieci tylko do celów testowych
+E31400	0x202, zmarszczka: Wypadek
+E31401	Wiadomość (0x3A0, stan pojazdu): Wypadek
+E31402	Przesłanie (0x330,km wysokośćDolność): Wypadek
+E31403	Wiadomość (0x12F,Klemeny): Wypadek
+E31404	Informacja (0x3C, CON_VEH): Wypadek (nie nadaje nadawcy ZGW)
+E31405	Wiadomość (0x393,LCD_świetlność_regulacja): Wypadek
+E32407	Sygnał (0x202) impfangen ungultig: Steuerung_Beleuchtung_Schalter
+E32408	Sygnał (0x330) impfangen ungultig: Wegstrecke_Kilometer
+E32409	Sygnał (0x12F) nieprawidłowy: Status_pojazd_Stato
+E3240A	Sygnał (0x12F) impfangen ungultig: Status_Klemme
+E3240B	Sygnał (0x271) ungultig empfangen: Sender_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240C	Sygnał (0x271) ungultig empfangen: Opcja_Konfiguracja_Profil_Drehgeber_Fond_Infotainment
+E3240D	Signal (0x271) ungultig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240E	Sygnał (0x271) ungultig empfangen: Handle_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240F	Sygnał (0x271) impfangen ungultig: Maximal_Anzahl_Raste_Profil_Drehgeber_Fond_Infotainment
+E32411	Sygnał (0x271) ungultig empfangen: Start_Position_Profil_Drehgeber_Fond_Infotainment
+E32413	Sygnał (0x271) ungultig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E32414	Sygnał (0x580,ID2 = 152) ungaltig empfangen: Sender_Setzen_Teilnehmer_Bedienelement
+E32415	Sygnał (0x580,ID2 = 152) impfangen: Empfanger_Setzen_Teilnehmer_Bedienelement
+E32416	Sygnał (0x580,ID2 = 152) unultig empfangen: Teilnehmer_Setzen_Teilnehmer_Bedienelement
+E32417	Sygnał (0x580,ID2 = 152) ungaltig empfangen: Sensorverbund_Setzen_Teilnehmer_Bedienelement
+E32418	Sygnał (0x580,ID2 = 152) ungaltig empfangen: Sensor_Setzen_Teilnehmer_Bedienelement
+E32419	Signal (0x393) ungultig empfangen: Ziel_LCD_Leuchtdichte
+E3241A	Signal (0x393) ungultig empfangen: Dampfung_LCD_Leuchtdichte
+E3241B	Sygnał ((0x268) ungultig empfangen: Odbiorca_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241C	Sygnał 0x268) impfangen ungultig: Empfanger_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241D	Sygnał: Sensorverbund_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241E	Sygnał: Anzeige_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241F	Sygnał: Typ_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32420	Sygnał: Zeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32421	Sygnał 0x268) ągły emfangen: Einschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32422	Sygnał ((0x268) ungultig empfangen: Ausschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32423	Sygnał (0x580,ID2 = 156) ungaltig empfangen: Odbiorca_Konfiguracja_Profil_Drehgeber_Anwender
+E32424	Sygnał (0x580,ID2 = 156) impfangen ungultig: Option_Konfiguration_Profil_Drehgeber_Anwender
+E32425	Sygnał (0x580,ID2 = 156) ungaltig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
+E32426	Sygnał (0x580,ID2 = 156) ungaltig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
+E32427	Sygnał (0x580,ID2 = 156) impfangen ungultig: Start_Position_Profil_Drehgeber_Anwender
+E32428	Sygnał (0x580,ID2 = 156) impfangen ungultig: Handle_Konfiguration_Profil_Drehgeber_Anwender
+E32429	Sygnał (0x580,ID2 = 152) impfangen ungultig: Handle_Setzen_Teilnehmer_Bedienelement
+FFFFFF	nieznane miejsce błędu

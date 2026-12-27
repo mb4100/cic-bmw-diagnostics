@@ -1,0 +1,16 @@
+00A3E8	Antenna GPS nie jest podłączona.
+00A3E9	Podłączony krótokręt anteny GPS.
+00A3EA	Odbiornik GPS jest już nieprzydany.
+00A3EB	GYRO jest złamany.
+00A3EC	Nie ma dostępnego sygnału impulsu prędkości.
+00A3ED	SDRAM jest złamany.
+00A3F2	Karta CF nie funkcjonuje
+00A3F4	Płyta DVD jest uszkodzona.
+00A3F5	EEPROM Most CPU jest złamany.
+00A3F6	CPU CNS EEPROM jest złamana.
+00A3F7	Pamięć jest uszkodzona.
+00D7CE	wyłączenie (execut) zostało wysłane, ale światło nie pochodziło z (Error_Light_Not_Off).
+00D7D0	wykonana diagnoza złamania pierścienia (Error_Ring_Diagnose).
+00D7D1	długie i/lub częste odblokowania (Error_Unlock_Long).
+00D7D2	Device switched on the basis of bertemperature from (error_temp_shutdown).
+00FFFF	Nieznane miejsce

@@ -1,0 +1,59 @@
+009C48	Silnik świeży powietrze / lewy powietrze
+009C49	Silnik świeży powietrze/przegląd na prawo
+009C4A	Zmrożenie silnika
+009C4B	Silnik powietrza w lewo
+009C4C	Motor powietrza w prawo
+009C4D	Silnik chłodniczy
+009C4E	Szybkość silnika
+009C4F	Podłogę silnika w prawo
+009C50	Motoryzacja aerodynamiczna Fund
+009C53	PTC
+009C54	Czujnik AUC
+009C55	Sensor do przechowywania
+009C56	Elektryczne urządzenia
+009C57	Stopień końcowy
+009C58	Poci w lewo
+009C59	Poti po prawej stronie
+009C5A	Polityka
+009C5B	Wnętrza
+009C5C	Wykrywaczem temperatury pary
+009C5D	Monitor, czujnik ciśnienia
+009C5E	Sensor ciśnienia
+009C60	Wymień ciepła w prawo
+009C65	Przekazywanie sterowników elektrycznych
+009C66	Wykorzystanie energii elektrycznej w zakresie źródeł elektrycznych
+009C67	Wypełniacz wymiennika ciepła na lewo
+009C68	Wykrywacze temperatury powietrza
+009C69	Położenie fundpoti
+009C6A	Czujnik słoneczny po lewej stronie
+009C6B	/Sensor słoneczny w prawo
+009C6C	Monitor AUC
+009C6D	Monitor, zasilanie czujników słonecznych
+009C6E	Monitor funduszy
+009C6F	Monitor czujnik zasilania
+009C77	Pompa dodatkowej wody
+009C78	Wyrobka wstrzykiwacza
+009C79	Klep wodny w lewo
+009C7A	Węzeł wodny w prawo
+009C7B	Wnętrza węgla
+009C7C	KMV zawór
+009C7E	Ogrzewanie z tyłu
+009C7F	Kwota czekowa EEPROM
+009CA7	Aktywny sposób oszczędności energii
+00E704	K-Can fizyczne błędy autobusowe
+00E705	K-CAN Bus High błędy w przewodzie
+00E706	Błąd autobusu LIN
+00E707	Kontrolator CAN, wyłączony.
+00E714	Przesłanie KCAN: Powermanagement Bateria, 3BE)
+00E715	/KCAN: odległość/rozbiór, 330)
+00E716	KCAN: Powermanagement Konsumpcja, 3B3)
+00E717	/KCAN: Relatywny czas, 328)
+00E718	Przesłanie KCAN: Warmestrom Motor, 1B6)
+00E719	Wiadomość KCAN: dane motoryczne, 1D0)
+00E71A	Przesłanie KCAN: Status przyczep, 130)
+00E71B	/KCAN: Temperatura zewnętrzna, 2CA)
+00E71C	Wiadomość KCAN: prędkość, 1A0)
+00E71D	Przesłanie KCAN: Status klimatu SH/ZH pompa dodatkowej wody, 2EC)
+00E71E	/KCAN: Prędkość 3, AA)
+00E71F	/KAN: Dimmung, 202)
+00FFFF	nieznane miejsce błędu

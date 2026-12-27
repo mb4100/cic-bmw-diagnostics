@@ -1,0 +1,39 @@
+00A4E8	Przełącznik (on/off), nadmiar lub podmiar
+00A4E9	Kontrola NT LED Array
+00A4EA	Światło LED
+00A4EB	Elektryczne urządzenia elektryczne
+00A4EC	Sensor temperatury LED
+00A4ED	Wewnętrzny czujnik zdjęciowy
+00A4EE	Mistrz komunikacji - niewolnik zakłócony
+00A4EF	EEPROM - Kodujące dane błędu VDO
+00A4F0	EEPROM - Bmw błędy w kodowaniu danych
+00A4F1	CAN: Nie ma identyfikacji
+00A4F2	CAN: Niepowodzenie Status przyczepki Telegram
+00A4F3	CAN: Nieprawidłowy / błąd wyświetlacz telegram ACC
+00A4F4	CAN: Szybkość Telegramu
+00A4F5	CAN: Niepowodzenie / błąd Telegram Status Kombi
+00A4F6	CAN: Niepowodzenie Telegram Control Krok Cruise Control
+00A4F7	CAN: Nieprawidłowość światła LCD Telegram
+00A4F8	CAN: Złamała się jednostka Telegram
+00A4F9	CAN: Niepowodzenie Status telegramów
+00A4FA	CAN: Nieprawidłowy kilometr / zasięg Telegram
+00A4FB	CAN: Niepowodzenie / błąd Telegram Displaycontrol CC-Message
+00A4FC	CAN: Niepowodzenie Status Telegram Bordkomputer
+00A4FD	CAN: Nieprawidłowy wyświetlacz Telegramm Kombi/Wywnętrzny wyświetlenie
+00A4FE	CAN: physical error ON
+00A4FF	CAN: Wysyłka nie powiodła się
+00A500	CAN: nie uznanie
+00A501	CAN: Autobus odjeżdża
+00A502	CAN: Sygnał nielegalny
+00A503	CAN: Niepowodzenia w personalizacji Telegram
+00A504	CAN: Nieprawidłowa norma personalizacji Telegram
+00A505	CAN: Żadna odpowiedź na wniosek (580h+3Dh)
+00A506	Modu oszczędzania energii aktywny
+00D844	CAN: Niskie
+00D847	CAN: Bus off lub dual ported RAM
+00D84D	Praktyka budzenia sieci nie powiodła się już 3 razy.
+00D84E	Chociaż wysyłano "Shutdown(Execute", nie wyłączyło się.
+00D850	Działanie wykonane w wyniku przebiegu (error_ring_diagnose).
+00D851	Długie i/lub częste odblokowania (Error_Unlock_Long).
+00D852	Urządzenie wyłączyło się z powodu nadtemperatury (Error_Temp_Shutdown).
+00FFFF	Nieznana lokalizacja błędu

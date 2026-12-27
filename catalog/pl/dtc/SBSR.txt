@@ -1,0 +1,81 @@
+0098A8	Wojskowy reset UP
+0098A9	Połączenie z systemem monitorowania zegara
+0098AA	Nielegalny opcode UP
+0098AB	nieprawidłowy numer ciała
+0098AC	Wady w czasie systemu
+0098AD	Identyfikator czasu wyjścia 01H (STVL)
+0098AE	Identyfikator czasu wyjścia 02H
+0098AF	Identyfikator czasu 03H (STVR)
+0098B0	Timeout ID 04H
+0098B1	Działalność w zakresie:
+0098B2	Timeout ID 06H (SASL)
+0098B3	Identyfikator czasu 07H (SBSR)
+0098B4	Działania w zakresie bezpieczeństwa i bezpieczeństwa
+0098B5	Timeout ID 09H (SFZ)
+0098B6	Identyfikator Timeout ID 0AH (SIM)
+0098B7	Timeout ID 0BH (SASL)
+0098B8	Działalność w zakresie:
+0098B9	Timeout ID 0DH (SFZ)
+0098BA	Identyfikator Timeout
+0098BB	Timeout ID 0FH
+0098BC	Działania w zakresie bezpieczeństwa i bezpieczeństwa
+0098BD	Działalność w zakresie przewozu
+0098BE	Timeout ID 22H (SSH)
+0098BF	Timeout ID 71H (SIM)
+0098C0	Kodowanie danych błąd
+0098C1	Stack overflow
+0098C2	Pre-Drive-Check_3 : to few telegrams
+0098C3	Pre-Drive-Check_3 : błęd danych w telegramach
+0098C4	Pre-Drive-Check_3: błąd w przesyłce
+0098C5	nieprawdopodobna ciężkość awarii
+0098C6	Wykres krótkotrwałości lub przerwy obwodu detonacyjnego H/L-Side-Switch1
+0098C7	Okres detonacyjny krótkotrwałkowy1 do ziemi
+0098C8	Okres detonacyjny krótkotrwałkowy1 do Plus
+0098C9	Resistor detonation pill detonation circuit1 to few
+0098CA	Resistor detonation pill detonation circuit1 to big
+0098CB	Okres detonacji pigułek detonacyjnych opornych1 nie mierzony
+0098CC	Okres wybuchu przerwania1
+0098CD	Obwod tensowy do detonacji1 niepołączony
+0098CE	Okres detonacyjny z możliwością wybuchu1 niepowołany
+0098CF	Kodowanie/konfiguracja detonacja circuit1 dysonant
+0098D0	Przerwanie obwód wyładowy obwód detonacyjny1
+0098D1	Obwod oddziaływania H/L-Side-Switch2
+0098D2	Krótkowy obwód detonacyjny2 do ziemi
+0098D3	Krótkociągnięcie obwodu detonacyjnego2 do Plus
+0098D4	Resistor detonation pill detonation circuit2 to few
+0098D5	Resistor detonation pill detonation circuit2 to big
+0098D6	Okres detonacji pigułek do detonacji opornych2 nie mierzony
+0098D7	Okres wybuchu przerwania2
+0098D8	Obwodów eksploatacji napięcia2 niezależne
+0098D9	Capacity detonacji obwód detonacyjny2 niepowołany
+0098DA	Kodujące/konfiguracyjne detonation circuit2 dissonant
+0098DB	Przerwanie obwód wyładowy obwód detonacyjny2
+0098DC	Sensor przyspieszania błędu:Offset do dużej
+0098DD	Sensor przyspieszania błędu: Sama sprawdź wartość do dużej
+0098DE	Błąd Sensor przyspieszenia:Selfcheck wartość do nielicznych
+0098DF	Błąd stanu Sensor przyspieszenia
+0098E0	Brak przyczepki 30
+0098E1	Clamp 15 nie wiarygodne
+0098E2	Error w trasach alarmu
+0098E3	Przerwanie Pompa paliwa elektryczna
+0098E4	Elektryczne pompy paliwowe w wolnym ruchu
+0098E5	Elektryczne pompy paliwowe retardują ruch
+0098E6	Pompa paliwa elektrycznego wyłączona (powłaszczenie)
+0098E7	asic faulty
+0098E8	Asic w stanie nieludzkim
+0098E9	Mód awaryjny pompy paliwowej elektrycznej (bez danych o silniku)
+0098EA	Ochrona temperatury Niski transistor
+0098EB	Ochrona temperatury High-Side-Transistor
+0098EC	Algorytm niezgodny z parametrami
+0098ED	EAM parametry niespójne
+0098EE	Aktywowana detonacja
+0098EF	COP-Watchdog fałszywy
+0098F9	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego1
+0098FA	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+0098FB	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+0098FC	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+0098FD	Komunikacja z detonacją - IC zaburzona
+0098FE	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+0098FF	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009A00	Modu oszczędzania energii aktywny
+009A03	Kodowanie niepełne

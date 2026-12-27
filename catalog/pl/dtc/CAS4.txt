@@ -1,0 +1,56 @@
+002711	Wydarzenie kodujące: niekodujące
+002712	Wydarzenie kodujące: transakcja zawiodła
+002713	Wydarzenie kodujące: błędy podpisywane
+002714	Wydarzenie kodujące: niewłaściwe pojazd
+002715	Wydarzenie kodujące: nieważne dane
+024000	Aktywny sposób oszczędności energii
+02FF40	DM test appl
+240000	VSM Event Opmode
+4003A0	Wypadek CAN-ID 3A0
+400401	DM queue full
+400402	Wymażona kolejka DM
+401001	DM Event Timeout
+402847	PIA E Io Error
+93080C	Pod napięciem
+93080D	Przekład KL30L/KL30E
+930820	Przekazywanie CAS4 KL30L / KL30E: pod napięciem
+930821	Sygnały hamulcowe BLSH: masa krótkotrwałej
+930822	P-Signal PN_KUPPL: Masa krótkotrwałej
+930823	Sygnał łączenia PN_KUPPL
+930824	Właściciel MSA
+930825	Komfort start A_S_START: masa krótkiego zakończenia
+930826	Nieprawidłowe uruchomienie silnika w trakcie uruchomienia napędu: masa krótkiego zakończenia
+930827	Sygnał prędkości DFA_EMF
+930828	Wykrywacz Hallsensor SSTA
+930829	Sensor Hall SSTB
+93082A	Sprzęt 15WUP
+93082B	KL15WUP_RS
+93082C	Kierowca KL30B1: masa krótkoterminowa
+93082D	Sprzęt KL30B2
+93082E	Sprzęt KL30B3
+93082F	Kierowca KL15-1: masa krótkoterminowa
+930830	Kierowca KL15-2
+930831	Pilota KL15-3
+930832	Kierowca KL15N: masa krótkoterminowa
+930833	Kierowcy KL50L
+930834	Kierowca KL5MSA / KL50L_RS
+930835	Kierowce LED_SST
+930836	Kierowcy LED_MSA
+930837	Sprzęt VCC_HALL1
+930838	Sprzęt VC_HALL2
+930839	Uwolnienie błędu
+93083A	Nierówna suma CRC
+930841	Sygnały hamowania BLSH: krótkotrwałe napięcie baterii
+930842	Sygnał hamowania BLSL: krótkotrwałe napięcie baterii
+930843	Sygnały hamulcowe BLSL: masa krótkotrwałej
+930846	P-Signal PN_KUPPL: Przesunięcie napięcia baterii
+93084A	Komfort start A_S_START: masa krótkiego zakończenia
+930851	Nieprawidłowe uruchomienie silnika w trakcie pracy przyczepy: klejnot relajowy
+930852	Błąd w uruchomieniu silnika podczas uruchomienia: silnik nie obraca się
+930856	Kierowca KL30B1: krótkotrwałe napięcie baterii
+930861	Kierowca KL15-1: krótkotrwałe napięcie baterii
+930871	Kierowca KL15N: krótkotrwałe napięcie baterii
+D9045F	Autobus Body-CAN
+D90468	Moduł sterowania systemem CAN
+D90BFF	DM_TEST_COM Standardcore moduł diagnostyczny
+FFFFFF	nieznane miejsce błędu

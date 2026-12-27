@@ -1,0 +1,24 @@
+00A368	Krótka w antenie GPS ((Error_HW_GPS_ANNTENNA_SHORT).
+00A369	Antenna GPS nie podłączona (error_HW_GPS_ANTENNA_OPEN).
+00A36A	Nieprawidłowość modułu GPS (error_HW_GPS_HW).
+00A36B	Komunikacja pomiędzy modułem MOST a modułem GPS została przerwana (error_HW_GPS_COMM_FAIL).
+00A36C	Komunikacja z dostawcą sieci nie jest możliwa (error_HW_TRANSCEIVER_FAIL).
+00A36D	Mayday - przełącznik nie jest podłączony(Error_HW_MAYDAY_SWITCH_DISCONNECTED).
+00A36E	Mayday - LED jest bez funkcji(Error_HW_MAYDAY_LED_NOK).
+00A370	Przełącznik Mayday jest ciągle naciśnięty (error_HW_MAYDAY_SWITCH_SHORT).
+00A373	Błąd w pamięci niewolnej (NVM_NOK).
+00A374	Przełącznik Mayday bez funkcji ((Error_HW_MAYDAY_SWITCH_STUCK).
+00A375	Komunikacja z urządzeniem Airbag nie OK(Error_IBUS_CONNECTION_FAIL).
+00A376	Brak komunikacji z PhoneBoard(Error_CAN_TELECOMMANDER_FAIL).
+00A377	Nieprawidłowe drukowanie telefonu (error_TELCOMMANDER_KEYPAD_FAIL).
+00A378	nieznany błąd przenośny (error Portable_Handset).
+00A379	błąd w komunikacji z interfejsem Bluetooth (error_BT_INTERFACE).
+00A37A	energetyczny modus aktywny
+00A37C	Włączenie telematyki.
+00A37E	Złamanie baterii.
+00D68D	Urządzenie budzące nie udało się obudzić sieć.
+00D68E	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D690	Przeprowadzono diagnostykę złamania pierścienia (Error_Ring_Diagnose)
+00D691	to long or/and to much unlocks (error_unlock_long).
+00D692	Jedno urządzenie zostało wyłączone przez over temp (Error_Temp_Shutdown).
+00FFFF	nieznane wiadomość błędu

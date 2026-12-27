@@ -1,0 +1,335 @@
+000000	nie z powodu błędu 0000
+002715	0x2715 misfire at low tank level
+00273D	0x273D cylindrówka zapalniająca 1, obserwacja obwodu
+00273E	0x273E ognia cylinder 3
+00273F	0x273F cylindrę ignition coil 4, monitorowanie obwodu
+002740	0x2740 ognia cylindrówkowych 2
+002755	czujnik poziomu paliwa 0x2755
+002756	czujnik poziomu paliwa 0x2756
+002757	Czujnik poziomu paliwa 0x2757
+002758	0x2758 czujnik poziomu paliwa
+00275D	Czujnik poziomu paliwa 0x275D
+00275E	czujnik poziomu paliwa 0x275E
+00275F	czujnik poziomu paliwa 0x275F
+00276A	0x276A przekształcenie katalizatora
+00276D	0x276D sterowanie pompą paliwową
+00276E	0x276E sterowanie pompą paliwową
+002770	0x2770 kontrola pompy paliwowej
+002771	0x2771 misfire, cylinder 1
+002772	0x2772 misfire, cylinder 1
+002773	0x2773 misfire, cylinder 1
+002775	0x2775 misfire, cylinder 3
+002776	0x2776 misfire, cylinder 3
+002777	0x2777 misfire, cylinder 3
+002779	0x2779 misfire, cylinder 4
+00277A	0x277A misfire, cylinder 4
+00277B	0x277B misfire, cylinder 4
+00277D	0x277D misfire, barrel 2
+00277E	0x277E misfire, barrel 2
+00277F	0x277F misfire, barrel 2
+002781	0x2781 misfire, several cylinders
+002782	0x2782 misfire, several cylinders
+002783	0x2783 misfire, several cylinders
+002789	0x2789 adaptacja mieszaniny czas wolności na
+00278A	0x278A adaptacja mieszaniny czas wolności na
+0027B1	0x27B1 węgiel do wentylacji
+0027B2	0x27B2 węgiel do wentylacji
+0027B4	0x27B4 węgiel do wentylacji
+0027C4	0x27C4 poziom paliwa nadajnik 2
+0027C5	0x27C5 poziom paliwa nadajnik 2
+0027C6	0x27C6 poziom paliwa nadajnik 2
+00283D	0x283D VANOS, outlet: stop adaptacja
+002840	0x2840 Kontrolka wyjścia zaworu solenoidowego VANOS
+002841	0x2841 Kontrolka wyjścia zaworu solenoidowego VANOS
+002842	0x2842 Kontrolka wyjścia zaworu solenoidowego VANOS
+002845	0x2845 VANOS, outlet: Steller movement
+002870	0x2870 VANOS inlet: Stop adaptacji
+002877	0x2877 Wypływ zaworu solenoidowego VANOS, sterowanie
+002878	0x2878 Wypływ zaworu solenoidowego VANOS, sterowanie
+00287A	0x287A Wypływ zaworu solenoidowego VANOS, sterowanie
+00287D	0x287D VANOS inlet: ruch stawiacza
+002888	0x2888 Valvetronic, minimalne uderzenie
+002968	0x2968 czujnik wchłonięcia węża
+00296A	Czujnik wchłaniowym ośrodku wiązki
+00296B	0x296B Wydechowy wiązek
+00296D	0x296D wyprzedaż camshaft
+00296E	Czujnik oświata skrętu 0x296E
+00296F	Czujnik oświata skrętu 0x296F
+002978	0x2978 Elektryczne sterowanie wentylatorem
+002979	0x2979 Elektryczne sterowanie wentylatorem
+00297B	0x297B Kontrola wentylatora elektryczna
+002982	0x2982 czujnik wchłonięcia węża
+002983	0x2983 czujnik wchłonięcia wiązki
+002986	0x2986 wydechowy wiązek
+002987	0x2987 wydechowy wiązek
+002A35	0x2A35 lambda probe upstream of the catalyst, dynamics
+002A47	0x2A47 lambda probe upstream of the catalyst, heater input
+002A50	0x2A50 sonda lambda ogrzewania na katalizatorze, napęd
+002A51	0x2A51 sonda lambda ogrzewania na katalizatorze, ruch
+002A53	0x2A53 sonda lambda ogrzewania na katalizatorze, napęd
+002A56	0x2A56 sonda lambda ogrzewania na katalizatorze, funkcja
+002A60	0x2A60 ogrzewanie sondą lambda przed aktywacją katalizatora
+002A61	0x2A61 ogrzewanie sondą lambda przed aktywacją katalizatora
+002A63	0x2A63 ogrzewanie sondą lambda przed aktywacją katalizatora
+002A64	0x2A64 sonda lambda ogrzewania w górę od katalizatora, funkcja
+002A66	0x2A66 sonda lambda ogrzewania w górę od katalizatora, funkcja
+002A67	0x2A67 sonda lambda ogrzewania w górę od katalizatora, funkcja
+002A6C	0x2A6C DME, błędy wewnętrzne
+002A6D	0x2A6D DME, błędy wewnętrzne
+002A6E	0x2A6E DME, błęd wewnętrzny
+002A6F	0x2A6F DME, błęd wewnętrzny
+002A74	0x2A74 lambda probe after catalyst aging
+002A75	0x2A75 lambda probe after catalyst aging
+002A77	0x2A77 lambda probe after catalyst aging
+002A7C	Zoda lambda 0x2A7C na katalizatorze, elektrycznie
+002A7D	Z sonda lambda 0x2A7D na katalizatorze, elektrycznie
+002A7E	Zoba lambda 0x2A7E na katalizatorze, elektrycznie
+002A7F	Z sonda lambda 0x2A7F na katalizatorze, elektrycznie
+002A8B	Lambda prob upstream of the catalyst, match line
+002A90	0x2A90 sonda lambda w górę od katalizatora, linia prądu pompy
+002A92	0x2A92 sonda lambda w górę od katalizatora, linia prądu pompy
+002A93	0x2A93 sonda lambda w górę od katalizatora, linia prądu pompy
+002A98	0x2A98 lambda probe upstream of the catalyst, próbne linie
+002A99	0x2A99 Lambda probe upstream of the catalyst, próbne linie
+002AA3	0x2AA3 lambda probe upstream of the catalyst, przewodnik nerwowy
+002AAB	0x2AAB sonda lambda w górę od katalizatora, wirtualny teren
+002AB4	sonda lambda 0x2AB4 w górę od katalizatora, elektrycznie
+002AC1	0x2AC1 lambda probe upstream of the catalyst, plausibility
+002AC2	0x2AC2 lambda probe upstream of the catalyst, plausibility
+002AC3	0x2AC3 lambda probe upstream of the catalyst, plausibility
+002AC4	0x2AC4 lambda probe upstream of the catalyst, plausibility
+002ACB	Sonda lambda 0x2ACB w górę od katalizatora, połączenie
+002ACD	Z sonda lambda 0x2ACD na katalizatorze, dynamika w trakcie eksploatacji
+002AD2	0x2AD2 Lambda probe on the catalyst, dynamics in overrun operation
+002AF8	0x2AF8 moduł pedału przyspieszającego, wiarygodność
+002AF9	0x2AF9 czujnik ciśnienia różnicowego
+002AFA	0x2AFA czujnik ciśnienia różnicowego
+002AFC	0x2AFC czujnik ciśnienia różnicowego
+002B01	0x2B01 węzeł napędowy 1
+002B02	0x2B02 węzeł napędowy 1
+002B03	0x2B03 węzeł napędowy 1
+002B05	0x2B05 Throttle 2
+002B06	0x2B06 Throttle 2
+002B07	0x2B07 Throttle 2
+002B0B	0x2B0B Płyn
+002B15	0x2B15 różnicowy czujnik ciśnienia, różnorodność przyjmowania, wiarygodność
+002B16	0x2B16 różnicowy czujnik ciśnienia, różnorodność przyjmowania, wiarygodność
+002B1D	Aktywator gazu 0x2B1D, sterowanie
+002B1E	0x2B1E aktywator gazu, sterowanie
+002B1F	0x2B1F aktywator gazu, sterowanie
+002B20	0x2B20 aktywator gazu, sterowanie
+002B21	0x2B21 Badanie z wiosną do zamknięcia
+002B22	0x2B22 Przetrzymywanie z wiosną do zamknięcia
+002B25	0x2B25 Sprężnik, otwierający próbę wiosną
+002B26	0x2B26 Sprężnik, otwierający próbę wiosną
+002B2B	0x2B2B aktywator gazu, monitorowanie pozycji
+002B2F	0x2B2F Throttle, punkt alarmowy
+002B31	0x2B31 aktywator gazu, zasięg sterowania
+002B32	0x2B32 aktuacja gazowa, zakres sterowania
+002B37	0x2B37 Throttle
+002B39	0x2B39 Płyn, adaptacja do demolicji ze względu na warunki środowiskowe
+002B3A	0x2B3A Płyn, adaptacja do demolicji ze względu na warunki środowiskowe
+002B3F	0x2B3F Throttle, testing lower stop
+002B43	0x2B43 Węża, niższy mechaniczny przystanek: demolicja podczas ponownego uczenia się
+002B47	0x2B47 Węża, wzmacniacz wyrównanie
+002B49	Moduł pedału przyspieszcza 0x2B49, sygnał czujnika przyspiesznika 1
+002B4A	0x2B4A moduł pedału przyspieszającego, sygnał czujnika przyspieszacza 1
+002B4B	0x2B4B moduł pedału przyspieszającego, sygnał czujnika przyspieszacza 1
+002B4C	0x2B4C moduł pedałowy przyspieszacza, sygnał czujnika pedału 2
+002B4D	0x2B4D moduł pedałowy przyspieszacza, sygnał czujnika pedału 2
+002B4E	Moduł pedałowy akceleratora 0x2B4E, czujnik pedału
+002B65	0x2B65 masa powietrza przepływ 2, wiarygodność
+002B66	0x2B66 masa powietrza przepływ 2, wiarygodność
+002B67	0x2B67 przepływ masy powietrza, wiarygodność
+002B68	0x2B68 przepływ masy powietrza, wiarygodność
+002B7A	0x2B7A air mass flow balance
+002BC0	0x2BC0 DME, błęd wewnętrzny
+002BC1	0x2BC1 DME, błęd wewnętrzny
+002BC2	0x2BC2 DME, błęd wewnętrzny
+002BC3	0x2BC3 DME, błęd wewnętrzny
+002BC4	0x2BC4 DME, błęd wewnętrzny
+002BC5	0x2BC5 DME, błędy wewnętrzne
+002BC6	0x2BC6 DME, błęd wewnętrzny
+002BC7	0x2BC7 DME, błęd wewnętrzny
+002BC8	0x2BC8 DME, błęd wewnętrzny
+002BC9	0x2BC9 terminal 15, monitoring
+002BCA	0x2BCA terminal 15, monitoring
+002BCB	0x2BCB Monitoring motor torque limiting
+002BCC	0x2BCC DME, błęd wewnętrzny
+002BCD	0x2BCD DME, błęd wewnętrzny
+002BCE	0x2BCE DME, błęd wewnętrzny
+002BCF	0x2BCF DME, błęd wewnętrzny: Watchdog output
+002BD0	0x2BD0 DME, błęd wewnętrzny: Watchdog output
+002BD1	0x2BD1 DME, wewnętrzny błąd: Watchdog output
+002BD2	0x2BD2 monitorowanie napięcia zasilania 1, czujnik CY320
+002BD3	0x2BD3 monitorowanie napięcia zasilania 2, czujnik CY320
+002BD4	0x2BD4 monitorowanie napięcia zasilania 3, czujnik CY320
+002BD9	0x2BD9 DME, błęd wewnętrzny
+002BDA	0x2BDA DME, błędy wewnętrzne
+002BDD	0x2BDD DME, błęd wewnętrzny
+002BDE	0x2BDE DME, błęd wewnętrzny
+002BDF	0x2BDF DME, błęd wewnętrzny
+002BE0	0x2BE0 DME, błęd wewnętrzny
+002BE1	0x2BE1 DME, błędy wewnętrzne
+002BE2	0x2BE2 DME, błędy wewnętrzne
+002BE3	0x2BE3 DME, błęd wewnętrzny
+002BE4	0x2BE4 DME, błęd wewnętrzny
+002BE5	0x2BE5 DME, błęd wewnętrzny
+002BE6	0x2BE6 DME, błęd wewnętrzny
+002BE8	0x2BE8 DME, błęd wewnętrzny
+002BE9	0x2BE9 DME, błęd wewnętrzny
+002BEA	0x2BEA DME, błęd wewnętrzny
+002C88	0x2C88 kierownictwo wielofunkcyjne, komunikacja
+002C89	0x2C89 kierownictwo wielofunkcyjne, komunikacja
+002C8A	0x2C8A kierownictwo wielofunkcyjne, komunikacja
+002C8B	0x2C8B kierownictwo wielofunkcyjne, komunikacja
+002C8D	0x2C8D Zarządzanie zasilami, monitorowanie akumulatorów
+002C8E	0x2C8E Zarządzanie zasilą, monitorowanie baterii
+002C90	0x2C90 Zarządzanie zasilą, panel monitorowania sieci
+002C91	0x2C91 Zarządzanie zasilą, panel monitorowania sieci
+002C93	0x2C93 Zarządzanie energią elektryczną, panel monitorowania sieci
+002C96	0x2C96 zarządzanie zasilą, naruszenie prądu w zamkniętym obwodzie
+002C9C	napięcie deski 0x2C9C, główny relé DME
+002C9D	napięcie deski 0x2C9D, główną relę DME
+002C9E	napięcie deski 0x2C9E, główne relane DME
+002D53	0x2D53 kontrola uderzenia, sprawdzanie błędów
+002D54	0x2D54 cylinder do wstrzykiwacza 1, sterowanie
+002D55	0x2D55 cylinder do wstrzykiwacza 1, sterowanie
+002D57	0x2D57 cylinder do wstrzykiwacza 1, sterowanie
+002D58	0x2D58 cylindry wstrzykiwacze 3, sterowanie
+002D59	0x2D59 cylindry wstrzykiwacze 3, sterowanie
+002D5A	0x2D5A cylindry wstrzykiwacze 3, sterowanie
+002D5C	0x2D5C cylinder zaworu wtryskowego 4, sterowanie
+002D5D	Zestaw 0x2D5D, zestaw 4, sterowanie
+002D5F	Cylindr 4 zaworu do wstrzyknięcia 0x2D5F, sterowanie
+002D60	Węzeł do wstrzyknięcia 0x2D60 cylindrowy 2, sterowanie
+002D61	Węzeł do wstrzyknięcia 0x2D61 cylindrowy 2, sterowanie
+002D63	0x2D63 zawór do wstrzyknięcia cylindrowym 2, sterowanie
+002D8B	Czujnik uderzenia 0x2D8B, elektrycznie
+002D8C	Czujnik uderzenia 0x2D8C, elektrycznie
+002D8D	Czujnik uderzenia 0x2D8D, elektrycznie
+002D8E	Czujnik uderzenia 0x2D8E, elektrycznie
+002D8F	0x2D8F czujnik uderzenia 2 jest elektryczny
+002D90	0x2D90 czujnik uderzenia 2 są elektryczne
+002D91	0x2D91 czujnik uderzenia 2 są elektryczne
+002D92	0x2D92 czujnik uderzenia 2 są elektryczne
+002D9B	Sygnał czujnika uderzenia 0x2D9B
+002D9C	Sygnał czujnika uderzenia 0x2D9C
+002D9F	0x2D9F czujnik uderzenia 2, sygnał
+002DA0	0x2DA0 czujnik uderzenia 2, sygnał
+002DC6	0x2DC6 obwód zapalny, zasilanie
+002E1C	Generator 0x2E1C, komunikacja
+002E20	0x2E20 generator plausibility: electrically
+002E24	0x2E24 generator elektryczny
+002E28	0x2E28 generator plausibility: Temperatura
+002E2C	0x2E2C generator, nadtemperatura
+002E30	0x2E30 generator
+002E31	0x2E31 generator
+002E32	0x2E32 generator
+002E33	0x2E33 generator
+002E34	0x2E34 generator mechanicznie
+002E38	0x2E38 generator kontroler błędnie
+002E3C	0x2E3C generator type incorrect
+002E40	0x2E40 Inteligentny czujnik baterii, samodiagnostyka 2
+002E42	0x2E42 Inteligentny czujnik akumulatora, samodiagnostyka 2
+002E43	0x2E43 Inteligentny czujnik akumulatora, samodiagnostyka 2
+002E44	0x2E44 Inteligentny czujnik baterii, transmisja sygnału
+002E46	0x2E46 Inteligentny czujnik baterii, transmisja sygnału
+002E47	0x2E47 Inteligentny czujnik baterii, transmisja sygnału
+002E48	0x2E48 Inteligentny czujnik akumulatora, samodiagnostyka 1
+002E4A	0x2E4A Inteligentny czujnik akumulatora, samodiagnostyka 1
+002E4B	0x2E4B Inteligentny czujnik baterii, samodiagnostyka 1
+002E4F	Brakuje wiadomości BSD z inteligentnego czujnika baterii 0x2E4F
+002E5F	Brakuje wiadomości BSD z czujnika stanu oleju 0x2E5F
+002EE9	0x2EE9 temperatura oleju silnika, przesunięcie EGS-kompulsowe w górę
+002EF1	0x2EF1 sygnał czujnika temperatury powietrza przyjmującego
+002EF2	0x2EF2 sygnał czujnika temperatury powietrza przyjmującego
+002F09	Wypływ czujnika temperatury radiatora 0x2F09 sygnał
+002F0A	Wypływ czujnika temperatury radiatora 0x2F0A, sygnał
+002F19	czujnik temperatury płynu chłodzącego 0x2F19, sygnał
+002F1A	Czujnik temperatury płynu chłodniczego 0x2F1A, sygnał
+002F25	czujnik temperatury otoczenia 0x2F25, sygnał
+002F26	czujnik temperatury otoczenia 0x2F26, sygnał
+002F28	0x2F28 czujnik temperatury otoczenia, sygnał
+002FAA	0x2FAA brake light switch
+002FAC	0x2FAC czas ustawienia silnika, wiarygodność
+002FAD	0x2FAD czas ustawienia silnika, wiarygodność
+002FB7	0x2FB7 w stanie oszczędności energii
+002FC1	sygnał 0x2FC1 przełącznika sprzęgu
+002FC4	0x2FC4 przełącznik ciśnienia oleju, wiarygodność
+002FC5	0x2FC5 DME, błęd wewnętrzny
+002FC6	0x2FC6 DME, błęd wewnętrzny
+002FD1	Czujnik stanu oleju 0x2FD1
+002FD2	czujnik stanu oleju 0x2FD2
+002FD3	czujnik stanu oleju 0x2FD3
+002FD4	Czujnik stanu oleju 0x2FD4
+002FD5	0x2FD5 EWS-tamper protection
+002FD6	0x2FD6 EWS-tamper protection
+002FD7	0x2FD7 EWS-tamper protection
+002FD9	0x2FD9 interface EWS-DME
+002FDA	0x2FDA interface EWS-DME
+002FDB	Interfejs 0x2FDB EWS-DME
+002FDC	Interfejs 0x2FDC EWS-DME
+002FDD	0x2FDD DME wewnętrzny błąd
+002FDE	0x2FDE DME wewnętrzny błąd
+002FDF	0x2FDF DME wewnętrzny błąd
+002FE0	0x2FE0 DME wewnętrzny błąd
+002FE2	Wiadomość 0x2FE2 EWS-DME nieprawidłowa
+002FE4	Wiadomość 0x2FE4 EWS-DME nieprawidłowa
+002FEA	0x2FEA wykrywanie dróg sztucznych
+002FED	0x2FED wykrywanie dróg sztucznych
+002FEF	0x2FEF Sensor poziomu oleju termicznego
+002FF0	0x2FF0 Sensor poziomu oleju termicznego
+002FF1	0x2FF1 Sensor poziomu oleju termicznego
+002FF2	0x2FF2 DME, błęd wewnętrzny
+002FF3	0x2FF3 DME, błędy wewnętrzne
+002FF4	0x2FF4 prędkość pojazdu, wiarygodność
+002FF5	0x2FF5 prędkość pojazdu, wiarygodność
+002FF6	sygnał prędkości pojazdu 0x2FF6
+002FF8	Sygnał prędkości pojazdu 0x2FF8
+002FFF	0x2FFF prędkość pojazdu, wiarygodność
+00300C	Pompa wyrzucająca 0x300C, wzmacniacz hamulców: sterowanie
+00300D	Pompa wyrzucająca 0x300D, wzmacniacz hamulców: sterowanie
+00300F	Pompa wyrzucająca 0x300F, wzmacniacz hamulców: sterowanie
+003010	0x3010 Elektroniczna pompa próżniowa, wzmacniacz hamulców: sterowanie
+003011	0x3011 Elektroniczna pompa próżniowa, wzmacniacz hamulców: sterowanie
+003012	0x3012 Elektroniczna pompa próżniowa, wzmacniacz hamulców: sterowanie
+003034	0x3034 DME main relay
+003035	0x3035 DME main relay
+003038	napięcie akumulatora 0x3038, główny relê DME
+003039	napięcie akumulatora 0x3039, główny relé DME
+00303E	Kodowanie 0x303E, brakujące
+003048	0x3048 Kontrola wyłączania terminalu 15
+003049	0x3049 Kontrola wyłączenia terminala 15
+00304A	0x304A ster ster sterujący wyłączeniem
+003090	0x3090 błąd komunikacji PT CAN
+003091	0x3091 błąd komunikacji PT CAN
+003094	0x3094 CAN message DSC
+003095	0x3095 CAN message DSC
+003096	0x3096 wiadomość CAN DSC brakuje
+003097	0x3097 CAN message EGS
+003098	0x3098 CAN message EGS
+003099	0x3099 wiadomość CAN EGS brakuje
+00309D	0x309D może przesłać wiadomość
+00309F	0x309F CAN message COMBI
+0030A0	0x30A0 CAN message COMBI
+0030A1	0x30A1 wiadomość CAN COMBI brakuje
+0030A4	0x30A4 CAN message SZL
+0030A5	0x30A5 CAN message
+0030A6	0x30A6 wiadomość CAN SZL brakuje
+003131	0x3131 message (vehicle mode, 315)
+003132	Brakuje wiadomości 0x3132 (tryb pojazdu, 315)
+003145	0x3145 message (terminal status, 130)
+003146	Brakuje wiadomości 0x3146 (stan terminal, 130)
+00314A	Brakuje wiadomości 0x314A (okiel kierownicy, C4)
+00314E	0x314E wiadomość ( napięcie baterii zarządzania zasilą, 3B4)
+003152	0x3152 wiadomość (spęg ładowania zarządzania energią, 334)
+003162	Brakuje wiadomości 0x3162 (odwrotny status, 3B0)
+00316E	Brakuje wiadomości 0x316E (status awaryjnego wyłączenia EKP, 135)
+003177	0x3177 message (Request powertrain wheel torque, BF)
+003179	0x3179 message (Request powertrain wheel torque, BF)
+00317A	Brakuje wiadomości 0x317A (Zapytanie o moment obrotowy koła napędu, BF)
+00317E	Brakuje wiadomości 0x317E (czas / data, 2F8)
+003182	Brakuje wiadomości 0x3182 (status przyczep, 2E4)
+0031A2	0x31A2 message (status as of consumers, 5E0)
+00FFFF	nieznana wina

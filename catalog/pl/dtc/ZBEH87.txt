@@ -1,0 +1,6 @@
+00A2C8	Napęd błędu
+00A2CB	Funkcja napędu
+00A2CC	energetyczny modus aktywny
+00E2C4	Bus Low wire error
+00E2C7	Błąd komunikacji autobusowej
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,60 @@
+022B00	Aktywny sposób oszczędności energii
+02FF2B	DM Test Application
+480380	Nieprawidłowe urządzenia sterowania
+480381	Przegląd
+480382	Porównanie numerów jazdy
+480383	Podpłyn 15n lub 30 (< 9 V)
+480384	Przesilenie przyczep 15n lub 30 (> 15 V)
+480385	Brak silnika
+480386	Błędy w danych kodujących
+480387	Sensor pozycji silnika
+480388	Napędy silnikowe, prąd silnikowy
+480389	Pozycja silnika
+48038A	nieznane miejsce błędu
+48038B	Praktyka samoregulacyjna
+48038C	Połączone monitorowanie lokalizacji i obrotu
+48038D	Wykrywacz stopniowy
+48038E	Liczenie różnorodności
+48038F	Błąd w błędach flash
+480390	System operacyjny
+480391	Przycisnąć 30
+480393	Inicjalizowanie pozycji silnika
+480394	Odległość rozpoczęcia
+480395	Podpłyn 15n (< 9 V)
+480396	Podpięcie złącza 30 (< 9 V)
+480397	Przesilenie przyczep 15n (> 15 V)
+480398	Przesilenie przyczep 30 (> 15 V)
+480399	Błędy w elmu
+48039A	Błędy w oprogramowaniu
+48039B	Wykrycia w celu uzyskania odpowiednich informacji
+48039C	Temperatura końcowa
+48039D	Błąd w obrębie
+48039E	Błąd końcowy
+48039F	Błąd w przełączeniu AD
+4803A0	Niewielki poziom samodzielnego zapobieżenia
+4803A2	Ochrona nadmiaru
+4803A3	Wykrywacz stopniowy
+4803A4	Wykrywacz stopniowy
+4803A5	Wypłaty wyłączenia przeprowadzane przez ICM
+4803A6	Złamanie włączenia z błędem
+D3C41F	Flexray fizycznych błędów autobusów
+D3C420	Flexray Controller
+D3CBFF	DM Test Network
+D3D400	Komunikacja
+D3D401	Wiadomość (poziom ICM-QL) błędy
+D3D402	Wskazówka (klematy CAS) błędy
+D3D403	Wiadomość (numer jazdy CAS) błędy
+D3D404	Wiadomość (pośpieszanie długości ICM-QL) błęd
+D3D405	Wiadomość (poświetlenie pionowe ICM_QL) błęd
+D3D406	Wiadomość (jest kątem kierowniczym przedniej osi ICM-QL) błędy
+D3D407	Wiadomość (prędkość pojazdu ICM-QL) błędy
+D3D408	Wiadomość (pojazd ICM-QL) błędy
+D3D409	Wskazówka (ZV i stanie złożenia CAS) błędy
+D3D40A	Wiadomość (jest moment hamulcowy sumy DSC) błędy
+D3D40B	Powiadomienie (status stabilizacji DSC od DSC) błędy
+D3D40C	Wiadomość (jest prędkość koła DSC) błędy
+D3D40D	Wiadomość (Radmoment Drive 1 od DME1) błędy
+D3D40E	Wiadomość (jest liczba koła z DSC) błędy
+D3D40F	Wiadomość (tłumienie biegów 1 z DME1) błędy
+D3D410	Błąd kątowy ICM
+FFFFFF	nieznane miejsce błędu

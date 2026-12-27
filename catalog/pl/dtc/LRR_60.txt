@@ -1,0 +1,18 @@
+005D0C	Błędy w opiece podatkowej
+005D0E	Wpływ pracy
+005D0F	Wady ogrzewania obiektywów
+005D10	Nieprawidłowe kody danych
+005D14	Szencer dejustiert
+005D25	Temperatura wyłączenia SCU
+00CD38	LRR nieznany przez organ podatkowy partnerów
+00CD39	LRR tymczasowo niedostępny
+00CD40	Uwaga: błędy w LDM
+00CD41	Nie wykryto LDM
+00CD42	Uwaga: napięcie sieciowe na pokładzie < 11 voltów
+00CD52	Wiadomość: iBrake temporar nie jest dostępna
+00D147	Błąd kontrolera CAN
+00D17C	Wystąpiła wartość błędna
+00D17D	Nieprawdopodobne
+00D17E	CAN-timeout przy przyjęciu
+00D181	Nieprawdopodobne Sygnały
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,73 @@
+005D8C	Sensor- klaster Timeout CAN
+005D8E	wrong cluster czujników
+005D8F	Niewydolność wewnętrzna zestawu czujników
+005D90	czujnik prędkości koła przedni lewicowy usterka elektryczna
+005D91	czujnik prędkości koła przednia lewa ekstrapolacja
+005D92	czujnik prędkości koła wyciągający pierścień przedni lewy nadzór okresny
+005D93	czujnik prędkości koła przedni lewy wykrywanie biegu, porównanie prędkość
+005D94	czujnik prędkości koła przedniej lewej długookresowy nadzór
+005D95	czujnik prędkości koła przedniej lewej podwójnej częstotliwości kontroli
+005D96	Część czujników może zostać wyłączona
+005D97	Część czujników napięcie zasilania poza zakresem
+005D99	Błąd czujników CAN
+005DA0	czujnik prędkości koła przednia prawa uszkodzenie elektryczne
+005DA1	czujnik prędkości koła przednia i prawa ekstrapolacja
+005DA2	czujnik prędkości koła wyciągający pierścień przedni prawy nadzór okresowy
+005DA3	czujnik prędkości koła przedni prawy wykrywanie biegu, porównanie prędkością
+005DA4	czujnik prędkości koła przedni prawy nadzór długoterminowy
+005DA5	czujnik prędkości koła przedni prawicy kontrola podwójnej częstotliwości
+005DB0	Sensor prędkości koła tylny lewy usterek elektryczny
+005DB1	czujnik prędkości koła tylnej lewej ekstrapolacji
+005DB2	czujnik prędkości koła wyciągający pierścień tylny lewy nadzór okresowy
+005DB3	czujnik prędkości koła z tyłu w lewo wykrywanie biegu, porównanie prędkością
+005DB4	czujnik prędkości koła tylny lewy długotrwały nadzór
+005DB5	czujnik prędkości koła tylny lewy podwójny czek częstotliwości
+005DC0	czujnik prędkości koła tylne prawe uszkodzenie elektryczne
+005DC1	czujnik prędkości koła tylnej prawej ekstrapolacji
+005DC2	czujnik prędkości koła wyciągający pierścień tylny prawy nadzór okresowy
+005DC3	czujnik prędkości koła z tyłu w prawo wykrywanie biegu, porównanie prędkość
+005DC4	czujnik prędkości koła z tyłu w prawo nadzór długoterminowy
+005DC5	czujnik prędkości koła z tyłu w prawo podwójny czek częstotliwości
+005DF0	jednostka pompowa
+005DF2	Wypłata zaworu/ECU_hardware,ROM/RAM_Check Error
+005DF4	napięcie zasilające przewodów < 9 Volt
+005DF5	Nieprawidłowość wewnętrzna jednostki sterującej
+005DF7	napięcie zasilające przewodów > 18 Volt
+005E00	end_of_line_test active
+005E01	end_of_line_test Timeout
+005E02	End_of_line_test Wydajność Yaw Sensor
+005E03	End_of_line_test Wydajność Yaw Sensor
+005E04	End_of_line_test akceleracja boczna Sensor Error
+005E05	end_of_line_test przyspieszenie boczne i prędkość Yaw
+005E06	End_of_line_test Sensor nieprawidłowo zamontowany
+005E07	End_of_line_test przyspieszenie boczne i prędkość Yaw Sensor nieprawidłowo zamontowany
+005E08	End_of_line_test kąt kierownicy Sensor Error
+005E11	CAN-Bus Off, wewnętrzny błąd
+005E14	CAN Timeout DME/DDE
+005E15	CAN Timeout EGS
+005E16	CAN Timeout instrument cluster
+005E18	Dane CAN DME/DDE nie są wiarygodne
+005E19	DME/DDE, momentu obrotowego silnika nie można ustawić
+005E1A	Błąd sygnału CAN DME/DDE
+005E1E	CAN Timeout LWS
+005E1F	ABS/ASC/DSC: VIN nie inicjowany, wykonywanie kalibracji LWS
+005E20	Czujnik ciśnienia 1 usterka elektryczna
+005E21	Czujnik ciśnienia 2 usterka elektryczna
+005E24	Sensor ciśnienia 1/2 nie jest wiarygodny
+005E26	czujniki zasilania
+005E2F	czujnik temperatury
+005E30	Akceleracja boczna Sensor nie działa elektrycznie
+005E32	Akceleracja boczna Sensor nie jest wiarygodny
+005E38	Szybkość wyłączenia czujnika
+005E3C	Sensor nie jest wiarygodny
+005E40	Użycie urządzenia czujników
+005E43	kąt kierownicy Czujnik wewnętrzny
+005E4E	DSC Sensor Offset Check
+005E4F	DSC ciągła operacja zaworu
+005E58	ASC ECU otrzymuje dane LWS CAN
+005E59	błąd kodujący
+005E5B	Przyciskanie przycisku DSC dłużej niż 10 sekund lub błąd
+005E5C	RPA push button błęd
+005E5D	brake_fluid_level Switch Error
+005E5E	Brake light switch Error
+005E5F	Błąd DSC_Sport przycisku przy kierownicy (tylko Motorsport)

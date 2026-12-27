@@ -1,1 +1,232 @@
+027600	Modu oszczędności energii - aktywny --- (modu transportu aktywny)
+02FF76	Diagnostic master - Dummy Application DTC --- (test diagnostic master: nieznaczne błędy)
+482880	Przekazywanie napięcia - KL30 nadpłynność
+482881	Przekazywanie napięcia - KL30
+482882	Przekazywanie napięcia - KL30 Niski napięcie
+482884	Przekazywanie napięcia - KL15 nadpłynność
+482885	Przekazywanie napięcia - KL15 Pod napięciem
+482886	Przekazanie napięcia - KL15 Niski napięcie
+482889	Urządzenie podatkowe wewnętrzne - oprogramowanie
+48288A	Urządzenie sterowania wewnętrzne - sprzęt
+482893	Kodujące - fałszywe pojazd
+482894	Kodyzacja - Transakcja nie udała się
+482895	Kodujące - błędne podpis
+482896	Kodujące - Niekodujące dane podatkowe
+482897	Kodowanie - nieważne dane
+48289F	Kodowanie - Kodowanie wariantów - niezgodne z prawem
+4828B0	Nieprawidłowy status - Przyczepy, ID: KLAMEN
+4828B1	W odniesieniu do danych dotyczących pojazdów, w których znajduje się zagrożenie, należy określić:
+482940	Radbeschleunigungssensor - linki vorne - Sensor 1 - - Wert - oberhalb Schwelle
+482941	Radbeschleunigungssensor - linki vorne - Sensor 1 - - Wert - unterhalb Schwelle
+482943	Sensor radbeschleunigungssensor - linki vorne - Sensor 1 - - Wert - nieprawdopodobny
+482944	Radbeschleunigungssensor - vorne rechts - Sensor 2 - - Wert - oberhalb Schwelle
+482945	Radbeschleunigungssensor - vorne rechts - Sensor 2 - - Wert - unterhalb Schwelle
+482947	Radbeschleunigungssensor - vorne rechts - Sensor 2 - - Wert - nieprawdopodobny
+482948	Radbeschleunigungssensor - linky wskazówek - Sensor 3 - - Wert - oberhalb Schwelle
+482949	Radbeschleunigungssensor - linki wskazówek - Sensor 3 - - Wert - unterhalb Schwelle
+48294B	Radbeschleunigungssensor - linky wskazówek - Sensor 3 - - Wert - nieprawdopodobne
+48294C	Radbeschleunigungssensor - hinten rechts - Sensor 4 - - Wert - oberhalb Schwelle
+48294D	Radbeschleunigungssensor - hinten rechts - Sensor 4 - - Wert - unterhalb Schwelle
+48294F	Radbeschleunigungssensor - hinten rechts - Sensor 4 - - Wert - nieprawdopodobny
+482951	Czujnik przyspieszenia koła - przedniej lewej - Czujniki 1 - Ucz się - Nie nauczyłem się punktu zerowego
+482952	Czujnik przyspieszenia koła - przedniej lewej - czujnik 1 - - uczenie się - parametry czujnika nie zakodowane
+482955	Czujnik przyspieszenia koła - przedni prawy - Czujniki 2 - Ucz się - Nie nauczyłem się punktu zerowego
+482956	Sensor przyspieszenia koła - przedni prawy - Sensor 2 - - Nauki - Parametry czujników nie zakodowane
+482959	Sensor przyspieszania koła - tylne lewo - Sensor 3 - - Ucz się - Nie nauczyłem się punktu zerowego
+48295A	Sensor przyspieszenia koła - tylna lewej - Sensor 3 - - Ucznienie - Parametry czujników nie zakodowane
+48295D	Sensor przyspieszenia koła - od tyłu w prawo - Sensor 4 - - Ucz się - Nie nauczyłem się punktu zerowego
+48295E	Sensor przyspieszenia koła - od tyłu w prawo - Sensor 4 - - Ucznienie - Parametry czujników nie zakodowane
+482960	Sensor przyspieszania koła - przednie lewo - Sensor 1 - - Przekaz - nadpłyn
+482961	Sensor przyspieszania kolei - przedniej w lewo - Sensor 1 - - Przekazywanie - Niskiego napięcia
+482964	Sensor przyspieszania koła - przedni prawy - Sensor 2 - - Przekaz - nadpłyn
+482965	Sensor przyspieszenia koła - przedni prawy - Sensor 2 - - Przekaz - Niskiego napięcia
+482968	Sensor przyspieszania kolei - tylna lewej stronie - Sensor 3 - Przekaz - nadpłyn
+482969	Sensor przyspieszenia koła - tylna lewa - Sensor 3 - - Przekaz - Niskiego napięcia
+48296C	Czujnik przyspieszenia koła - od tyłu w prawo - czujnik 4 - - zasilanie - nadpłynność
+48296D	Sensor przyspieszenia koła - tylna prawica - Sensor 4 - - Przekaz - Niskiego napięcia
+482970	Sensor przyspieszania koła - Ogólne - Obstrzyganie płynności Achsplausi przednie
+482971	Sensor przyspieszenia koła - Ogólne - Utrzymująca się płynność
+4829C0	Sensor wysokości - łącze wirówki - Sensor 1 - - Wert - nieprawdopodobne
+4829C1	Sensor wysokości - vorne rechts - Sensor 2 - - Wert - nieprawdopodobny
+4829C2	Sensor wysoki - linky wskazówek - Sensor 3 - - Wert - nieprawdopodobne
+4829C3	Sensor wysoki - wskazówki prawne - Sensor 4 - Wert - nieprawdopodobny
+482A10	Szybkość węża - przednie do lewej strony - pomiar prądu niewyraźny
+482A11	Szybko-lewo-przeciwko - bez końcowego wyzwolenia na watchdog
+482A13	Węzeł wentylacyjny - przedni w lewo - Mierzenie prądu niekalibrowane
+482A14	Światło zawodowe - przedni prawy - pomiar prądu nie do wypowiedzenia
+482A15	Szybko-z prawej części przedniej - brak końcowego wyłączenia na watchdog
+482A17	Szybko-z prawej części - Nie kalibrowane pomiary prądu
+482A18	Węzeł wentylacyjny - od tyłu na lewo - pomiar prądu niewyraźny
+482A19	Węzeł wentylacyjny - wstecz na lewo - brak końcowego wyzwolenia na watchdog
+482A1B	Węzeł wentylacyjny - od tyłu do lewej - Nie kalibrowane pomiary prądu
+482A1C	Węzeł wentylacyjny - tylna prawica - pomiar prądu niewyraźny
+482A1D	Węzeł wentylacyjny - od tyłu po prawej stronie - brak końcowego wyzwolenia na watchdog
+482A1F	Węzeł wentylacyjny - tylna prawica - Nie kalibrowane pomiary prądu
+482A20	Szybkie odcinkowanie węgla, przednie lewo - krótki zakres KL15/KL30
+482A21	Szybkość zestawu węgla
+482A22	Węzeł wentylacyjny - przednie w lewo - przewód otwarty
+482A23	Szybkość węża
+482A24	Szybkość węża, przednia prawica - krótki zakres KL15/KL30
+482A25	Węzeł wentylacyjny - przedni prawy - krótko zamknięty KL31
+482A26	Węzeł wentylacyjny - przedni prawy - otwarty przewodnik
+482A27	Szybkość węża - przednia prawica
+482A28	Szybkość węgla, z tyłu na lewo - krótki zakres KL15/KL30
+482A29	Węzeł wentylacyjny - tylna lewa - krótki zakład KL31
+482A2A	Węzeł wentylacyjny - tylna lewa - przewód otwarty
+482A2B	Węzeł do przechowywania - tylna lewej część - węzeł krótko zamknięty
+482A2C	Węzeł wentylacyjny - tylna prawica - krótki zakład KL15/KL30
+482A2D	Węzeł wentylacyjny - tylna prawica - krótki zakład KL31
+482A2E	Węzeł wentylacyjny - tylna prawica - przewód otwarty
+482A2F	Węzeł do przechowywania - tylna prawica - węzeł krótko zamknięty
+482A30	Węzeł wentylacyjny - przednie lewo - błędy w możliwości regulacji prądu
+482A34	Węzeł wentylacyjny - przedni prawy - błędy w możliwości regulacji prądu
+482A38	Węzeł wentylacyjny - od tyłu do lewej - błędy w możliwości regulacji prądu
+482A3C	Węzeł wentylacyjny - od tyłu do prawej - błędy w możliwości regulacji prądu
+E6841F	Będy autobusowe (Flexray) - Będy fizyczne
+E68420	Bomby autobusowe (flexray) - błędy kontrolerów
+E68BFF	Diagnostyczny mistrz - Dummy Network DTC --- (testy diagnostyczne mistrz)
+E69416	Większa liczba osób, które zgłosiły się w dniu 1 lipca 2014 r.
+E69417	Właściwe informacje dotyczące urządzeń do przechowywania
+E6941B	Większa liczba błędów w wiadomościach (danych czujnika dynamiki jazdy rozszerzone, ID: DT_DRDYSEN_EXT) - Timeout
+E6941D	Większa liczba błędów w wiadomościach (danych czujnika dynamiki jazdy, ID: DT_DRDYSEN_EXT) - Alive
+E69428	Większość z nich nie jest w stanie wypełnić wymogów określonych w art. 3 ust. 1 lit. b) rozporządzenia (UE) nr 1308/2013.
+E6942C	Wypływ sygnału (temperatura zewnętrzna, ID: A_TEMP) - Nieprawidłowy
+E6943A	Działalność sygnałowa (danych wprowadzonych do ruchu, ID: DT_STMD_DRDY) - nieprawidłowe
+E6943B	Działalność sygnałowa (danych wprowadzonego modelu dynamiki jazdy, ID: DT_STMD_DRDY) - Nie zdefiniowana
+E6944E	Działalność sygnałowa (numer pojazdu, ID: Numer pojazdu) - nieprawidłowe
+E69478	Błąd w wiadomości (właściwe zachowanie pojazdu, ID: RSB_VEH) - Timeout
+E6947A	Wiadomość błędna (właściwe zachowanie pojazdu, ID: RSB_VEH) - żywe
+E6947E	Działalność pojazdów - nieprawidłowe
+E6947F	Działalność pojazdu w stanie samodzielnego kierowania - nie zdefiniowana
+E69482	Błąd w wiadomości (numer jazdy, ID: Numer jazdy) - Timeout
+E694AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) - Timeout
+E694B2	Właściwe informacje o niewykonaniu pojazdu
+E694B3	W przypadku pojazdów o charakterystycznym znaczeniu niewyraźnym, w przypadku pojazdu o charakterystycznych charakterystycznych znacznościach pojazdów, należy podać następujące informacje:
+E694B8	Błąd w wiadomości (prędkość pojazdu, ID: V_VEH) - Timeout
+E694BA	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) - żywe
+E694BE	Wypłaty sygnałowe (prędkość pojazdu, ID: V_VEH) - Nieważne
+E694BF	Działalność sygnałowa (prędkość pojazdu, ID: V_VEH) - Nie zdefiniowana
+E694C2	Wiadomości (poświetlność pojazdu, ID: VYAW_VEH) - Timeout
+E694C4	Wiadomość błędna (pośpieszczenie pojazdu, ID: VYAW_VEH) - żywe
+E694C8	Działalność sygnałowa (przyjazd na wysokiej prędkości pojazdu, ID: VYAW_VEH) - Nieprawidłowe
+E694C9	Działalność sygnałowa (prędkość pojazdu, ID: VYAW_VEH) - Nie zdefiniowana
+E694CC	Błąd w wiadomości (filtrowana wysokość pojazdu, ID: HGLV_VEH_FILT) - Timeout
+E694CE	Błąd w wiadomości (filtrowana wysokość pojazdu, ID: HGLV_VEH_FILT) - Alive
+E694D0	Błąd sygnałowy (filtrowany pojazd wysokości, ID: HGLV_VEH_FILT) - Nieprawidłowy
+E694D1	Wyróżnienie sygnałowe (filtrowane wysokość pojazdu, ID: HGLV_VEH_FILT) - Nie zdefiniowana
+E694E8	b) błędy w przesyłce (jest przednią stroną biegów, ID: AVL_STEA_FTAX) - Timeout
+E694EA	b) błędy w przesyłce (jest skrzynią przednią, ID: AVL_STEA_FTAX) - Alive
+E694EE	Błąd sygnałowy (jest przednią osią kierownicą, ID: AVL_STEA_FTAX) - nieprawidłowy
+E694EF	Błąd sygnałowy (jest przednią stroną biegów, ID: AVL_STEA_FTAX) - Nie zdefiniowany
+E694F2	Błąd w przesyłce (km / zasięg, ID: KILOMETERSTAND) - Timeout
+E694F6	Działalność sygnałowa (km/dłuż, ID: KILOMETERSTAND) - Nieprawidłowe
+E694F8	Błąd w przesyłce (przędy, ID: KLEMN) - Timeout
+E694FA	Błąd w przesyłce (przeciśnienia, ID: PRZECZNE) - żywe
+E694FC	Wypłaty sygnałowe (klemy, ID: KLEMY) - Nieważne
+E694FD	Działalność w zakresie systemów napędowych - nie określona
+E6950A	Błąd w wiadomości (konfiguracja dynamiki przewodu, ID: SU_SW_DRDY) - Timeout
+E6950C	Wiadomość błędna (konfiguracja dynamiki biegów, ID: SU_SW_DRDY) - Alive
+E69510	Działalność sygnałowa (konfiguracja dynamiki biegów, ID: SU_SW_DRDY) - nieprawidłowa
+E69511	Niewłaściwy sygnał (konfiguracja dynamiki przełącznika, ID: SU_SW_DRDY) - nie zdefiniowana
+E6951C	Działalność sygnałowa (poświetlenie długoterminowe, ID: ACLNX_MASSCNTR) - Nieprawidłowy
+E6951D	Wyróżnienie w przypadku pojazdu - niezwiązane.
+E69528	Błąd w wiadomości (masę/wagę pojazdu, ID: MASS_VEH) - Timeout
+E6952A	Błąd w wiadomości (masę/wagę pojazdu, ID: MASS_VEH) - żywe
+E6952E	Działalność sygnałowa (masę/wagę pojazdu, ID: MASS_VEH) - Nieważna
+E6952F	W przypadku pojazdów, w których nie występuje żadna opcja, należy podać odpowiednie informacje.
+E69532	Wiadomość błędna (statysowy klucz radiowy, ID: STAT_FUNKSCHLUESSEL) - Timeout
+E69536	Wyróżnienie w przypadku, w którym system jest używany w celu wykonania wymogów określonych w art. 2 ust. 1 lit. b) niniejszego rozporządzenia
+E69537	Wyróżnienie funkcjonalności - niezaznaczone
+E69542	Większa liczba błędów w przesyłaniu (zastosowanie skrzyżowego przyspieszenia, ID: ACLNY_MASSCNTR) - Timeout
+E69544	Większa liczba błędów w komunikacie (świat pośredniego przyspieszenia, ID: ACLNY_MASSCNTR) - Alive
+E69548	Wyrzuty w przypadku błędów sygnałowych (świat pośredniego przyspieszenia, ID: ACLNY_MASSCNTR) - Nieprawidłowe
+E69549	Wyróżnienia w sygnałach - nie zdefiniowane
+E69552	Działalność sygnałowa (przypływ momentu kolejowego 1, ID: WMOM_DRV_1) - nieprawidłowy
+E69553	Większość z nich jest włączona do silnika, w którym znajduje się silnik.
+E69557	Większa liczba włączonych włączeń (włączenie biegów 1, ID: WMOM_DRV_1)
+E69584	Działalność sygnałowa (połączenie czasowe 5, ID: WMOM_DRV_5) - nieprawidłowa
+E69585	Wypłaty sygnałowe (połączenie czasowe 5, ID: WMOM_DRV_5) - Nie zdefiniowane
+E6958C	Wiadomości (powiązane czas, ID: POwiązane czas) - Timeout
+E69590	Działalność sygnałowa (w czasie względnym, ID: W czasie względnim) - Nieprawidłowe
+E69591	Działalność sygnałowa (relacyjny czas, ID: RELATWICZY czas) - Nie zdefiniowana
+E69598	Błąd w wiadomości (dodaje udział sterowania kierownictwem, ID: TAR_QTA_CTR_STE) - Timeout
+E6959A	Wiadomość błędna (właściwy udział sterowania ruchem, ID: TAR_QTA_CTR_STE) - Alive
+E6959C	Działalność sygnałowa - nieprawidłowa
+E6959D	Działalność w systemie sterującym - nie określona
+E695BC	Większość danych dotyczących danych osobowych, które zostały przekazane przez Komisję w dniu 1 lipca 2017 r.
+E695BE	Błąd w wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC) - żywe
+E695C2	Nieprawidłowy - nieprawidłowe
+E695C3	Wyróżnienia w zakresie systemów komunikacji i komunikacji - DSC
+E695EA	Błąd w wiadomości (Dynamika pojazdu danych szacunkowo zabezpieczone, ID:VEH_DYNMC_DT_ESTI_VRFD) - Timeout
+E695EC	Większość danych dotyczących pojazdów i urządzeń, które są wykorzystywane w systemie roboczym, jest niezgodne z wymogami określonymi w załączniku I do niniejszego rozporządzenia.
+E695F0	Działalność pojazdu - nieprawidłowa
+E695F1	Błąd sygnałowy (Dynamika pojazdu danych szacunkowo zabezpieczone, ID:VEH_DYNMC_DT_ESTI_VRFD) - Nie zdefiniowana
+E69658	Większa liczba błędów w wiadomości (status opon, ID: ST_TYR) - Timeout
+E6965A	Wyrzuty wysyłkowe (status opon, ID: ST_TYR) - żywe
+E69672	Wypłaty sygnałowe (masę/wagę pojazdu, ID: MASS_VEH) - kwalifikacja
+E696D4	Wiadomości błędne (danych wprowadzonych do modelu dynamiki jazdy, ID: DT_STMD_DRDY) - Timeout
+E696D5	Błąd w wiadomości (Datki na model jazdy, ID: DT_STMD_DRDY) - żywe
+E69705	Wiadomość błędna (pożyczalny moment obrotowy ARS / status ARS, ID: RQ_TORQ_CRSH_ARS_ST_ARS) - Timeout
+E69706	Wiadomość błędna (pożyczalny moment obrotowy ARS / status ARS, ID: RQ_TORQ_CRSH_ARS_ST_ARS) - żywe
+E69709	Działalność w systemie przenośnym
+E6970A	Większość z nich nie jest w stanie osiągnąć wartości normalnej.
+E69744	Wiadomości błędne (danych linii napędowej 2, ID: DT_PT_2) - Timeout
+E69746	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) - żywe
+E69752	Wiadomość błędna (połączenie biegów 1, ID: WMOM_DRV_1) - żywe
+E697B7	Większa liczba błędów w wiadomości (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM) - Timeout
+E697B9	Większość zwrotów w czasie ruchu (w przypadku gdy pojazd jest nieprzewidziany)
+E697BB	Nieprawidłowy - nieprawidłowe
+E697BC	Działalność sygnałowa (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM) - Nie zdefiniowana
+E697C1	Większa liczba błędów w wiadomości (jest koła prędkości, ID: AVL_RPM_WHL) - Timeout
+E697C3	Większa liczba błędów w wiadomości (jest to wielkość obrotu, ID: AVL_RPM_WHL) - Live
+E697C5	Działalność sygnałowa (jest kołem prędkości obrotu, ID: AVL_RPM_WHL) - nieprawidłowa
+E697C6	Działalność sygnałowa (jest koła prędkości obrotu, ID: AVL_RPM_WHL) - Nie zdefiniowana
+E699AB	Nieprawidłowy - DT_PT_2
+E699F4	Działalność sygnałowa (danych wprowadzonego modelu dynamiki jazdy, ID: DT_STMD_DRDY) - Kwalifikacja
+E69A31	Działalność pojazdu w stanie samodzielnego kierowania, ID: RSB_VEH) - Kwalifikacja
+E69A3B	Wiadomości (adaptacja pojazdu, ID: VEH_ADPT) - Timeout
+E69A3D	W przypadku gdy pojazd nie jest w stanie przejść przez silnik, należy podać odpowiednie informacje.
+E69A3E	Działalność w przypadku błędów sygnałowych (prędkość pojazdu, ID: V_VEH) - Kwalifikacja
+E69A3F	Działalność w przypadku pojazdu
+E69A41	Błąd sygnałowy (filtrowany pojazd wysokości, ID: HGLV_VEH_FILT) - kwalifikacja
+E69A53	Błąd sygnałowy (jest przednią osią kierownicą, ID: AVL_STEA_FTAX) - Kwalifikacja
+E69A57	Niewykorzystanie danych o zasięgu wysyłkowym
+E69A62	Wyróżnienie w przypadku pojazdu (poświetlenie, identyfikator: ACLNY_MASSCNTR)
+E69A69	Właściwe informacje dotyczące danych osobowych, które zostały przekazane w celu uzyskania odpowiednich informacji
+E69A79	Działalność pojazdów i urządzeń w zakresie bezpieczeństwa
+E69B18	Większa liczba błędów w przesyłaniu (pojazd wysokości, ID: HGLV_VEH) - Timeout
+E69B1A	Błąd w komunikacji (pojazd wysokości, ID: HGLV_VEH) - żywe
+E69B1C	Działalność sygnałowa (pojazd wysokości, ID: HGLV_VEH) - Nieważna
+E69B1D	Działalność sygnałowa (pojazd wysokości, ID: HGLV_VEH) - Nie zdefiniowana
+E69B2C	Większa liczba błędów w przesyłaniu (poświetlenie długości, ID: ACLNX_MASSCNTR) - Timeout
+E69B2F	Błąd w wiadomości (pośpieszanie długości, id: ACLNX_MASSCNTR) - żywe
+E69B3F	Większa liczba błędów w wiadomościach (Radmoment Drive 5, ID: WMOM_DRV_5) - Timeout
+E69B41	Większość z nich jest włączona do danych dotyczących danych osobowych, które są dostępne w danej wersji.
+E69B4C	Większość zwrotów w czasie ruchu
+E69B4E	Większość zwrotów w czasie ruchu (w przypadku braku)
+E69B50	Działalność sygnałowa (podać sumę prędkości hamulcowej, id: BRTORQ_SUM_COOTD) - nieprawidłowe
+E69B51	Wyrzutów w zakresie braku (w przypadku, gdy brak jest skoordynowany, id: BRTORQ_SUM_COOTD)
+E69B7C	Błąd w wiadomości (status poziom regulacji pojazdu, ID: ST_LCS_VEH) - Timeout
+E69B7E	Wiadomość błędna (status poziom regulacji pojazdu, ID: ST_LCS_VEH) - żywe
+E69B80	Działalność sygnałowa (status pojazdu, ID: ST_LCS_VEH) - nieprawidłowy
+E69B81	Działalność w systemie sterującym
+E6AC05	Działalność sygnałowa (temperatura zewnętrzna, ID: A_TEMP) - Nie zdefiniowana
+E6AC0D	Działalność sygnałowa (danych linii napędowej 2, ID: DT_PT_2) - Nie zdefiniowana
+E6AC1A	Wypłaty sygnałowe (numer jazdy, ID: Numer jazdy) - Nieodpowiedziane
+E6AC1B	W przypadku pojazdów, w których pojazd nie jest w stanie przejść przez silnik, w przypadku pojazdu, w którym pojazd nie może przejść przez siłę napędową, należy podać następujące informacje:
+E6AC2A	Działalność sygnałowa (km/obszar, ID: KILOMETERSTAND) - Nie zdefiniowana
+E6AC63	Działalność w odniesieniu do pojazdów
+E6AC64	Działalność w odniesieniu do pojazdów
+E6AC67	Właściwe informacje dotyczące danych osobowych, które są dostępne w systemie identyfikacyjnym
+E6AC7B	Właściwe informacje dotyczące systemów przewozowych
+E6AC7C	Działalność w systemie - nie określona
+E6AC7D	Wypłaty sygnałowe (status opon, ID: ST_TYR) - Nieprawidłowe
+E6AC7E	Wypłaty sygnałowe (status opon, ID: ST_TYR) - Nie zdefiniowane
+E6AC7F	Wypłaty sygnałowe (status opon, ID: ST_TYR) - kwalifikacje
+E6AC84	Działalność w systemie jazdy - nieprawidłowe
+E6AC85	Działalność w systemie jazdy
+E6AC86	Działalność w systemie dyspozycji
+E6AD02	Działalność sygnału (jest sumą momentu hamulcowego, ID: AVL_BRTORQ_SUM) - kwalifikacja
+E6AD05	Błąd sygnałowy (jest to wielkość obrotu, ID: AVL_RPM_WHL) - kwalifikacja
+E6AD58	Działalność sygnałowa (przypływ biegów 1, ID: WMOM_DRV_1) - kwalifikacja
 FFFFFF	Nieznane miejsce usterki

@@ -1,0 +1,144 @@
+022100	Modu oszczędności energii - aktywny --- (modu transportu aktywny)
+02FF21	Diagnostic master - Dummy Application DTC --- (test diagnostic master: nieznaczne błędy)
+482100	Urząd zarządzający wewnętrznie - Konti - EEPROM błędy
+482101	Urządzający wewnętrznie - Konti - błędy w kołowaniu
+482102	Urząd podatkowy wewnętrzny - Konti - Wrażenia
+482103	Urządzenie sterujące wewnętrznie - Konty - błędy modułu mocy
+482104	Internalny urządzenie sterowania - Konti - błędy w pamięci RAM/ROM
+482105	Urząd zarządzający wewnętrznie - Konty - błędy obserwacyjne
+482106	Urządzenie sterowania wewnętrzne - Konti - błędy w oprogramowaniu startowym
+482107	Urządzenie sterowania wewnętrzne - Konti - błędy w oprogramowaniu startowym
+482108	Urząd zarządzający wewnętrznie - Konti - błędy FLSP/PPAR
+482109	Urząd podatkowy wewnętrzny - Konti - Nieznana wersja HW
+48210A	Urządzenie sterujące wewnętrznie - Konty - błędy poziomu temperatury
+48210B	Urządzenie sterowania wewnętrzne - Konta - Właszcze błędy napięcia
+48210D	Interfejs KAFAS - Powiadomienie o błędach funkcjonalnych w KAFAS
+48211A	Błąd w wiadomościach (dane identyfikacyjne jazdy***, ID: DT_LNDT_***)
+48211B	Błąd w sygnale (dane identyfikacji śladu jazdy ***, ID: DT_LNDT_***) Transmitter: KAFAS - Nieprawidłowy
+48211C	Błąd w wiadomości (status danych obiektu KAFAS, ID: ST_OBJDT_KAFAS) nadawca: KAFAS - Timeout
+48211D	Wiadomość złącza (status danych obiektu KAFAS, ID: ST_OBJDT_KAFAS)
+48211E	Kodowanie - niepowodzona transakcja
+48211F	Kodujące - błędne podpis
+482120	Kodowanie - nieważne dane
+482121	Kodujące - Niekodujące dane podatkowe
+482122	Kodujące - fałszywe pojazd
+482123	Flash - zablokowany
+482124	Flash - nie udało się napisać
+482125	Flash - niepoczytanie
+482126	Flash - nie udało się porównać
+482127	Diagnostyczne mastery - pełna kolejka
+482128	Diagnostyczny mistrz - wyciągnięcie kolejki
+482129	Nieprzechodząca pamięć - niewykonanie zapisu
+48212A	Nieprzechodząca pamięć - brak odczytu
+48212B	Nieprzerwana pamięć - nie udało się przeprowadzić kontroli
+48212C	Nieprzechodzące pamięć - Utryski nie udały się
+48212D	Nieprzerwana pamięć - całkowicie nie udało się zapisać
+48212E	Nieprzerwana pamięć - Całkowita porażka odczytu
+48212F	Nieprzechodząca pamięć - Fałszywy identyfikator konfig
+482130	Kalibracja - nie wykonana
+482131	Działalność nieprawidłowa czujnika - tymczasowe zakłócenie radaru przez promieniowanie/interferencję
+482133	Przekazywanie napięcia FRR - Pod napięciem
+482134	Przekazywanie napięcia FRR - nadpłynność
+482135	Interfejs ICM - Nieprawdopodobne wartości, FRR
+482136	Nieprawidłowe funkcjonowanie - czujnik - Dejustowany
+482137	Nieprawidłowe funkcjonowanie - czujnik - ślepoty
+482138	Nieprawidłowe działanie - czujnik - nadmierna temperatura
+482139	Nieprawidłowe funkcjonowanie - czujnik - zbyt niska temperatura
+48213C	Wypłaty autobusowe - Niedostatek napięcia pojazdu
+48213D	Wypłaty autobusowe - nadmiar napięcia pojazdu
+D14BFF	Diagnostyczny mistrz - Dummy Network DTC --- (testy diagnostyczne mistrz)
+D14C02	W przypadku gdy pojazd nie jest w stanie przejść do ruchu, pojazd musi przejechać w kierunku ruchu.
+D14C0A	BUS (S/SF-CAN) - OFF
+D15408	Wiadomość błędna (danych pojazdu SF-CAN 1, ID: VEH_DT_SFCAN_1) nadawca: ICM_QL - Timeout
+D15409	Wiadomość błędna (pojazd dane SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - sumę czekową
+D1540A	Wiadomość błędna (danych pojazdu SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - Alive
+D1540B	Wiadomość błędna (pojazd danych SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Timeout
+D1540C	Wiadomość błędna (pojazd dane SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - sumę czekową
+D1540D	Wiadomość błędna (pojazd danych SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Alive
+D1540E	Wiadomość błędna (danych dynamicznych pojazdu, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - Timeout
+D1540F	Wiadomość błędna (danych o dynamiczności pojazdu, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - sumę czekową
+D15410	Wiadomość błędna (danych dynamicznych pojazdu, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - Alive
+D1541E	błędy w wiadomości (przechodni kąt biegów SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) nadawca: ICM_QL - Timeout
+D1541F	Błąd w wiadomości (pozycja SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Transmitter: ICM_QL - sumę czekową
+D15423	Wiadomość błędna (przewodniczący SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) nadawca: ICM_QL - Alive
+D1544E	Błąd sygnału (numer pojazdu, ID: numer pojazdu) nadawcy: CAS, FEM, ICM-QL - nieważne
+D15482	Błąd w wiadomości (numer pojazdu, ID: numer pojazdu) Transmisory: CAS, FEM, ICM-QL - Timeout
+D154B8	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Timeout
+D154B9	Wiadomości błędne (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - sumę kontrolną
+D154BA	Wiadomość (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Alive
+D154BE	Większość danych przekazywanych przez jednostkę wysyłającą jest niezależna od wartości danych przekazywanego przez jednostkę.
+D154BF	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego załącznika.
+D154C2	Wiadomość błędna (poświetlenie pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - Timeout
+D154C3	Błąd w przekazywaniu (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - sumę sprawdzoną
+D154C4	Wiadomość błędna (poświetlenie pojazdu, ID: VYAW_VEH) Transmitter: ICM_QL - Alive
+D154C8	Błąd sygnałowy (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - Nieprawidłowy
+D154C9	Większa liczba błędów sygnałowych (pojazd o najwyższej prędkości, ID: VYAW_VEH)
+D1551C	Błąd sygnałowy (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Nieprawidłowy
+D1551D	Wyrzuty sygnałowe (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Nie zdefiniowany
+D15542	Wiadomość błędna (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Timeout
+D15543	Wiadomość błędna (świat pośrednio przyspieszający, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - sumę czekową
+D15544	Wiadomość błędna (świat pośredni, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Alive
+D15548	Błąd sygnału (świat pośrodkowy, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Nieprawidłowy
+D15549	Większa liczba błędów sygnałowych (świat pośredniego przyspieszenia, ID: ACLNY_MASSCNTR)
+D15724	Wiadomość błędna (nawigacja danych, ID: DT_NAVI) Transmitter: ICM_QL - Timeout
+D15728	Większość danych przekazywanych w systemie ICM_QL - nieważne
+D15729	Większość danych przekazywanych w systemie DT_NAVI
+D159CE	Wiadomość błędna (uprawianie urządzeń służących do monitorowania prędkości prądów, ID: COND_BRAS_HDWOBS) Transmitter: ICM_QL - Timeout
+D159CF	Błąd w wiadomości (ubezpieczenie asystenta hamulcowego przedprzedziałami, ID: COND_BRAS_HDWOBS) Transmitter: ICM_QL - sumę czekową
+D159D0	Wiadomość błędna (kondycjacja asystenta hamulcowego, ID: COND_BRAS_HDWOBS) Transmitter: ICM_QL - Alive
+D159D2	Nieprawidłowe przesyłanie sygnału (kontynuacja asystenta hamulcowego, identyfikacja: COND_BRAS_HDWOBS) Transmitter: ICM_QL - nieważne
+D159D3	Wyróżnienie sygnału (kondycjacja asystenta hamulcowego, identyfikacja: COND_BRAS_HDWOBS) Transmitter: ICM_QL - Nie zdefiniowany
+D15A3E	Większa liczba błędów sygnałowych (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Qualifier
+D15A3F	Błąd sygnałowy (pojazd o najwyższej prędkości, ID: VYAW_VEH) Transmitter: ICM_QL - kwalifikacja
+D15A57	Błąd sygnałowy (centrum przyspieszania długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
+D15A62	Nieprawidłowe przesyłanie sygnału (świat pośrednio przyspieszający, ID: ACLNY_MASSCNTR)
+D15B2C	Wiadomość błędna (pośpieszenie długości, id: ACLNX_MASSCNTR) Transmitter: ICM_QL - Timeout
+D15B2E	Błąd w wiadomości (ścislenie długości, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - sumę czekową
+D15B2F	Wiadomość błędna (zdolność przyśpieszenia, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Alive
+D15B5D	Wiadomości błędne (status LDM, ID: ST_LDM) Transmitter: ICM_QL - Timeout
+D15B5E	Błąd w przesyłaniu (status LDM, ID: ST_LDM) Transmitter: ICM_QL - sumę sprawdzoną
+D15B5F	Wiadomość błędna (status LDM, ID: ST_LDM) Transmitter: ICM_QL - Alive
+D15B61	Nieprawidłowy - nieprawidłowe
+D15B62	Większość danych przekazywanych w systemie ICM_QL
+D15C09	Wiadomość błędna (oceny danych dynamiki pojazdu, ID: VEH_DYNMC_DT_ESTI) Transmitter: ICM_QL - Timeout
+D15C17	Wiadomość błędna (przechodzący moment hamulcowy, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - Timeout
+D15C23	Wiadomość błędna (przewadniacz akcji hamulca, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - sumę czekową
+D15C24	Wiadomość błędna (przewiduje moment hamulcowy kierowcy, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - Live
+D15C25	Nieprawidłowe przesyłanie: ICM_QL
+D15C26	Większość z nich nie jest w stanie osiągnąć wartości określonych w załączniku I.
+D15C27	Nieprawidłowe przesyłanie sygnału (przewodowy moment hamulcowy, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - Qualifier
+D15C28	Wiadomość błędna (pozycja kierowcy, ID: DV_ACTN_ACPD) Transmitter: ICM_QL - Timeout
+D15C29	Wiadomość błędna (Id: DV_ACTN_ACPD) Transmitter: ICM_QL - sumę czekową
+D15C2A	Wiadomość błędna (pozycja kierowcy, ID: DV_ACTN_ACPD)
+D15C2B	Błąd sygnałowy (Przewodnik akcji pedalu jazdy, ID: DV_ACTN_ACPD) Transmitter: ICM_QL - Nieprawidłowy
+D15C2C	Wiadomość o błędzie sygnałowym (Id: DV_ACTN_ACPD) Transmitter: ICM_QL - Nie zdefiniowany
+D15C2D	Wiadomość o błędzie sygnałowym (podepisu jazdy kierowcy, ID: DV_ACTN_ACPD)
+D15C2E	Wiadomości błędne (powodnik kierowcy, ID: DV_ACTN_STW) Transmitter: ICM_QL - Timeout
+D15C2F	Błąd w wiadomości (powodnik kierowcy, ID: DV_ACTN_STW) Transmitter: ICM_QL - sumę czekową
+D15C30	Wiadomość błędna (pilota kierowcy, ID: DV_ACTN_STW) Transmitter: ICM_QL - Alive
+D15C31	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 niniejszego artykułu.
+D15C32	Większa liczba błędów sygnałowych (połączenie kierowcy, ID: DV_ACTN_STW)
+D15C33	Błąd sygnałowy (pilota jazdy kierowcy, ID: DV_ACTN_STW) Transmitter: ICM_QL - Qualifier
+D16503	Błąd sygnałowy (objekty KAFAS rozszerzone***, ID: OBJDT_KAFAS_EXT_***)
+D16504	Większość danych przekazywanych w systemie KAFAS jest niezgodna z danymi przekazywanymi w systemie.
+D16506	Błąd w wiadomości (objekty KAFAS***, ID: OBJDT_KAFAS_***) Transmitter: KAFAS - Timeout
+D16509	Większość danych przekazywanych w systemie KAFAS
+D1650A	Większość danych przekazywanych w systemie KAFAS jest niezgodna z danymi przekazywanymi w systemie.
+D16512	Błąd w wiadomości (objekty KAFAS rozszerzone***, ID: OBJDT_KAFAS_EXT_***) nadawca: KAFAS - Timeout
+D16C1C	Błąd sygnałowy (Szacunkowe dane dynamiki pojazdu, ID: VEH_DYNMC_DT_ESTI) Transmitter: ICM_QL - Nieprawidłowy
+D16C1D	Wiadomość zwrotna (Szacunkowe dane dynamiki pojazdu, ID: VEH_DYNMC_DT_ESTI)
+D16C29	Błąd sygnałowy (Szacunkowe dane dynamiki pojazdu, ID: VEH_DYNMC_DT_ESTI) Transmitter: ICM_QL - Qualifier
+D16C57	Wiadomość o błędzie sygnałowym (podatki pojazdu SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - nieprawidłowy
+D16C6A	Wiadomość o błędzie sygnałowym (danych pojazdu SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - Nie zdefiniowany
+D16C6B	Wiadomość o błędzie sygnałowym (danych pojazdu SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - Qualifier
+D16C6C	Wiadomość o błędzie sygnałowym (danych pojazdu SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Nieważne
+D16C6D	Wiadomość o błędzie sygnałowym (danych pojazdu SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Nie zdefiniowany
+D16C6E	Wiadomość o błędzie sygnałowym (danych pojazdu SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Qualifier
+D16C6F	Wiadomość o błędzie sygnałowym (danych dynamicznych pojazdu, ID: VEH_DYNMC_DT)
+D16C70	Wiadomość o błędzie sygnałowym (danych dynamicznych pojazdu, ID: VEH_DYNMC_DT)
+D16C71	Błąd sygnałowy (data dynamiczna pojazdu, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - Qualifier
+D16C80	Większość danych przekazywanych w systemie identyfikacyjnym
+D16C87	Błąd sygnałowy (przewodniczący SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) nadawca: ICM_QL - nieważny
+D16C88	Większość danych przekazywanych w systemie SF-CAN jest niezgodna z liczbą danych przekazujących.
+D16C89	Błąd sygnałowy (przewodniczący SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Transmitter: ICM_QL - Qualifier
+FFFFFF	nieznane miejsce błędu

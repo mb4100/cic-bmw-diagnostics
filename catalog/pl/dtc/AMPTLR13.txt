@@ -1,0 +1,46 @@
+023700	Aktywny sposób oszczędności energii
+02FF37	Wpis błędu w zakresie błędów komponentów tylko do celów testowych
+B7F481	Kodowanie: Urządzenie podatkowe nie kodowane
+B7F482	Kodowanie: wystąpiły błędy w kodowaniu
+B7F483	Kodyzacja: nielegalne podpisywanie danych
+B7F484	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F485	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F490	Właściwe urządzenia sterowania
+B7F491	Wewnętrzne błędy urządzeń sterowania Hardware
+B7F492	Nieprawidłowe dane kodujące
+B7F4A0	Sprzęt urządzeń: temperatura przekracza krytyczny progi
+B7F4A1	Błąd głosowniczy kanał poprzedzający się na lewo (środkowy tonor, jeśli jest podłączony oddzielnie) (przerwanie przewodu lub krótki przełącznik w zależności od masy lub plus)
+B7F4A2	Błąd głośnika kanału przedniego (tonerów średnich, jeśli podłączony) (przerwanie przewodu lub krótki przełącznik w zależności od masy lub plus)
+B7F4A3	Błąd głośnika kanał środkowy (mieszkaniec, jeśli jest podłączony oddzielnie) (przerwanie przewodu lub krótki zakres w zależności od masy lub plus)
+B7F4A4	Błąd dźwiękowy kanału głośnika Tour z tyłu na lewo (międzynarodowy, jeśli sterowany jest oddzielnie) (przerwanie przewodu lub krótki zakres w zależności od masy lub plus)
+B7F4A5	Błąd dźwiękowy tory tylnej prawej części głośnika (toner pośredni, jeśli jest podłączony oddzielnie) (przerwanie przewodu lub krótki przełącznik według masy lub plus)
+B7F4A6	Błąd kanału głośnikowego z lewej strony tylnej (tonerów pośrednich, jeżeli jest podłączony oddzielnie) (przerwanie przewodu lub krótki przełącznik według masy lub plus)
+B7F4A7	Błąd głosowniczy kanału z prawej strony tylnej (środkowy tonor, jeśli jest podłączony oddzielnie) (przerwanie przewodu lub krótki zakres w zależności od masy lub plus)
+B7F4A8	Błąd kanału głośnika przedni lewo (przerwanie przewodu lub krótki przełącznik w zależności od masy lub plus)
+B7F4A9	Błąd głośnika kanał basz przodu prawy (przerwa przewodu lub krótki przełącznik w zależności od masy lub plus)
+B7F4AC	Błąd głośnika kanału centralnego tylnej części (pośrodkowy tonor, jeśli jest podłączony oddzielnie) (przerwanie przewodu lub krótki zakres w zależności od masy lub plus)
+B7F4AD	Błąd głośnika kanału wyższego na lewo przednim (przerwanie przewodu lub krótki przełączenie według masy lub plus)
+B7F4AE	Błąd głośnika kanał wysokiej prawnej przodu (przerwanie przewodu lub krótki zakres w zależności od masy lub plus)
+B7F4AF	Błąd głośnika kanał Hachtoner Center przedni (przerwanie przewodu lub krótki przełączanie w zależności od masy lub plus)
+B7F4B0	Błąd kanału głośnikowego Hachtoner Ture z tyłu na lewo (przerwanie przewodu lub krótki przełączenie w zależności od masy lub plus)
+B7F4B1	Błąd kanału głośnikowego Hachtoner Ture z tyłu na prawo (przerwanie przewodu lub krótki przełącznik w zależności od masy lub plus)
+B7F4B2	Błąd głośnikowy kanału wyższego poziomu z tyłu na lewo (przerwanie przewodu lub krótki przełączenie w zależności od masy lub plus)
+B7F4B3	Błąd głośnika kanału wyższego po prawej stronie tylnej (przerwa przewodu lub krótki przełącznik w zależności od masy lub plus)
+B7F4B4	Błąd głośnika kanału Hachtoner Center z tyłu (przerwanie przewodu lub krótki zakres w zależności od masy lub plus)
+B7F4B5	Włączenie wzmacniacza do mikrofonu 1: przerwanie przewodu
+B7F4B6	Połączenie wzmacniacza do mikrofonu 1: krótki wstrzyknięcie po plus
+B7F4B7	Połączenie wzmacniacza do mikrofonu 1: krótkość po masie
+B7F4BC	Sygnał Kein RADON-Signal obwohl
+B7F4BD	Poziom wejścia ASD, mimo że silnik nie działa
+B7F4BF	Światło 1: Krótkie zakończenie według masy
+B7F4C1	Światło 2: Krótkość po masie
+B7F4E0	Logiczny element: wykrycie pod napięciem
+B7F4E1	Część obciążenia: wykryto pod napięciem
+B7F4E2	Logiczny element: wykryto nadpłynność
+B7F4E3	Część obciążenia: wykryto nadpływ
+D6C43F	Węzły odbiorcze: nie odebrały wiadomości; pełna bufera
+D6C440	Włączone systemy monitorowania wywołały reset.
+D6C442	Podstawowy element nadawcy-przejmujący (FOT): temperatura przekracza krytyczny progi
+D6C445	Reset INIC
+D6CBFF	Wpis błędu w obszarze błędów sieciowych tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

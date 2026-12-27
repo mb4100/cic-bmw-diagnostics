@@ -1,0 +1,17 @@
+00A588	wewnętrzne błędy ALC-SG
+00A589	/ Nie można komunikować się z StepperMoterBox 1
+00A58A	/ Nie można komunikować się z StepperMoterBox 2
+00A58B	Sensor wysokiej pozycji przedniej uszkodzony
+00A58C	Sensor wysokiego poziomu z tyłu uszkodzony
+00A58D	Brak przełącznika
+00A58E	Aktywny sposób oszczędności energii
+00A58F	Błąd w przewodzie WAKE
+00A590	Uwaga: Elektronika w lewym reflektorze (SMC) zgłasza błędy
+00A591	Uwaga: Elektronika w prawej reflektorze (SMC) zgłasza błędy
+00A592	Porównanie numer jazdy ALC z SMC w lewo różne
+00A593	Porównanie numer jazdy ALC z SMC po prawej stronie
+00A594	nowe błędy 1
+00A595	nowe błędy 2
+00A596	nowe błędy 3
+00D187	Kontrolator, wyłącz bus.
+00FFFF	nieznane miejsce błędu

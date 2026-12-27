@@ -1,0 +1,78 @@
+021000	Aktywny sposób oszczędności energii
+02FF10	Najważniejsza aplikacja DTC
+801C00	VcmErrorWriteVcmData - błędy w pisaniu: dostęp do danych VCM
+801C01	VcmErrorReadVcmData - błędy w odczytaniu: dostęp do danych VCM
+801C02	VcmErrorNoTasResponse - Asystent testujący jest zajęty lub nie odpowiada
+801C03	VcmErrorSignatureCheck - Sprawdzanie podpisów: błędne podpisy podczas pisania daty
+801C04	VcmErrorSignatureCreation - tworzenie podpisów: nie udało się wygenerować podpisu na datę do przeczytania
+801C05	VcmResultSvtCheck - Kontrola tożsamości: Zidentyfikowano różnice pomiędzy istą SVT a SVT.
+801C06	VcmErrorSvtGeneration - SVT-Ist Generation: SVT-ist nie mogło zostać wyprodukowane
+801C07	VcmErrorGeneratingEcuList - identyfikacja urządzenia podatkowego: Lista wymienionych urządzeń podatkowych nie została opracowana
+801C10	Wymaganie Zastosowanie przyczep 30F budzik
+801C11	Wymaganie wyłączenie zapału 30F budzik
+801C12	Wyślij Powerdown
+801C13	Wymaganie odresetowania zapięcia 30F
+801C14	Wymaganie wyłączenie łącznik 30F
+801C15	Niewłaściwe uśpienie 30B
+801C16	Nieprawidłowe uśpienie w stanie funkcji stacjonarnych_klient_nie_im_Fzg
+801C17	Nieprawidłowe uśpienie w stanie parkowania
+801C18	Wymaganie stanu parkowania_BN_niO zapobiegania śpieniu
+801C19	Nieprawidłowe uśpienie w stanie parkingu_BN_niO
+801C20	Centralny magazyn błędów w pełni
+801C21	Błędy w modulu diagnostyki
+801C22	Utrata danych przechowywanych na stałe w centralnej pamięci błędnej (CRC Error)
+801C31	Błąd w oprogramowaniu TAS
+801C60	Flexray autolern nie w porządku
+801C71	GW tabela nie w porządku
+801C73	Kontrola urządzeń wewnętrznych Protokół komunikacji między głównym i wtórnym kontrolerów
+801C74	Dwuwyjazdowy tunel przekazu aktywny
+801C75	Żywotny cykl w trybie CODING aktywny
+801C76	Niejasne routing
+801C77	Debug CAN jest włączony do diagnostycznego CAN
+801C78	Błąd kwaru: błąd HW - Kwart nie waży
+801C79	Sniffing na port HU aktywny
+801C7A	Wydajność komunikacji wewnętrznej BDC na OBD
+801C7B	Aktywny tryb spojrzenia w przełączniku Ethernet
+801C7C	Serial logging active
+801C7D	Krótki obwod na linii Ethernet WUP
+801C7E	Główne informacje dotyczące danych osobowych
+CD040A	FaCanBusOff
+CD040B	KCanPhyError
+CD0414	KCanBusOff
+CD041E	IukCanBusOff
+CD041F	Fizyczne błędy w branży Flexraybus 0
+CD0420	Nieprawidłowy sterownik Flexray na Flexraybus
+CD0421	Fizyczne błędy w Flexraybus Branch 1
+CD0423	Fizyczne błędy w Flexraybus Branch 2
+CD0425	Fizyczne błędy w Flexraybus Branch 3
+CD0427	Fizyczne błędy na linii Flexraybus Branch 4
+CD0429	Fizyczne błędy w Flexraybus Branch 5
+CD042B	Fizyczne błędy w Flexraybus Branch 6
+CD042D	Fizyczne błędy w Flexraybus Branch 7
+CD042F	Fizyczne błędy w branży Flexraybus 0
+CD0431	Fizyczne błędy w Flexraybus Branch 1
+CD0433	Fizyczne błędy w Flexraybus Branch 2
+CD0435	Fizyczne błędy w Flexraybus Branch 3
+CD0437	Fizyczne błędy na linii Flexraybus Branch 4
+CD0439	Fizyczne błędy w Flexraybus Branch 5
+CD043B	Fizyczne błędy w Flexraybus Branch 6
+CD043D	Fizyczne błędy w Flexraybus Branch 7
+CD043F	Węzły odbiorcze NAK:nie odebrały wiadomości;
+CD0440	Włączone systemy monitorowania wywołały reset.
+CD0441	MOST:Złamanie pierścienia
+CD0442	TempShutdown nadajnik/odbiornik FOT):Temperatura przekracza krytyczny progi
+CD0443	TempShutdownWykładnik zewnętrzny nadawcy/odbiorcy(FOT):Temperatura przekracza krytyczny progu w innym SG
+CD0445	INIC Reset-Host wywołał reset w przypadku fatalnego błędu z INIC
+CD0468	/BCanBusOff
+CD0487	Nie udało się zsynchronizować, CC nie był jeszcze synchronizowany w momencie zniesienia blokady przechowywania błędów
+CD0514	B2CanBusOff
+CD0600	Nieoczekiwany Ethernet Link Down
+CD0602	Słaba jakość sygnału Ethernet
+CD0603	Wiadomość Ethernet
+CD0604	Nieoczekiwane połączenie Ethernet
+CD0BFF	Większa sieć DTC
+CD1400	Nie otrzymuj błędnego bloku pamięci
+CD1410	Nie otrzymuj czasu systemu
+CD1411	Signal Status_Driver_Vehicle 0x3F9: Wypadek lub nieprawidłowy
+CD1412	Sygnał przepływ_przedział prądu z 0x3BE: wyłączenie lub nieprawidłowe
+FFFFFF	nieznane miejsce błędu

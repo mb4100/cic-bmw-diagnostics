@@ -1,0 +1,54 @@
+024800	Aktywny sposób oszczędności energii
+02FF48	DEBUG_DMClient_TriggerDTCEntry - Aplikacja
+800D01	FBAS-Eingang 1: kein Video- oder Sync-Signal vorhanden
+800D02	FBAS-Eingang 2: kein Video- oder Sync-Signal vorhanden
+800D03	FBAS-Eingang 3: kein Video- oder Sync-Signal vorhanden
+800D04	FBAS-Eingang 4: kein Video- oder Sync-Signal vorhanden
+800D05	FBAS-Eingang 5: kein Video- oder Sync-Signal vorhanden
+800D06	FBAS-Eingang 6: kein Video- oder Sync-Signal vorhanden
+800D07	FBAS-Eingang 7: kein Video- oder Sync-Signal vorhanden
+800D21	FBAS-Eingang 1: Sygnał ausserhalb der Toleranz
+800D22	FBAS-Eingang 2: Sygnał ausserhalb der Toleranz
+800D23	FBAS-Eingang 3: Sygnał ausserhalb der Toleranz
+800D24	FBAS-Eingang 4: Sygnał ausserhalb der Toleranz
+800D25	FBAS-Eingang 5: Sygnał ausserhalb der Toleranz
+800D26	FBAS-Eingang 6: Sygnał ausserhalb der Toleranz
+800D27	FBAS-Eingang 7: Sygnał ausserhalb der Toleranz
+800D40	Nie dozwolone wideo
+800D41	Wyjście FBAS 1: krótki termin
+800D42	Wynik FBAS 2: krótki termin
+800D43	Wyjście FBAS 3: krótki termin
+800D44	Wyjście FBAS 4: krótki termin
+800D45	Wyjście FBAS 5: krótki termin
+800D46	Wyjście FBAS 6: Krótki termin
+800D47	Wyjście FBAS 7: krótki termin
+800D61	Wyjście FBAS 1: przerwanie lub błędne wylot
+800D62	Wyjście FBAS 2: Przerwanie lub błędne wylot
+800D63	Wyjście FBAS 3: Przerwanie lub błędne wylot
+800D64	Wyjście FBAS 4: Przerwanie lub błędne zniszczenie
+800D65	Wyjście FBAS 5: Przerwanie lub błędne wylotowanie
+800D66	Wyjście FBAS 6: Przerwanie lub błędne wylotowanie
+800D67	Wyjście FBAS 7: Przerwanie lub błędne wylotowanie
+800DA1	Wykryte pod napięciem
+800DA2	Wykryto nadmierne napięcie
+800DB0	Sprzęt wewnętrzny z błędami sterowania
+800DB8	Oprogramowanie do wprowadzenia błędów wewnętrznych
+DB040B	K-CAN Bus: wykryto wadę
+DB0414	K-CAN: Autobus modułu sterowania wyłączony
+DB041E	Autobusz modułu sterowania IuK-CAN
+DB0BFF	DEBUG_DMClient_TriggerDTCEntry - Sieci DTC
+DB1400	Wiadomość (0x2FB, CONFIG_VSW): Żywy błąd numerów
+DB1401	Wiadomość (0x12F, przyczepy): Wypadek
+DB1402	/Mówienie (0x2CA, temperatura zewnętrzna): Wypadek
+DB1403	Przesłanie (0x328, czas względny):
+DB1404	Powiadomienie (0x330, odległość / zasięg): Wypadek
+DB1405	Wiadomość (0x3A0, stan pojazdu): Wypadek
+DB1407	Wiadomość (0x3BE, czas przejściowy): Wypadek
+DB2C01	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_1]
+DB2C02	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_2]
+DB2C03	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_3]
+DB2C04	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_4]
+DB2C05	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_5]
+DB2C06	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_6]
+DB2C07	Sygnał ([2FB]) ungultig empfangen: [SU_VSW_OUT_7]
+FFFFFF	nieznane miejsce błędu

@@ -1,0 +1,16 @@
+00635C	Wewnętrzne błędy
+00635D	Błąd
+00635E	Informacje o podatkach niekodowane lub nieprawdopodobne
+00635F	Daempfer wprowadzony na niewłaściwą stronę
+00F284	FlexRay Bus Error (przekaźnik)
+00F287	Synchronizacja FlexRay (kontrolator)
+00F294	FlexRay przekaz (Zalecenie Daempfer Strom VDM)
+00F295	FlexRay Message (Wydział odporności VDM)
+00F296	FlexRay Message (Wzrost poziomu)
+00F297	FlexRay (prędkość torbów)
+00F298	FlexRay (temperatura zewnętrzna/ czas względny)
+00F299	FlexRay (prędkość FlexRay)
+00F29A	FlexRay (FlexRay)
+00F29B	FlexRay Message (zarządzanie siecią)
+00F29C	FlexRay wiadomość (statuje klem)
+00FFFF	nieznane miejsce błędu

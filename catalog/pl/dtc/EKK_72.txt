@@ -1,0 +1,30 @@
+00A9C8	Wysokie napięcie Niskie napięcie
+00A9C9	Wysoki napięcie Nad napięciem
+00A9CA	Wysoki napięcie poza tolerancją
+00A9CB	Nie dopuszczalne odwrócenie temperatury
+00A9CC	Nieprawidłowy czujnik temperatury
+00A9CD	Wynik wydajności
+00A9CE	Wyjście z usługi przerwanie
+00A9CF	Wypływ czujnika prądu wyjściowego
+00A9D1	Nadmiar obciążenia
+00A9D2	Wewnętrzne błędy komunikacyjne CRC
+00A9D3	Wewnętrzne błędy komunikacyjne
+00A9D4	Wyrzucony w górę
+00A9D5	Nadprzyrzutne środki spożywcze
+00A9D6	Nadpłyn 12 voltów
+00A9D7	Pod napięciem 12 voltów
+00A9D8	ECU samotestowanie
+00A9D9	Podpresyjne środki spożywcze
+00A9DA	Zatrudnienie funkcjonowania z powodu ograniczenia prądu silnikowego - sytuacja czasowa - wymiana sprężarki nie jest wymagana!
+00A9DB	Niewykorzystanie przez ograniczenie napięcia - sytuacja czasowa - wymiana sprężarki nie jest wymagana!
+00A9DC	Zatrudnienie funkcjonowania przez nadtemperaturę inverter - sytuacja tymczasowa - kompresor wymiana nie jest wymagana!
+00A9DD	Zatrudnienie funkcjonowania ze względu na ograniczenie wydajności - sytuacja czasowa - Kompresor nie jest potrzebny do wymiany!
+00DCC4	Autobus PT-CAN: błędy komunikacyjne
+00DCC6	Wiadomość (ID 310h, temperatura zewnętrzna/czas odniesienia): obserwacja czasu
+00DCC7	Wiadomość (ID 29Ch, wypuszczenie kompresor klimatyczny elektryczny): obserwacja czasu
+00DCC8	Miejsce włączone do programu "Sprawa o bezpieczeństwo"
+00DCC9	Wiadomość (ID 130h, status klemenu):
+00DCCA	Wiadomość (ID 2D2h, status ciśnienia cyklu chłodnego): obserwacja czasu
+00DCCC	Wiadomość (ID 29Dh, sterowanie kompresorem klimatycznym Elektrycznie): obserwacja czasu
+00DCCD	Wiadomość (ID 2B7h, status baterii wysokiego napięcia): monitorowanie czasu
+00FFFF	Nieznane miejsce błędu

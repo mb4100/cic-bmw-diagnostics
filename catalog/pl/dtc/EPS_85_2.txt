@@ -1,0 +1,37 @@
+00610C	Kod błędu 34: Porównanie kąta ruchu <->okiem sterujący
+00610D	Kod błędu 1: CAN
+00610E	Kod błędu 2: Temperatura
+00610F	Kod błędu 3: EEPROM, bez ryzyka
+006110	Kod błędu 4: czujnik wysyłający
+006111	Kod błędu 5: ROM Checksum
+006112	Kod błędu 6: zapalenie
+006113	Kód błędu 7: bardziej inteligentny watchdog
+006114	Error Code 8: compare
+006115	Kod błędu 9: RAM
+006116	Kod błędu 10: Relay
+006117	Kod błędu 11: napięcie wewnętrzne
+006118	Kód błędu 12: Regulacja serwo silnika
+006119	Kod błędu 13: silnik serwo szybkiego obrotu
+00611A	Kod błędu 14: napęd fazowy serwomotor
+00611B	Kod błędu 15: kąt sterowania
+00611C	Kod błędu 16: torka sterowania
+00611D	Kod błędu 17: napięcie napędowe
+00611E	Kod błędu 18: prędkość pojazdu
+00611F	Kod błędu 19: Program
+006120	Kod błędu 20: Display przełącznika sportowego
+006121	Kod błędu 21: prędkość obrotu pojazdu-motora
+006122	Kod błędu 22: EEPROM, wysoki ryzyko
+006123	Kod błędu 23: Moduł regulacji ruchu
+006124	Kod błędu 24: Zmniejszenie z powodu nadgrzewania
+006125	Kod błędu 33: Korekta kąta kierownictwa
+006126	Kod błędu 26: Zmniejszenie z powodu przeciążenia
+006127	Kod błędu 27: Nie spełnione warunki badania kąta kierowniczego
+006128	Kod błędu 28: Prędkość pojazdu Nie spełniono warunku badania
+006129	Kod błędu 29: prędkość obrotu pojazdu - silnik Nie spełnione warunki badania
+00612A	Kod błędu 30: Mileage
+00612B	Kod błędu 31: sygnał przełącznika sportowego
+00612C	Kod błędu 32: sygnał przełącznika dnia/nocy
+00612D	Kod błędu 33: Korekta kąta kierownictwa
+00612E	Kod błędu 34: Porównanie kąta ruchu <->okiem sterujący
+00D6FE	Kod błędu 32: sygnał przełącznika dnia/nocy
+00FFFF	Nieznana lokalizacja błędu

@@ -1,0 +1,81 @@
+0097A8	Wojskowy reset UP
+0097A9	Wykład zegarkowy
+0097AA	Nielegalny opcode UP
+0097AB	nieprawidłowy numer ciała
+0097AC	Wypłata czasu systemu
+0097AD	Identyfikator czasu wyjścia 01H (STVL)
+0097AE	Identyfikator czasu wyjścia 02H
+0097AF	Identyfikator czasu 03H (STVR)
+0097B0	Timeout ID 04H
+0097B1	Timeout ID 05H (SBSL)
+0097B2	Działalność w zakresie:
+0097B3	Działalność z tytułu czasu wyjścia
+0097B4	Działalność z tytułu czasu wyjścia
+0097B5	Timeout ID 09H (SFZ)
+0097B6	Identyfikator czasu wyjścia 0AH (SIM)
+0097B7	Działalność z tytułu czasu wyjścia
+0097B8	Działalność w zakresie:
+0097B9	Timeout ID 0DH (SFZ)
+0097BA	Id 0EH
+0097BB	Timeout ID 0FH
+0097BC	Timeout ID 20H (SSFA)
+0097BD	Działalność z tytułu czasu wyjścia (SSBF)
+0097BE	Działalność z tytułu czasu wyjścia
+0097BF	Identyfikacja czasu 71H (SIM)
+0097C0	Kodujące dane Checksum error
+0097C1	Stack overflow
+0097C2	Pre-Drive-Check_3 : to few telegrams
+0097C3	Pre-Drive-Check_3 : błędy w danych w telegramach
+0097C4	Pre-Drive-check_3: błędy w przeprowadzce
+0097C5	nieprawdopodobna ciężkość awarii
+0097C6	Obwod odbicia krótkotrwałkowego lub przerwy w obwodzie detonacji H/L-Side-Switch1
+0097C7	Krótkociągnięty obwód detonacyjny1 do ziemi
+0097C8	Krótkociągnięcie obwodu detonacyjnego1 do Plus
+0097C9	Resistor detonation pill detonation circuit1 to few
+0097CA	Resistor detonation pill detonation circuit1 to big
+0097CB	Okres detonacji pigułek do detonacji rezystorowych1 nie mierzony
+0097CC	Okres wybuchu przerwania1
+0097CD	Obwodów eksploatacji napięcia
+0097CE	Częstość detonacji, obwód detonacyjny
+0097CF	Kodowanie/konfiguracja detonacja circuit1 dysonant
+0097D0	Przerwanie obwód wyładowy obwód detonacyjny1
+0097D1	Wykorkowanie lub przerwanie obwodu detonacyjnego H/L-Side-Switch2
+0097D2	Krótkociągnięcie obwodu detonacyjnego2 do ziemi
+0097D3	Krótkowy obwód detonacyjny2 do Plus
+0097D4	Resistor detonation pill detonation circuit2 to few
+0097D5	Resistor detonation pill detonation circuit2 to big
+0097D6	Okres detonacji tabletek do detonacji z rezystorem2 nie mierzony
+0097D7	Okres wybuchu przerywania2
+0097D8	Obwod tensowy detonacyjny2 niepowołany
+0097D9	Capacity detonacji obwód detonacyjny2 nieznany
+0097DA	Kodowanie/konfiguracja detonation circuit2 dissonant
+0097DB	Przerwanie obwód wyładowy obwód detonacyjny2
+0097DC	Przełącznik z przyczepami pasów bezpieczeństwa 1 Przecinek krótki
+0097DD	Przełącznik z zakładką pasów bezpieczeństwa 1 Przerwanie
+0097DE	Error in alarm path
+0097DF	awaria komunikacyjna OC3
+0097E0	OC3 błędy w systemie ODS active
+0097E1	Błąd OC3 w pamięci danych ODS
+0097E2	System OC3 ODS nie wydany
+0097E3	Discharge of passenger airbags faulty
+0097E4	OC3 Pre load
+0097FC	Protocol error SBE1
+0097FD	Przerwanie SBE1
+0097FE	SBE1 skrócony
+0097FF	uszkodzenie komunikacji SBE1
+009800	Algorytmowe parametry niezgodne
+009801	EAM parametry niespójne
+009802	Aktywowana detonacja
+009803	COP-Watchdog błędny
+009804	Przecinek krótki lub przerwa obwód detonacyjny złącza w dół 1
+009805	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego1
+009806	Przecinek krótki lub przerwa obwód detonacyjny złącza bocznego niskiego poziomu2
+009807	Przecinek krótki lub przerwa obwód detonacyjny wysokiego przełącznika bocznego2
+009812	Komunikacja z detonacją - IC zakłócona
+009813	Modu oszczędności energii aktywny
+009814	Przełącznik w hallu: skrócenie
+009815	Przełącznik: nieprawdopodobna wartość
+009816	Hall switch:przerwanie
+009817	Kontrola napięcia ASE niższa wartość ograniczająca poniżej docelowego
+009818	Powyższa wartość ograniczająca górna ASE kontroli napięcia
+009819	Kodowanie niepełne

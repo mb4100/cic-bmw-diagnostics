@@ -1,0 +1,85 @@
+027100	Aktywny sposób oszczędności energii
+02FF71	DM_TEST_APPL
+802800	Światło hamowania przyczep: przeciążenie lub krótki zakres masy
+802801	Światło przyczepów z lewej strony: przeciążenie lub krótki zakres masy
+802802	Światło przyczepnik po prawej stronie: przeciążenie lub krótki zakres masy
+802803	Światło końcowe załączników z lewej strony: przeciążenie lub krótkie przełączanie według masy
+802804	Światło końcowe załączników po prawej stronie: przeciążenie lub krótkie zamknięcie według masy
+802805	Światło od tyłu załączników: przeciążenie lub skrócenie w zależności od masy
+802806	Światło mgłowe załączników: przeciążenie lub krótkie zamknięcie według masy
+802807	Światło hamulcowe przyczep: uszkodzenie światła lub przerwanie przewodów
+802808	Światło błyskawiczne załączników z lewej strony: uszkodzony światło lub przerwana przewody
+802809	Światło błyskawiczne przyczepów po prawej stronie: uszkodzenie światła lub przerwanie przewodów
+80280A	Światło końcowe załącznika z lewej strony: uszkodzenie światła lub przerwanie przewodów
+80280B	Światło końcowe załączników po prawej stronie: uszkodzenie światła lub przerwanie przewodów
+80280C	Światło od tyłu załączników: uszkodzenie światła lub przerwanie przewodów
+80280D	Światło mgłowe załączników: uszkodzenie lampy lub przerwanie przewodów
+80280E	Stop / Turn Light Trailer Left: Przeciążenie lub skrócenie według masy
+80280F	Stop / Turn Light Trailer Right: Przeciążenie lub skrócenie według masy
+802810	Tail And License Lights Trailer: przeciążenie lub skrócenie po masie
+802811	Reversing Light Trailer: przeciążenie lub skrócenie po masie
+802812	Stop / Turn Light Trailer Left: niewłaściwy światło lub przerwanie przewodów
+802813	Stop / Turn Light Trailer Right: uszkodzenie światła lub przerwanie przewodów
+802814	Tail And License Lights Trailer: uszkodzony światło lub przerwana przewody
+802815	Reversing Light Trailer: uszkodzenie światła lub przerwanie przewodów
+802816	AHM błędy urządzenia sterowania: błędy kierowcy / krótki okres
+802817	AHM błędy w układzie sterowania: błędy logiczne / błędy pamięci
+802818	AHM Klemme 30f_a: brak / przerwana prąd
+802819	AHM przyczepa 30f_b: brak / przerwana prąd
+80281A	Przesłona AHM 30f_a: pod napięciem < 10,5 volt
+80281B	Przesłona AHM 30f_b: pod napięciem < 10,5 volt
+80281C	Przesilenie węgla AHM 30f_a: nadpłyn > 15,5 volt
+80281D	Przesilenie węgla AHM 30f_b: nadpłyn > 15,5 volt
+80281E	AHM Sygnał sprzętowy Światło hamulcowe: przerwanie przewodów lub przełączenie w zależności od masy
+80281F	AHM Sygnał sprzętowy Światła hamulcowe: błędy w przewodzie z kontaktem do napięcia pokładowego
+802820	AHM Sygnał sprzętu Światło oświetleniowe: przerwanie przewodów lub przełączenie w zależności od masy
+802821	AHM Hardware Signal Blink Light: błędy w przewodzie z kontaktem do napięcia na pokładzie
+802822	Kodujące_Wydarzenie_Nie_Kodowane
+802823	AHV: Błąd wewnętrzny w urzędzie podatkowym
+802824	AHV: Wykryte pod napięciem
+802825	AHV: Wykryto nadpłynność
+802826	Szencer AHV: krótki przełączenie po minusie lub przerwie
+802827	Szacunek AHV: krótki wstrzyknięcie do Plus
+802828	Silnik AHV: uszkodzony lub mechaniczny
+802829	Silnik AHV: przerwanie przewodów
+80282A	Silnik AHV: krótki wstrzyknięcie do minus
+80282B	Silnik AHV: krótki wstrzyknięcie po Plus
+80282C	Silnik AHV: wyłączenie prądu nadprężnego
+80282D	Silnik AHV: osiągnięty limit przepływu offsetowego
+80282E	Urządzenie przyczepowe: niewykonane podpięcie
+80282F	Urządzenie dołączone: niepowodzone losy
+802830	Urządzenie załącznikowe: Nie inicjowane
+802831	Szybkie przełączniki: uszkodzenie lub błędy w przewodzie, jeśli ma się do kontaktu z napięciem na pokładzie
+802832	Urządzenie przyczepowe: wykryte pomiędzy pozycjami
+802833	błędy komunikacyjne LIN
+802834	Urządzenie dołączone: błędy CRC w sterowaniu diagnostycznym silnika AHV
+802835	Urządzenie dołączone: prędkość > 0 km/h przy sterowaniu diagnostycznym silnikiem AHV
+802836	Klawisze AHV: uszkodzenie lub błędy w przewodzie z krótkim zakończeniem po minus
+802837	Światło końcowe załączników: Wyłączenie z powodu pod napięcia
+802838	AHM: Blink ostrzegawczy został utrzymany z powodu błędu w sygnale drogowym
+802857	Klawisze AHV: aktywne zabezpieczenie przed powtarzaniem
+E5440B	Autobus K-CAN
+E54414	Autobus modułu sterowania K-CAN
+E54BFF	DM_TEST_COM
+E54D1E	Lin-bus: AHV nie odpowiada
+E54D1F	Lin_X Bus Error Slave 2
+E54D20	Lin_X Bus Error Slave 3
+E54D21	Lin_X Bus Error Slave 4
+E55400	Przesłanie Blinking (1F6h): Wyłączenie
+E55401	Wiadomość danych linii napędowej 2 (3F9h): Wypadek
+E55402	Powiadomienie o stanie pojazdu (3A0h): Wypadek
+E55403	Przesłanie prędkość (1A1h): brak
+E55404	Przesłanie: Kilometrowa wysokość / zasięg (330 h): Wypadek
+E55405	Więźniki (12Fh): Wypadek
+E55406	/Sprawa lampy (21Ah): Wypadek
+E55407	Wiadomość Przewlekły czas zasilania elektryczności (3BEh): Wypadek
+E55408	Przesłanie Powermanagement Konsumpcja (3B3h): Wypadek
+E55409	Relacyjny czas (328h): brak
+E5540A	Powiadomienie Status Stabilizacja DSC (173h): Wypadek
+E5540B	Powiadomienie Status Centralne zamek Tor Schloss (0ECh): Wypadek
+E56C00	HAT AHM nieprzestępczy CAN-Signal weitergeleitet
+E56C04	HAT AHM nie uprawia cudzołóstwa CAN-Signal weitergeleitet: Status_Kontakt_Heckklappe
+E56C05	HAT AHM ungultiges CAN-Signal weitergeleitet: Status_Kontakt_Heckscheibe
+E56C06	AHM przekazał nielegalny sygnał CAN: Alive_Geschw_Vehicle
+E56C08	AHM przekazał nieprawidłowy sygnał CAN:
+FFFFFF	nieznane miejsce błędu

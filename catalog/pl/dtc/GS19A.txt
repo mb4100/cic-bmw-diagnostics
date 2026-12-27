@@ -1,0 +1,111 @@
+004E20	Węzeł elektroniczny do sterowania ciśnieniem 1
+004E21	Węzeł elektroniczny do sterowania ciśnieniem 2
+004E22	Elektroniczne zawory sterowania ciśnieniem 3
+004E23	Węzeł elektroniczny do sterowania ciśnieniem 4
+004E24	Węzeł elektroniczny do sterowania ciśnieniem 5
+004E25	Węzeł elektroniczny do sterowania ciśnieniem 6
+004E26	EDS current error w P / R / N
+004E84	Solenoid 1
+004E85	Solenoid 2
+004E86	Władza solenoidowa 3
+004E87	Wyrzuty węglowodane
+004E89	1 zawór solenoidalny lub zawór solonoidalny 2 zablokowany mechanicznie
+004EE8	Sensor prędkości turbiny
+004EE9	Sensor prędkości wyjściowej
+004EEA	Sensor prędkości wyjściowej
+004EEB	Prędkość wyjściowa - zbyt wysoka
+004EF2	Szybki odcinek
+004EF3	Sensor temperatury jednostki sterowania
+004F4B	Przeglądanie przejazdów R
+004F4C	Objawienie objawów
+004F4D	Przegląd przejazdu 1
+004F4E	Przegląd biegu 2
+004F4F	Przegląd biegu 3
+004F50	Śledztwo przejazdów 4
+004F51	Przegląd biegu 5
+004F52	Przeglądanie biegów 6
+004F53	Converter lockup clutch is opened by error
+004F57	Kontrola ruchu 1-2
+004F58	Monitoring obrotowy 2-3
+004F59	Kontrola ruchu 3-4
+004F5A	Kontrola ruchu 4-5
+004F5B	Kontrola ruchu 5-6
+004F5C	Kontrola ruchu 2-1
+004F5D	Kontrola ruchu 3-2
+004F5E	Kontrola ruchu 4-3
+004F5F	Kontrola ruchu 5-4
+004F60	Kontrola ruchu 6-5
+004F6A	Kontrola przesyłania: wyłączenie przy nadtemperaturze
+004F6B	Opieka oczyszczania z ropy
+004F6F	wysokie wibracje torsyjne
+004F70	Prędkość silnika
+004F71	Ambasada zestawu instrumentów brakuje funkcjonowania podczas awaryjnego zwolnienia hamulca parkingowego
+004F77	Faulty positive engine intervention
+004F78	Brakuje wiadomości o zarządzaniu dynamiką podłużną (LDM)
+004F7A	Wiadomość o błędnej sprawie przelewu
+004F81	A clutch przestrzeganie przekształcenia
+004F82	Przeglądanie tłumaczeń clutch B
+004F83	Przeglądanie tłumaczeń Clutch
+004F84	Przegląd tłumaczeń
+004F85	Przeglądanie tłumaczeń
+004F87	Ubersetsueberwachung obwód 1-2
+004F88	Ubersetsueberwachung obwod 2-3
+004F89	Ubersetsueberwachung obwod 3-4
+004F8A	Ubersetsueberwachung obwód 4-5
+004F8B	Ubersetsueberwachung obwód 5-6
+004F8C	Ubersetsueberwachung obwód 6-5
+004F8D	Ubersetsueberwachung obwód 5-4
+004F8E	Ubersetsueberwachung obwód 4-3
+004F8F	Ubersetsueberwachung obwod 3-2
+004F90	Ubersetsueberwachung obwod 2-1
+004F91	Przeglądanie translacji łączenie A-D
+004F92	Przegląd tłumaczeń clutch A-C
+004F93	Przeglądanie tłumaczeń kopulacja A-B
+004F94	Przegląd tłumaczeń clutch A-E
+004F95	Przegląd tłumaczeń clutch B-E
+004F96	Przegląd tłumaczeń clutch C-E
+004F97	Przegląd tłumaczeń clutch B-D
+004FB0	Kontrola transmisji: błędy wewnętrzne (EPROM / FLASH)
+004FB1	Kontrola przesyłania: błąd wewnętrzny (EEPROM)
+004FB2	Kontrola przesyłania: błędy wewnętrzne
+004FB3	Kontrola przesyłu: błęd wewnętrzny (VRAM)
+004FB7	(Pisz EEPROM) błędy wewnętrzne: kontrola przesyłania
+004FB8	Kontrola przesyłania: błędy wewnętrzne (poziom monitorowania 2)
+004FB9	Kontrola przesyłania: błędy wewnętrzne (TPU / QADC)
+005014	Napęć zasilania, kontrola przesyłu
+005015	Przekaz energii elektrycznej EDS / MV
+005016	Przekaz zasilania czujnika
+005079	Brak wiadomości na linii seryjnej
+00507A	Informacja Serial Line nieprawdopodobna
+00507B	Sensory zamknięcia parkingowe niewiarygodne
+00507C	Nieprawidłowo wstawiony zamek parkingowy
+00507D	zaprojektowana zamknięta z wadą
+005087	Typing or M-lanes switch
+005088	Sensory wybieracze sprzętu nieprawidłowe
+005089	Linia P / N nie pasuje do pozycji biegów
+0050DC	Sensor pozycji sprzętu
+0050DD	Aktywacja dwóch funkcji zastępczych z tym samym priorytetem
+005140	Nie ma wiadomości o sterowaniu silnikiem.
+005141	Brakuje ambasady dynamicznej kontroli stabilności.
+005142	Brakuje ambasady klastru instrumentów.
+005143	Nie ma wiadomości o aktywnej kontrolce okrętów .
+005144	Nie ma informacji o systemie dostępu do samochodu .
+005145	Brakuje ambasady hamulca parkingowego (EMF).
+005146	Brakuje wiadomości z kierowcy siedzenia satelitarnego (SSFA).
+005147	Brakuje wiadomości o klastrze przełącznika kolumny kierowniczej (SZL)
+005149	Brakuje wiadomości z modułu zasilania
+00514A	/Wiadomości o braku przełącznika centralnej konsoli
+005150	Brak wiadomości z modułu przyczepy
+0051A4	Ambasada CAN11 stoi nieprawidłowo
+0051A5	Sygnał (interfejs momentu obrotowego) z sterownika silnika błędnie
+0051A7	Sygnał (prędkość silnika) sterownika silnika błędnie
+0051A8	Sygnał (pedał hamowania / przyspiesznika) przez sterownika silnika błędnie
+0051AA	Brakuje sygnału z centrum przełączania Lenkaule.
+0051AB	Sygnał (p-button) z kolumny kierowniczej centrum przełączania błędnie
+0051AC	Sygnał (połączony nadajnik identyfikacyjny) z błędu systemu dostępu do samochodu
+0051AD	Brak ambasady (prędkości koła) z DSC
+0051AE	Ambasada (wyłącznik światła hamulcowego) z sterowania silnikiem nieprawdopodobne
+0051AF	Nie ma wiadomości o transferze.
+0051B0	Ambasada (wyłącznik światła hamulcowego) z DSC niewiarygodne
+00CF07	Błąd w komunikacji: PT-CAN
+00FFFF	nieznana wina

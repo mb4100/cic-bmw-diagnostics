@@ -1,0 +1,28 @@
+00ABC8	0xABC8: błąd operacji dysku
+00ABCA	0xABCA: DSP błędy
+00ABCC	0xABCC: Błąd krótkotruki
+00ABCD	0xABCD: Wiadomość błędu Top-Hifi
+00ABCE	0xABCE: Error FLASHROM
+00ABCF	0xABCF: Error EEPROM
+00ABD0	0xABD0: I2C bus error
+00ABD1	0xABD1: połączenie z różnorodnością - radio niepołączone
+00ABD2	0xABD2: błąd w połączeniu z różnorodnością - niewłaściwa antena lub różnorodność podłączona przez radio
+00ABD3	0xABD3: błąd w podłączeniu różnorodności do anteny
+00ABE8	0xABE8: Błąd sprzętowy dysku CD
+00ABE9	0xABE9: I2C bus error
+00ABEA	0xABEA: połączenie z różnorodnością - radio niepołączone
+00ABEB	0xABEB: błąd w podłączeniu różnorodności do anteny
+00ABEC	0xABEC: błąd w połączeniu z różnorodnością - niewłaściwa antena lub różnorodność podłączona przez radio
+00ABED	0xABED: podłączenie anteny w radiu
+00ABEE	0xABEE: podłączone do połączenia anteny na otwartym radio / bez anteny
+00C50D	0xC50D: urządzenie główne łączące się z anteną DAB L-Band Antennenfu: wizualizuj
+00C50E	0xC50E: jednostka główna łączenia do DAB L-Band Antennenfu: obwód krótki
+00C511	0xC511: jednostka główna łączenia do pasma DAB III Antennenfu: przełom linii
+00C512	0xC512: jednostka główna łączenia do DAB Band III Antennefu: obwód krótki
+00C516	0xC516: Błąd sprzętowy deski obwodowej DAB
+00C56D	0xC56D: łączenie głowicy do mikrofonów: wizualizuj
+00C56E	0xC56E: urządzenie główne łączące się z mikrofonami: skrót
+00C5AE	0xC5AE: connection head-unit to the SDARS antennenfu: line break
+00C5AF	0xC5AF: łączna jednostka główna do anteny SDARS: obwód krótki
+00C5B5	0xC5B5: Chip Bluetooth: defekt
+00FFFF	nieznane miejsce

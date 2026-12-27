@@ -1,0 +1,116 @@
+00640C	ogólne błędy w urządzeniach sterowania
+00640D	Numer rowerowy
+00640E	Błąd w kodujących danych
+00640F	Błąd boot lub flash
+006410	Przewód AL Przerwanie lub przerwanie
+006411	Wykręcenie zabezpieczeń
+006412	System operacyjny Diagnozowanie własne
+006413	EVV sporadycznych błędów
+006414	Servo sporadycznych błędów
+006415	Tłumaczenie:
+006416	ogólne błędy w oprogramowaniu urządzeń podatkowych
+006417	Aktywny tryb podnoszenia roli
+00641A	Podpłynę złącza 30 (< 9 voltów)
+00641B	Przetłumaczalny przyczep 30 (> 16 voltów)
+00641C	Większa liczba błędów CRC
+00641D	Nie przeprowadzone zróżnicowanie czujników
+006421	Nieprawidłowy zbior sygnału nadawcy AL
+006422	Błąd sygnału w wiadomości (ST_LTRQD_BAX_ACT, ID=13E) z QSG ICM-CAN
+006423	Szybkie zestawy czujników
+006424	Błąd sygnału w wiadomości (powyżej 2, ID=C9) SZL F-CAN
+006425	Nieprawidłowy zbior sygnału nadawcy DME
+006426	Błąd sygnału w wiadomości (status przyczepnik, ID=2E4) AHM PT-CAN
+006427	Nieprawidłowe zbieranie sygnału nadawcy CAS
+006428	Błąd sygnału w wiadomości VGSG PT-CAN (status realizacji docelowej, ID=BC)
+006429	Błąd sygnału w wiadomości (prędkość 1, ID=0A8) DME PT-CAN
+00642A	Błąd sygnału w wiadomości (tlen 3, ID=0AA) DME PT-CAN
+00642B	Błąd sygnałowy w wiadomości DME PT-CAN (danych silnika, ID=1D0)
+00642C	Błąd sygnałowy w wiadomości EHB3 PT-CAN (status DSC PT-CANN, ID=19E)
+00642D	Błąd sygnału w wiadomości (prężenie czasowe PT-CAN, ID=2B2) EHB3 PT-CANA
+00642E	Błąd sygnału w wiadomości (status przyczepy, ID=130) CAS PT-CAN
+00642F	Nieznany typ zestawu czujników
+006430	Błąd sygnału w wiadomości (numer statku, ID=380) CAS PT-CAN
+006431	Błąd sygnału w wiadomości (status kierownictwa przedniej osi, ID=13D) ASA ICM-CAN
+006432	Błąd sygnałowy w wiadomości (status kierownictwa przedniej osi stacji rozszerzone, ID=13F) ASA ICM-CAN
+006433	Błąd sygnału w wiadomości EHB3 F-CAN (prędkość koła, ID=0CE)
+006434	Błąd sygnału w wiadomości EHB3 F-CAN (DSC, ID=11E)
+006435	Błąd sygnałowy w wiadomości EHB3 F-CAN (Zmień DSC, ID=12D)
+006436	Błąd sygnału w wiadomości (CLU1 VDA, ID=0D8) SC_VDA F-CAN
+006437	Błąd sygnału w wiadomości (CLU2 VDA, ID=0E3) SC_VDA F-CAN
+006438	Błąd sygnału w wiadomości (CLU3 VDA, ID=0F4) SC_VDA F-CAN
+006439	Błąd sygnału w wiadomości (CLU status VDA, ID=165) z SC_VDA F-CAN
+00643A	Błąd sygnału w wiadomości (status modułu ARS, ID=1AC) ARS PT-CAN
+00643B	EVV Przerwanie obwodu
+00643C	EVV masa krótkoterminowa w stosunku do Low Side
+00643D	EVV krótkoterminowy Clamp 30 przeciwko Low Side
+00643E	EVV masa krótkoterminowa w stosunku do High Side
+006440	EVV krótkotrwałe przyczep 30 przeciwko High Side
+006441	EVV krótkotrwałe wywieranie kolei
+006442	EWS niewykrywalnego krótkoterminowego w stosunku do masy
+006443	EWV niewykrywalnego krótkoterminowego przepisu przeciw klęskom 30
+006444	Servo przerwanie obwodu
+006445	Serwo masa krótkoterminowa w stosunku do Low Side
+006446	Servo krótkotrwałe zmarszczki 30 przeciwko Low Side
+006447	Serwo masa krótkoterminowa w stosunku do High Side
+006448	Servo krótkotrwałe zmniejszenie 30 przeciwko High Side
+006449	Serwo krótkoterminowe obwodzenie węglowe
+00644A	Servo niewykrywalnego krótkoterminowego przepływu do masy
+00644B	Servo niewykrywalnego krótkoterminowego przepływu przeciw klęskom 30
+00644C	Wykładni motoryzacyjnej AL nieprzyjemny
+00644D	AL nieaktywny i pojazd obracający się
+00644E	AL w trybie przerwy i pojazd obraca się (motory opuszczone, podpłyn, ...)
+00644F	AL w trybie błędu
+006450	AL w stanie nieodefiniowanej maszyny państwowej
+006451	AL w trybie roboczym
+006452	Wyrównanie
+006453	SZL ponownie wbudowany
+006454	Zmień AL: szybka synchronizacja węglowa.
+006455	AL zaburzony: powolne synchronizowanie kątów kierowniczych
+006456	AL zaburzony: AGB (zbyt mała dynamika, zbyt duża wielkość błędu)
+006457	Sygnał ZfmFs_r_vx nie może być używany (fsqual nie jest w porządku)
+006458	Signal ZfmFs_i_engine_run nie może być używany (fsqual nie jest w porządku)
+006459	Sygnał ZfmFs_i_ASA_sq nie może być wykorzystany (fsqual nie jest w porządku)
+00645A	Sygnał ZfmFs_r_lwVA_akt_max_dyn nie może być używany (fsqual nie jest w porządku)
+00645B	AL nie może przejść do aktywnego trybu
+00645C	Błąd sygnału w wiadomości (sensor danych ROSE, ID=12A) od ACSM_ROSE F-CAN
+00645D	Danych kodujących błędy w przeglądzie
+00645E	błędnie zakodowany AL
+00645F	AL przekroczenie granicy uderzenia w kącie jazdy
+006460	SZL w fazie inicjacji
+006461	Sterowanie sygnałów z czujników węzłowych
+006462	Sygnałowe monitorowanie sygnałów z kątów jazdy
+006463	błędy w danych kodowanych. System w trybie błędu
+006464	AY-check Threshold był lub jest aktywny
+00D007	F-CAN błędy w komunikacji
+00D008	F-CAN fizycznie zaburzony
+00D00B	PT-CAN błędy w komunikacji
+00D00C	PT-CAN fizycznie zaburzony
+00D00E	ICM-CAN fizycznie zaburzony
+00D00F	ICM-CAN błędy komunikacyjne
+00D010	Przesłanie (powyżej, ID=0C9) od SZL F-CAN
+00D011	Powiadomienie (prędkość kolejowa, ID=0CE) EHB3 F-CAN
+00D012	Wiadomość (CLU1 VDA, ID=0D8) z SC_VDA F-CAN
+00D013	Wiadomość (CLU2 VDA, ID=0E3) z SC_VDA F-CAN
+00D014	Przesłanie (CLU3 VDA, ID=0F4) od SC_VDA F-CAN
+00D015	Powiadomienie (przepisy DSC AFS, ID=11E) EHB3 F-CAN
+00D016	Informacja (zmiana DSC ICM, ID=12D) EHB3 F-CAN
+00D017	Powiadomienie (stanowa klawiatura, ID=130) CAS F-CAN
+00D018	Przekazanie (CLU status VDA, ID=165) przez SC_VDA F-CAN
+00D019	Botschaft (Sensor Daten ROSE, ID=12A) von ACSM_ROSE F-CAN
+00D020	Przesłanie (tramwacja 1, ID=0A8) DME PT-CAN
+00D021	Przesłanie (takt 3, ID=0AA) DME PT-CAN
+00D022	Wiadomość (data obsługi, ID=0BA) EGS_EL PT-CAN
+00D023	Powiadomienie (status realizacji, ID=0BC) VGSG PT-CAN
+00D024	Powiadomienie (status przyczepy, ID=130) CAS PT-CAN
+00D025	Powiadomienie (status DSC PT-CAN, ID=19E) EHB3 PT-CANN
+00D026	Powiadomienie (status ARS Modul ID=1AC) od ARS PT-CAN
+00D027	Przesłanie (danych silnika, ID=1D0) DME PT-CAN
+00D028	Wiadomość (drucha PT-CAN, ID=2B2) EHB3 PT-CANN
+00D029	Powiadomienie (status przywiązujący, ID=2E4) AHM PT-CAN
+00D02A	Przekaz (km, ID=330) Kombi PT-CAN
+00D02B	Powiadomienie (numer statku, ID=380) CAS PT-CAN
+00D030	Powiadomienie (status kierownictwa przedniej osi, ID=13D) od ASA ICM-CAN
+00D031	Powiadomienie (status dystrybucji cząstkowej zawodnika, ID=13E) QSG PT-CAN
+00D032	Powiadomienie (Stato kierowania przedniej osi, ID=13F) od ASA PT-CAN
+00D033	Wiadomość (danych rozwoju ID=7C8) z QSG ICM-CAN
+00FFFF	nieznane miejsce błędu

@@ -1,0 +1,85 @@
+025600	Aktywny sposób oszczędności energii
+02FF56	Wykres błędów w zakresie błędów składników tylko do celów testowych
+030200	SHD, otwieranie relażu, brak napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie uszkodzone lub krótkie po masie
+030201	SHD, zamknięcia relażów, brak napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie uszkodzone lub krótkie po masie
+030202	SHD, otwieranie relaja: krótki przejście do ubatt lub kleju relajowego
+030203	SHD, zamknięcia relaje: skrótowe do ubatt lub kleju relajowego
+030205	SHD, halogen A: Halogen uszkodzony lub przerwany
+030206	SHD, halogen B: Halogen uszkodzony lub przerwany
+030207	SHD, elementy halogeniczne A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+030208	SHD: Elementy A i B: krótkotrwałe przepływy silnikowe do ubatt lub przyczepki lub jednostki mechanicznie poruszane
+030209	SHD, elementy halogeniczne A i B: uszkodzony przewód lub jednostka silnikowa
+03020A	SHD, halogen A: krótki zakres masy
+03020B	SHD, halogen B: krótki zakres masy
+03020C	SHD, Hallelement A: Krótki termin do Ubatt
+03020D	SHD, Hallelement B: Krótki termin do Ubatt
+03020E	SHD, halogen A: Przerwa przewodów
+03020F	SHD, halogen B: przerwanie przewodów
+030210	SHD: Płynne elementy pokazują niewłaściwą kierunek obrotu: poleracja włącza lub drzewa kablowego
+030211	SHD, ruch nieprawidłowego silnika: włącza lub druku kablowego
+030212	SHD: Kontrola czasowa, brak wykrywania bloku
+030214	SHD: Przejście do pozycji zero, utrata norm
+030215	SHD: nieważny linię identyfikacyjną, brak normy
+030216	SHD: Temperatura silnika przekroczyła 90% progu
+030217	SHD: Przerwanie pracy silnika z powodu nadtemperatury
+030218	SHD: Brak uruchomienia silnika z powodu nadpędności lub niskiego napięcia
+030219	SHD: Kodowanie czekowej sumy błędne
+03021C	SHD: Nie inicjalizacja ze względu na nieprawidłowe warunki obszary (przewodnik silnika)
+03021D	SHD: Wyłączenie zasilania wnętrza z powodu nadpłynności
+03021E	SHD: Nie można sterować silnikiem, nie ma napięcia na wejściu relea
+030220	SHD: System nie standardowany
+030280	ESH, otwieranie relażu, brak napięcia wyjściowego: przyczepka relażowa lub zabezpieczenie uszkodzone lub krótkie po masie
+030281	ESH, zamknięcie relea, brak napięcia wyjściowego: klej relea lub zabezpieczenie uszkodzone lub krótkie po masie
+030282	ESH, otwieranie relaja: krótki przejście do ubatt lub kleju relaja
+030283	ESH, zamknięcie relaja: krótkie zamknięcie do ubatt lub kleju relajowego
+030285	ESH, Hallelement A: Wady lub przerwanie przewodów
+030286	ESH, Hallelement B: uszkodzenie hallelementa lub przerwanie przewodów
+030287	ESH, elementy A i B: uszkodzenie jednostki silnikowej lub przerwanie przewodów
+030288	ESH: Elementy A i B: krótkotrwałe przepływy silnikowe do ubatt lub przyczepki lub jednostki mechanicznie poruszane
+030289	ESH, elementy halogeniczne A i B: uszkodzony przewód lub jednostka silnikowa
+03028A	ESH, Hallelement A: Krótki węgiel według masy
+03028B	ESH, Hallelement B: Krótki stopniowy w masie
+03028C	ESH, Hallelement A: Krótki kurs do Ubatt
+03028D	ESH, Hallelement B: Krótki kurs do Ubatt
+03028E	ESH, element A: Przerwa przewodów
+03028F	ESH, element B: Przerwanie przewodów
+030290	ESH: Płynne elementy pokazują niewłaściwą kierunek obrotu: poleracja włącza lub drzewa kablowego
+030291	ESH, ruch niewłaściwego silnika: polerowanie włącza lub druku kablowego
+030292	ESH: Kontrola czasowa, brak wykrywania bloku
+030294	ESH: Przejście do pozycji zero, utrata norm
+030295	ESH: nieważny linię identyfikacyjną, brak normy
+030296	ESH: Temperatura silnika przekroczyła 90% progu
+030297	ESH: Przerwanie pracy silnika z powodu nadtemperatury
+030298	ESH: Brak uruchomienia silnika z powodu nadpędności lub niskiego napięcia
+030299	ESH: Kodowanie czekowej sumy błędne
+03029C	ESH: Nie inicjalizacja ze względu na nieprawidłowe warunki obszary (przewodnik silnika)
+03029D	ESH: Wyłączenie zasilania wnętrza z powodu nadpłynności
+03029E	ESH: Nie można sterować silnikiem, nie ma napięcia na wejściu relea
+0302A0	ESH: System nie standardowany
+801A00	System alarmowy do kradzieży, ultrasonografia: uszkodzony jeden lub dwa kanały
+801A01	System ostrzegania przed kradzieżą: LED lub przewód LED
+801A02	Kodowanie: Urządzenie sterowania nie jest kodowane
+801A03	Płaszczyzna przepływowająca, przełączniki obsługujące: nie dozwolona kombinacja wejściowych przełączników
+801A05	Kodowanie: wystąpiły błędy w kodowaniu
+801A06	Kodowanie: nielegalne podpisywanie danych
+801A07	Kodowanie: Kodowanie nie pasuje do pojazdu
+801A08	Kodowanie: nieprawdopodobne dane podczas transakcji
+801A32	Wyświetlacz, przełącznik: klawiszek jest włączony
+801A38	Wykryte pod napięciem
+801A39	Wykryto nadpłynność
+801A4B	SINE: Wykorzystanie energii zewnętrznej
+801A4C	SINE: Wspieranie wewnętrzne Pod napięciem
+801A4D	SINE: EEPROM błędny
+801A4E	SINE: Aktywna ochrona błędna
+801A4F	SINE: Nieprawidłowy czas budzenia
+801A50	SINE: Wypłata sireny
+801A51	SINE: Defekt nadajnika skłonności
+801A52	SINE: Kodowane dane błędy w pisowni
+801A53	SINE: /Przetestuj czas
+801A54	DWA-LED: Przesłanie krótkie po masie
+801A55	System ostrzegania o kradzieży: alarm - szczegóły w pamięci alarmowej
+801A56	System ostrzegania przed kradzieżą: alarm panikowy - szczegóły w pamięci panikowej
+DE8468	Autobusz z modułu sterowania BODY-CAN
+DE8BFF	Wystarczy, aby zapisać błędy w obszarze błędów sieciowych tylko do celów testowych.
+DE8C5E	LIN Sine, błędy w komunikacji
+FFFFFF	nieznane miejsce błędu

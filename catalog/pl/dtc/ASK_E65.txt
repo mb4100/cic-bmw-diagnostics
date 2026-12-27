@@ -1,0 +1,10 @@
+00A188	DSP defet (error_DSP_function)
+00A189	Wyniki etapy awarii IC (Error_Audio_Amplifiert_IC)
+00A18A	usterka dysku (Error_Single_Player)
+00D8CD	Urządzenie budzące nieudane próbowało budzić sieć (Error_Wak)
+00D8CE	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D8CF	Centralny rejestr nie pasuje do konfiguracji nominalnej (Error_Registr
+00D8D0	Ring diagnosis check done (error_Ring_diagnose).
+00D8D1	to long or/and to much unlocks (error_unlock_long)
+00D8D2	Jedno urządzenie zostało wyłączone przez nadwyżkę temp.
+00FFFF	Nieznana lokalizacja błędu

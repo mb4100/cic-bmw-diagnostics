@@ -1,0 +1,203 @@
+020700	Aktywny sposób oszczędności energii
+02FF07	Dummy-DTC: błędy w testowaniu aplikacji
+21F000	Interlock przewód przerwany
+21F001	Interlock przewodu: włączenie do zasilania 12V
+21F002	Interlock przewodu: krótki wstrzyknięcie według masy
+21F003	Interlock nie jest generowany
+21F004	Interlock przewodu: ogólne błędy
+21F005	Interlock: błędy przewodu
+21F006	VCC_5V poza zasięgiem żółciowym (powyżej)
+21F007	VCC_5V poza zasięgiem żółcia (poniżej)
+21F008	VCC_3.3V poza zasięgiem (powyżej)
+21F009	VCC_3.3V poza zasięgiem rozciągnięcia (poniżej)
+21F00A	VCC_2.5V poza zasięgiem rozpuszczalnym (powyżej)
+21F00B	VCC_2.5V poza zasięgiem żółcia (poniżej)
+21F00C	VCC_1.5V poza zasięgiem żółcia (powyżej)
+21F00D	VCC_1.5V poza zasięgiem glow (poniżej)
+21F011	Klemme15 niewłaściwe/ błędne
+21F012	Klemme 30C nie do wiedzy
+21F013	Głośnik30C pod napięciem
+21F018	EME, błędy wewnętrzne: niewykonane inicjalizacje ROM
+21F019	EME, błędy wewnętrzne: błędy ROM w pracy
+21F01A	EME, błędy wewnętrzne: niewykonano inicjacji RAM
+21F01B	EME, błędy wewnętrzne: błędy w funkcjonowaniu RAM
+21F01C	EME, błędy wewnętrzne: defekt EEPROM
+21F030	EME, napięcie zasilania: nadmiernie wysokie napięcie / uszkodzony czujnik wewnętrzny
+21F032	EME, napięcie napędowe: napięcie zbyt niskie / uszkodzony czujnik wewnętrzny / brak podłączenia masowego
+21F034	EME, oprogramowanie: niezgodnie z wersją programowaną
+21F035	EME, błędy wewnętrzne: nieczytelna identyfikacja HW z EEPROM
+21F038	Nie można wykonywać przesyłki w maksymalnym czasie przesyłki
+21F039	I_BATT_Precharge znajduje się poza zakresem uprawnień (powyżej)
+21F03A	I_BATT_Precharge znajduje się poza zasięgiem uprawnienia (poniżej)
+21F03C	Nie można zamknąć się w Batt Plus
+21F03D	Nie można zamknąć się na Batt Minus
+21F03E	Nie można otwierać zabezpieczeń Batt Plus
+21F03F	Nie można otwierać zabezpieczenia na Batt Minus
+21F040	Główna ochrona (Plus) jest zatem niezdatna do funkcjonowania
+21F041	Główna ochrona (minus) jest zatem niezdolna do działania
+21F042	W związku z tym zabezpieczenie przedładowe jest niewłaściwe do funkcjonowania
+21F043	Główna ochrona (Plus) jest niezdatna
+21F044	Główna ochrona (minus) jest niezdolna do działania
+21F045	Przesładowa ochrona jest niewłaściwa
+21F046	Funkcja zabezpieczająca jest zablokowana, ponieważ wprowadzono bit przewozowy
+21F047	Nie można otworzyć zaworu z kupą
+21F048	Niepowodzone inicjalizacja
+21F049	Oscylator AUS
+21F04A	Nie udało się
+21F04B	Nie można zamknąć przewodu kułowego
+21F04C	Interfejs ISA-ASIC nie inicjowany
+21F04D	Nieprawidłowy rejestr konfiguracji lub pracy kontrolera
+21F04E	Start Interrupt Test nieprawidłowy
+21F04F	Start Register test błędny
+21F053	Nie można rozpocząć komunikacji
+21F056	HW błędna komunikacja
+21F059	Brak komunikacji między BMC a CSC
+21F05A	Konfiguracja CSC nie jest zgodna
+21F05C	Krytyczne temperatury grzewki przy wejściu do baterii
+21F060	Odporność wewnętrzna do izolacji poza zakresem płynności (poniżej)
+21F061	Odporność do izolacji jednostka pomiarowa uszkodzona
+21F062	Isolation Plus błędy w zakresie
+21F063	Isolacja minus błędy w zakresie
+21F064	Odporność zewnętrzna do izolacji poza zakresem żółcia (poniżej)
+21F068	Isolation Dc Link Plus
+21F069	Isolation Dc Link Minus
+21F06A	Isolation Batt Plus błędy w zakresie
+21F06B	Isolation Batt minus błędy w obszarze
+21F06C	Isolation Contactor Plus błędy w zakresie
+21F06D	Isolation Contactor Minus błędy w zakresie
+21F070	BCC: osiągnięte obliczone EOL
+21F071	BCC: Bateria jest bardzo niezrównoważona.
+21F072	BCC: niektóre komórki są uszkodzone
+21F073	BCC: EEPROM błędy w odczytaniu (InternalData Listed)
+21F074	BCC: EEPROM (InternalData IntegrityFailed)
+21F075	BCC: EEPROM błędy w czytaniu (Bal Listed)
+21F076	BCC: EEPROM błędy w czytaniu (Bal IntegrityFailed)
+21F077	BCC: Informacje o JCS/NV nie są wiarygodne (SOH, informacja o gwarancji)
+21F07E	BCC: Potrzebne jest określenie wieku
+21F084	Należy utworzyć wartość zamienną dla napięcia baterii
+21F085	Nie można określić napięcia akumulatora, czyli nie można przeprowadzić wymiany.
+21F086	Należy utworzyć wartość zamienną dla napięcia międzyokołowego
+21F087	Nie można określić napięcia międzyokołowego, tj. nie jest możliwe tworzenie wartości zastępczej.
+21F088	Należy utworzyć wartość zamienną dla temperatury baterii.
+21F089	Temperatura baterii nie może być określona, co oznacza, że nie ma możliwości wytwarzania zasobów.
+21F08A	BCC: zwiększające napięcie maksymalnego obciążenia
+21F08B	BCC: napięcie wyładowania minimalnego
+21F0A0	<Critical Close> jest ustawiona
+21F0A1	<Critical Close> nie jest możliwe
+21F0A2	<Critical Close> nie jest możliwa w bieżącej cyklu jazdy
+21F0A3	EME, błędy wewnętrzne, poziom 2: błędy w programie
+21F0A4	EME, błędy wewnętrzne, poziom 2: nie udało się przeczytać informacji o powrocie z EEPROM
+21F0A5	Informacja o powrocie nie mogła przeczytać informacji o powroście modułu monitorowania
+21F0A8	EME, błędy wewnętrzne, poziom 2: Watchdog CY320 nie może być skonfigurowany
+21F0A9	EME, błędy wewnętrzne, poziom 2: liczba błędów modułu monitorowania jest większa niż 4.
+21F0AA	EME, błędy wewnętrzne, poziom 2: Wskaźnik błędów modułu monitorowania nie zmienia się pomimo błędów
+21F0AB	Poziom 1: wykryto nieprawidłowe załamanie mocy
+21F0AC	Klemme30 poza zasięgiem płynności (zbyt wysokie) dla CAN
+21F0AD	Klemme30 poza zasięgiem glow (zbyt niskie) dla CAN
+21F0AE	CSC jednostka wyrównawcza jest uszkodzona
+21F0AF	CSC łączność komórkowa jest uszkodzona
+21F0B0	CSC hardware brakuje
+21F0B1	SEH: Pomimo utrwalonego, bezpieczeństwa istotnego stanu błędu, końcowy poziom wydajności nie jest wyłączony
+21F0B2	przeprowadzono reset w wyniku błędu monitorowania
+21F0B3	Wykrycie zdarzenia krasowego (sygnalizowane przez EKP za pośrednictwem CAN)
+21F0B4	EME, błędy wewnętrzne, poziom 3: osiągnięcie maksymalnej liczby resetów dla konkretnego błędu
+21F0B5	Poziom 3: Interlock Check nie jest już prawidłowo przeprowadzany
+21F0B6	Poziom 3: Nieprawidłowe monitorowanie izolacji
+21F0B7	Poziom 3: Informacje ISO dotyczące bezpieczeństwa są skorumpowane
+21F0B8	Poziom 3: bezpieczeństwo istotnych danych interlock są skorumpowane
+21F0B9	Poziom 3: Korumpowane są dane dotyczące bezpieczeństwa monitorowania obciążenia baterii.
+21F0BA	Poziom 3: Nieprawidłowe monitorowanie obciążenia baterii
+21F0BB	EME, błędy wewnętrzne, poziom 3: Reset przez moduł zewnętrzny monitorowania
+21F0D1	Cykl biegów temperatury Sensor wartości surowców poza zakresem glowności (poniżej)
+21F0D2	Cykl biegów temperatury czujnik wartości surowców poza zakresem glowności (powyżej)
+21F0E0	Bateria Sensor Temperatury 1 nieprawdopodobny / błędny
+21F0E3	Bateria Sensor nadtemperatury 1 (1 stopnia)
+21F0E4	CSE Sensor Temperatura 1 nieprzyjemny
+21F0E5	Bateria Sensor temperatury 1 poza zasięgiem (powyżej)
+21F0E6	Bateria Sensor temperatury 1 poza obszarem żółciowym (poniżej)
+21F0E8	Bateria Sensor Temperatury2 niewiarygodne / błędne
+21F0EB	Bateria Sensor nadtemperatury2 (1 poziom)
+21F0EC	Wartość temperatury 2 baterii nieprzyjemna
+21F0ED	Bateria Sensor temperatury2 poza zakresem przepustowości (powyżej)
+21F0EE	Bateria czujnik temperatury2 poza zakresem żółcia (poniżej)
+21F0F0	Bateria Sensor Temperatury3 nieprawdopodobne / błędne
+21F0F3	Bateria Sensor nadtemperatury3 (1 poziom)
+21F0F4	Wartość temperatury baterii 3 niezależna
+21F0F5	Bateria Sensor temperatury3 poza zakresem przepływu (powyżej)
+21F0F6	Bateria Sensor temperatury3 poza obszarem żółciowym (poniżej)
+21F0F8	Bateria Sensor Temperatury4 nieprawdopodobne / błędne
+21F0FB	Bateria Sensor nadtemperatury4 (1 stopnia)
+21F0FC	Wartość czwartej temperatury baterii
+21F0FD	Bateria Sensor temperatury4 poza zakresem przepustowości (powyżej)
+21F0FE	Bateria Sensor temperatury4 poza zakresem żółciowym (poniżej)
+21F118	Dynamiczna granica prądu dla ładunków baterii błędna (odbieżność wartości)
+21F119	dynamiczna granica prądu dla ładunków baterii (odchylenie wartości)
+21F11A	Dynamiczna granica napięcia dla ładunków baterii błędna (odbieganie od wartości)
+21F11B	dynamiczna granica napięcia dla ładunków baterii (odbieżność wartości)
+21F11C	SOC bardzo małe
+21F11D	SOC małe
+21F11E	SOC bardzo wysoki
+21F11F	Przepływ mierzony
+21F120	CSC_Volt krytyczny (powyżej)
+21F121	CSC_Volt krytyczny pod napięciem (1 stopnia)
+21F123	CSC_Volt krytyczny pod napięciem (granica 2)
+21F124	Wartość napięcia komórkowego nieznośna
+21F125	Sumowanie napięć pojedynczych komórek niewnioskowane
+21F12A	Ochrona została otwarta pod obciążeniem
+21F12B	Przesłania do ochrony elektroniki są czasowo zamknięte
+21F12C	Zamknięte zabezpieczenie na Batt Plus nie może się otworzyć
+21F12D	Zamknięte zabezpieczenie na Batt Minus nie może się otworzyć
+21F138	HW Test nadprzemiany czujnika
+21F139	HW Logika wyłączenia ujawniona (ochrona otwarta)
+21F13B	HW Overcurrent ustawione
+21F13C	HW Nadmiar temperatury, napięcia lub pod napięciem wywołanym
+21F13D	Sygnał uderzenia nie jest wytwarzany
+21F13F	Nieprawidłowe odłączenie HW
+21F148	Wykrywa się w celu wykrycia zagrożenia.
+21F150	HV_Płyn_ZK poza zasięgiem (powyżej)
+21F151	HV_płyn_ZK poza zasięgiem przepływu (doła)
+21F152	HV_Płyn niewyraźny / błędny
+21F160	I_BATT poza zakresem płynności (powyżej)
+21F161	I_BATT poza zasięgiem płynności (poniżej)
+21F162	I_BATT nieprawdopodobne / błędne
+21F168	Paket Singel CSC napięcie poza granicami obszaru gultigen
+21F169	Sumę napięć paczki CSC niewiarygodne
+21F16A	Wewnętrzne napięcie ISO niewyraźne
+21F16B	Zewnętrzne napięcie ISO niewyraźne
+21F170	ISO Referencyjne napięcie PLUS poza przepuszczalną pasą (powyżej)
+21F171	ISO napięcie odniesienia MINUS poza pasem przestrzeni (powyżej)
+21F172	VCC_12V poza zasięgiem rozpuszczalnym (powyżej)
+21F173	VCC_12V poza zasięgiem glow (poniżej)
+21F174	ISO Referencyjne napięcie PLUS poza przepuszczalną pasą (poniżej)
+21F175	ISO Referencyjne napięcie MINUS poza przepuszczalną pasą (doł)
+21F178	Nie jest możliwe uzyskanie dostępu do prądu
+21F179	Nie jest możliwa stabilizacja napięcia
+21F180	Nie jest możliwa plawilizacja temperatury
+21F181	Kl30C nie jest możliwe
+21F182	Jeszcze nie zakończony test bezpieczeństwa
+21F183	Wpływ międzyokołowy znajduje się powyżej napięcia baterii
+21F184	Obecna odporność na izolację poniżej granicy krytycznej.
+21F185	Przegląd energii elektrycznej i współczesnych w czasie dowództwa bez prądu
+21F186	Długotrwałe nadzór nad dowódcą bezprzewodowy
+21F187	Poziom 3: Korumpowane dane dotyczące bezpieczeństwa z monitoringu
+21F189	HV Przesyłka danych nieprawidłowa
+21F18A	HV napięcie przekazywanie danych błędne
+CAC400	Wiadomość (kontrola awarii EKP, FA-CAN, 0x135): Wypadek
+CAC401	Wiadomość (stan pojazdu, FA-CAN, 0x3A0): Wypadek
+CAC402	Wiadomość (klemeny, FA-CAN, 0x12F): Wypadek
+CAC403	Przesłanie (czas względny, FA-CAN, 0x328): Wyłączenie
+CAC404	Wiadomość (wypuszczalność akumulatorów wysokiej napięcia, FA-CAN, 0x37B): Wypadek
+CAC405	Powiadomienie (ZV i stan złożenia, FA-CAN, 0x2FC): Wypadek
+CAC406	Transakcja CAN-Message KILOMETERSTAND
+CAC407	Wiadomość (prędkość pojazdu, FA-CAN, 0x1A1):
+CAC40A	Przekazywanie CAN-message ST_MOT_1
+CAC40C	Wiadomość (temperatura zewnętrzna, FA-CAN, 0x2CA):
+CAC40D	Transakcja wiadomości CAN DT_PT_1
+CAC40E	DT_PT_2 przekaz CAN
+CAC40F	Przekazywanie wiadomości CAN TORQ_CRSH_1
+CAC410	CRC dane użytkowe wiadomości CAN ST_MOT_1 błędne
+CAC411	Numery wiadomości CAN ST_MOT_1 błędne
+CAC412	Wydanie w czasie CAN-MessageST_DCDC
+CAC486	Sub-hybrydowy CAN Bus Off
+CACBFF	Dummy-DTC: błędy sieciowe do testowania
+FFFFFF	nieznane miejsce błędu

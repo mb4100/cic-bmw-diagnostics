@@ -1,0 +1,73 @@
+009C48	mixing air flap left (LIN)
+009C49	po prawej stronie klapki powietrznej mieszania (LIN)
+009C4A	zawory świeżego powietrza/recyркуlacji/ciśnienia (LIN)
+009C4B	De frost flap (LIN)
+009C4C	Flap pomieszczenia (LIN)
+009C4D	W przypadku pojazdów silnikowych
+009C4E	Flap warstwy (LIN)
+009C50	Wyrzuty z zakładów do przechowywania lub do przechowania
+009C52	Wykładnik węgla (LIN)
+009C53	PTC (LIN)
+009C54	Autostrada (LIN)
+009C56	Tempera turf counter Fu pokój
+009C58	Tempera turf counter interior
+009C5F	Tempera turf counter belting
+009C61	5V urządzenia peryferyjne
+009C62	tempering type URF counter evaporator
+009C63	Przełącz dysk sterowania
+009C6C	12V urządzenia peryferyjne
+009C6E	Sensor słoneczny
+009C75	pod napięciem
+009C7B	wnętrza
+009C8F	Interwencja w zakresie zarządzania energią
+009C90	Wykładnik t
+009C97	Wyrównanie
+009CA7	Aktywne oszczędności
+009CA8	wyłączenie systemu ogrzewania
+009CA9	komunikacja z grzejnikiem
+009CB0	Heater GL
+009CB1	Grzew powietrza paliwego
+009CB2	pompa ciepła
+009CB3	Węzeł ogrzewania solenoidowego
+009CB4	Pompę do pomiaru ciepła
+009CB5	Sensor temperatury ogrzewania
+009CB6	grzejnik nad / pod napięciem
+009CB7	GER t
+009CB8	Wykorzystywane do produkcji:
+009CB9	heater flame boot
+009CBA	Gotowanie ogrzewania paliwa Pres
+009CBB	Komunikacja z grzejnikiem LIN
+009CBC	system ogrzewania
+009CBD	Węzeł ogrzewający
+009CBE	Przycisk DTC
+00E704	CAN-BUS, błędy fizyczne
+00E707	/Może się wybić /
+00E714	Can message of terminal status
+00E715	Can message do temperatury
+00E716	Can message Dim
+00E717	Can message engine data
+00E718	Can message status print K krążenie
+00E719	Można przesyłać wiadomość mileage/reach
+00E71A	Torque 3 Can message
+00E71B	Can message of W rmestrom motor
+00E71C	Can message speed
+00E71D	Status PDC
+00E71E	Status BFS
+00E71F	Status FAS
+00E720	Zarządzanie zasilaniem może przesyłać wiadomość kontrolę konsumenta
+00E721	Może przekazać status czujnika AUC
+00E722	Can message key status Funkcja
+00E723	CAN message status fitting disc front
+00E724	CAN message status stratification Fund
+00E725	Oświetlenie rękawy drzwi wewnętrznych jest sterowane przez ILC za pośrednictwem wiadomości CAN.
+00E726	CAN message units
+00E727	CAN-message LCD światło ciepła
+00E728	CAN message relative time
+00E729	CAN message status HDC
+00E72A	CAN message status water valve
+00E72B	Status wiadomości CAN pompy pomocniczej wody
+00E72C	CAN message crash
+00E72D	Oświetlenie rękawy drzwi wewnętrznych jest sterowane przez ILC za pośrednictwem wiadomości CAN.
+00E72E	CAN message status MSA
+00E72F	CAN message status DSC
+00FFFF	nieznana lokalizacja błędu

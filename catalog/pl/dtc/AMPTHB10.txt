@@ -1,0 +1,23 @@
+023700	Aktywny sposób oszczędności energii
+02FF37	Wpis błędu w zakresie błędów składników tylko do celów testowych
+B7F481	Kodowanie: urządzenie sterowania nie jest kodowane
+B7F482	Kodowanie: wystąpiły błędy w kodowaniu
+B7F483	Kodyzacja: nielegalne podpisywanie danych
+B7F484	Kodowanie: Kodowanie nie pasuje do pojazdu
+B7F485	Kodowanie: nieprawdopodobne dane podczas transakcji
+B7F490	Właściwe urządzenia sterowania
+B7F491	Wewnętrzne błędy urządzeń sterowania Hardware
+B7F492	Nieprawidłowe dane kodujące do wyrównania
+B7F4A0	Kierownik: wykryto nadtemperaturę
+B7F4BC	Sygnał Kein RADON-Signal obwohl
+B7F4BD	Poziom wejścia ASD, mimo że silnik nie działa
+B7F4E0	Logiczny element: wykryto pod napięciem
+B7F4E1	Część obciążenia: wykryto pod napięciem
+B7F4E2	Logiczny element: wykryto nadpłynność
+B7F4E3	Część obciążenia: wykryto nadpływ
+D6C43F	MOST: Odbiorca nie odebrał wiadomości
+D6C440	Odresetowanie
+D6C442	Wyłączenie nadtemperatury
+D6C445	MOST: Odresetowanie
+D6CBFF	Wykrywanie błędów w sieci tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

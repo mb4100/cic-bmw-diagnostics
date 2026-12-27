@@ -1,0 +1,217 @@
+022A00	Modu oszczędności energii - aktywny --- (modu transportu aktywny)
+02FF2A	Diagnostic master - Dummy Application DTC --- (test diagnostic master: nieznaczne błędy)
+480500	Klawisze - Przewód 1 - Przekaz krótkotrwałego (przekładek 30)
+480501	Klawisze - Linea 1 - Masa krótko zamknięta (płyt 31)
+480502	Klawisze - Połączenie 1 - Przerwanie
+480503	Klawisze - Przewód 2 - Przekazywanie krótkotrwałego zasięgu (przekładek 30)
+480504	Klawisze - Linię 2 - Masa krótkiego zamknięcia (płyt 31)
+480505	Klawisze - Połączenie 2 - Przerwanie
+480506	Klawisze - Drutka 3 - Przekazywanie krótkotrwałego (klemat 30)
+480507	Klawisze - Strona 3 - Masa krótkiego zakończenia (płyt 31)
+480508	Klawisze - Połączenie 3 - Przerwanie
+480509	Klawisze - Przewód 4 - Przekazywanie krótkotrwałego (przekładek 30)
+48050A	Klawisze - Strona 4 - Masa krótko zamknięta (płytka 31)
+48050B	Klawisze - Połączenie 4 - Przerwanie
+48050C	Klawisze - Połączenie 5 - Przekaz krótkotrwałego (przekładek 30)
+48050D	Klawisze - Strona 5 - Masa krótkiego zamknięcia (płyt 31)
+48050E	Klawisze - Połączenie 5 - Przerwa
+480510	Klawisze - funkcja - stale wyłączone (klawisze przyciskane)
+480511	Przewodnik budzący - nieprawdopodobne zmętnienie15
+480512	Prędkość - DFA_EMF Frequency over limit
+480513	Geschwindigkeit - DFA_EMF Frequenz unter Limit (nie więcej niż sygnał)
+480514	Przekazywanie napięcia - Urządzenie sterujące - Nadpłynność
+480515	Przekazywanie napięcia - Urządzenie sterujące - Pod napięciem
+480524	Klawisze - Oświetlenie funkcjonalne - Przesłanie krótkotrwałe (klemka 30)
+480525	Klawisze - Światło funkcjonalne - Masa krótkoterminowa (płuczka 31)
+480526	Przyciski - Światło funkcjonalne - Przerwanie
+480529	Przyciski - funkcja - uszkodzony ciąg
+48052A	Klawisze - Funkcja - Brak druku
+48052F	Aktywator - maks.
+480531	Klawis - funkcja - klawis budzi się zbyt często
+480532	Interfejs DSC - Prawentive przeprowadzony
+480533	Przyciski - Funkcja - wykrycie nadużycia przez kierowców
+480584	Kodyzacja - Transakcja nie udała się
+480585	Kodujące - błędne podpis
+480586	Kodujące - fałszywe pojazd
+480587	Kodowanie - nieważne dane
+480588	Kodujące - Niekodujące dane podatkowe
+480589	Urząd podatkowy wewnętrzny - TRW - ECU
+48058A	Przekazanie prądu - Urządzenie sterowania - Nieoczekiwany wyłączenie
+48059B	Przekazanie napięcia - urządzenie sterowania - Długość plus brak logiki
+48059C	Aktywator - Kombisattel - Lewo - Przewód zasilania - Krótki kontakt do Plus
+48059D	Aktywator - Kombisattel - prawe - Przewód zasilania - Krótki wstrzyknięcie do Plus
+48059E	Przekazywanie napięcia - kombinacja - lewo - krótki wstrzyknięcie według masy
+48059F	Przekazywanie napięcia - kombinacja - prawe - krótkie zakończenie według masy
+4805A0	Przekazywanie napięcia - Urządzenie sterujące - Przewody przepływowe - Ład Links - Plus
+4805A1	Przekazywanie napięcia - Urządzenie podatkowe - Przerwa przewodu - Prawość obciążenia - Plus
+4805A2	Przekazywanie napięcia - Urządzenie sterujące - Obstrukcja funkcjonowania
+4805A9	Przekazanie napięcia - kombinacja - lewo - sygnał lub wartość powyżej progu
+4805AA	Przekazanie napięcia - kombinacja - lewo - przerwanie przewodów
+4805AB	Przekazanie napięcia - kombinacja - lewo - brak sygnału lub wartości
+4805AC	Przekazanie napięcia - kombinacja - po lewej stronie - nieprawdopodobny sygnał lub wartość
+4805AE	Przekazanie napięcia - kombinacja - prawe - sygnał lub wartość powyżej progu
+4805AF	Przekazanie napięcia - kombinacja - prawe - przerwanie przewodów
+4805B0	Przekazanie napięcia - kombinacja - Po prawej stronie - brak sygnału lub wartości
+4805B1	Przekazanie napięcia - kombinacja - prawe - niewiarygodny sygnał lub wartość
+4805B2	Przekazanie napięcia - kombinacja - po lewej stronie - FC_MOTOR_SC_SUPPLY_OC
+4805B3	Przekazanie napięcia - kombinacja - po lewej stronie - FC_MOTOR_SUPPLY_OC
+4805B4	Przekazanie napięcia - kombinacja - prawe - FC_MOTOR_SC_SUPPLY_OC_RR
+4805B5	Przekazanie napięcia - kombinacja - prawe - FC_MOTOR_SUPPLY_OC_RR
+4805B7	Aktywator - kombinacja - lewo - czujnik temperatury - krótki przełącznik po masie lub przerwie przewodów lub błędy w czujniku
+4805B9	Aktywator - Szybkość kombinowana - prawe - Sensor temperatury Przesłonięcie po masie lub przerwie przewodów lub błędy w czujniku
+4805BA	Kodowanie wariantów - wartość wariantów nieważna
+4805BC	Aktywator - kombinacja - lewo - nie osiągnięta tylna dyska hamulcowa
+4805BD	Aktywator - kombinacja - lewo - błędy mechaniczne
+4805BE	Aktywator - kombinacja - lewo - Nie osiągnięta prędkość napięcia
+4805BF	Aktywator - kombinacja - lewo - mechaniczne obracanie zbyt duże
+4805C0	Aktywator - kombinacja - lewo - ciężarówka
+4805C1	Aktywator - kombinacja - prawe - Nie osiągnięta tylna dyska hamulcowa
+4805C2	Aktywator - kombinacja - prawe - błędy mechaniczne
+4805C3	Aktywator - Kombisattel - Po prawej stronie - Nie osiągnięta prędkość napięcia
+4805C4	Aktywator - kombinacja - prawe - mechaniczne obracanie zbyt duże
+4805C5	Aktywator - kombinacja - prawe - ciężarówka
+4805C6	Przewody budowlane - Krótki przewód po masie
+4805C8	Klawisze - Przewody klawiszowe niepołączone
+4805D9	Interfejs DSC - odwrotny zwrot.
+4805DA	Interfejs DSC - Reserve 02 DSC
+4805DB	Interfejs DSC - Reserve 03 DSC
+4805DC	Interfejs DSC - Reserve 04 DSC
+4805E2	Przekazywanie napięcia - Urządzenie sterujące - Obniżenie funkcjonowania nadpłynność
+4805E3	Aktywator - Niezgodny z stanem hamowania
+4805E4	Interfejs sterowania przyczepami - Nie udało się spełnić wymogów dotyczących przyczep
+4805E8	Rzeczność - Rzeczności
+4805E9	Metoda montażu jest aktywna
+4805F2	Urząd zarządzający wewnętrzny - TRW - IPC - Odwołanie
+4805F3	Właściwe organy - TRW - FSMC
+4805F4	Urządzenie sterujące wewnętrzne - TRW - RAM_ROM - Odwołanie
+4805F5	Urząd podatkowy wewnętrzny - TRW - Proces programu - Anulowanie
+4805F6	Rzeczność - Rzeczności
+4805F7	Właściwe informacje dotyczące danych osobowych
+4805F8	Urząd podatkowy wewnętrzny - TRW - ECU
+4805FA	Aktywator - czujniki temperatury - zbyt duże odchylenie
+4805FB	Aktywator - pojazd obraca się mimo napięć
+4805FC	Smak - nieprawdopodobny sygnał
+4805FD	Rzeczność - Rzeczności
+4805FE	Rzeczność - Rzeczności
+4805FF	Rzeczność - Rzeczności
+480600	Rzeczność - Rzeczności
+480601	Rzeczność - Rzeczności
+480602	Rzeczność - Rzeczności
+480603	Rzeczność - Rzeczności
+480604	Rzeczność - Rzeczności
+480605	Rzeczność - Rzeczności
+480606	Rzeczność - Rzeczności
+480607	Rzeczność - Rzeczności
+480608	Rzeczność - Rzeczności
+480609	Rzeczność - Rzeczności
+48060A	Rzeczność - Rzeczności
+48060B	Rzeczność - Rzeczności
+48060C	Rzeczność - Rzeczności
+48060D	Rzeczność - Rzeczności
+48060E	Rzeczność - Rzeczności
+48060F	Rzeczność - Rzeczności
+480610	Rzeczność - Rzeczności
+D38402	Biały autobusu (FA-CAN) - Wydajność autobusu
+D3840A	BUS (FA-CAN) - OFF
+D3852A	Rzeczność - Rzeczności
+D38BFF	Diagnostyczny mistrz - Dummy Network DTC --- (testy diagnostyczne mistrz)
+D39418	Wiadomości błędne (status czujników torsowych zabezpieczony, ID:STAT_DS_VRFD) Transmitter: FRMFA - Timeout
+D39419	Błąd w wiadomości (status czujników torsowych zabezpieczony, ID:STAT_DS_VRFD) Transmitter: FRMFA - sumę czekową
+D3941A	Wiadomość błędna (status czujników torsowych zabezpieczony, ID:STAT_DS_VRFD) Transmitter: FRMFA - Alive
+D39428	Wiadomość błędna (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - Timeout
+D3942C	Nieprawidłowe przesyłanie: Kombi, Kombi_Basis - Nieważne
+D39445	Błąd w przesyłaniu (status pasa kontaktowego rezerwacji, ID: ST_BLT_CT_SOCCU)
+D3944E	Błąd w sygnale (numer pojazdu, ID: Numer pojazdu) nadawcy: CAS, FEM - nieważne
+D39482	Błąd w wiadomości (numer pojazdu, ID: Numer pojazdu) Transmitter: CAS, FEM - Timeout
+D394AC	Błąd w wiadomości (status pojazdu, ID: FZZSTD) Transmisory: FEM, JBBF - Timeout
+D394B2	Nieprawidłowe przesyłanie: FEM
+D394B3	Wyróżnienia w sygnałach (status pojazdu, ID: FZZSTD) Transmitter: FEM, JBBF - Nie zdefiniowany
+D394B6	Błąd sygnałowy (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Nieprawidłowy
+D394B8	Wiadomość błędna (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Timeout
+D394B9	Wiadomości błędne (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - sumę sprawdzoną
+D394BA	Wiadomość (prędkość pojazdu, ID: V_VEH) Transmitter: ICM_QL - Alive
+D394BE	Większość danych przekazywanych przez jednostkę wysyłającą jest udostępniana.
+D394BF	Większość z nich nie jest zgodna z wymogami określonymi w załączniku I do niniejszego regulaminu.
+D394F2	Błąd w przesyłce (kilometrówka/obszar, ID: KILOMETERSTAND) Transmisor: Kombi, Kombi_Basis - Timeout
+D394F6	Błąd w sygnale (km/obszary, ID: KILOMETERSTAND) nadawca: Kombi, Kombi_Basis - nieważne
+D394F8	Błąd w przesyłaniu (przędy, ID: KLEAMEN) Transmisory: CAS, FEM - Timeout
+D394F9	Błąd w przesyłaniu (przeciśnienie, identyfikacja: KLEMMEN) nadawcy: CAS, FEM - kwotę czekową
+D394FA	Błąd w przesyłaniu (przyciski, ID: KLEAMEN) Transmisor: CAS, FEM - Alive
+D394FC	Błąd sygnałowy (płyn, ID: KLEAMEN) nadawca: CAS, FEM - nieważny
+D394FD	Błąd sygnałowy (klemy, ID: KLEMMEN) Transmitter: CAS, FEM - nie zdefiniowany
+D3951A	Błąd sygnałowy (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - nieważny
+D3951C	Błąd sygnałowy (pośpieranie długoterminowe, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Nieprawidłowy
+D3951D	Większa liczba błędów sygnałowych (poświetlenie długoterminowe, ID:ACLNX_MASSCNTR)
+D39528	Rzeczność - Rzeczności
+D39529	Rzeczność - Rzeczności
+D3952E	Rzeczność - Rzeczności
+D3952F	Rzeczność - Rzeczności
+D39538	Wiadomość błędna (zdolność trasy, ID: TLT_RW) Transmitter: ICM_QL - Timeout
+D39539	Wiadomość błędna (zdolność trasy, ID: TLT_RW) Transmitter: ICM_QL - sumę czekową
+D3953A	Wiadomość błędna (zdolność trasy, ID: TLT_RW) Transmitter: ICM_QL - Alive
+D3953E	Nieprawidłowy - nieprawidłowe
+D3953F	Większość danych przekazywanych przez systemy komunikacyjne jest niezgodna z danymi przekazywanymi przez systemy informacyjne.
+D39552	Nieprawidłowe przesyłanie sygnału (połączenie biegów 1, ID: WMOM_DRV_1)
+D39553	Większość z nich jest wyłączona z następujących opcji:
+D39557	Wiadomość błędna (Radmoment Drive 1, ID: WMOM_DRV_1) Transmitter: DME1 - Timeout
+D39570	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) nadawca: DME1 - Timeout
+D39571	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Summa czekowa
+D39572	Wiadomość błędna (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Live
+D39577	Nieprawidłowy napływ sygnału (przypływ biegów 4, ID: WMOM_DRV_4) Transmitter: DME1 - kwalifikacja
+D3957A	Nieprawidłowe przesyłanie sygnału (przypływ biegów 4, ID: WMOM_DRV_4)
+D3957B	Nieprawidłowe przesyłanie sygnału (Radmoment Drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Nie zdefiniowany
+D3958C	Błąd w wiadomości (relacyjny czas, ID: RELATIVE TIME) Transmitter: Kombi, Kombi_Basis - Timeout
+D39590	Błąd w sygnale (czas relatywny, ID: czas relatywny) nadawca: kombi, kombi_base - niezgodne z prawem
+D39591	Większość danych przekazywanych w systemie komunikacyjnym jest dostępna w systemie transmisyjnym.
+D395BC	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Timeout
+D395BD	Błąd w wiadomości (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - sumę czekową
+D395BE	Wiadomość błędna (status stabilizacji DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Alive
+D395C2	Błąd sygnałowy (status stabilizacji DSC, ID: ST_STAB_DSC) nadawca: DSC_modul - nieważny
+D395C3	Większość danych przekazywanych przez systemy DSC - nie określone
+D39646	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Timeout
+D39647	Błąd w przekazywaniu (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Sumę czekową
+D39648	Błąd w wiadomości (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Live
+D3964C	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) Transmitter: DME1 - Nieprawidłowy
+D3964D	Błąd sygnałowy (anglowy pedal jazdy, ID: ANG_ACPD) Transmitter: DME1 - Nie zdefiniowany
+D39672	Rzeczność - Rzeczności
+D396A6	Błąd w wiadomości (powtórny czas Klemme 30 błędnie sterowany, ID: FLLUPT_KLEMME_30G_F) Transmitter: FEM, JBBF - Timeout
+D396AC	Błąd w wiadomości (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Timeout
+D396B0	Błąd sygnałowy (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Nieważne
+D396F5	Wiadomość błędna (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Timeout
+D396F6	Błąd w wiadomości (status pasa kontaktowego, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Alive
+D39744	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Timeout
+D39745	Błąd w wiadomości (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Summa przechowywana
+D39746	Wiadomość błędna (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Alive
+D39751	Wiadomość błędna (Radmoment Drive 1, ID: WMOM_DRV_1) Transmitter: DME1 - Summa czekowa
+D39752	Wiadomość błędna (Radmoment 1, ID: WMOM_DRV_1) Transmitter: DME1 - Alive
+D397EA	Błąd wiadomości (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - Timeout
+D399AB	Wypłaty sygnału (dane napędowe 2, ID: DT_PT_2) Transmitter: DME1 - Nieprawidłowy
+D39A3E	Większość z nich nie jest zgodna z wymogami określonymi w ust. 1 niniejszego artykułu.
+D39A57	Większa liczba błędów sygnałowych (poświetlenie długoterminowe, ID:ACLNX_MASSCNTR)
+D39A61	Większa liczba błędów sygnałowych (kręgu jazdy, ID: TLT_RW) Transmitter: ICM_QL - Qualifier
+D39B2C	Wiadomość błędna (pośpieszczenie długoterminowe, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Timeout
+D39B2E	Błąd w wiadomości (ścislenie długości, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - sumę czekową
+D39B2F	Wiadomość błędna (pośpieszczenie długoterminowe, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Alive
+D39B57	Wiadomość błędna (status funkcji hydraulicznej, ID: ST_HYDFN) Transmitter: DSC_Modul - Timeout
+D39B58	Błąd w wiadomości (status funkcji hydraulicznej, ID: ST_HYDFN)
+D39B59	Wiadomość błędna (status funkcji hydraulicznej, ID: ST_HYDFN) Transmitter: DSC_Modul - Alive
+D39B5B	Nieprawidłowy (status funkcji hydraulicznej, ID: ST_HYDFN)
+D39B5C	Niewłaściwy sygnał (status funkcji hydraulicznej, ID: ST_HYDFN) Transmitter: DSC_Modul - nie zdefiniowany
+D39B68	Wiadomość błędna (temperatura_bremza, ID: TEMP_BRK) Transmitter: DSC_modul - Timeout
+D39B69	Wiadomość błędna (temperatura, identyfikacja: TEMP_BRK) nadawca: DSC_Modul - sumę kontrolną
+D39B6A	Wiadomość błędna (temperatura, identyfikacja: TEMP_BRK) Transmitter: DSC_Modul - Live
+D39B6C	Nieprawidłowy odbiór sygnału (temperatura_obrzesła, ID: TEMP_BRK) Transmitter: DSC_Modul - niezgodny
+D39B6D	Błąd sygnałowy (temperatura_bremza, ID: TEMP_BRK) Transmitter: DSC_modul - nie zdefiniowany
+D3AC05	Błąd sygnałowy (temperatura zewnętrzna, ID: A_TEMP) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+D3AC0D	Wypłaty sygnałowe (danych linii napędowej 2, ID: DT_PT_2) Transmitter: DME1 - Nie zdefiniowany
+D3AC1A	Błąd sygnału (numer jazdy, ID: numer jazdy) nadawca: CAS, FEM - niewypowiedziany
+D3AC2A	Błąd sygnałowy (km/obszary, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Nie zdefiniowany
+D3AC2C	Błąd sygnałowy (regulacja jasności LCD, ID: LCD_BRIG_CLCTR) nadawca: Kombi, Kombi_Basis - nie zdefiniowany
+D3AC2E	Błąd sygnałowy (przed upływem okresu klem 30 błędnie sterowany, ID: FLLUPT_KLEMME_30G_F) nadawca: FEM, JBBF - nieważny
+D3AC2F	Większość danych przekazywanych przez urządzenie jest udostępniana w formie: FEM, JBBF - nie zdefiniowana
+D3AC30	Błąd sygnałowy (przed upływem czasu zasilania, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - nie zdefiniowany
+D3AC81	Błąd sygnału (status czujników torsowych zabezpieczony, ID:STAT_DS_VRFD) Transmitter: FRMFA - Nieprawidłowy
+D3AC8D	Nieprawidłowe przesyłanie sygnału (status funkcji hydraulicznej, ID: ST_HYDFN)
+D3AD01	Błąd sygnałowy (okiel pedalu, ID: ANG_ACPD) nadawca: DME1 - kwalifikacja
+D3AD58	Nieprawidłowe przesyłanie sygnału (napęd biegów 1, ID: WMOM_DRV_1) Transmitter: DME1 - kwalifikacja
+FFFFFF	nieznane miejsce błędu

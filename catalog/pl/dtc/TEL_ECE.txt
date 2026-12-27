@@ -1,0 +1,12 @@
+00D68C	Urządzenie nie usunięło ani nie potwierdziło wiadomości Monitoringu.
+00D68D	Urządzenie budzące nieudane próbowało budzić sieć (Error_Wak)
+00D68E	chociaż wyłączanie zostało wysłane, światło nie wyłącza się.
+00D68F	Centralny rejestr nie pasuje do konfiguracji nominalnej (Error_Registr)
+00D690	Ring diagnosis check done (error_Ring_diagnose).
+00D691	to long or/and to much unlock (error_unlock_long)
+00D692	Jedno urządzenie zostało wyłączone przez nadtemp.
+00D6A4	Przycisk awaryjny nie wysyła żadne żądanie (not_taste_nok)
+00D6A5	K-bus nie wysyła odpowiedzi (k_BUS_NOK)
+00D6A6	CAN-Bus sends no request (CAN_BUS_NOK)
+00D6A7	telcomander wysyła nieważny kod przycisku (telcomander_inv_key)
+00FFFF	Nieznana lokalizacja błędu

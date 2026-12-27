@@ -1,0 +1,321 @@
+002710	ECU wewnętrzny INJ-error memory test
+002711	Czujnik ciśnienia otoczenia
+002712	Air mass meter bank 1
+002713	Air mass meter bank 2
+002714	Bank czujnika ciśnienia rury przyjmowej 1
+002715	Bank czujnika ciśnienia rury przyjmowej 2
+002716	Wypływowy zbiornik czujników pod szybą 1
+002717	Szybkość odbioru czujnika
+002718	Wypływowy zbiornik czujników pod szybą 2
+002719	Bank wyjściowy czujników pod szybą 2
+00271A	Banku wejściowego kontroli VANOS 1
+00271B	Bank kontrolny VANOS 1
+00271C	Banku wejściowego kontroli VANOS 2
+00271D	Banku kontrolnego VANOS 2
+00271E	Camshaft synchronizacja bank 1
+00271F	Camshaft synchronizacja bank 2
+002720	SG wewnętrzny błąd kontroli procesu INJ
+002721	INDEX_17_INJ
+002722	czujnik ciśnienia paliwa błędu
+002723	INDEX_19_INJ
+002724	Sensor Lambda diagnostyczny elektryczny bank VKAT 1
+002725	Sensor Lambda diagnostyczny elektryczny bank VKAT 2
+002726	Lambda sensor plausibility VKAT bank 1
+002727	Lambda sensor plausibility VKAT bank 2
+002728	Dyspektywa diagnostyczna ciśnienia czujnika Lambda VKAT bank 1
+002729	Dyspektywa diagnostyczna ciśnienia czujnika Lambda VKAT bank 2
+00272A	Sensor Lambda diagnostyczny elektryczny bank NKAT 1
+00272B	Sensor Lambda diagnostyczny elektryczny bank NKAT 2
+00272C	Ogrzewanie diagnostyczne sterownika czujnika Lambda bank NKAT 1
+00272D	Lambda czujnik kierowcy diagnostyczne ogrzewanie NKAT bank 2
+002737	Fill plausibility bank 1
+002738	Fill plausibility bank 2
+002739	Secondary air mini HFM
+00273A	Badanie wibracji czujnika Lambda NKAT bank 1
+00273B	Badanie wibracji czujnika Lambda NKAT bank 2
+00273C	Część czujnika Lambda/pełna diagnostyczna banka VKAT 1
+00273D	Część czujnika Lambda/pełna diagnostyczna banka VKAT 2
+00273E	Ogrzewanie terminalów czujników Lambda VKAT bank 1
+00273F	Ogrzewanie terminalów czujników Lambda VKAT bank 2
+002740	Lambda czujnik sterowania ogrzewaniem diagnostyczny bank VKAT 1
+002741	Lambda czujnik sterowania ogrzewaniem diagnostyczny bank VKAT 2
+002742	Diagnostyczna odporność czujnika Lambda na grzejnik VKAT bank 1
+002743	Diagnostyczna odporność czujnika Lambda na grzejnik VKAT bank 2
+002744	Diagnostyczny czujnik ogrzewacza Lambda po bankie START VKAT 1
+002745	Diagnostyczny czujnik ogrzewacza Lambda po bankie START VKAT 2
+002746	Senzor Lambda łącza diagnostyczna prądu referencyjnego VKAT bank 1
+002747	Szencer Lambda diagnostyczny prąd referencyjny bank VKAT 2
+002748	Diagnostyczny czujnik Lambda ATIC42 blok VKAT bank 1
+002749	Diagnostyczny czujnik Lambda ATIC42 blok VKAT bank 2
+00274A	błędy w asimilacji prądu z czujnikiem Lambda
+00274B	Lambda czujnik pompy błędy asimilacji prądu VKAT bank 2
+00274C	INDEX_60_INJ
+00274D	INDEX_61_INJ
+00274E	błędy czujnika Lambda Nernst kabel VKAT bank 1
+00274F	błędy czujnika Lambda Nernst kabel VKAT bank 2
+002750	Lambda czujnik pompy błędu prąd kablowy bank VKAT 1
+002751	Lambda czujnik pompy błędu prąd kablowy bank VKAT 2
+002752	SG internal error Inj working page
+002753	Ignition cyl 1 actuation electric diagnostic
+002754	Ignition cyl 2 actuation electric diagnostic
+002755	Ignition cyl 3 actuation electric diagnostic
+002756	Ignicja cyl 4 actuation electric diagnostic
+002757	Ignicja cyl 5 actuation electric diagnostic
+002758	Ignition cyl 6 actuation electric diagnostic
+002759	Ignicja cyl 7 actuation electric diagnostic
+00275A	Ignition cyl 8 actuation electric diagnostic
+00275B	Ignition cyl 9 actuation electric diagnostic
+00275C	Ignicja cyl 10 actuation electric diagnostic
+00275D	Lambda kontrolny bank błędu stop 1
+00275E	Lambda kontrolny bank błędu stop 2
+00275F	VANOS maksymalny stop inlet bank 1
+002760	VANOS maksymalny stop outlet bank 1
+002761	VANOS maksymalny stop inlet bank 2
+002762	VANOS maksymalny stop outlet bank 2
+002763	VANOS valve inlet bank 1
+002764	VANOS valve outlet bank 1
+002765	VANOS valve inlet bank 2
+002766	VANOS valve outlet bank 2
+002767	Właszczyzna wstrzykiwacza cyl 1
+002768	Cyl 2 electric diagnostic
+002769	Cyl 3 electric diagnostic
+00276A	Wyrzut cyl 4 electric diagnostic
+00276B	Injekcja cyl 5 electric diagnostic
+00276C	Wyrzut cyl 6 electric diagnostic
+00276D	Wyrzut cyl 7
+00276E	Wyrzut cyl 8 electric diagnostic
+00276F	Wyrzut cyl 9 electric diagnostic
+002770	Injekcja cyl 10 electric diagnostic
+002771	Senzor dynamiczny diagnostyczny Lambda bank VKAT 1
+002772	Senzor Lambda diagnostyczny dynamiczny bank VKAT 2
+002776	Pomp DMTL
+002777	Władza DMTL
+002778	DMTL ogrzewanie
+002779	DMTL leak detection
+00277A	DMTL pump moisture cut-out
+00277B	Tank cover message
+00277C	Lambda Sensor Trim Control Diagnostic Bank 1
+00277D	Lambda Sensor Trim Control Diagnostic Bank 2
+00277E	Działalność głównej stacji releta diagnostyczna elektryczna
+00277F	Aktywacja modułu EKP diagnostyka elektryczna
+002780	Aktywizacja pompy prądowej elektryczna diagnostyczna
+002781	Działanie sygnału TD diagnostyka elektryczna
+002782	Dysponujące wtórne pompy powietrzne diagnostyczne elektryczne
+002783	Sekundarne uruchomienie zaworu powietrznego Diagnostyka elektryczna
+002786	System paliwa idling
+002787	System paliwa z kontrolowanym ciśnieniem
+002788	System paliwa z maksymalnym ciśnieniem
+002789	Catalytic converter conversion bank 1
+00278A	Catalytic converter conversion bank 2
+00278B	Aktywacja zaworu akumulacyjnego ciśnienia VANOS
+00278C	Generator
+00278D	Interfejs BSD
+00278E	czujnik jakości oleju
+00278F	Komunikacja z IBS
+002790	IBS nieprawdopodobny
+002791	IBS generalny
+002792	System elektryczny pojazdu zarządzania energią
+002793	Akumulator zarządzania energią
+002794	Wykrywacz ciśnienia Mastervac
+002796	działanie kierownika koncepcji bezpieczeństwa
+002797	Intake jet pump system check
+002798	Interfejs EWS
+002799	EWS
+00279A	Błąd w komunikacji IBS
+00279B	Błąd komunikacyjny generatora
+00279C	BSD bus error (ogólny)
+00279D	Wykres naruszenia prądu w zamkniętym obwodzie baterii zarządzania zasilami
+00279E	czujnik jakości oleju
+00279F	Wykonanie diagnostyki elektrycznej
+0027A0	SG wewnętrzny błąd
+0027A1	Aktywator zaworu napędowego umożliwia bank kablowy 1
+0027A2	Aktywator zaworu napędowego umożliwia bank kablowy 2
+0027A3	Przełącznik ciśnienia oleju diagnostyczny elektryczny
+0027A4	Funkcja testowa węgla 1
+0027A5	Funkcja testowa węglowa
+0027A6	Tank ventilation actuation bank 1
+0027A7	Tank ventilation actuation bank 2
+0027A8	SG wewnętrzny monitor poziom 2
+0027A9	Czujnik oświata skręcowego
+0027AA	Lambda adaption at VKAT stop bank 1
+0027AB	Lambda adaption at VKAT stop bank 2
+0027AC	Crank housing ventilation diagnostic bank 1
+0027AD	Crank housing ventilation diagnostic bank 2
+0027AE	Poziom paliwa w zbiorniku niewiarygodny
+0027AF	Pomp powietrza wtórnego
+0027B0	Bank przepływu systemów powietrznych wtórnych 1
+0027B1	Bank przepływu układu powietrznego wtórnego 2
+0027B2	Główny sekcja przepływu systemu powietrza wtórnego
+0027B3	Modu oszczędzania energii aktywny
+0027B4	Giełka przełącznika manualna
+0027B5	Wyklucz przełącznik manualny skrzynka biegów
+0027B6	Ciśnienie oleju VANOS
+0027B7	elektryczna pompa podciśnieniowa dla Mastervac
+0027B8	E aktywacja wybuchacza diagnostyka elektryczna
+0027BA	Fuel system diagnostic bank 1
+0027BB	Fuel system diagnostic bank 2
+0027BC	Catalyst protection Bank 1
+0027BD	Catalyst protection Bank 2
+0027BE	INDEX_174_INJ
+0027BF	INDEX_175_INJ
+0027C0	Wypłynnik błędów elektrycznych
+0027C1	W przypadku błędnego wpisu zbiornik informacji jest pusty
+0027C2	INDEX_178_INJ
+0027C3	INDEX_179_INJ
+0027C4	INDEX_180_INJ
+0027C5	INDEX_181_INJ
+0027C6	INDEX_182_INJ
+0027C7	INDEX_183_INJ
+0027C8	INDEX_184_INJ
+0027C9	INDEX_185_INJ
+0027CA	INDEX_186_INJ
+0027CB	INDEX_187_INJ
+0027CC	INDEX_188_INJ
+0027CD	INDEX_189_INJ
+0027CE	INDEX_190_INJ
+0027CF	INDEX_191_INJ
+002AF8	ECU wewnętrzny test pamięci błędu IGN
+002AF9	Czujnik temperatury płynu chłodniczego
+002AFA	Wiarygodność czujnika temperatury płynu chłodzącego
+002AFB	Banek czujników temperatury powietrza przyjmowanego 1
+002AFC	Bank czujnika temperatury wprowadzania powietrza 2
+002AFD	Relatywne wiarygodność czasu
+002AFE	Napędy w terminalu 87
+002AFF	Czujnik temperatury wyjściowej radiatora
+002B00	Czujnik temperatury modułu sterowania
+002B01	Przekaz napięcia pod adresem PIN 111,219,514
+002B02	Przekaz napięcia pod adresem PIN 124,512
+002B03	SG wewnętrzny błąd Ign
+002B04	Wiarygodność temperatury wyjściowej radiatora
+002B05	Czujnik wartości pedału 1
+002B06	Czujnik wartości pedału 2
+002B07	Pedałowa wartość czujnika
+002B08	SG wewnętrzny błąd sterowanie procesorem IGN
+002B0D	Bank monitorowania zaworu sterowania prędkością 1
+002B0E	Bank monitorowania zaworu sterowania prędkością 2
+002B0F	SMG switch process monitor
+002B10	Monitor modułu SMG
+002B11	SMG monitor prędkości silnika
+002B12	Wiarygodność czujnika temperatury otoczenia
+002B13	Rejestracja prędkości
+002B14	inicjalizacja pozycjonowania drutu
+002B15	Węzeł napędowy z napędową
+002B16	Węzeł napędowy z napędową
+002B17	Właszcza w przypadku, gdy włączenie jest włączone do systemu
+002B18	Bank adaptacyjny węża napędowego 2
+002B19	Bank wzmacniający sygnał prądu jonowego 1
+002B1A	Bank selekcyjny napięcia pomiaru prądu jonowego 1
+002B1B	Bank wzmacniający sygnał prądu jonowego 2
+002B1C	Bank wyboru napięcia pomiaru prądu jonowego 2
+002B1D	Banek czujnika temperatury wydechu 1
+002B1E	Banek czujnika temperatury wydechu 2
+002B1F	Bank czujnika zaworu napędowego 1
+002B20	Banek czujnika zaworu napędowego 2
+002B21	Prędkość napędu napędowego
+002B22	Prędkość napędu z napędem napędowym
+002B23	Banek kontrolny podkładów do sterowania prędkością 1
+002B24	Banek kontrolny podkładów do sterowania prędkością 2
+002B25	Sprzęt do monitorowania węgla 1
+002B26	Banku monitorowania węzła napędowego 2
+002B27	Test zaworu napędowego reset springs bank 1
+002B28	Test zaworu napędowego reset springs bank 2
+002B29	Monitor zarządzającego prędkością
+002B2A	Inicjalizacja zaworu sterowania prędkością bezczynnością
+002B2B	DSC requirement plausibility
+002B2C	Banku inicjalizacji zaworu 1
+002B2D	Banku inicjalizacyjnego węgla drogowego 2
+002B2E	Bank inicjalizacyjny zaworu sterowania prędkością bezczynności 1
+002B2F	Bank inicjalizacji zaworu sterowania prędkością bezczynnością 2
+002B35	Niewykorzystanie palenia z wyciętym cyl 1
+002B36	Niewykonanie palenia z wyciętym cyl 2
+002B37	Niewykonanie pożaru z wyciętym cyl 3
+002B38	Niewykonanie pożaru z wyciętym cyl 4
+002B39	Niewykonanie palenia z wyciętym cyl 5
+002B3A	Niewłaściwe działanie spalinowe z wyciętym cyl 6
+002B3B	Niewykonanie pożaru z wyciętym cyl 7
+002B3C	Niepowtarzalne wypalenie z wyciętym cyl 8
+002B3D	Niewykonanie pożaru z wyciętym cyl 9
+002B3E	Niewykorzystanie ogniu spalinowego z wyciętym cyl 10
+002B3F	Bank sygnałowy prądu jonowego 1
+002B40	Bank sygnałowy prądu jonowego 2
+002B41	Niepowtarzalne wypalenie z wycięciem kilku cylindrów
+002B42	Wypłodnienie wraz z pogorszeniem emisji cylo 1
+002B43	Wypłodnienie nieprawidłowe z pogorszeniem emisji cyl 2
+002B44	Wypłata z palenia z pogorszeniem emisji cyl 3
+002B45	Wypłodnienie nieprawidłowe z pogorszeniem emisji cyl 4
+002B46	Wypalenia z palenia z pogorszeniem emisji cyl 5
+002B47	Wypłodnienie wraz z pogorszeniem emisji cyl 6
+002B48	Wypłodnienie wraz z pogorszeniem emisji cyl 7
+002B49	Wypłodnienie wraz z pogorszeniem emisji cyl 8
+002B4A	Wypłodnienie wraz z pogorszeniem emisji cyl 9
+002B4B	Wypłodnienie wraz z pogorszeniem emisji cyl 10
+002B4C	Moduł sterowania prądem jonowym wewnętrzny bank 1
+002B4D	Moduł sterowania prądem jonowym wewnętrzny bank 2
+002B4E	Wypłodnienie nieprawidłowe z pogorszeniem emisji kilku cyl
+002B4F	Sensor temperatury powietrza przyjmujący bank wiarygodności
+002B50	INDEX_88_IGN
+002B51	INDEX_89_IGN
+002B52	Additional oil pump bank 1
+002B53	Additional oil pump bank 2
+002B54	SG wewnętrzny błąd
+002B55	SG wewnętrzny monitor poziom 2
+002B56	Większość urządzeń zestawionych w systemie sterowniczym
+002B57	działanie kierownika koncepcji bezpieczeństwa
+002B58	Monitor sterowania bezczynnością
+002B59	Monitor termostatu chłodniczego
+002B5A	Sensor temperatury powietrza przyjmujący bank wiarygodności
+002B5B	throttle valve error status bank 1
+002B5C	throttle valve error status bank 2
+002B5D	Uwolnienie kontroli prędkości pojazdu
+002B5E	w przypadku pojazdu, w którym pojazd zwiększa się w ciągu jednego dnia;
+002B5F	Władza uruchomienia-CAS Kontrola diagnostyka elektryczna
+002B60	INDEX_104_IGN
+002B61	INDEX_105_IGN
+002B62	INDEX_106_IGN
+002B63	INDEX_107_IGN
+002B64	INDEX_108_IGN
+002B65	INDEX_109_IGN
+002B66	INDEX_110_IGN
+002B67	INDEX_111_IGN
+002B68	INDEX_112_IGN
+002B69	INDEX_113_IGN
+002B6A	INDEX_114_IGN
+002B6B	INDEX_115_IGN
+002B6C	INDEX_116_IGN
+002B6D	INDEX_117_IGN
+002B6E	INDEX_118_IGN
+002B6F	INDEX_119_IGN
+002B70	INDEX_120_IGN
+002B71	INDEX_121_IGN
+002B72	INDEX_122_IGN
+002B73	INDEX_123_IGN
+002B74	INDEX_124_IGN
+002B75	INDEX_125_IGN
+002B76	INDEX_126_IGN
+002B77	INDEX_127_IGN
+00CD87	Błąd komunikacji autobusowej PT-CAN
+00CD8B	Węzeł sterujący prędkością /SMG CAN
+00CD93	Autobus off podmuchówka może
+00CD94	Wiadomość (temperatura zewnętrzna)
+00CD95	Informacja (FGR kontroli)
+00CD98	Wiadomość (praca obecna DSC)
+00CD9B	Informacja o pojazdzie
+00CD9C	Wiadomość (prędkość pojazdu)
+00CD9F	Informacja (mile)
+00CDA0	Informacja o terminie
+00CDA1	Wiadomość (okiel kierownicy)
+00CDA5	Wiadomość (status DSC)
+00CDA8	Message (status klastra)
+00CDA9	Wiadomość (wymóg klimatyzacji)
+00CDAA	Message (crash cut-out)
+00CDAF	Message (trailer status)
+00CDBB	Wiadomość (prędkości koła)
+00CDBC	Wiadomość (kontrola telefoniczna)
+00CDBD	Węzeł sterowania prędkością w stanie bezczynności
+00CDBE	Węzeł do sterowania prędkością bezczynności CAN bank wiadomości 2
+00CDBF	Aktywator węża drogowego CAN message bank 1
+00CDC0	Aktywator węża drogowego CAN message bank 2
+00CDC1	SMG CAN message 1
+00CDC2	SMG CAN message 2
+00CDC3	SMG CAN message 3
+00FFFF	Nieznana lokalizacja błędu

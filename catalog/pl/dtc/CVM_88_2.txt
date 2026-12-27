@@ -1,0 +1,32 @@
+00A688	Dane kodujące
+00A689	rozciągnięty czujnik Hall VSW3.1 przyczepny podstanek
+00A68A	Sensor w holu VSW4.1 powłok zamknięty
+00A68C	input HALL04
+00A68D	Zestaw przyczepów do zamykania z czujnikiem Hall VSW3.2
+00A68E	Sensor Hall VSW3.3 przyciskowy przyczep w pozycji przechowywania
+00A68F	pozycjonowany czujnik Hall VSW2.1 kolumna główna
+00A690	Sensor Hall umieszczony w kolumnie głównej VSW2.2
+00A692	Sensor w hallu zamknięty VSW7.1 płaszcz górny
+00A694	Sensor wnętrza VSW1.2 otwarty przykrywkę górną kabrioletną
+00A699	Wyłączone łącze górne
+00A69A	Prędkość w górnej pozycji pośredniej wyższa niż dozwolona
+00A69B	Enable / STOP line V_MOVE
+00A69D	węzeł F1
+00A69E	węzeł F2
+00A69F	węzeł F3
+00A6A0	relay PM1
+00A6A1	relay PM
+00A6A2	silnik zamykający
+00A6A3	napięcie w terminalu 30 poniżej 5V
+00A6A5	napięcie napędowe czujników pozycji końcowej
+00A6A6	napięcie napędowe czujników pozycji
+00A6A7	Modu energetycznego aktywnego
+00D204	physical bus error
+00D207	Autobus wyłączony
+00D214	Timeout CAN message ATEMP
+00D215	Czas wygaśnięcia może przesłać wiadomość SPEED
+00D216	Timeout CAN message STAT_ZV_KLAPPEN
+00D217	Timeout CAN message TERMINAL STATUS
+00D218	Timeout CAN message OP_PUBU_FLDT
+00D219	Timeout CAN message CTR_FH_SHD_ZENTRALE
+00FFFF	nieznana wina

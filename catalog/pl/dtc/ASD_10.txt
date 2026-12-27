@@ -1,0 +1,26 @@
+023F00	Aktywny sposób oszczędności energii
+02FF3F	Wpis błędu w zakresie błędów składników tylko do celów testowych
+805380	Wewnętrzne błędy urządzeń sterowania Hardware
+805381	Właściwe urządzenia sterowania
+805382	Wykryte pod napięciem
+805383	Wykryte nadpłynność
+805385	RAD ON przewód: krótki po przekroczeniu lub przerwie
+805386	RAD ON węgiel: krótki zakres po masie
+805388	Kierownik: wykryto nadtemperaturę
+805390	Błąd głosowniczy kanału przedniego lewego (przerwanie przewodu lub skrócenie w zależności od masy lub plusu)
+805391	Błąd głośnika kanału przedniego na prawej stronie (przerwanie przewodu lub skrócenie w zależności od masy lub plus)
+805392	Błąd kanału głośnika z lewej strony (przerwanie przewodu lub krótki przełącznik w zależności od masy lub plus)
+805393	Błąd kanału głośnika z prawej strony (przerwa przewodu lub krótki przełącznik w zależności od masy lub plus)
+8053A0	Kodowanie: urządzenie sterowania nie jest kodowane
+8053A1	Kodowanie: wystąpiły błędy w kodowaniu
+8053A2	Kodyzacja: nielegalne podpisywanie danych
+8053A3	Kodowanie: Kodowanie nie pasuje do pojazdu
+8053A4	Kodowanie: nieprawdopodobne dane podczas transakcji
+8053A5	Nieprawidłowe dane kodujące do wyrównania
+D8C41E	Autobusz modułu sterowania IuK-CAN
+D8C468	Moduł sterowania BODY-CAN
+D8CBFF	Wykrywanie błędów w sieci tylko do celów testowych
+D8D400	Wiadomość (danych linii napędowej 2, 0x3F9): Wypadek lub sygnał nieprawidłowy
+D8D401	Wiadomość (tłumienie torbówki 1, 0xA5): Wyłączenie lub sygnał nieprawidłowy
+D8D402	Wiadomość (operacja indywidualizacja ASD 0x315): Wypadek lub sygnał nieważny
+FFFFFF	nieznane miejsce błędu

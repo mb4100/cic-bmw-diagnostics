@@ -1,0 +1,37 @@
+026100	Aktywny sposób oszczędności energii
+026108	Kodowanie: urządzenie sterowania nie jest kodowane
+026109	Kodowanie: wystąpiły błędy w transakcji z kodami danych
+02610A	Kodowanie: podpis danych kodujących nieważne
+02610B	Kodowanie: Dane kodujące nie pasują do pojazdu
+02610C	Kodowanie: nieprawdopodobne dane podczas kodującej transakcji danych
+02FF61	Wpis błędu w zakresie błędów składników tylko do celów testowych
+B7F30D	Brak komunikacji z odbiorcą GPS
+B7F311	Brak dostępu do wewnętrznej karty SIM
+B7F313	Karta SIM zamknięta
+B7F318	Wypłata LED alarmowego
+B7F319	Klawisze do wezwania do nagłych wypadków: krótki zakres
+B7F31A	Klawisze do wezwania do awarii: przerwanie
+B7F31B	Mikrofon 1: krótki odcinek po plus
+B7F320	Zresetowanie sprzętu
+B7F321	Odresetowanie oprogramowania
+B7F323	Alive Signal Airbag błędny
+B7F324	Głosówki do awaryjnych telefonów: krótki wstrzyknięcie po Plus
+B7F325	Głosówka do wzywania do awaryjności: przerwa
+B7F326	Głośniki wzywające do awaryjności: krótkie po masie
+B7F327	Mikrofon 1: Krótkość po masie
+B7F328	Mikrofon 1: Przerwa
+B7F32E	Mikrofon 1: przewody zamknięte
+B7F335	Wewnętrzne błędy urządzeń sterowania Hardware
+B7F336	Właściwe urządzenia sterowania
+B7F338	Brak podłącza do sieci
+B7F339	Wykryte pod napięciem
+B7F33A	Wykryte nadpłynność
+B7F33E	Automatyczne wezwanie do awaryjności często wywołane
+B7F33F	Odłączony przez diagnostykę połączenie awaryjne
+B7F341	Bateria zapasowa: uszkodzona sprzęt
+B7F342	Głosniki wzywające do awaryjności: przewody zamknięte
+B7F343	Bateria zapasowa: przed końcem życia
+E14415	IuK-CAN Fizyczne błędy autobusowe
+E1441E	Autobusz modułu sterowania IuK-CAN
+E14BFF	Wykrywanie błędów w sieci tylko do celów testowych
+FFFFFF	nieznane miejsce błędu

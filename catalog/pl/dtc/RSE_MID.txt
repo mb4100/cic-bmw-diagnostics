@@ -1,0 +1,15 @@
+00A7E9	Aktywny sposób oszczędności energii
+00A7EA	Audio KH_1
+00A7EB	Audio KH_2
+00A7EC	Audio KH_IR
+00A7ED	Audio AUX_Out
+00A7EE	AUX_In_1 (przeciw)
+00A7EF	AUX_In_2 (Video)
+00A7F0	Nadtemperatura
+00A7F1	Nadpłynność / pod napięciem
+00A7F3	SW Reset
+00A7F4	błędy w kodowaniu
+00A7F5	AUX_In_2 (Audio)
+00D284	Bus Low błędy w przewodzie
+00D287	Autobus błędy komunikacyjne
+00FFFF	nieznane miejsce błędu

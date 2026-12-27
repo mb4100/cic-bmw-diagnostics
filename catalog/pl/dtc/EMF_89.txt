@@ -1,0 +1,130 @@
+00600C	Nie osiągnięte z tyłu na lewo.
+00600D	Nie osiągnięte z tyłu na prawej stronie dysku hamulcowego
+00600E	Nie osiągnięto siły napędowej
+00600F	Nie osiągnęła siły napędowej
+006010	Wykrywanie mechanicznych błędów
+006011	Wykrywanie silnika prawego napady mechanicznych
+006012	Wykrywanie silnika po lewej stronie mechaniczne obrabianie do poważnych lub mechanicznych wad
+006013	Wykrywanie silnika prawej obrót mechaniczny do wielkich lub mechanicznych błędów
+006015	Urządzenie podatkowe niezakodowane
+006016	Wewnętrzne błędy urządzeń sterowania - Badanie funkcjonowania systemu
+006017	Osiągnięto ograniczenie monitorowania ruchu
+006018	Element operacyjny linii 1 - Przesłanie do U-battu
+006019	Element operacyjny linii 1 - Przerwa przewodu lub krótki zamykanie w stosunku do masy
+00601A	Element operacyjny linii 1 - Przerwa linii
+00601B	Element operacyjny linii 2 - Przesłanie w stosunku do U-bat
+00601C	Element sterowania linii 2 - Krótki zakres w stosunku do masy
+00601D	Element sterowania linii 2 - Przerwa linii
+00601E	Element sterowania linii 3 - Krótki zakres w stosunku do U-battu
+00601F	Element operacyjny linii 3 - Krótko zamknięte w stosunku do masy
+006020	Element operacyjny Przewodnik 3 - Przerwanie przewodnika
+006021	Element operacyjny linii 4 - Krótki zakres w stosunku do U-bat
+006022	Element operacyjny linii 4 - Krótko zamknięte w stosunku do masy
+006023	Element operacyjny linii 4 - Przerwa linii
+006024	Element sterowania linii 5 - Krótki zakres w stosunku do U-bat
+006025	Element sterowania linii 5 - Krótko zakończone w stosunku do masy
+006026	Element operacyjny Przewodnik 5 - Przerwanie przewodnika
+006027	Element sterujący dla hamulca elektrycznego - nieprawidłowy więcej niż jeden sygnał przewodu
+006028	Element sterujący dla hamulca elektrycznego - stan niestabilny
+006029	Element sterujący dla hamulca elektrycznego - stale wygaszony
+00602A	Elementy sterujące dla hamulców elektrycznych - nie istnieją
+00602B	Element sterujący dla hamulca elektrycznego - niewiarygodny sygnał
+00602C	Przewodnik budzący - Krótki przewód w stosunku do masy
+00602D	Nie do wiedzy.
+00602E	Funkcjonalne oświetlenie elementy sterowania - Przesłanie w stosunku do U-bat
+00602F	Funkcjonalne oświetlenie elementy sterowania - Przesłanie w stosunku do masy
+006030	Wpływ napędu - Użytkowanie pod napięciem
+006031	Przekaz napięcia - wykryto nadpłynność
+006032	Przekaz napięcia - Przerwa przewodów
+006033	Obstępowanie funkcjonowania przez pod napięcie
+006034	Ograniczenie funkcjonowania przez nadpłyn
+006035	Pojemnik po prawej stronie napędu - sygnał lub wartość powyżej progu
+006036	Wymaganie, w którym pojazd jest podłączony do silnika napędowego
+006037	Wykrywanie silnika na lewo, zasilanie napięcia - przewody
+006038	Szybkość węglowa
+006039	Połączenie z napędem - brak sygnału lub wartości
+00603A	Po prawej stronie napędu - brak sygnału lub wartości
+00603B	Połączenie napędowe - niewiarygodny sygnał lub wartość
+00603C	Wykrywanie silnika po prawej stronie napędu - niewiarygodny sygnał lub wartość
+00603D	Urządzenie sterujące lewy kanał - przełącznik przewodu lub przełącznik w stosunku do masy
+00603E	Urządzenie podatkowe prawy kanał - przeciąg przewodu lub przeciąg w stosunku do masy
+00603F	Wykonawcy lewego kanału - brak sygnału lub wartości
+006040	Urządzenie sterujące prawy kanał - brak sygnału lub wartości
+006041	Wykrywający silnik lewo ciężko ruchany
+006042	Wykrywający silnik prawy ciężar
+006043	Szybkie odcinkowe, włączone do masy
+006044	Szacuje się, że w przypadku gdy urządzenie jest silnikiem, w którym znajdują się urządzenia, które są silnikiem i które są silnikami, nie można je wykorzystać.
+006045	Połączenie zestawu czujnika temperatury po lewej stronie - Przesłanie w przypadku masy, przerwania przewodów lub awarii czujnika
+006046	Szybkie odcinkowanie silnika do prawej strony - Przesłanie w przypadku masy, przerwania przewodów lub awarii czujnika
+006047	Silnik czujników temperatury - Odbieg od wielkości
+006048	Po prawej stronie - błędy kalibru prądu
+006049	Po prawej stronie silnika - błędy kalibru prądu
+00604A	Silnik stacjonarny do lewej rury zasilającej - Przesłanie w stosunku do U-battu
+00604B	Silnik z prawej strony, przewodnik zasilający - U-Batt w porównaniu z podwodem
+00656C	Wykrywanie silnika po lewej stronie przewodu napędowego - Przesłanie w stosunku do masy
+00656D	Silnik z prawej strony przewodu napędowego - Przesłanie w stosunku do masy
+00656E	Wykład silnika B+ w lewo - przerwanie przewodów
+00656F	Wykład silnika B+ po prawej stronie - Przerwa przewodów
+006570	Poziom ustawienia 1E1 - Mód elektromechaniczny - uszkodzony interfejs do DSC
+006571	Poziom ustawienia 1E1 - Mód elektromechaniczny - DSC nie wprowadza dynamicznego hamowania
+006572	Poziom ustawienia 1E1 - Mód elektromechaniczny - DSC zgłasza dynamiczne hamowanie bez wymogu EMF
+006573	Stacja stabilizacyjna 1E0 - Modu hydraulicznego z osłoną - DSC emituje nieprawdziwą częstotliwość DFA_EMF
+006574	Stacja stabilizacyjna 1E0 - Modu hydraulicznego z osłoną - DSC emituje nieuprawnioną częstotliwość DFA_EMF
+006575	Poziom ustawienia 1E0 - Zastosowany tryb hydrauliczny - prędkość pojazdu (CAN) i częstotliwość DFA_EMF nie są wiarygodne
+006576	Poziom zatrzymania 1E2 - Całkowite zatrzymanie - Prędkość pojazdu nie dopuszczona
+006577	Wewnętrzne błędy w urządzeniach podatkowych - Nieważne dane kalibracyjne urządzeń podatkowych
+006578	Wewnętrzne błędy w urządzeniu podatkowym - niewykorzystane usunięcie releta
+006579	Błąd wewnętrzny w urządzeniu podatkowym - Główna mikro sumę czekową błędna
+00657A	Nieprawidłowy system kontroli wewnętrznych - Main Micro Update
+00657B	Wewnętrzne błędy urządzenia sterowania - niepewny mikro aktualizacyjny biegnik
+00657C	Błąd wewnętrzny urządzeń podatkowych - Niesłuszność mikro sumy kontrolnej błędna
+00657D	Wewnętrzne błędy urządzeń sterujących - napięcie w bezpiecznym układzie mikro poza zakresem specyficznym
+00657E	Władze wewnętrzne urządzeń podatkowych - nielegalny napięcie odniesienia
+00657F	Władze wewnętrzne urządzeń sterujących - element obsługiwania elektrycznego hamulca do ustalenia niewydatności Micro
+006580	Funkcjonalne oświetlenie Element sterowania - Przerwa przewodów
+006581	Nierówny stan hamulca
+006582	Pojazd wkręca się pomimo opóźnienia
+006583	Przycisk w kierunku ciągnięcia defekt
+006584	Klawiszek w kierunku drukowania
+006585	TRW Dummy DTC 10
+006586	TRW Dummy DTC 11
+006587	TRW Dummy DTC 12
+006588	TRW Dummy DTC 13
+00D387	CAN Bus
+00D395	Wiadomość TORQUE_1 (ID:0xA8) - błędy w liczbach żywych
+00D396	Wiadomość TORQUE_1 (ID:0xA8) - Timeout
+00D397	Wiadomość TORQUE_1 (ID:0xA8) - błędy w sumie czekowej lub DLC
+00D398	Wiadomość TORQUE_3 (ID:0xAA) - błędy w liczbach żywych
+00D399	Wiadomość TORQUE_3 (ID:0xAA) - Timeout
+00D39A	Wiadomość TORQUE_3 (ID:0xAA) - błędy w sumie czekowej lub DLC
+00D39B	Szybkość wiadomości (ID:0x1A0) - błędy w liczbach żywych
+00D39C	Szybkość wiadomości (ID:0x1A0) - Timeout
+00D39D	Szybkość wiadomości (ID:0x1A0) - błędy w sumie czekowej lub DLC
+00D39E	Wiadomość zwrócona (ID:0xBA) - błędy w licznych numerach
+00D39F	Wiadomość zwrócona (ID:0xBA) - Timeout
+00D3A0	Wiadomość zwrócona (ID:0xBA) - błędy w sumie czekowej lub DLC
+00D3A1	Wiadomość KLEMMENSTATUS (ID:0x130) - błędy w licznych numerach
+00D3A2	Wiadomość KLEMMENSTATUS (ID:0x130) - Timeout
+00D3A3	Wiadomość KLEMMENSTATUS (ID:0x130) - błędy w sumie czekowej lub DLC
+00D3A4	Wiadomość ENGINE_1 (ID:0x1D0) - błędy w liczbach żywych
+00D3A5	Wiadomość ENGINE_1 (ID:0x1D0) - Timeout
+00D3A6	Wiadomość ENGINE_1 (ID:0x1D0) - błąd w sumie czekowej lub DLC
+00D3A7	Wiadomość STAT_DSC (ID:0x19E) - błędy w liczbach żywych
+00D3A8	Wiadomość STAT_DSC (ID:0x19E) - Timeout
+00D3A9	Wiadomość STAT_DSC (ID:0x19E) - błędy w sumie czekowej lub DLC
+00D3AA	Wiadomość TEMP_BREMSE (ID:0x37E) - błędy w liczbach żywych
+00D3AB	Wiadomość TEMP_BREMSE (ID:0x37E) - Timeout
+00D3AC	Wiadomość TEMP_BREMSE (ID:0x37E) - błędy w sumie czekowej lub DLC
+00D3AD	Wiadomość A_TEMP_RELATIVZEIT (ID:0x310) - Timeout
+00D3AE	Wiadomość A_TEMP_RELATIVZEIT (ID:0x310) - błąd w DLC
+00D3AF	Wiadomość BREMSDRUCK_RAD (ID:0x2B2) - Timeout
+00D3B0	Wiadomość BREMSDRUCK_RAD (ID:0x2B2) - błędy w DLC
+00D3B1	Wiadomość DIMMUNG (ID: 0x202) - Timeout
+00D3B2	Wiadomość DIMMUNG (ID: 0x202) - błędy w DLC
+00D3B3	Wiadomość FLLUPT_GPWSUP (ID:0x3BE) - Timeout
+00D3B4	Wiadomość FLLUPT_GPWSUP (ID:0x3BE) - błędy w DLC
+00D3B5	Wiadomość SPECIENCE_RAD (ID:0xCE) - Timeout
+00D3B6	Wiadomość SPECIENCE_RAD (ID:0xCE) - błędy w DLC
+00D3B7	Wiadomość KILOMETERSTAND (ID:0x330) - Timeout
+00D3B8	Wiadomość KILOMETERSTAND (ID:0x330) - błędy w DLC
+00FFFF	nieznane miejsce błędu
