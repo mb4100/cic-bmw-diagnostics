@@ -1,0 +1,119 @@
+name: Translate complete Polish DTC catalog
+on:
+  push:
+    branches: [polish]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: translate-polish-catalog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.repository == 'mb4100/cic-bmw-diagnostics' && github.ref == 'refs/heads/polish'
+    runs-on: ubuntu-latest
+    outputs:
+      needed: ${{ steps.coverage.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - id: coverage
+        shell: bash
+        run: |
+          if python tools/translate_catalog_pl.py --check; then
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+          python tests/test_translation_pipeline.py
+  translate:
+    needs: check
+    if: needs.check.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local translation engine
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r tools/requirements-translation.txt
+      - name: Translate assigned tables
+        run: |
+          python tools/translate_catalog_pl.py --shard-count 8 --shard-index ${{ matrix.shard }} --output out/shard/dtc --cache out/shard/cache.sqlite --threads 4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pl-shard-${{ matrix.shard }}
+          path: |
+            out/shard/dtc/
+            out/shard/cache.review.tsv
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: [check, translate]
+    if: needs.check.outputs.needed == 'true' && needs.translate.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pl-shard-*
+          path: out/results
+      - name: Merge every shard and verify all keys
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+          seen = set()
+          for f in sorted(Path('out/results').glob('pl-shard-*/dtc/*.txt')):
+              if f.name in seen:
+                  raise RuntimeError(f'Duplicate translated table: {f.name}')
+              seen.add(f.name)
+              shutil.copyfile(f, Path('catalog/pl/dtc') / f.name)
+          if len(seen) != 566:
+              raise RuntimeError(f'Expected 566 translated tables, got {len(seen)}')
+          PY
+          python tools/translate_catalog_pl.py --check --report docs/translation-coverage.json
+          python tests/test_localization.py
+          python tests/test_translation_pipeline.py
+          cat docs/translation-coverage.json
+      - name: Upload coverage and review reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: pl-translation-review
+          path: |
+            docs/translation-coverage.json
+            out/results/**/cache.review.tsv
+          retention-days: 30
+      - name: Commit only complete translated catalog
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/pl/dtc docs/translation-coverage.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Translate full DTC catalog to Polish (machine translation)"
+          git push origin HEAD:polish
