@@ -207,7 +207,9 @@ int main(void)
         CHECK(bd_catalog_text_pl("D73N57B0", 0x4a5e, text, sizeof text) == 0);
         CHECK(!strcmp(text, "Świeca żarowa cylindra 2: sterowanie"));
         CHECK(bd_catalog_text_pl("D73N57B0", 0x4a5e, short_text, 2) == 0 && !short_text[0]);
+        fake_missing_pl = 1;
         CHECK(bd_catalog_text_pl("D73N57B0", 0x2e3b, text, sizeof text) == -1);
+        fake_missing_pl = 0;
         CHECK(bd_catalog_text("D73N57B0", 0x2e3b, text, sizeof text) == 0);
         CHECK(!strcmp(text, "EWS-Manipulationsschutz"));
     }
@@ -256,7 +258,7 @@ int main(void)
     n = bd_rows(a, rows, 32);
     CHECK(find(rows, n, "Sin acceso al servicio") >= 0);
     /* A known code without translation keeps the exact source description. */
-    open_rc = 0; dde_faults = 3; untranslated_fault = 1;
+    open_rc = 0; dde_faults = 3; untranslated_fault = 1; fake_missing_pl = 1;
     bd_language(a, BD_PL);
     n = bd_rows(a, rows, 32);
     bd_select(a, find(rows, n, "Automatyczna diagnostyka"));

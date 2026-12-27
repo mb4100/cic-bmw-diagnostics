@@ -5,6 +5,7 @@
 #ifndef BD_CATALOG_H
 #define BD_CATALOG_H
 #include "detail.h"
+#define BD_TEXT_MAX 1024u
 typedef struct {
     char series[6], proto, var[5], sgbd[16], group[12], name[56];
     unsigned addr, diag;       /* diag: KWP 16-bit index, UDS 24-bit index */

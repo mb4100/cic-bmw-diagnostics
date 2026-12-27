@@ -123,7 +123,7 @@ unsigned bd_catalog_addresses(const BdCatalog *c, char proto, const char *allowe
 
 static int catalog_text(const char *prefix, const char *sgbd, unsigned long code, char *out, unsigned cap)
 {
-    char name[32], line[200], key[8];
+    char name[32], line[BD_TEXT_MAX + 8], key[8];
     BdFile f;
     if (!sgbd || !*sgbd || !cap || strlen(sgbd) > 16u) return -1;
     snprintf(name, sizeof name, "%s%s.txt", prefix, sgbd);

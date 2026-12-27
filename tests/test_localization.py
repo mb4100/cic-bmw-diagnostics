@@ -26,7 +26,7 @@ def main():
         original = load(CAT / "dtc" / path.name)
         assert translated.keys() <= original.keys(), path
         for code, text in translated.items():
-            assert len(text.encode("utf-8")) <= 191, (path, code)
+            assert len(text.encode("utf-8")) <= 1000, (path, code)
         assert len(("pl-dtc-" + path.name).encode()) < 32
         count += len(translated)
     groups = {row.split("\t")[6][2:] for row in (CAT / "ecus.tsv").read_text(encoding="utf-8").splitlines()}

@@ -31,7 +31,7 @@ struct BdApp {
     unsigned long text_code;
     BdLanguage text_language;
     int text_original;
-    char text[200];
+    char text[BD_TEXT_MAX];
 };
 
 #define L(lang, es, en, pl) ((lang) == BD_PL ? (pl) : (lang) == BD_ES ? (es) : (en))
@@ -238,58 +238,63 @@ static void rows_fault(BdApp *a, Out *o)
             }
         }
     }
-    if (!text[0]) text = T(a, "(sin descripci\xc3\xb3n)", "(no description)", "(brak opisu)");
-    if (a->text_original) put(o, A_NONE, 0, "Opis oryginalny:");
-    len = (unsigned)strlen(text);
-    for (cut = 0; cut < len && o->n < 5 + a->text_original && o->n < o->max - 4; ) {
-        unsigned take = len - cut > 58u ? 58u : len - cut;
-        char part[64];
-        if (take == 58u) {                         /* break on a space when possible */
-            unsigned k = take;
-            while (k > 30u && text[cut + k] != ' ') k--;
-            if (text[cut + k] == ' ') take = k;
-        }
-        while (take && ((unsigned char)text[cut + take] & 0xc0u) == 0x80u) take--;
-        if (!take) break;
-        memcpy(part, text + cut, take);
-        part[take] = 0;
-        put(o, A_NONE, 0, part);
-        cut += take;
-        while (text[cut] == ' ') cut++;
-    }
-    snprintf(b, sizeof b, T(a, "Estado: %02X (%s)", "Status: %02X (%s)", "Stan: %02X (%s)"), d->status,
-             e->proto == 'U' ? (BD_UDS_CONFIRMED(d->status) ? T(a, "confirmada", "confirmed", "potwierdzony") : T(a, "no confirmada", "unconfirmed", "niepotwierdzony"))
-                             : ((d->status >> 5) & 1u ? T(a, "guardada", "saved", "zapisany") : T(a, "no guardada", "not saved", "niezapisany")));
-    put(o, A_NONE, 0, b);
-    if (a->dstate == D_LOADING) put(o, A_NONE, 0, T(a, "Leyendo datos ampliados...", "Reading extended data...", "Odczyt danych rozszerzonych..."));
-    else if (a->dstate == D_NA) put(o, A_NONE, 0, e->proto == 'U' ? T(a, "Datos ampliados UDS: pendiente", "UDS extended data: pending", "Dane rozszerzone UDS: w przygotowaniu")
-                                                                  : T(a, "Datos ampliados: formato sin verificar", "Extended data: format not verified", "Dane rozszerzone: format niezweryfikowany"));
-    else if (a->dstate == D_ERR) put(o, A_NONE, 0, T(a, "Datos ampliados no disponibles", "Extended data not available", "Dane rozszerzone niedostępne"));
-    else if (a->dstate == D_OK) {
-        const BdDetailOut *out = &a->detail_out;
-        const BdDetail *d = &a->detail;
-        char lines[BD_DETAIL_UW + 4][BD_ROW_MAX];
+    /* Keep back and DTC visible; paginate complete text, status and environment rows. */
+#define FAULT_CONTENT_MAX (BD_TEXT_MAX / 29 + BD_DETAIL_UW + 8)
+    {
+        char lines[FAULT_CONTENT_MAX][BD_ROW_MAX];
         unsigned n = 0;
-        if (out->has_hfk) { snprintf(b, sizeof b, T(a, "Frecuencia: %u veces", "Frequency: %u times", "Częstotliwość: %u razy"), out->hfk); cpy(lines[n++], BD_ROW_MAX, b); }
-        if (out->has_km) { snprintf(b, sizeof b, T(a, "Kilometraje: %lu km", "Mileage: %lu km", "Przebieg: %lu km"), out->km); cpy(lines[n++], BD_ROW_MAX, b); }
-        if (out->has_lz) { snprintf(b, sizeof b, T(a, "Contador LZ: %u", "LZ counter: %u", "Licznik LZ: %u"), out->lz); cpy(lines[n++], BD_ROW_MAX, b); }
-        for (i = 0; i < out->n && n < BD_DETAIL_UW + 4; i++) {
-            const char *unit = d->u[i].unit;
-            const char *name = d->u[i].name;
-            char label[40];
-            if (!strcmp(unit, "-") || !strcmp(unit, "hex")) unit = "";
-            if (a->language == BD_PL) name = bd_catalog_pl_detail(name);
-            if (a->language == BD_PL && name == d->u[i].name) {
-                cpy(label, sizeof label, "Oryg.: ");
-                cpy(label + 7, 30, name);
-            } else cpy(label, 37, name);
-            snprintf(b, sizeof b, d->u[i].kind == 2 ? "%s: 0x%s %s" : "%s: %s %s", label, out->text[i], unit);
-            cpy(lines[n++], BD_ROW_MAX, b);
+        if (!text[0]) text = T(a, "(sin descripci\xc3\xb3n)", "(no description)", "(brak opisu)");
+        if (a->text_original) cpy(lines[n++], BD_ROW_MAX, "Opis oryginalny:");
+        len = (unsigned)strlen(text);
+        for (cut = 0; cut < len && n < FAULT_CONTENT_MAX; ) {
+            unsigned take = len - cut > 58u ? 58u : len - cut;
+            char part[64];
+            if (take == 58u) {
+                unsigned k = take;
+                while (k > 30u && text[cut + k] != ' ') k--;
+                if (text[cut + k] == ' ') take = k;
+            }
+            while (take && ((unsigned char)text[cut + take] & 0xc0u) == 0x80u) take--;
+            if (!take) break;
+            memcpy(part, text + cut, take);
+            part[take] = 0;
+            cpy(lines[n++], BD_ROW_MAX, part);
+            cut += take;
+            while (text[cut] == ' ') cut++;
+        }
+        snprintf(b, sizeof b, T(a, "Estado: %02X (%s)", "Status: %02X (%s)", "Stan: %02X (%s)"), d->status,
+                 e->proto == 'U' ? (BD_UDS_CONFIRMED(d->status) ? T(a, "confirmada", "confirmed", "potwierdzony") : T(a, "no confirmada", "unconfirmed", "niepotwierdzony"))
+                                 : ((d->status >> 5) & 1u ? T(a, "guardada", "saved", "zapisany") : T(a, "no guardada", "not saved", "niezapisany")));
+        cpy(lines[n++], BD_ROW_MAX, b);
+        if (a->dstate == D_LOADING) cpy(lines[n++], BD_ROW_MAX, T(a, "Leyendo datos ampliados...", "Reading extended data...", "Odczyt danych rozszerzonych..."));
+        else if (a->dstate == D_NA) cpy(lines[n++], BD_ROW_MAX, e->proto == 'U' ? T(a, "Datos ampliados UDS: pendiente", "UDS extended data: pending", "Dane rozszerzone UDS: w przygotowaniu")
+                      : T(a, "Datos ampliados: formato sin verificar", "Extended data: format not verified", "Dane rozszerzone: format niezweryfikowany"));
+        else if (a->dstate == D_ERR) cpy(lines[n++], BD_ROW_MAX, T(a, "Datos ampliados no disponibles", "Extended data not available", "Dane rozszerzone niedostępne"));
+        else if (a->dstate == D_OK) {
+            const BdDetailOut *out = &a->detail_out;
+            const BdDetail *d = &a->detail;
+            if (out->has_hfk) { snprintf(b, sizeof b, T(a, "Frecuencia: %u veces", "Frequency: %u times", "Częstotliwość: %u razy"), out->hfk); cpy(lines[n++], BD_ROW_MAX, b); }
+            if (out->has_km) { snprintf(b, sizeof b, T(a, "Kilometraje: %lu km", "Mileage: %lu km", "Przebieg: %lu km"), out->km); cpy(lines[n++], BD_ROW_MAX, b); }
+            if (out->has_lz) { snprintf(b, sizeof b, T(a, "Contador LZ: %u", "LZ counter: %u", "Licznik LZ: %u"), out->lz); cpy(lines[n++], BD_ROW_MAX, b); }
+            for (i = 0; i < out->n && n < FAULT_CONTENT_MAX; i++) {
+                const char *unit = d->u[i].unit;
+                const char *name = d->u[i].name;
+                char label[40];
+                if (!strcmp(unit, "-") || !strcmp(unit, "hex")) unit = "";
+                if (a->language == BD_PL) name = bd_catalog_pl_detail(name);
+                if (a->language == BD_PL && name == d->u[i].name) {
+                    cpy(label, sizeof label, "Oryg.: ");
+                    cpy(label + 7, 30, name);
+                } else cpy(label, 37, name);
+                snprintf(b, sizeof b, d->u[i].kind == 2 ? "%s: 0x%s %s" : "%s: %s %s", label, out->text[i], unit);
+                cpy(lines[n++], BD_ROW_MAX, b);
+            }
         }
         page_window(a, o, (int)n, &first, &last);
         for (i = (unsigned)first; i < (unsigned)last; i++) put(o, A_NONE, 0, lines[i]);
         if (last < (int)n) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8", "Następne ▸"));
     }
+#undef FAULT_CONTENT_MAX
 }
 
 static void rows_confirm(BdApp *a, Out *o)

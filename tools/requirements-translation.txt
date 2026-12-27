@@ -1,0 +1,6 @@
+# Install PyTorch (CPU wheel) separately before these dependencies.
+ctranslate2>=4.5,<5
+transformers>=4.48,<5
+sentencepiece>=0.2,<1
+lingua-language-detector>=2,<3
+protobuf>=4,<7

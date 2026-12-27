@@ -12,7 +12,7 @@ void cfw_lock(void) { pthread_mutex_lock(&lock); }
 void cfw_unlock(void) { pthread_mutex_unlock(&lock); }
 
 char fake_file[64], fake_text[65536];
-int fake_quiet;
+int fake_quiet, fake_missing_pl;
 
 void cfw_log(const char *format, ...)
 {
@@ -44,6 +44,7 @@ int cfw_job_cancelled(void) { return 0; }
 static FILE *asset(const char *name)
 {
     char path[128];
+    if (fake_missing_pl && !strncmp(name, "pl-dtc-", 7)) return NULL;
     const char *folder = !strncmp(name, "pl-dtc-", 7) ? "pl/dtc/" : !strncmp(name, "dtc-", 4) ? "dtc/" : !strncmp(name, "detail-", 7) ? "detail/" : "";
     snprintf(path, sizeof path, "catalog/%s%s", folder, !strncmp(name, "pl-dtc-", 7) ? name + 7 : folder[0] ? strchr(name, '-') + 1 : name);
     return fopen(path, "rb");

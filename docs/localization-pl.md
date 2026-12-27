@@ -15,9 +15,10 @@ queries, including previously received diagnostic data.
   wybranych wariantów F25. Identyfikator SGBD pozostaje widoczny.
 - Polskie etykiety podstawowych danych rozszerzonych oraz wybranych parametrów.
   Nieprzetłumaczone etykiety oznaczone są jako oryginalne.
-- 226 wpisów DTC w 14 dodatkowych tabelach (w tym komplet CID_25, RAD12
+- Pierwszy etap: 226 wpisów DTC w 14 dodatkowych tabelach (w tym komplet CID_25, RAD12
   i RDCUDS), plus dokładne tłumaczenia wspólnych komunikatów.
-  **Nie jest to kompletne tłumaczenie katalogu 108 975 opisów DTC.**
+  Pierwszy etap nie był kompletnym tłumaczeniem katalogu 108 975 opisów DTC.
+  Aktualny stan potwierdza polecenie `python tools/translate_catalog_pl.py --check`.
   Opisy z brakującym tłumaczeniem nadal są dostępne w oryginalnym brzmieniu
   (wiele jest po niemiecku), z etykietą „Opis oryginalny:”.
   Brak tłumaczenia nie wpływa na odczyt, rozpoznanie ani kasowanie błędu.
@@ -34,6 +35,33 @@ automatycznie nadaje nakładce nazwę `pl-dtc-<SGBD>.txt`.
 Nazwy kategorii ECU, wspólne dokładne opisy i etykiety danych rozszerzonych
 znajdują się w `src/catalog.c`. Pierwotne tabele i licencja są zachowane.
 Zachowuj pliki `LICENSE.md` oraz `NOTICE.md` w dystrybucji.
+
+## Pełne tłumaczenie wsadowe (wszystkie DTC)
+
+Generator `tools/translate_catalog_pl.py` używa lokalnego modelu NLLB-200
+(600M, CC BY-NC 4.0, model Meta z Hugging Face), automatycznego wykrywania
+języka, deduplikacji oraz bazy SQLite do wznawiania. Oryginalny katalog
+i wcześniejsze tłumaczenia ręczne pozostają niezmienione. Generowane opisy
+są tłumaczeniami maszynowymi; nie stanowią jeszcze weryfikacji terminologii
+przez specjalistę. Model nie jest dystrybuowany z aplikacją.
+
+Uruchom w katalogu repozytorium (Python 3.11 lub 3.12):
+
+```sh
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r tools/requirements-translation.txt
+python tools/translate_catalog_pl.py
+python tools/translate_catalog_pl.py --check
+```
+
+Skrypt pobiera model tylko na potrzeby obliczeń, nie korzysta z zewnętrznego API
+tłumaczeń. Na CPU zadanie może trwać kilka godzin lub dłużej. Przerwanie i
+ponowne uruchomienie w tym samym katalogu wznawia pracę z cache w `out/`.
+Po zakończeniu `--check` wymaga 100% zgodności kluczy ze źródłem oraz danych
+z `catalog/catalog.json` (566 tabel, 108 975 wpisów). Liczba wpisów
+identycznych ze źródłem i opisów z podejrzanymi identyfikatorami jest osobno
+raportowana do przeglądu w `out/*.review.tsv`; skróty techniczne mogą być
+identyczne. Dłuższe opisy (do 1000 bajtów UTF-8) są stronicowane.
 
 ## Testy i kompilacja
 
