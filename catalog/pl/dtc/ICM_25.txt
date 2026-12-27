@@ -1,0 +1,3 @@
+021C00	Aktywny tryb oszczędzania energii
+02FF1C	Testowy kod DTC aplikacji modułu diagnostycznego
+FFFFFF	Nieznane miejsce usterki

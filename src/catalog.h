@@ -33,6 +33,10 @@ unsigned bd_catalog_addresses(const BdCatalog *c, char proto, const char *allowe
                               unsigned *out, unsigned max);
 /* Fault text for sgbd/code; 0 found, -1 unknown. */
 int bd_catalog_text(const char *sgbd, unsigned long code, char *out, unsigned cap);
+int bd_catalog_text_pl(const char *sgbd, unsigned long code, char *out, unsigned cap);
+const char *bd_catalog_pl_ecu(const BdEcuDef *d);
+const char *bd_catalog_pl_detail(const char *name);
+const char *bd_catalog_pl_common(const char *original);
 /* Extended-data layout and environment list for one fault (KWP). 0 found,
  * -1 when the SGBD has no verified detail file or the fault has no entry. */
 int bd_catalog_detail(const char *sgbd, unsigned long code, BdDetail *d);

@@ -40,7 +40,9 @@ typedef struct {
 } BdConfig;
 
 BdApp *bd_create(const BdConfig *cfg);   /* reads the catalog; sends nothing to the car */
-void bd_language(BdApp *a, int spanish);
+typedef enum { BD_EN, BD_ES, BD_PL, BD_LANG_COUNT } BdLanguage;
+BdLanguage bd_language_from_cic(unsigned id);
+void bd_language(BdApp *a, BdLanguage language);
 int bd_rows(BdApp *a, char rows[][BD_ROW_MAX], int max);
 /* Returns 1 when the module should leave (never now: BACK handled by CFW). */
 int bd_has_back(BdApp *a);

@@ -44,8 +44,8 @@ int cfw_job_cancelled(void) { return 0; }
 static FILE *asset(const char *name)
 {
     char path[128];
-    const char *folder = !strncmp(name, "dtc-", 4) ? "dtc/" : !strncmp(name, "detail-", 7) ? "detail/" : "";
-    snprintf(path, sizeof path, "catalog/%s%s", folder, folder[0] ? strchr(name, '-') + 1 : name);
+    const char *folder = !strncmp(name, "pl-dtc-", 7) ? "pl/dtc/" : !strncmp(name, "dtc-", 4) ? "dtc/" : !strncmp(name, "detail-", 7) ? "detail/" : "";
+    snprintf(path, sizeof path, "catalog/%s%s", folder, !strncmp(name, "pl-dtc-", 7) ? name + 7 : folder[0] ? strchr(name, '-') + 1 : name);
     return fopen(path, "rb");
 }
 long cfw_file_size(int where, const char *name)

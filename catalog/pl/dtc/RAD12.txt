@@ -1,0 +1,42 @@
+026300	Aktywny tryb oszczędzania energii
+02FF63	Testowy wpis pamięci błędów komponentów
+B7F800	Połączenie jednostki głównej z Diversity: przerwa w przewodzie
+B7F801	Połączenie jednostki głównej z Diversity: zwarcie do plusa
+B7F802	Połączenie jednostki głównej z Diversity: zwarcie do masy
+B7F803	Połączenie jednostki głównej z Diversity: niewłaściwa antena lub moduł Diversity
+B7F804	Połączenie Diversity z antenami: przerwa w przewodzie
+B7F81E	Połączenie jednostki głównej z AUX-IN: zwarcie do plusa
+B7F81F	Połączenie jednostki głównej z AUX-IN: zwarcie do masy
+B7F821	Przewody głośnika (przód lewy): przerwa w przewodzie
+B7F822	Przewody głośnika (przód lewy): zwarcie do plusa
+B7F823	Przewody głośnika (przód lewy): zwarcie do masy
+B7F824	Przewody głośnika (przód lewy): zwarcie między przewodami
+B7F825	Przewody głośnika (przód prawy): przerwa w przewodzie
+B7F826	Przewody głośnika (przód prawy): zwarcie do plusa
+B7F827	Przewody głośnika (przód prawy): zwarcie do masy
+B7F828	Przewody głośnika (przód prawy): zwarcie między przewodami
+B7F829	Przewody głośnika (tył lewy): przerwa w przewodzie
+B7F82A	Przewody głośnika (tył lewy): zwarcie do plusa
+B7F82B	Przewody głośnika (tył lewy): zwarcie do masy
+B7F82C	Przewody głośnika (tył lewy): zwarcie między przewodami
+B7F82D	Przewody głośnika (tył prawy): przerwa w przewodzie
+B7F82E	Przewody głośnika (tył prawy): zwarcie do plusa
+B7F82F	Przewody głośnika (tył prawy): zwarcie do masy
+B7F830	Przewody głośnika (tył prawy): zwarcie między przewodami
+B7F849	Przewód RAD ON: zwarcie do plusa
+B7F84A	Przewód RAD ON: zwarcie do masy
+B7F85A	HU - wzmacniacz antenowy: przerwa przewodu anteny FM1
+B7F85B	Wzmacniacz antenowy - antena: przerwa przewodu FM1
+B7F85C	HU - wzmacniacz antenowy: zwarcie do masy anteny FM1
+B7F86C	Zewnętrzne przepięcie
+B7F881	Kodowanie: sterownik niezakodowany
+B7F882	Kodowanie: niewłaściwy pojazd
+B7F8A9	Kodowanie: nieudana transmisja danych
+B7F8AA	Kodowanie: błąd podpisu
+B7F8AB	Kodowanie: nieprawidłowe dane
+B7F8BC	Błąd sprzętowy napędu CD
+B7F8BD	Błąd nośnika w napędzie CD
+B7F8BE	Negatywny test ATC: uszkodzony napęd CD
+E1C468	Sterownik BODY-CAN: stan Bus Off
+E1CBFF	Testowy wpis pamięci błędów sieci
+FFFFFF	Nieznane miejsce usterki

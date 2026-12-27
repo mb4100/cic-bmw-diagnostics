@@ -1,0 +1,6 @@
+0040E9	Nastawnik EGR: regulacja położenia
+00482A	Aktywny tryb oszczędzania energii
+00482B	Aktywny tryb oszczędzania energii
+00482C	Aktywny tryb oszczędzania energii
+004A5E	Świeca żarowa cylindra 2: sterowanie
+004A5F	Sterownik świec żarowych

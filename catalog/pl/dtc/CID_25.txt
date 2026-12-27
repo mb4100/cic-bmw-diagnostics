@@ -1,0 +1,40 @@
+027300	Aktywny tryb oszczędzania energii
+02FF73	Testowy DTC aplikacji modułu diagnostycznego
+800300	Błąd sprzętowy: awaria TCON
+800301	Błąd sprzętowy: awaria TFT
+800302	Błąd sprzętowy: uszkodzone zasilanie wewnętrzne
+800303	Błąd sprzętowy: uszkodzony łańcuch LED
+800304	Błąd sprzętowy: uszkodzone zasilanie podświetlenia
+800305	Błąd sprzętowy: uszkodzone zasilanie 3,3 V
+800306	Błąd sprzętowy: uszkodzony czujnik temperatury TCON
+800307	Błąd sprzętowy: uszkodzony czujnik temperatury podświetlenia
+800308	Błąd sprzętowy: uszkodzony czujnik temperatury PCB
+800309	Wyłączenie podświetlenia z powodu przegrzania
+80030B	Błąd sprzętowy: uszkodzony tor pomiaru napięcia instalacji
+800331	Wykryto przegrzanie PCB
+800332	Wykryto przegrzanie TCON
+800333	Wykryto przegrzanie podświetlenia
+800334	Ograniczenie PWM z powodu przegrzania
+80034A	Kodowanie: sterownik niezakodowany
+80034B	Kodowanie: wystąpił błąd
+80034C	Kodowanie: nieprawidłowy podpis danych
+80034D	Kodowanie: dane nie pasują do pojazdu
+800351	Połączenie wideo: brak V-SYNC
+800352	Połączenie wideo: brak synchronizacji LVDS
+800355	Połączenie wideo: nieprawidłowa liczba linii
+800370	Wykryto zbyt niskie napięcie
+800371	Wykryto zbyt wysokie napięcie
+E5C40B	Magistrala K-CAN
+E5C414	Sterownik K-CAN: stan Bus Off
+E5CBFF	Testowy DTC komunikacji modułu diagnostycznego
+E5D402	Brak komunikatu (0x328, czas względny)
+E5D415	Brak komunikatu (0x2CE, CTR_Monitor)
+E5D416	Brak komunikatu (0x3A0, stan pojazdu)
+E5D417	Brak komunikatu (0x202, DIMMUNG)
+E5D418	Brak komunikatu (0x12F, stan zacisków)
+E5D420	Brak komunikatu (0x393, LCD_BRIG_CLCTR)
+E5EC02	Nieprawidłowy sygnał (0x202): CTR_ILUM_SW
+E5EC03	Nieprawidłowy sygnał (0x393): DSTN_LCD_LUM
+E5EC04	Nieprawidłowy sygnał (0x393): DMPNG_LCD_LUM
+E5EC05	Nieprawidłowy sygnał (0x12F): ST_KL
+FFFFFF	Nieznane miejsce usterki

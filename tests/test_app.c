@@ -10,7 +10,7 @@ static int fails;
 #define CHECK(c) do { if (!(c)) { printf("FAIL %s:%d %s\n", __FILE__, __LINE__, #c); fails++; } } while (0)
 
 static const char DDE_IDENT[] = "5a80000008510221000200105744200903200808023036534c03030100000000000781187530002226303038395a4b30303038395a4b304136534c42";
-static int dde_faults = 3, clears, opens, queries;
+static int dde_faults = 3, clears, opens, queries, untranslated_fault;
 static int allow, detail_reads;
 
 static int hex(const char *h, unsigned char *o)
@@ -64,7 +64,7 @@ static int t_query(void *c, unsigned t, const unsigned char *req, unsigned n,
     }
     if (n == 3 && req[0] == 0x22) { resp[0] = 0x7f; resp[1] = 0x22; resp[2] = 0x11; *rn = 3; *nrc = 0x11; return t == 0x12 || t == 0x00 || t == 0x40 ? 1 : 2; }
     if (n == 4 && req[0] == 0x18) {
-        if (t == 0x12 && dde_faults) { *rn = (unsigned)hex("58034a5e214a5f6140e921", resp); return 0; }
+        if (t == 0x12 && dde_faults) { *rn = (unsigned)hex(untranslated_fault ? "58034a5e214a5f612e3b21" : "58034a5e214a5f6140e921", resp); return 0; }
         resp[0] = 0x58; resp[1] = 0; *rn = 2; return 0;
     }
     if (n == 3 && req[0] == 0x17 && t == 0x12) {
@@ -112,7 +112,12 @@ int main(void)
     cfg.refresh = on_refresh; fake_quiet = 1;
     a = bd_create(&cfg);
     CHECK(a);
-    bd_language(a, 1);
+    CHECK(bd_language_from_cic(4) == BD_ES && bd_language_from_cic(18) == BD_PL);
+    CHECK(bd_language_from_cic(0) == BD_EN && bd_language_from_cic(255) == BD_EN);
+    bd_language(a, BD_PL);
+    n = bd_rows(a, rows, 32);
+    CHECK(n == 1 && !strcmp(rows[0], "Automatyczna diagnostyka"));
+    bd_language(a, BD_ES);
     n = bd_rows(a, rows, 32);
     CHECK(!bd_has_back(a));
     CHECK(n == 1 && strstr(rows[0], "Diagnosis auto"));      /* before a scan: only the scan */
@@ -172,6 +177,41 @@ int main(void)
     CHECK(find(rows, n, "Regenerationsstatus: 0x6B6E7174") >= 0);
     CHECK(find(rows, n, "Motordrehzahl: 4884.50 rpm") >= 0);        /* EdiabasLib oracle: 4884.5 */
     CHECK(find(rows, n, "368.63 bar") >= 0);                        /* oracle: 368.627439 */
+    /* Language changes on an already-open fault must not query or clear the car. */
+    {
+        int before = queries;
+        bd_language(a, BD_PL);
+        n = bd_rows(a, rows, 32);
+        CHECK(!strcmp(rows[0], "‹ Wstecz"));
+        CHECK(find(rows, n, "4A5E  Zapisany") >= 0);
+        CHECK(find(rows, n, "Świeca żarowa cylindra 2: sterowanie") >= 0);
+        CHECK(find(rows, n, "Stan: 21 (zapisany)") >= 0);
+        CHECK(find(rows, n, "Częstotliwość: 26 razy") >= 0);
+        CHECK(find(rows, n, "Przebieg: 65816 km") >= 0);
+        CHECK(find(rows, n, "Licznik LZ: 29") >= 0);
+        CHECK(find(rows, n, "Stan regeneracji: 0x6B6E7174") >= 0);
+        CHECK(find(rows, n, "Prędkość obrotowa silnika: 4884.50 rpm") >= 0);
+        CHECK(find(rows, n, "368.63 bar") >= 0);
+        CHECK(bd_rows(a, rows, 8) <= 8);
+        bd_language(a, BD_EN);
+        n = bd_rows(a, rows, 32);
+        CHECK(find(rows, n, "Gluhstift Zylinder 2") >= 0);
+        CHECK(find(rows, n, "Frequency: 26 times") >= 0);
+        bd_language(a, BD_ES);
+        n = bd_rows(a, rows, 32);
+        CHECK(find(rows, n, "Frecuencia: 26 veces") >= 0);
+        CHECK(queries == before && clears == 0 && detail_reads == 1);
+    }
+    {
+        char text[200], short_text[3];
+        CHECK(bd_catalog_text_pl("D73N57B0", 0x4a5e, text, sizeof text) == 0);
+        CHECK(!strcmp(text, "Świeca żarowa cylindra 2: sterowanie"));
+        CHECK(bd_catalog_text_pl("D73N57B0", 0x4a5e, short_text, 2) == 0 && !short_text[0]);
+        CHECK(bd_catalog_text_pl("D73N57B0", 0x2e3b, text, sizeof text) == -1);
+        CHECK(bd_catalog_text("D73N57B0", 0x2e3b, text, sizeof text) == 0);
+        CHECK(!strcmp(text, "EWS-Manipulationsschutz"));
+    }
+
     bd_select(a, 0);                                  /* back to ECU */
     n = bd_rows(a, rows, 32);
     r = find(rows, n, "Borrar aver\xc3\xad" "as de esta unidad");
@@ -181,7 +221,13 @@ int main(void)
     n = bd_rows(a, rows, 32);
     CHECK(bd_has_back(a));
     CHECK(!strcmp(rows[0], "Cancelar") && find(rows, n, "Confirmar: borrar D73N57B0") == 1);
+    bd_language(a, BD_PL);
+    n = bd_rows(a, rows, 32);
+    CHECK(!strcmp(rows[0], "Anuluj"));
+    CHECK(find(rows, n, "Potwierdź: skasuj błędy D73N57B0") == 1);
+    CHECK(clears == 0);
     bd_select(a, 0);                                  /* cancel */
+    bd_language(a, BD_ES);
     CHECK(clears == 0);
     n = bd_rows(a, rows, 32);
     r = find(rows, n, "Borrar aver\xc3\xad" "as de esta unidad");
@@ -192,7 +238,7 @@ int main(void)
     CHECK(clears == 1 && dde_faults == 0);
     n = bd_rows(a, rows, 32);
     CHECK(find(rows, n, "Sin aver") >= 0 && find(rows, n, "Borrado: 1 ok, 0 rechazadas, quedan 0") >= 0 ? 1 : find(rows, n, "Sin aver") >= 0);
-    bd_language(a, 0);
+    bd_language(a, BD_EN);
     n = bd_rows(a, rows, 32);
     CHECK(find(rows, n, "Read again") >= 0 && find(rows, n, "Clear faults of this unit") == n - 1);
     bd_select(a, 0);
@@ -203,6 +249,31 @@ int main(void)
     wait_idle(a);
     n = bd_rows(a, rows, 32);
     CHECK(find(rows, n, "Diagnosis service unavailable (E3)") >= 0);
+    bd_language(a, BD_PL);
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "Usługa diagnostyczna niedostępna (E3)") >= 0);
+    bd_language(a, BD_ES);
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "Sin acceso al servicio") >= 0);
+    /* A known code without translation keeps the exact source description. */
+    open_rc = 0; dde_faults = 3; untranslated_fault = 1;
+    bd_language(a, BD_PL);
+    n = bd_rows(a, rows, 32);
+    bd_select(a, find(rows, n, "Automatyczna diagnostyka"));
+    wait_idle(a);
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "Sterowniki: 3") >= 0);
+    CHECK(find(rows, n, "Wykryte sterowniki") >= 0);
+    CHECK(find(rows, n, "Sterownik silnika") >= 0);
+    bd_select(a, find(rows, n, "D73N57B0"));
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "4A5F  Obecny") >= 0);
+    bd_select(a, find(rows, n, "2E3B  Zapisany"));
+    wait_idle(a);
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "Opis oryginalny:") >= 0);
+    CHECK(find(rows, n, "EWS-Manipulationsschutz") >= 0);
+    CHECK(clears == 1);
     printf(fails ? "test_app FAILED\n" : "test_app OK\n");
     return fails ? 1 : 0;
 }

@@ -56,7 +56,7 @@ static void hmi(uint32_t id) { if (id == CFW_HMI_LIST) show(1); }
 
 static void language(uint32_t id)
 {
-    bd_language(g_app, id == 4u);
+    bd_language(g_app, bd_language_from_cic(id));
     show(0);
 }
 

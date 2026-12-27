@@ -1,0 +1,40 @@
+023000	Aktywny tryb oszczędzania energii
+02FF30	Testowy kod DTC aplikacji modułu diagnostycznego
+48238C	Sterownik: wyłączenie wspomagania z powodu przegrzania
+48238E	Zasilanie: ogólne przepięcie
+48238F	Zasilanie: lokalne przepięcie, ograniczenie wspomagania
+482390	Instalacja zasilania: zbyt duże tętnienia napięcia
+482391	Instalacja zasilania: zbyt duża rezystancja
+482392	Instalacja zasilania: duża rezystancja, wyłączenie wspomagania
+482394	Czujnik położenia wirnika / kąta skrętu: utrata wartości wieloobrotowej
+482395	Przekładnia kierownicza: zbyt duże tarcie
+482396	Przekładnia kierownicza: zerwany pasek napędowy
+482397	Wewnętrzne uszkodzenie sterownika
+482399	Zasilanie: lokalne przepięcie, wyłączenie wspomagania
+48239A	Czujnik momentu kierownicy: błąd przewodu
+48239B	Czujnik momentu kierownicy: poza zakresem temperatury
+48239C	Czujnik indeksu kąta skrętu: uszkodzenie
+48239D	Sterownik TKP: poważny błąd oprogramowania
+48239E	Sterownik TKP: niewłaściwa wersja oprogramowania
+4823A0	Sterownik TKP: uszkodzona pamięć RAM
+4823A1	Sterownik TKP: uszkodzony przekaźnik punktu gwiazdowego
+4823A2	Sterownik TKP: uszkodzona pamięć FLASH
+4823C0	Sterownik TKP: błąd oprogramowania
+4823C1	Sterownik: minimalne ograniczenie wspomagania z powodu temperatury
+4823C2	Czujnik położenia wirnika / kąta skrętu: brak nauki jazdy na wprost
+4823C3	Sterownik TKP: uszkodzona pamięć EEPROM
+4823C4	Zasilanie: minimalne ograniczenie wspomagania, lokalne podnapięcie
+4823C6	Czujnik silnika: błąd ogólny
+4823C8	Kodowanie: nieudana transakcja
+4823C9	Kodowanie: błędny podpis
+4823CA	Kodowanie: nieprawidłowe dane
+4823CB	Kodowanie: sterownik niezakodowany
+4823CC	Kodowanie: niewłaściwy pojazd
+4823D1	Pamięć nieulotna: błąd ogólny
+4823D2	Czujnik położenia wirnika / kąta skrętu: uszkodzenie sprzętowe
+4823D4	Zasilanie: ogólne podnapięcie
+4823D5	Zasilanie: reset sterownika
+4823E4	Zasilanie sterownika silnika: przepięcie lub podnapięcie
+4823EC	Czujnik momentu kierownicy: uszkodzony
+4823F9	Sterownik: ograniczenie wspomagania z powodu przegrzania
+FFFFFF	Nieznane miejsce usterki

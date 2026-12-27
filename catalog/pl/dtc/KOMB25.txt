@@ -1,0 +1,4 @@
+026000	Aktywny tryb oszczędzania energii
+02FF60	Testowy wpis pamięci błędów komponentów
+E10BFF	Testowy wpis pamięci błędów sieci
+FFFFFF	Nieznane miejsce usterki

@@ -1,0 +1,37 @@
+022000	Aktywny tryb oszczędzania energii
+02FF20	Testowy wpis pamięci błędów komponentów
+481F80	Sterownik RDC w trybie taśmy produkcyjnej
+481F81	Uszkodzenie sterownika: błąd EEPROM
+481F82	Nieznane położenie czujnika: zamontowano niewłaściwe czujniki kół
+481F83	Nieznane położenie czujnika: mieszany typ czujników
+481F84	Rozpoznanie kół niemożliwe
+481F8B	Czujnik koła (przód lewy): brak odbioru
+481F8C	Czujnik koła (przód prawy): brak odbioru
+481F8D	Czujnik koła (tył lewy): brak odbioru
+481F8E	Czujnik koła (tył prawy): brak odbioru
+481F8F	Czujnik koła (nieznane położenie): brak odbioru
+481FA0	Czujnik koła (przód lewy): uszkodzony
+481FA1	Czujnik koła (przód prawy): uszkodzony
+481FA2	Czujnik koła (tył lewy): uszkodzony
+481FA3	Czujnik koła (tył prawy): uszkodzony
+481FA4	Uszkodzony czujnik koła (nieznane położenie)
+481FA5	Zbyt niskie napięcie zacisku 30
+481FA6	Uszkodzony sterownik: napięcie robocze
+481FA8	Uszkodzony sterownik: błąd ROM
+481FA9	Uszkodzony sterownik: błąd RAM
+481FAA	Zbyt wysokie napięcie zacisku 30
+481FBE	Zakłócenie komunikacji radiowej przez czynnik zewnętrzny
+481FC5	Uszkodzony odbiornik radiowy
+481FC6	Rozpoznanie kół niemożliwe (zbyt wiele czujników)
+D1040B	Błąd fizyczny magistrali K-CAN
+D10414	Sterownik K-CAN: stan Bus Off
+D10BFF	Testowy wpis pamięci błędów sieci
+D11400	Brak komunikatu (zaciski, 0x12F): RDC K-CAN, nadawca CAS FlexRay
+D11401	Brak komunikatu (temperatura zewn., 0x2CA): RDC K-CAN, nadawca KOMBI FlexRay
+D11402	Brak komunikatu (przebieg, 0x330): RDC K-CAN, nadawca KOMBI FlexRay
+D11403	Brak komunikatu (dane napędu, 0x3F9): RDC K-CAN, nadawca DME1 FlexRay
+D11404	Brak komunikatu (data i czas, 0x2F8): RDC K-CAN, nadawca KOMBI FlexRay
+D11405	Brak komunikatu (prędkość, 0x1A1): RDC K-CAN, nadawca ICM_QL FlexRay
+D11406	Brak komunikatu (jednostki, 0x2F7): RDC K-CAN, nadawca KOMBI FlexRay
+D11407	Brak komunikatu (bieg wsteczny, 0x3B0): RDC K-CAN, nadawca FRMFA Body-CAN
+FFFFFF	Nieznane miejsce usterki

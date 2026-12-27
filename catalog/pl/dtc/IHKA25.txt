@@ -1,0 +1,43 @@
+027800	Aktywny tryb oszczędzania energii
+02FF78	Testowy wpis pamięci błędów komponentów
+801180	Silnik klapy odszraniania: błąd inicjalizacji
+801181	Silnik klapy odszraniania: wewnętrzny błąd silnika
+801182	Silnik klapy odszraniania: blokada
+801183	Silnik klapy nawiewu: błąd inicjalizacji
+801184	Silnik klapy nawiewu: wewnętrzny błąd silnika
+801185	Silnik klapy nawiewu: blokada
+80118A	Rezerwa
+80118B	Sprężarka: wyłączenie z powodu nadciśnienia czynnika chłodniczego
+80118C	Sprężarka: wyłączenie z powodu zbyt niskiego ciśnienia czynnika
+80118D	Sprężarka: wyłączenie z powodu braku zezwolenia DME
+80118F	Silnik klapy nawiewu na nogi: błąd inicjalizacji
+801190	Silnik klapy nawiewu na nogi: wewnętrzny błąd silnika
+801191	Silnik klapy nawiewu na nogi: blokada
+80119B	Silnik klapy rozdziału temperatury z przodu: błąd inicjalizacji
+80119C	Silnik klapy rozdziału temperatury z przodu: wewnętrzny błąd silnika
+80119D	Silnik klapy rozdziału temperatury z przodu: blokada
+8011A0	Zarządzanie energią: ograniczenie mocy dmuchawy
+8011A1	Zarządzanie energią: ograniczenie lub wyłączenie ogrzewania tylnej szyby
+8011A7	Silnik klapy świeżego powietrza / ciśnienia dynamicznego: błąd inicjalizacji
+8011A8	Silnik klapy świeżego powietrza / ciśnienia dynamicznego: wewnętrzny błąd silnika
+8011A9	Silnik klapy świeżego powietrza / ciśnienia dynamicznego: blokada
+8011AD	Czujnik temperatury wnętrza: zwarcie do plusa lub przerwa
+8011AE	Czujnik temperatury wnętrza: zwarcie do minusa
+8011AF	Czujnik temperatury parownika: zwarcie do plusa lub przerwa
+8011B0	Czujnik temperatury parownika: zwarcie do minusa
+8011B5	Czujnik nawiewu: zwarcie do plusa lub przerwa
+8011B6	Czujnik nawiewu: zwarcie do minusa
+8011B9	Potencjometr rozwarstwienia temperatury: zwarcie do plusa lub przerwa
+8011BA	Potencjometr rozwarstwienia temperatury: zwarcie do minusa
+8011C1	Przycisk FBM 1: zakleszczony lub wciśnięty zbyt długo
+8011C2	Przycisk FBM 2: zakleszczony lub wciśnięty zbyt długo
+8011C3	Przycisk FBM 3: zakleszczony lub wciśnięty zbyt długo
+8011C4	Przycisk FBM 4: zakleszczony lub wciśnięty zbyt długo
+8011C5	Przycisk FBM 5: zakleszczony lub wciśnięty zbyt długo
+8011C6	Przycisk FBM 6: zakleszczony lub wciśnięty zbyt długo
+8011C7	Przycisk FBM 7: zakleszczony lub wciśnięty zbyt długo
+8011C8	Przycisk FBM 8: zakleszczony lub wciśnięty zbyt długo
+E7040B	Błąd fizyczny magistrali K-CAN
+E70414	Sterownik K-CAN: stan Bus Off
+E70BFF	Testowy wpis pamięci błędów sieci
+FFFFFF	Nieznane miejsce usterki

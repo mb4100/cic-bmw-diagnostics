@@ -18,7 +18,7 @@ Runs as an isolated [CFW](https://github.com/josemalm32/cic-plugin-framework) ap
 - **Safe clearing**: a confirmation page that starts on *Cancel*, a report saved before every clear, and
   a re-read afterwards to show what is left.
 - **Native BMW list**: the CIC's own menu, driven like any other BMW screen. No overlay.
-- KWP2000 (E series) and UDS (F series), English and Spanish following the CIC language.
+- KWP2000 (E series) and UDS (F series), English, Spanish and Polish following the CIC language. [Polish localization and catalog coverage](docs/localization-pl.md).
 
 ## Screens
 

@@ -121,20 +121,37 @@ unsigned bd_catalog_addresses(const BdCatalog *c, char proto, const char *allowe
     return n;
 }
 
-int bd_catalog_text(const char *sgbd, unsigned long code, char *out, unsigned cap)
+static int catalog_text(const char *prefix, const char *sgbd, unsigned long code, char *out, unsigned cap)
 {
     char name[32], line[200], key[8];
     BdFile f;
     if (!sgbd || !*sgbd || !cap || strlen(sgbd) > 16u) return -1;
-    sprintf(name, "dtc-%s.txt", sgbd);
+    snprintf(name, sizeof name, "%s%s.txt", prefix, sgbd);
     if (bd_open(&f, name)) return -1;
     sprintf(key, "%06lX", code & 0xffffffUL);
     while (bd_line(&f, line, sizeof line)) {
         if (strncmp(line, key, 6) || line[6] != '\t') continue;
-        strncpy(out, line + 7, cap - 1u); out[cap - 1u] = 0;
+        {
+            unsigned n = (unsigned)strlen(line + 7);
+            if (n >= cap) {
+                n = cap - 1u;
+                while (n && ((unsigned char)line[7 + n] & 0xc0u) == 0x80u) n--;
+            }
+            memcpy(out, line + 7, n); out[n] = 0;
+        }
         return 0;
     }
     return -1;
+}
+
+int bd_catalog_text(const char *sgbd, unsigned long code, char *out, unsigned cap)
+{
+    return catalog_text("dtc-", sgbd, code, out, cap);
+}
+
+int bd_catalog_text_pl(const char *sgbd, unsigned long code, char *out, unsigned cap)
+{
+    return catalog_text("pl-dtc-", sgbd, code, out, cap);
 }
 
 static unsigned split(char *line, char **f, unsigned max)
@@ -200,4 +217,262 @@ int bd_catalog_detail(const char *sgbd, unsigned long code, BdDetail *d)
     d->n = nids;
     for (i = 0; i < nids; i++) if (!d->u[i].width || !d->u[i].div) return -1;
     return 0;
+}
+
+/* Polish ECU categories and exact labels. Unmapped labels remain original. */
+typedef struct { const char *source, *pl; } PlText;
+static const PlText pl_groups[] = {
+    {"0032", "Sekwencyjna skrzynia biegów"},
+    {"ABSKWP", "Układ ABS / DSC"},
+    {"ACC", "Aktywny tempomat"},
+    {"AFS", "Aktywny układ kierowniczy"},
+    {"AHM", "Moduł przyczepy"},
+    {"AIRBAG", "Sterownik poduszek powietrznych"},
+    {"ALBVB", "Regulacja oparcia pasażera"},
+    {"ALBVF", "Regulacja oparcia kierowcy"},
+    {"ALC", "Adaptacyjne oświetlenie"},
+    {"AMP", "Wzmacniacz audio"},
+    {"ANTTU", "Tuner antenowy"},
+    {"APM", "Pomocniczy moduł zasilania"},
+    {"ARS", "Aktywna stabilizacja przechyłu"},
+    {"ASA", "Aktywne sterowanie kierownicą"},
+    {"ASD", "Aktywne kształtowanie dźwięku"},
+    {"ASK", "Sterownik systemu audio"},
+    {"BEHO", "Moduł pojazdu specjalnego"},
+    {"BFH", "Tylny fotel pasażera"},
+    {"BFS", "Fotel pasażera"},
+    {"BPCM", "Sterownik akumulatora trakcyjnego"},
+    {"BZM", "Panel konsoli środkowej"},
+    {"BZMF", "Panel podłokietnika"},
+    {"CANSIN", "Syrena i czujnik przechyłu"},
+    {"CAS", "System dostępu / nadwozie"},
+    {"CCC", "System multimedialny CCC/CIC"},
+    {"CDC", "Zmieniarka CD"},
+    {"CDCDSP", "Zmieniarka CD z DSP"},
+    {"CEM", "Moduł Clean Energy"},
+    {"CID", "Centralny wyświetlacz"},
+    {"CIDF", "Tylny wyświetlacz"},
+    {"CIDF2", "Tylny prawy wyświetlacz"},
+    {"CIM", "Moduł integracji podwozia"},
+    {"CSM", "Moduł współdzielenia pojazdu"},
+    {"CVM", "Sterownik dachu kabrioletu"},
+    {"DAB", "Tuner radia cyfrowego"},
+    {"DSC", "Stabilizacja toru jazdy DSC"},
+    {"DSM", "Moduł blokady postojowej"},
+    {"DWA", "Alarm antykradzieżowy"},
+    {"EC", "Centralny panel sterowania"},
+    {"ECALL", "Moduł połączeń alarmowych"},
+    {"ECF", "Tylny panel sterowania"},
+    {"EDC", "Elektroniczna regulacja amortyzacji"},
+    {"EDCSHL", "Amortyzator tylny lewy"},
+    {"EDCSHR", "Amortyzator tylny prawy"},
+    {"EDCSVL", "Amortyzator przedni lewy"},
+    {"EDCSVR", "Amortyzator przedni prawy"},
+    {"EGS", "Sterownik skrzyni biegów"},
+    {"EHC", "Zawieszenie pneumatyczne"},
+    {"EKK", "Elektryczna sprężarka klimatyzacji"},
+    {"EKP", "Elektryczna pompa paliwa"},
+    {"EMA_LI", "Lewy aktywny zwijacz pasa"},
+    {"EMA_RE", "Prawy aktywny zwijacz pasa"},
+    {"EME", "Elektronika silnika elektrycznego"},
+    {"EME2", "Elektronika silnika elektrycznego 2"},
+    {"EMF", "Elektryczny hamulec postojowy"},
+    {"EMPI", "Falownik pompy elektrycznej"},
+    {"EPS", "Elektryczne wspomaganie kierownicy"},
+    {"FAH", "Tylny fotel kierowcy"},
+    {"FAS", "Fotel kierowcy"},
+    {"FBI", "Interfejs magistrali"},
+    {"FLA", "Asystent świateł drogowych"},
+    {"FRM", "Moduł elektroniki nadwozia"},
+    {"FZD", "Panel funkcji dachu"},
+    {"GHAS", "Regulowana blokada tylnej osi"},
+    {"GWS", "Wybierak biegów"},
+    {"GZAL", "Lewe doświetlanie kierunkowe"},
+    {"GZAR", "Prawe doświetlanie kierunkowe"},
+    {"HC", "Asystent zmiany pasa ruchu"},
+    {"HCP", "Sterownik napędu hybrydowego"},
+    {"HIM", "Interfejs napędu hybrydowego"},
+    {"HKFM", "Tylny moduł funkcyjny"},
+    {"HKL", "Sterownik klapy bagażnika"},
+    {"HSR", "Sterownik skrętu tylnej osi"},
+    {"HUD", "Wyświetlacz przezierny HUD"},
+    {"IBOC", "Tuner radia cyfrowego US"},
+    {"ICMQL", "Dynamika wzdłużna i poprzeczna"},
+    {"ICMV", "Sterownik dynamiki pionowej"},
+    {"ISPB", "Moduł komunikacji i głosu"},
+    {"JBBF", "Moduł rozdzielczy Junction Box"},
+    {"KAFAS", "Kamera systemów wspomagania"},
+    {"KBM", "Moduł nadwozia"},
+    {"KHI", "Interfejs słuchawek"},
+    {"KLE", "Elektronika ładowania"},
+    {"KLIMA", "Sterownik klimatyzacji"},
+    {"KLIMA2", "Tylna klimatyzacja"},
+    {"KLIMA3", "Tylna klimatyzacja"},
+    {"KOMBI", "Zestaw wskaźników"},
+    {"LDM", "Sterownik dynamiki jazdy"},
+    {"LDM2", "Sterownik dynamiki wzdłużnej"},
+    {"LHM_L", "Moduł lewego reflektora"},
+    {"LHM_R", "Moduł prawego reflektora"},
+    {"LIM", "Interfejs ładowania akumulatora"},
+    {"LM", "Moduł oświetlenia"},
+    {"LMV", "Rozdział momentu napędowego"},
+    {"MCPA", "Sterownik silnika elektrycznego A"},
+    {"MCPB", "Sterownik silnika elektrycznego B"},
+    {"MMC", "Zmieniarka multimedialna"},
+    {"MMCDSP", "Zmieniarka multimedialna DSP"},
+    {"MMI", "System multimedialny"},
+    {"MMIF", "Tylny interfejs multimedialny"},
+    {"MMIFC", "Tylna brama MOST/CAN"},
+    {"MOSTGW", "Brama MOST/CAN"},
+    {"MOTOR", "Sterownik silnika"},
+    {"MOTOR2", "Drugi sterownik silnika"},
+    {"NAV", "System nawigacji"},
+    {"NIVI", "System noktowizyjny"},
+    {"NVC", "Kamera noktowizyjna"},
+    {"NVE", "Sterownik noktowizji"},
+    {"PCU", "Sterownik zasilania"},
+    {"PDC", "Czujniki parkowania"},
+    {"PGS", "System bezkluczykowy"},
+    {"PMA", "Asystent parkowania"},
+    {"POW", "Moduł zasilania"},
+    {"QSG", "Rozdział momentu tylnej osi"},
+    {"RADIO", "Tuner radiowy"},
+    {"RDC", "Kontrola ciśnienia opon"},
+    {"RE_EME", "Falownik generatora"},
+    {"RFK", "Kamera cofania"},
+    {"RK_HL", "Moduł tylnego lewego koła"},
+    {"RK_HR", "Moduł tylnego prawego koła"},
+    {"RK_VL", "Moduł przedniego lewego koła"},
+    {"RK_VR", "Moduł przedniego prawego koła"},
+    {"RLS", "Czujnik deszczu i światła"},
+    {"RSE", "Multimedia tylnych siedzeń"},
+    {"SASL", "Moduł lewego słupka A"},
+    {"SASR", "Moduł prawego słupka A"},
+    {"SBA", "Sterownik hamulców SBA"},
+    {"SBSL", "Moduł lewego słupka B"},
+    {"SBSL2", "Moduł lewego słupka B"},
+    {"SBSR", "Moduł prawego słupka B"},
+    {"SBSR2", "Moduł prawego słupka B"},
+    {"SCR", "Redukcja katalityczna SCR"},
+    {"SECUR1", "Moduł pojazdu opancerzonego 1"},
+    {"SECUR2", "Moduł pojazdu opancerzonego 2"},
+    {"SFZ", "Centralny moduł pojazdu"},
+    {"SHD", "Sterownik szyberdachu"},
+    {"SHZH", "Ogrzewanie postojowe"},
+    {"SIM", "Moduł bezpieczeństwa / poduszek"},
+    {"SINE", "Syrena i czujnik przechyłu"},
+    {"SME", "Elektronika zarządzania akumulatorem"},
+    {"SMES1", "Moduł podrzędny akumulatora 1"},
+    {"SMES2", "Moduł podrzędny akumulatora 2"},
+    {"SSBF", "Moduł fotela pasażera"},
+    {"SSFA", "Moduł fotela kierowcy"},
+    {"SSH", "Moduł tylnego fotela"},
+    {"STVL", "Moduł przednich lewych drzwi"},
+    {"STVL2", "Moduł przednich lewych drzwi"},
+    {"STVR", "Moduł przednich prawych drzwi"},
+    {"STVR2", "Moduł przednich prawych drzwi"},
+    {"SVS", "System sterowania głosem"},
+    {"SVT", "Sterownik Servotronic"},
+    {"SZL", "Moduł kolumny kierowniczej"},
+    {"TBX", "Moduł rozpoznawania dotyku iDrive"},
+    {"TCM", "Sterownik skrzyni biegów"},
+    {"TEL", "Moduł telefonu"},
+    {"TFE", "Elektronika zbiornika paliwa"},
+    {"TLC", "Asystent pasa ruchu"},
+    {"TMBT", "Moduł drzwi pasażera"},
+    {"TMBTH", "Moduł tylnych drzwi pasażera"},
+    {"TMFT", "Moduł drzwi kierowcy"},
+    {"TMFTH", "Moduł tylnych drzwi kierowcy"},
+    {"TMS_L", "Sterownik lewego reflektora"},
+    {"TMS_R", "Sterownik prawego reflektora"},
+    {"TRSVC", "Kamery widoku otoczenia"},
+    {"TVM", "Moduł telewizji"},
+    {"VDC", "Sterownik dynamiki pionowej"},
+    {"VGSG", "Sterownik skrzynki rozdzielczej"},
+    {"VIDEO", "Moduł telewizji"},
+    {"VSW", "Przełącznik wideo"},
+    {"VVT", "Zmienny wznios zaworów, bank 1"},
+    {"VVT2", "Zmienny wznios zaworów, bank 2"},
+    {"WIM", "Moduł wycieraczek"},
+    {"ZBE", "Centralny kontroler iDrive"},
+    {"ZBEF", "Tylny kontroler iDrive"},
+    {"ZGM", "Brama komunikacyjna / nadwozie"},
+    {"ZGW", "Centralna brama komunikacyjna"},
+    {"ZINS", "Dodatkowe wskaźniki Chrono"},
+};
+static const PlText pl_ecu_exact[] = {
+    {"Airbag-Elektronik (Conti)", "Sterownik poduszek (Continental)"},
+    {"Dieselelektronik DDE 7.01 4 Zylinder N47 TU uL/oL", "Sterownik diesla DDE 7.01 N47 TU"},
+    {"Dieselelektronik DDE 7.2 4 Zylinder N47 TU", "Sterownik diesla DDE 7.2 N47 TU"},
+    {"Klimaautomatik 1-zonig", "Klimatyzacja jednostrefowa"},
+    {"Klimaautomatik 1-zonig, F25-LCI/F26", "Klimatyzacja 1-strefowa F25 LCI/F26"},
+    {"Klimaautomatik 2-zonig", "Klimatyzacja dwustrefowa"},
+    {"Klimaautomatik 2-zonig, F25-LCI/F26", "Klimatyzacja 2-strefowa F25 LCI/F26"},
+    {"Motorelektronik ME V 17.2.4 4 Zylinder N20", "Sterownik benzynowy MEVD 17.2.4 N20"},
+    {"Radio 1.2", "Radio 1.2"},
+};
+/* Exact, context-independent descriptions also apply to other ECUs. */
+static const PlText pl_common[] = {
+    {"Energiesparmode aktiv", "Aktywny tryb oszczędzania energii"},
+    {"Energiesparmode - aktiv", "Aktywny tryb oszczędzania energii"},
+    {"Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke", "Testowy wpis pamięci błędów komponentów"},
+    {"Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke", "Testowy wpis pamięci błędów sieci"},
+    {"Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fuer Testzwecke", "Testowy wpis pamięci błędów sieci"},
+    {"Diagnosemaster - Dummy Application DTC", "Testowy kod DTC aplikacji modułu diagnostycznego"},
+    {"unbekannter Fehlerort", "Nieznane miejsce usterki"},
+    {"K-CAN Control Module Bus OFF", "Sterownik K-CAN: stan Bus Off"},
+    {"BODY-CAN Control Module Bus OFF", "Sterownik BODY-CAN: stan Bus Off"},
+    {"K-CAN Physikalischer Busfehler", "Błąd fizyczny magistrali K-CAN"},
+};
+static const PlText pl_detail[] = {
+    {"Absolutdruck vor Turbine", "Ciśnienie przed turbiną"},
+    {"Abstellzeit", "Czas postoju"},
+    {"Aussentemperatur", "Temperatura zewnętrzna"},
+    {"Batteriespannung", "Napięcie akumulatora"},
+    {"Batteriespannung von IBS gemessen", "Napięcie akumulatora (IBS)"},
+    {"Batteriestrom", "Prąd akumulatora"},
+    {"Batteriestrom von IBS gemessen", "Prąd akumulatora (IBS)"},
+    {"Batterietemperatur", "Temperatura akumulatora"},
+    {"Bordnetzspannung - Sollwert", "Napięcie instalacji - zadane"},
+    {"Erfasste Batteriespannung (1 Byte)", "Zmierzone napięcie akumulatora"},
+    {"Fahrzeuggeschwindigkeit", "Prędkość pojazdu"},
+    {"Generatorstrom", "Prąd alternatora"},
+    {"Kraftstofftemperatur", "Temperatura paliwa"},
+    {"Kraftstoffvolumen", "Objętość paliwa"},
+    {"Kuhlmitteltemperatur", "Temperatura płynu chłodzącego"},
+    {"Ladedruck", "Ciśnienie doładowania"},
+    {"Luftmasse", "Masa powietrza"},
+    {"Motordrehzahl", "Prędkość obrotowa silnika"},
+    {"Olaschemasse", "Masa popiołu olejowego"},
+    {"Pedalwertgeberposition", "Położenie pedału przyspieszenia"},
+    {"Raildruck", "Ciśnienie paliwa w szynie"},
+    {"Regenerationsstatus", "Stan regeneracji"},
+    {"Russmasse", "Masa sadzy"},
+    {"Spannung EKP", "Napięcie pompy paliwa"},
+    {"Status - Entladung", "Stan rozładowania"},
+    {"Umgebungstemperatur", "Temperatura otoczenia"},
+};
+
+static const char *pl_find(const PlText *table, unsigned n, const char *source)
+{
+    unsigned i;
+    for (i = 0; i < n; i++) if (!strcmp(table[i].source, source)) return table[i].pl;
+    return NULL;
+}
+#define PL_FIND(table, source) pl_find(table, sizeof table / sizeof table[0], source)
+const char *bd_catalog_pl_ecu(const BdEcuDef *d)
+{
+    const char *name = PL_FIND(pl_ecu_exact, d->name);
+    if (!name && strlen(d->group) > 2) name = PL_FIND(pl_groups, d->group + 2);
+    return name ? name : d->name;
+}
+const char *bd_catalog_pl_detail(const char *name)
+{
+    const char *pl = PL_FIND(pl_detail, name);
+    return pl ? pl : name;
+}
+
+const char *bd_catalog_pl_common(const char *original)
+{
+    return PL_FIND(pl_common, original);
 }
